@@ -18,12 +18,17 @@ bases, weapons, abilities, rules, stratagems, keywords) · **Stratagems** (every
 detachments and the core ones, each with a one-line gist, its timing and which of your units can use it) ·
 **Rules** (army and detachment rules, and which unit has which core rule, such as Lone Operative, quoting
 the ability when it is conditional; general rules are left out) · **Damage** (a damage calculator, set by hand: the owner's decision, 19 Dec 2026, "just a
-calculator … no presets, no rules to tick". It reads no list, unit or rule of the app and nothing reads it: weapons (models, A, BS/WS, S, AP, D,
-and Lethal Hits, Sustained Hits X, Devastating Wounds, Twin-linked, Torrent, Blast, Melta X, Anti-X, Precision, Ignores Cover to tick), hit,
-wound and save modifiers, re-rolls (1s, failed rolls, one hit roll, one wound roll, the attacker's and the defender's Command Re-roll), the
-defender as groups of models (a Leader among them). `calc2.js` works out the exact odds, every combination of dice counted, in a Web Worker;
-the answer shows the average, each exact number of models destroyed, "at least N", the attack sequence step by step and how each roll is made.
-Its inputs are kept on the phone, the same for every list.)
+calculator … no presets, no rules to tick". It reads no list, unit or rule of the app and nothing reads it: each weapon one line of
+wheels (models, A, BS/WS, S, AP, D; A and D take dice: the common ones on the wheel, any other from 1-4 × D3 or D6 + 0-6 in a dice
+builder of three small wheels, opened by the die by the label or by tapping the value), "+ Weapon" for another; its abilities in a fold
+whose line says what is on (Lethal Hits, Sustained Hits X, Devastating Wounds, Anti- Y+, Twin-linked, Torrent, Blast, Melta X, Precision,
+Ignores Cover, critical hits and critical wounds on X+, its own modifiers and re-rolls); the unit's rolls in a fold (hit and wound modifiers,
+whose total is kept within −1…+1 as Core Rules 02.02.01 says; BS/WS improved or worsened by any amount, kept within 2+…6+; re-roll 1s, failed
+rolls or every non-critical; one hit roll, one wound roll, the Command Re-roll); the target as lines of wheels (models, T, Sv, InSv, W, FNP),
+"+ Group" for another (a Leader), its rules in a fold (cover, Stealth, −1 Damage, a save modifier, FNP vs mortal wounds, the defender's
+Command Re-roll). `calc2.js` works out the exact odds, every combination of dice counted, in a Web Worker; the answer shows the average,
+each exact number of models destroyed, "at least N", the attack sequence step by step and, folded, how each roll is made. Its inputs are
+kept on the phone, the same for every list.)
 
 **Rules questions** (the ? in the top bar, once an Anthropic API key is saved in Settings): a chat with
 Claude that is sent the Core Rules with their errata and FAQs (`rules/core-rules.md`), the rules this app

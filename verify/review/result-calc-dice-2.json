@@ -1,0 +1,32 @@
+[
+ {
+  "key": "Done saves what the wheels show",
+  "where": "app.html mhDiceDone (nearest row of each builder wheel), whInit mark() (preview follows the middle row)",
+  "verdict": "ok",
+  "why": "I reran my own Playwright probe (rv/probe.js) on the index.html that run.js built. With the builder open on 3D6, I scrolled Plus smoothly toward +5 and tapped Done 30, 60, 120, 200 and 300 ms later. Each time the saved A equalled both the preview and 3D6 plus the middle row at that instant. At 120 ms the column was really between rows (scrollTop 147, rows 36px): the preview read 3D6+4, the middle row +4, and A was saved as 3D6+4. At 30 and 60 ms it was still on +0, so 3D6 was correct. Before this fix, 120 ms gave A 3D6 while the wheel showed +4."
+ },
+ {
+  "key": "focus after Done",
+  "where": "app.html mhDiceDone (#mhIn .dwv[data-k=wh] focused after mhRedraw)",
+  "verdict": "ok",
+  "why": "In the probe: focus the A wheel, press Enter, ArrowUp on Dice, then Enter on Done. A became 4D6+5 and document.activeElement is the A wheel (data-wh w:b:A), which was redrawn because the new value was not in its list. After every mid-turn Done, focus was on that wheel too. Escape also returns focus to it."
+ },
+ {
+  "key": "one way to discard (Close hidden in the builder only)",
+  "where": "app.html mhDiceOpen (.sh-foot hidden), openSheet/hideSheet (shown again)",
+  "verdict": "ok",
+  "why": "The popup's footer computes to display:none in the builder ([hidden]{display:none !important}, app.html:75). The next popup opened (the Sustained Hits picker) computes it to display:block, because openSheet and hideSheet both set hidden = false. Escape still closes the builder without changing anything (D6-1 kept), and swipe-down was not changed. The builder's Tab order is now Dice, Die, Plus, Cancel, Done. One pre-existing oddity, not from this change: one more Tab stop after Done, whose textContent begins with the font CSS (“/* Atkinson Hyperl…”), before the order wraps."
+ },
+ {
+  "key": "the “can’t be built here” line",
+  "where": "app.html mhDiceOpen (.mh-dnote)",
+  "verdict": "ok",
+  "why": "Opened on D6-1, the builder shows “D6-1 can’t be built here; Done replaces it, Cancel keeps it.” It appears only when the kept value is dice and the builder's clamped text differs from it (Calc2.diceText(d) !== mhDiceTxt). Values the builder can make (2D6+1) show no line. Cancel, Close and Escape keep D6-1 in mhS and in localStorage. Old values 5D3, D6-1, 3D6 and D3+7 still load unchanged."
+ },
+ {
+  "key": "the gate",
+  "where": "verify/calc2-test.js, verify/render.js calc-dice; node verify/run.js",
+  "verdict": "ok",
+  "why": "calc2-test: 234/234. node verify/run.js (no --accept): 30 steps pass and 1 fails. The one failure is the snapshots step (all four lists, only the “damage · BASES Damage” section differs). Screens at 390 and 320: 558 screens each, 0 failures. The snapshot sha256s are identical to round 2 (healybois bcdb9372…, norns-go-choo-choo 1b83ec64…, solar-dreads 23327cac…, u-w0t-m8 452bf526…). Generated files restored."
+ }
+]

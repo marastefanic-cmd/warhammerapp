@@ -1,0 +1,44 @@
+[
+ {
+  "next": "a change to check (the owner, 21 Dec 2026, on the A and D wheels' “…” row: “Come up with a more intuitive way to be able to input D6 D3 + X”)",
+  "kind": "change",
+  "where": "app.html whCol, whHtml, whSet, whInit (data-dice), mhDiceOpen, mhDicePreview, mhDiceDone, MH_DB, the .dwd / .mh-db / .mh-dprev / .dws.three CSS, the popup's touchstart (a wheel in it does not drag it)",
+  "change": "The “…” row and the typed dice expression (the picker's text box, its error line) are gone. The A and D wheels' labels are buttons with a small die (32px tall, the line's height unchanged): tapped, or the wheel's selected value tapped, or Enter/Space on the wheel, they open the dice builder in the app's popup: a large preview of the value (“2D6+1”) and three small wheels of the same component, Dice 1-4 · Die D3/D6 · Plus +0…+6, then Cancel and Done. It opens on the value set when that is dice (its count, die and plus, each kept within the wheels), else on D6. Done sets the weapon's A or D to the text calc2.js's diceText makes (D6, 2D3+1 …): the A or D wheel shows it as its selected row (put after the wheel's dice when the wheel lacks it), and the wheel can be swiped back to any number or listed dice. Cancel (or closing the popup) changes nothing."
+ },
+ {
+  "next": "a decision to check (no flat-number die in the builder)",
+  "kind": "decision",
+  "where": "app.html MH_DB",
+  "judgement": "The builder's die wheel is D3 and D6 only, not “—” (a flat number): the weapon's own wheel already holds the numbers 1-10, 12 (A: 15, 20), and a “—” would have to hide or repurpose the other two wheels (count meaningless, plus becoming the value, 0 not allowed). So the builder makes dice and nothing else, and says “A plain number: on the weapon’s wheel.” 4 × 2 × 7 = 56 values, all checked."
+ },
+ {
+  "next": "a decision to check (what the builder cannot make)",
+  "kind": "decision",
+  "where": "app.html MH_DB; mhMigrate",
+  "judgement": "Count 1-4 and plus 0-6 cover the dice expressions of GW's datasheets (D3, D6, 2D6, D6+1 … 3D6, D3+3, 2D3+1); minus values (D6-1) and more than 4 dice cannot be built. A kept value outside the builder (typed at 7d256a3, e.g. “D6-1” or “5D6”) still loads (mhMigrate reads it with parseDice) and shows on its wheel; the builder then opens on the nearest it can make (count and plus kept within 1-4 and 0-6), and only Done changes the value."
+ },
+ {
+  "next": "a change to check (the gate)",
+  "kind": "change",
+  "where": "verify/calc2-test.js 1c, verify/render.js calc-dice (calc-wheel's “…” part removed)",
+  "change": "calc2-test: every builder value (1-4 × D3/D6 × +0…+6) parses back to itself with parseDice and, as A and as D, gives the mean n × (2 or 3.5) + k: 234 checks. render.js calc-dice (390 and 320, both schemes' run): the A label's die opens the builder (open, three spinbuttons, preview “D6” for A 2, nothing wider than the phone); rows 2, D6, +1 tapped: preview 2D6+1; Done: the popup shut, mhS and the engine's input A = “2D6+1”, it parses, the A wheel's selected row is “2D6+1”, the answer is calc2.js's; tapping the value set opens it again on 2D6+1; 3 tapped and Cancel: A still 2D6+1. calc-first-screen unchanged."
+ },
+ {
+  "next": "a fix to check (review result-calc-wheels at e7fa7c7: the arrow keys)",
+  "kind": "change",
+  "where": "app.html whInit keydown; verify/render.js calc-wheel, calc-dice",
+  "change": "7d256a3 had reversed the old wheels' keys. Back to 19e1ac6^'s map: {ArrowUp:1, ArrowRight:1, ArrowDown:-1, ArrowLeft:-1, PageUp:5, PageDown:-5} (a spinbutton: up goes to the next value). The dice builder's wheels use the same code. render.js: ArrowUp turns T 4 → 5, ArrowDown back to 4; in the builder ArrowUp on Plus gives 2D6+2, ArrowDown 2D6+1."
+ },
+ {
+  "next": "a fix to check (review result-calc-wheels at e7fa7c7: the save-modifier note)",
+  "kind": "change",
+  "where": "app.html mhInputsHtml (the Target rules note), mhPlanHtml (Choices made)",
+  "change": "“Core Rules 02.02.01 caps hit and wound rolls only” was wrong: 02.02.01 also caps charge rolls (core-rules.txt:336). The Target rules note now reads: Core Rules 02.02.01: “Hit rolls and wound rolls can never be modified by more than -1 or +1.” GW gives no such cap for save rolls: the save roll modifiers are added up as they are. Choices made says the same (“GW gives no such cap for save rolls”). Checked README, docs and the other notes: no other such wording."
+ },
+ {
+  "next": "a fix to check (review result-calc-dice at 94fb4a0: the dice builder, three parts and a note)",
+  "kind": "change",
+  "where": "app.html mhDiceDone, whInit mark(), mhDiceOpen, openSheet/hideSheet (the popup's Close shown again), .mh-dnote; verify/render.js calc-dice",
+  "change": "(1) Done takes what the wheels show at that moment: each builder wheel's nearest row (Math.round(scrollTop / WH_ROW)), a wheel still turning included; and the preview follows the row in the middle while a wheel turns (mark()), so the preview, the middle rows and the value saved agree when Done is tapped. render.js: a smooth flick of Plus toward +5, Done 120 ms later: A equals the preview and 2D6 + the middle row. (2) After Done, focus goes to the weapon's A or D wheel drawn again (#mhIn .dwv[data-k=…]); render.js checks document.activeElement after Done opened from the keyboard (Enter). (3) While the builder is open the popup's own Close is hidden: Cancel is the one button that discards (Escape and a swipe down still close it). openSheet and hideSheet show Close again, so the next popup has it (render.js: the Sustained Hits picker after the builder). Note: opened on dice it cannot make (D6-1, 5D3), the builder says “D6-1 can’t be built here; Done replaces it, Cancel keeps it.” (render.js: opened on D6-1, the line, then Cancel keeps D6-1)."
+ }
+]

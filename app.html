@@ -735,121 +735,144 @@ b.rl{padding:1px 0 9px; text-decoration:underline dotted; text-decoration-color:
    weapon) and the critical die's ring, for the dark schemes and the light one (html.lt) */
 :root{--mh-s1:#338ced; --mh-s2:#e76624; --mh-s3:#00a888; --mh-s4:#d28e05; --mh-s5:#e24d8b; --mh-s6:#0aac23; --mh-crit:#ffd23f}
 html.lt{--mh-s1:#257de0; --mh-s2:#f47230; --mh-s3:#00b894; --mh-s4:#f2a600; --mh-s5:#ee7fac; --mh-s6:#008a17; --mh-crit:#b7791f}
-.mh{padding-bottom:84px}
-.mh-lead{margin:0 0 4px; font-size:13px; line-height:1.4; color:var(--muted)}
-.mh-band{margin:22px 0 0; padding:9px 12px; background:var(--ds-band); color:var(--ds-band-fg); border-radius:10px 10px 0 0; display:flex; align-items:baseline; gap:10px; position:relative; overflow:hidden}
+.mh{padding-bottom:76px}
+.mh .sec-h{margin-bottom:0}
+.mh-lead{margin:0 0 2px; font-size:12px; line-height:1.35; color:var(--muted)}
+.mh-band{margin:10px 0 0; min-height:34px; padding:0 4px 0 12px; background:var(--ds-band); color:var(--ds-band-fg); border-radius:10px 10px 0 0; display:flex; align-items:center; gap:10px; position:relative; overflow:hidden}
 .mh-band::before{content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--accent)}
-.mh-band h2{font:700 18px/1.1 var(--f-head); letter-spacing:.06em; text-transform:uppercase; margin:0}
-.mh-band span{font-size:12.5px; opacity:.85}
-.mh-panel{background:var(--surface); border-radius:0 0 10px 10px; padding:4px 12px 12px}
-.mh-card{border-bottom:1px solid var(--line); padding:10px 0 12px}
-.mh-card:last-of-type{border-bottom:0}
-.mh-chead{display:flex; align-items:center; gap:8px; min-height:36px}
-.mh-dot{width:12px; height:12px; border-radius:50%; flex:none; display:inline-block}
-.mh-name{flex:1 1 auto; min-width:0; background:none; border:0; border-bottom:1px dashed transparent; font:700 17px/1.2 var(--f-head); letter-spacing:.03em; padding:4px 0; color:var(--fg)}
+.mh-band h2{font:700 15px/1.1 var(--f-head); letter-spacing:.08em; text-transform:uppercase; margin:0}
+.mh-band span{font-size:12px; opacity:.85}
+.mh-add{margin-left:auto; display:inline-flex; align-items:center; gap:4px; min-height:32px; padding:0 10px; border-radius:8px; font:700 13px/1 var(--f-head); letter-spacing:.06em; text-transform:uppercase; color:inherit}
+.mh-add .pl{font-size:18px; color:var(--accent)}
+.mh-add:active{background:color-mix(in srgb, currentColor 12%, transparent)}
+.mh-panel{background:var(--surface); border-radius:0 0 10px 10px; padding:2px 8px 4px}
+.mh-line{padding:4px 0 6px; border-bottom:1px solid var(--line)}
+.mh-lh{display:flex; align-items:center; gap:4px; min-height:32px}
+.mh-dot{width:10px; height:10px; border-radius:50%; flex:none; display:inline-block}
+.mh-lh .mh-dot{margin:0 2px 0 4px}
+.mh-name{flex:1 1 auto; min-width:0; height:32px; background:none; border:0; border-bottom:1px dashed transparent; font:700 15px/1.2 var(--f-head); letter-spacing:.03em; padding:0 2px; color:var(--fg)}
 .mh-name:focus{outline:none; border-bottom-color:var(--accent)}
 .mh-name::placeholder{color:var(--muted)}
-.mh-mini{flex:none; min-width:36px; height:36px; display:grid; place-items:center; border-radius:8px; color:var(--muted); font:600 12px/1 var(--f-head); letter-spacing:.06em; text-transform:uppercase; padding:0 6px}
+.mh-mini{flex:none; min-width:32px; height:32px; display:grid; place-items:center; border-radius:8px; color:var(--muted); font:600 11.5px/1 var(--f-head); letter-spacing:.06em; text-transform:uppercase; padding:0 6px}
 .mh-mini:active{background:var(--surface2)}
-.mh-mini svg{width:18px; height:18px}
+.mh-mini svg{width:17px; height:17px}
 .mh-kind{box-shadow:inset 0 0 0 1.5px var(--line); color:var(--fg2)}
-.mh-stats{display:grid; grid-template-columns:repeat(6, minmax(0,1fr)); gap:5px; margin-top:6px}
-.mh-stat{display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:58px; border-radius:9px; background:var(--surface2); padding:5px 2px 6px; min-width:0}
-.mh-stat .k{font:600 10.5px/1 var(--f-head); letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
-.mh-stat .v{font:700 22px/1.1 var(--f-head); font-variant-numeric:tabular-nums; margin-top:4px; white-space:nowrap}
-.mh-stat .v.sm{font-size:18px}
-button.mh-stat:active{box-shadow:inset 0 0 0 2px var(--accent)}
-.mh-chips{display:flex; flex-wrap:wrap; gap:5px; margin-top:9px}
-.mh-chip{display:inline-flex; align-items:center; gap:5px; min-height:34px; padding:0 10px; border-radius:17px; box-shadow:inset 0 0 0 1.5px var(--line); font:600 13.5px/1 var(--f-head); letter-spacing:.03em; color:var(--fg2); white-space:nowrap}
+/* wheels: scroll-snap columns, the value in the middle row */
+.dws{display:grid; grid-template-columns:repeat(6, minmax(0, 1fr)); gap:5px}
+.dw{display:grid; align-content:end; gap:2px; min-width:0}
+.dwl{font:600 11px/1.15 var(--f-head); letter-spacing:.06em; text-transform:uppercase; color:var(--muted); text-align:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+/* (A and D: the label is the dice builder's button, 32px tall for a thumb, the line's height unchanged) */
+button.dwl.dwd{display:flex; align-items:center; justify-content:center; gap:3px; height:32px; margin:-10px 0 -9px; padding:0; border-radius:7px; color:var(--fg2); position:relative}
+button.dwl.dwd svg{width:12px; height:12px; flex:none; color:var(--accent)}
+button.dwl.dwd:active{background:var(--surface2)}
+.dwb{position:relative; border-radius:10px; background:var(--surface2)}
+.dwb::after{content:''; position:absolute; left:3px; right:3px; top:36px; height:36px; border-radius:7px; box-shadow:inset 0 0 0 2px var(--accent); pointer-events:none}
+.dwb.one{height:108px; display:grid; place-items:center; font:700 20px/1 var(--f-head); color:var(--muted)}
+.dwv{height:108px; overflow-y:scroll; overscroll-behavior:contain; scroll-snap-type:y mandatory; scrollbar-width:none; -webkit-overflow-scrolling:touch; touch-action:pan-y; border-radius:10px; outline:none;
+  -webkit-mask-image:linear-gradient(transparent, #000 30%, #000 70%, transparent); mask-image:linear-gradient(transparent, #000 30%, #000 70%, transparent)}
+.dwv::-webkit-scrollbar{display:none}
+.dwv:focus-visible{box-shadow:0 0 0 2px var(--fg)}
+.dwp{display:block; height:36px}
+.dwi{display:grid; place-items:center; height:36px; scroll-snap-align:center; font:700 20px/1 var(--f-head); font-variant-numeric:tabular-nums; color:var(--muted); cursor:pointer; user-select:none; -webkit-user-select:none; white-space:nowrap}
+.dwi.sm{font-size:15px; letter-spacing:-.01em}
+.dwi.cur{color:var(--fg)}
+/* folds: a weapon's abilities, the unit's rolls, the target's rules; the line says what is on */
+details.mh-fold{margin-top:4px}
+details.mh-fold > summary{list-style:none; cursor:pointer; display:flex; align-items:center; gap:6px; min-height:32px; padding:0 2px; font:600 12.5px/1.2 var(--f-head); letter-spacing:.05em; color:var(--muted)}
+details.mh-fold > summary::-webkit-details-marker{display:none}
+details.mh-fold > summary .ft{text-transform:uppercase; flex:none}
+details.mh-fold > summary .fs{min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; letter-spacing:.02em; font-weight:600}
+details.mh-fold > summary .fs.on{color:var(--accent)}
+.mh-panel > details.mh-fold{margin:2px 0 0}
+.mh-chev{width:15px; height:15px; flex:none; transition:transform .15s}
+details[open] > summary .mh-chev{transform:rotate(180deg)}
+.mh-box{background:var(--surface2); border-radius:9px; padding:2px 8px 6px; margin:2px 0 4px}
+.mh-box .mh-seg{background:var(--surface)}
+.mh-chips{display:flex; flex-wrap:wrap; gap:5px; padding:6px 0 4px}
+.mh-chip{display:inline-flex; align-items:center; gap:5px; min-height:32px; padding:0 9px; border-radius:16px; box-shadow:inset 0 0 0 1.5px var(--line); font:600 13px/1 var(--f-head); letter-spacing:.03em; color:var(--fg2); white-space:nowrap}
+.mh-box .mh-chip{background:var(--surface)}
 .mh-chip b{font-weight:700; color:inherit}
-.mh-chip.on{background:var(--accent); color:var(--accent-ink); box-shadow:none}
-.mh-chip.sm{min-height:32px}
+.mh-chip.on, .mh-box .mh-chip.on{background:var(--accent); color:var(--accent-ink); box-shadow:none}
+.mh-chip.sm{padding:0 8px; font-size:12px}
 .mh-chip:active{transform:scale(.97)}
-.mh-rowbtns{display:flex; gap:8px; margin-top:12px; flex-wrap:wrap}
-.mh-btn{display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height:44px; padding:0 16px; border-radius:10px; box-shadow:inset 0 0 0 1.5px var(--line); font:700 15px/1 var(--f-head); letter-spacing:.05em; text-transform:uppercase; color:var(--fg)}
-.mh-btn .pl{font-size:20px; color:var(--accent)}
-.mh-btn:active{background:var(--surface2)}
-.mh-btn.wide{flex:1}
-.mh-opt{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px 10px; align-items:center; padding:9px 0; border-bottom:1px solid var(--line)}
-.mh-opt:last-child{border-bottom:0}
-.mh-opt .t{font-size:14.5px; line-height:1.25}
-.mh-opt .t small{display:block; font-size:12px; color:var(--muted)}
+.mh-opt{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:3px 8px; align-items:center; padding:5px 0; border-top:1px solid var(--line)}
+.mh-opt .t{font-size:13.5px; line-height:1.25}
+.mh-opt .t small{display:block; font-size:11.5px; color:var(--muted)}
 .mh-opt.col{grid-template-columns:1fr}
 .mh-opt.col .mh-seg{justify-self:start}
-.mh-seg{display:inline-flex; background:var(--surface2); border-radius:9px; padding:3px; gap:2px}
-.mh-seg button{min-width:38px; height:34px; padding:0 8px; border-radius:7px; font:700 15px/1 var(--f-head); font-variant-numeric:tabular-nums; color:var(--fg2); text-align:center}
+.mh-seg{display:inline-flex; flex-wrap:wrap; background:var(--surface2); border-radius:9px; padding:2px; gap:2px}
+.mh-seg button{min-width:34px; height:32px; padding:0 7px; border-radius:7px; font:700 14px/1 var(--f-head); font-variant-numeric:tabular-nums; color:var(--fg2); text-align:center}
 .mh-seg button.on{background:var(--accent); color:var(--accent-ink)}
 .mh-tog{width:52px; height:32px; border-radius:16px; background:var(--surface2); position:relative; box-shadow:inset 0 0 0 1.5px var(--line); flex:none}
+.mh-box .mh-tog{background:var(--surface)}
 .mh-tog::after{content:''; position:absolute; left:4px; top:4px; width:24px; height:24px; border-radius:50%; background:var(--muted); transition:transform .15s}
-.mh-tog.on{background:var(--accent); box-shadow:none}
+.mh-tog.on, .mh-box .mh-tog.on{background:var(--accent); box-shadow:none}
 .mh-tog.on::after{transform:translateX(20px); background:var(--accent-ink)}
-.mh-sel{appearance:none; -webkit-appearance:none; background:var(--surface2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%239c9c9c' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center;
-  border:0; border-radius:9px; height:40px; padding:0 30px 0 11px; font:700 15px/1 var(--f-head); letter-spacing:.02em; max-width:190px; color:var(--fg)}
-details.mh-more > summary{list-style:none; cursor:pointer; display:flex; align-items:center; gap:6px; min-height:36px; margin-top:6px; font:600 13px/1 var(--f-head); letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
-details.mh-more > summary::-webkit-details-marker{display:none}
-.mh-chev{width:16px; height:16px; flex:none; transition:transform .15s}
-details.mh-more[open] > summary .mh-chev{transform:rotate(180deg)}
-.mh-ch{color:var(--accent)}
-.mh-box{background:var(--surface2); border-radius:9px; padding:0 10px; margin-top:4px}
-.mh-box .mh-seg{background:var(--surface)}
-.mh-note{font-size:12.5px; line-height:1.45; color:var(--muted); margin:8px 0 0}
-.mh-badge{display:inline-block; font:700 10.5px/1 var(--f-head); letter-spacing:.08em; text-transform:uppercase; padding:3px 6px; border-radius:5px; background:var(--surface2); color:var(--fg2)}
+.mh-sel{appearance:none; -webkit-appearance:none; background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%239c9c9c' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center;
+  border:0; border-radius:9px; height:36px; padding:0 30px 0 10px; font:700 14px/1 var(--f-head); letter-spacing:.02em; max-width:180px; color:var(--fg)}
+.mh-note{font-size:11.5px; line-height:1.4; color:var(--muted); margin:6px 0 0}
+.mh-badge{display:inline-grid; place-items:center; min-width:20px; height:20px; font:700 11px/1 var(--f-head); border-radius:5px; background:var(--surface2); color:var(--fg2); margin-left:2px}
+.mh-btn{display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height:44px; padding:0 16px; border-radius:10px; box-shadow:inset 0 0 0 1.5px var(--line); font:700 15px/1 var(--f-head); letter-spacing:.05em; text-transform:uppercase; color:var(--fg)}
+.mh-btn:active{background:var(--surface2)}
 /* the answer */
-.mh-res{margin-top:22px}
-.mh-res > .mh-band{border-radius:10px}
-.mh-hero{background:var(--surface); border-radius:14px; padding:18px 14px 14px; margin-top:10px; position:relative; overflow:hidden}
+.mh-res{margin-top:4px}
+.mh-res > .mh-band, .mh-work > .mh-band{border-radius:10px}
+.mh-hero{background:var(--surface); border-radius:12px; padding:12px 12px 10px; margin-top:8px; position:relative; overflow:hidden}
 .mh-hero::before{content:''; position:absolute; inset:0 0 auto; height:3px; background:var(--accent)}
-.mh-hero .big{display:flex; align-items:flex-end; gap:12px}
-.mh-hero .big b{font:700 64px/0.9 var(--f-head); font-variant-numeric:tabular-nums; letter-spacing:-.01em}
-.mh-hero .big span{font-size:14px; line-height:1.3; color:var(--fg2); padding-bottom:4px}
-.mh-hero .big span em{font-style:normal; color:var(--muted); display:block; font-size:12.5px}
-.mh-tiles{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:6px; margin-top:14px}
-.mh-tile{background:var(--surface2); border-radius:9px; padding:8px 9px}
-.mh-tile b{display:block; font:700 22px/1.05 var(--f-head); font-variant-numeric:tabular-nums}
-.mh-tile span{font-size:11.5px; line-height:1.25; color:var(--muted); display:block; margin-top:2px}
-.mh-exact{display:flex; align-items:center; gap:6px; margin-top:11px; font-size:12px; color:var(--muted)}
-.mh-exact i{width:8px; height:8px; border-radius:50%; background:var(--ok); flex:none}
-.mh-box2{background:var(--surface); border-radius:14px; padding:13px 14px 14px; margin-top:10px}
-.mh-box2 h3{margin:0 0 2px; font:700 17px/1.2 var(--f-head); letter-spacing:.05em; text-transform:uppercase}
-.mh-box2 .sub{font-size:12.5px; color:var(--muted); margin:0 0 8px}
+.mh-hero .big{display:flex; align-items:flex-end; gap:10px}
+.mh-hero .big b{font:700 48px/0.9 var(--f-head); font-variant-numeric:tabular-nums; letter-spacing:-.01em}
+.mh-hero .big span{font-size:13.5px; line-height:1.3; color:var(--fg2); padding-bottom:2px}
+.mh-hero .big span em{font-style:normal; color:var(--muted); display:block; font-size:12px}
+.mh-tiles{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:6px; margin-top:10px}
+.mh-tile{background:var(--surface2); border-radius:9px; padding:6px 8px}
+.mh-tile b{display:block; font:700 19px/1.05 var(--f-head); font-variant-numeric:tabular-nums}
+.mh-tile span{font-size:11px; line-height:1.25; color:var(--muted); display:block; margin-top:1px}
+.mh-exact{display:flex; align-items:center; gap:6px; margin-top:8px; font-size:11.5px; color:var(--muted)}
+.mh-exact i{width:7px; height:7px; border-radius:50%; background:var(--ok); flex:none}
+.mh-box2{background:var(--surface); border-radius:12px; padding:10px 12px 10px; margin-top:8px; display:block}
+.mh-box2 h3{margin:0 0 2px; font:700 15px/1.2 var(--f-head); letter-spacing:.06em; text-transform:uppercase}
+.mh-box2 .sub{font-size:12px; color:var(--muted); margin:0 0 6px}
+details.mh-box2 > summary, details.mh-wk > summary{list-style:none; cursor:pointer; display:flex; align-items:center; gap:8px; min-height:32px}
+details.mh-box2 > summary::-webkit-details-marker, details.mh-wk > summary::-webkit-details-marker{display:none}
+details.mh-box2 > summary h3{margin:0; flex:1}
 .mh-hdr{display:flex; align-items:center; justify-content:space-between; gap:8px}
-.mh-chart{position:relative; margin-top:8px; touch-action:pan-y}
+.mh-chart{position:relative; margin-top:6px; touch-action:pan-y}
 .mh-chart svg{display:block; width:100%; height:auto; overflow:visible}
-.mh-readout{min-height:40px; margin-top:6px; padding:8px 10px; border-radius:9px; background:var(--surface2); font-size:13.5px; line-height:1.35}
-.mh-readout b{font-family:var(--f-head); font-size:16px; letter-spacing:.02em}
-.mh-ladder{display:grid; gap:3px; margin-top:6px}
-.mh-lad{display:grid; grid-template-columns:62px minmax(0,1fr) 48px; align-items:center; gap:8px; font:600 14px/1.2 var(--f-head); font-variant-numeric:tabular-nums}
+.mh-readout{min-height:34px; margin-top:4px; padding:6px 9px; border-radius:9px; background:var(--surface2); font-size:13px; line-height:1.35}
+.mh-readout b{font-family:var(--f-head); font-size:15px; letter-spacing:.02em}
+.mh-ladder{display:grid; gap:2px; margin-top:4px}
+.mh-lad{display:grid; grid-template-columns:62px minmax(0,1fr) 48px; align-items:center; gap:8px; font:600 13.5px/1.2 var(--f-head); font-variant-numeric:tabular-nums}
 .mh-lad .k{color:var(--fg2); overflow:hidden; white-space:nowrap}
-.mh-lad .tr{height:14px; border-radius:0 4px 4px 0; background:var(--surface2); overflow:hidden}
+.mh-lad .tr{height:12px; border-radius:0 4px 4px 0; background:var(--surface2); overflow:hidden}
 .mh-lad .tr i{display:block; height:100%; border-radius:0 4px 4px 0; background:var(--accent)}
 .mh-lad .v{text-align:right; color:var(--fg)}
 .mh-lad.hi .k, .mh-lad.hi .v{color:var(--fg)}
 .mh-lad.lo{opacity:.55}
 .mh-funnel svg{display:block; width:100%; height:auto}
-.mh-legend{display:flex; flex-wrap:wrap; gap:4px 12px; margin-top:8px; font-size:12.5px; color:var(--fg2)}
+.mh-legend{display:flex; flex-wrap:wrap; gap:4px 12px; margin-top:6px; font-size:12px; color:var(--fg2)}
 .mh-legend span{display:inline-flex; align-items:center; gap:6px}
 .mh-legend i{width:10px; height:10px; border-radius:3px}
-.mh-work{margin-top:10px}
-.mh-work > .mh-band{border-radius:10px}
-.mh-wk{background:var(--surface); border-radius:14px; padding:12px 14px 6px; margin-top:10px}
-.mh-wk h4{margin:0 0 4px; display:flex; align-items:center; gap:8px; flex-wrap:wrap; font:700 17px/1.2 var(--f-head); letter-spacing:.03em}
-.mh-wk h4 small{margin-left:auto; font:600 13px/1 var(--f-head); color:var(--muted); letter-spacing:.04em}
-.mh-stp{display:grid; grid-template-columns:minmax(0,1fr); gap:6px; padding:10px 0; border-top:1px solid var(--line)}
+.mh-work{margin-top:8px}
+.mh-wk{background:var(--surface); border-radius:12px; padding:4px 12px; margin-top:6px; display:block}
+.mh-wk h4{margin:0; flex:1; display:flex; align-items:center; gap:8px; flex-wrap:wrap; font:700 15px/1.2 var(--f-head); letter-spacing:.03em}
+.mh-wk h4 small{margin-left:auto; font:600 12px/1.2 var(--f-head); color:var(--muted); letter-spacing:.03em}
+.mh-wk[open]{padding-bottom:4px}
+.mh-stp{display:grid; grid-template-columns:minmax(0,1fr); gap:5px; padding:8px 0; border-top:1px solid var(--line)}
 .mh-stp .sh{display:flex; align-items:baseline; justify-content:space-between; gap:8px}
-.mh-stp .sh b{font:700 14px/1.2 var(--f-head); letter-spacing:.08em; text-transform:uppercase; color:var(--fg2)}
-.mh-stp .sh .out{font:700 17px/1 var(--f-head); font-variant-numeric:tabular-nums; color:var(--fg); white-space:nowrap}
-.mh-stp .sh .out small{font-size:12px; color:var(--muted); font-weight:600; letter-spacing:.03em}
-.mh-stp p{margin:0; font-size:13.5px; line-height:1.45; color:var(--fg2)}
-.mh-stp p.rule{font-size:12px; color:var(--muted)}
-.mh-stp p.mh-dmnote{font-size:12.5px; padding:6px 8px; border-radius:7px; background:var(--surface2); color:var(--fg)}
+.mh-stp .sh b{font:700 13px/1.2 var(--f-head); letter-spacing:.08em; text-transform:uppercase; color:var(--fg2)}
+.mh-stp .sh .out{font:700 16px/1 var(--f-head); font-variant-numeric:tabular-nums; color:var(--fg); white-space:nowrap}
+.mh-stp .sh .out small{font-size:11.5px; color:var(--muted); font-weight:600; letter-spacing:.03em}
+.mh-stp p{margin:0; font-size:13px; line-height:1.4; color:var(--fg2)}
+.mh-stp p.rule{font-size:11.5px; color:var(--muted)}
+.mh-stp p.mh-dmnote{font-size:12px; padding:6px 8px; border-radius:7px; background:var(--surface2); color:var(--fg)}
 .mh-dice{display:flex; gap:5px; align-items:center; flex-wrap:wrap}
 .mh-dice .gl{font:600 11px/1 var(--f-head); letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-right:2px; min-width:54px}
-.mh-die{width:28px; height:28px; display:block; flex:none}
-.mh-keyrow{display:flex; flex-wrap:wrap; gap:4px 10px; margin:10px 2px 0; font-size:11.5px; color:var(--muted)}
+.mh-die{width:26px; height:26px; display:block; flex:none}
+.mh-keyrow{display:flex; flex-wrap:wrap; gap:4px 10px; margin:8px 2px 0; font-size:11px; color:var(--muted)}
 .mh-keyrow span{display:inline-flex; align-items:center; gap:4px}
 .mh-keyrow i{width:10px; height:10px; border-radius:3px}
-.mh-plan ul{padding-left:18px; margin:6px 0 0}
-.mh-plan li{margin:3px 0; font-size:13.5px; color:var(--fg2)}
+.mh-plan ul{padding-left:18px; margin:4px 0 0}
+.mh-plan li{margin:3px 0; font-size:13px; color:var(--fg2)}
 /* the answer at the bottom, over the tab bar: a tap goes to the result */
 .mh-dock{position:fixed; left:0; right:0; bottom:var(--bb); z-index:19; padding:0 max(12px, env(safe-area-inset-right, 0px)) 6px max(12px, env(safe-area-inset-left, 0px)); pointer-events:none}
 .mh-dock button{pointer-events:auto; width:100%; max-width:520px; margin:0 auto; display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:12px; min-height:52px; padding:6px 14px; border-radius:14px;
@@ -868,24 +891,25 @@ details.mh-more[open] > summary .mh-chev{transform:rotate(180deg)}
 .mh-grid button.off{font-size:15px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
 .mh-grid button.on.off{color:var(--accent-ink)}
 .mh-grid button:active{transform:scale(.96)}
-.mh-custom{display:flex; gap:8px; margin-top:12px}
-.mh-custom input{flex:1; min-width:0; height:46px; border-radius:10px; border:0; background:var(--surface2); color:var(--fg); padding:0 12px; font:700 19px/1 var(--f-head); letter-spacing:.03em}
-.mh-custom input:focus{outline:2px solid var(--accent)}
-.mh-custom .mh-btn{min-height:46px}
-.mh-err{color:var(--bad, #e66); font-size:12.5px; min-height:18px; margin-top:4px}
+.mh-db{max-width:360px; margin:0 auto}
+.mh-dprev{text-align:center; font:700 44px/1.1 var(--f-head); font-variant-numeric:tabular-nums; letter-spacing:.02em; color:var(--accent); margin:2px 0 8px}
+.dws.three{grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px}
+.mh-db .dwb{background:var(--surface2)}
+.mh-dnote{margin:8px 0 0; padding:6px 9px; border-radius:8px; background:var(--surface2); font-size:12.5px; line-height:1.35; color:var(--fg)}
+.mh-dbtns{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px}
+.mh-btn.pri{background:var(--accent); color:var(--accent-ink); box-shadow:none}
 @media (max-width:359px){
-  .mh-stats{gap:4px}
-  .mh-mini{min-width:32px; padding:0 4px}
-  .mh-chead{gap:4px}
-  .mh-stat .v{font-size:19px} .mh-stat .v.sm{font-size:15px}
-  .mh-stat .k{font-size:9.5px; letter-spacing:.05em}
-  .mh-hero .big b{font-size:54px}
-  .mh-tile b{font-size:19px}
-  .mh-seg button{min-width:32px; padding:0 6px}
+  .dws{gap:3px}
+  .dwi{font-size:18px} .dwi.sm{font-size:13px}
+  .dwl{font-size:10px; letter-spacing:.03em}
+  .mh-panel{padding:2px 6px 4px}
+  .mh-hero .big b{font-size:42px}
+  .mh-tile b{font-size:17px}
+  .mh-seg button{min-width:30px; padding:0 5px}
   .mh-opt{grid-template-columns:1fr}
   .mh-opt > .mh-seg, .mh-opt > select, .mh-opt > .mh-tog{justify-self:start}
   .mh-lad{grid-template-columns:54px minmax(0,1fr) 44px}
-  .mh-die{width:25px; height:25px}
+  .mh-die{width:24px; height:24px}
   .mh-dice{gap:4px}
 }
 /* rules questions */
@@ -2306,17 +2330,45 @@ function screenArmy(){
 const MH_KEY = 'wh-calc';
 const mhUid = () => Math.random().toString(36).slice(2, 9);
 const mhWeapon = o => Object.assign({ id:mhUid(), name:'', melee:false, count:1, A:'1', skill:3, S:4, AP:0, D:'1', lethal:false, sustained:'', dev:false, twin:false,
-  torrent:false, blast:0, melta:0, anti:0, precision:false, ignoresCover:false, hitMod:0, woundMod:0, rrHit:'unit', rrWound:'unit' }, o || {});
+  torrent:false, blast:0, melta:0, anti:0, precision:false, ignoresCover:false, critHit:6, critWound:6, hitMod:0, woundMod:0, skillMod:0, rrHit:'unit', rrWound:'unit' }, o || {});
 const mhGroup = o => Object.assign({ id:mhUid(), name:'', n:5, T:4, Sv:3, InSv:0, W:2, fnp:0, fnpM:0, char:false }, o || {});
+const mhAttacker = o => Object.assign({ hitMod:0, woundMod:0, skillMod:0, rrHit:'none', rrWound:'none', oneHit:false, oneWound:false, cr:'off' }, o || {});
 const mhFresh = () => ({
-  weapons:[mhWeapon({ count:10, A:'2', skill:3, S:4, AP:-1, D:'1' }), mhWeapon({ count:2, A:'3', skill:3, S:5, AP:-1, D:'2', sustained:'1' })],
-  attacker:{ hitMod:0, woundMod:0, rrHit:'none', rrWound:'none', oneHit:false, oneWound:false, cr:'off' },
+  weapons:[mhWeapon({ count:10, A:'2', skill:3, S:4, AP:-1, D:'1' })],
+  attacker:mhAttacker(),
   defender:{ groups:[mhGroup({ n:10, T:4, Sv:3, W:2 })], cover:false, stealth:false, dMinus:false, saveMod:0, cr:'off', order:'auto' },
   view:{ dist:'models' }
 });
-// (a kept state that is not one this screen wrote: a fresh one; store.get is try/catch'd, as every read of this phone's storage)
-let mhS = (s => s && Array.isArray(s.weapons) && s.weapons.length && s.defender && Array.isArray(s.defender.groups) && s.defender.groups.length && s.attacker ? s : mhFresh())(store.get(MH_KEY, null));
-if(!isObj(mhS.view)) mhS.view = { dist:'models' };
+// a kept state (wh-calc) brought to this screen's fields: every value checked and kept within what the screen offers (the hit and wound
+// modifiers of an older screen, −2…+2, within −1…+1: 02.02.01 caps the total anyway); fields it lacks take the fresh values; anything
+// that is not a state this screen wrote, or that fails, gives a fresh one
+function mhMigrate(s){
+  try {
+    if(!isObj(s) || !Array.isArray(s.weapons) || !s.weapons.some(isObj) || !isObj(s.defender) || !Array.isArray(s.defender.groups) || !s.defender.groups.some(isObj) || !isObj(s.attacker)) return mhFresh();
+    const num = (v, lo, hi, d) => { const x = parseInt(v, 10); return isNaN(x) ? d : Math.max(lo, Math.min(hi, x)); };
+    const thr = (v, d, off) => { const x = parseInt(v, 10); return x >= 2 && x <= 6 ? x : off != null && !x ? off : d; };
+    const dice = (v, d) => { const p = Calc2.parseDice(v); return p ? Calc2.diceText(p) : d; };
+    const rr = (v, unit) => (unit ? ['unit', 'none', '1s', 'all', 'crit'] : ['none', '1s', 'all', 'crit']).includes(v) ? v : unit ? 'unit' : 'none';
+    const str = v => typeof v === 'string' ? v.slice(0, 40) : '';
+    const weapons = s.weapons.filter(isObj).slice(0, 12).map(w => mhWeapon({ id:typeof w.id === 'string' && w.id ? w.id : mhUid(), name:str(w.name), melee:!!w.melee,
+      count:num(w.count, 1, 100, 1), A:dice(w.A, '1'), skill:num(w.skill, 2, 6, 3), S:num(w.S, 1, 30, 4), AP:-Math.abs(num(w.AP, -6, 6, 0)), D:dice(w.D, '1'),
+      lethal:!!w.lethal, sustained:w.sustained ? dice(w.sustained, '') : '', dev:!!w.dev, twin:!!w.twin, torrent:!!w.torrent, blast:num(w.blast === true ? 1 : w.blast, 0, 3, 0),
+      melta:num(w.melta, 0, 6, 0), anti:thr(w.anti, 0, 0), precision:!!w.precision, ignoresCover:!!w.ignoresCover, critHit:thr(w.critHit, 6), critWound:thr(w.critWound, 6),
+      hitMod:num(w.hitMod, -1, 1, 0), woundMod:num(w.woundMod, -1, 1, 0), skillMod:num(w.skillMod, -3, 3, 0), rrHit:rr(w.rrHit, true), rrWound:rr(w.rrWound, true) }));
+    const A = s.attacker, D0 = s.defender;
+    const groups = D0.groups.filter(isObj).slice(0, 6).map(g => mhGroup({ id:typeof g.id === 'string' && g.id ? g.id : mhUid(), name:str(g.name), char:!!g.char,
+      n:g.char ? 1 : num(g.n, 1, 100, 1), T:num(g.T, 1, 30, 4), Sv:thr(g.Sv, 7), InSv:thr(g.InSv, 0, 0), W:num(g.W, 1, 60, 1), fnp:thr(g.fnp, 0, 0), fnpM:thr(g.fnpM, 0, 0) }));
+    const crOk = (v, ws) => ['off', 'auto', 'first'].includes(v) || (typeof v === 'string' && /^\d+(:(hit|wound|dmg))?$/.test(v) && +v.split(':')[0] < ws) ? v : 'off';
+    return {
+      weapons, attacker:mhAttacker({ hitMod:num(A.hitMod, -1, 1, 0), woundMod:num(A.woundMod, -1, 1, 0), skillMod:num(A.skillMod, -3, 3, 0), rrHit:rr(A.rrHit), rrWound:rr(A.rrWound),
+        oneHit:!!A.oneHit, oneWound:!!A.oneWound, cr:crOk(A.cr, weapons.length) }),
+      defender:{ groups, cover:!!D0.cover, stealth:!!D0.stealth, dMinus:!!D0.dMinus, saveMod:num(D0.saveMod, -3, 3, 0), cr:crOk(D0.cr, weapons.length), order:D0.order === 'listed' ? 'listed' : 'auto' },
+      view:{ dist:isObj(s.view) && s.view.dist === 'wounds' ? 'wounds' : 'models' }
+    };
+  } catch(e){ return mhFresh(); }
+}
+// (store.get is try/catch'd, as every read of this phone's storage)
+let mhS = mhMigrate(store.get(MH_KEY, null));
 const mhSave = () => store.set(MH_KEY, mhS);
 const mhPct = (p, d) => { const v = p * 100; if(v > 0 && v < 0.1) return '<0.1%'; if(v < 100 && v > 99.9) return '>99.9%'; return v.toFixed(d == null ? (v < 10 ? 1 : 0) : d) + '%'; };
 const mhFx = (v, d) => { const k = Math.pow(10, d == null ? 1 : d); return (Math.round(v * k) / k).toFixed(d == null ? 1 : d); };
@@ -2332,63 +2384,218 @@ const MH_CHEV = '<svg class="mh-chev" viewBox="0 0 24 24" fill="none" stroke="cu
 const MH_ICON = {
   up:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>',
   copy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
-  del:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>'
+  del:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>'
 };
 
-/* ---- the inputs ---- */
-const mhStat = (path, key, label, val) => '<button class="mh-stat" data-mh="pick" data-path="' + path + '" data-key="' + key + '" aria-label="' + esc(label) + ': ' + esc(val) + '"><span class="k">' + label + '</span><span class="v' + (String(val).length > 3 ? ' sm' : '') + '">' + esc(val) + '</span></button>';
+/* ---- wheels: a number picked by swiping a short column up or down (scroll-snap, the phone's own momentum), with a mouse wheel, a tap on
+   a row, or the arrow keys (role spinbutton for screen readers). The value is taken once the column stops; the inputs are then drawn again
+   around the wheels (mhRedraw: mhMorph), so one still turning is never interrupted. (The Damage tab's wheels before 19 Dec 2026.) ---- */
+const WH_ROW = 36;   // px: one row of a wheel (.dwi)
+const mhRange = (a, b) => Array.from({ length:b - a + 1 }, (x, i) => a + i);
+const MH_DICE = ['D3', 'D3+1', 'D3+2', 'D3+3', 'D6', 'D6+1', 'D6+2', 'D6+3', '2D3', '2D6', '3D3', '3D6'];
+// each wheel: [label, what it is, values, text of a value]
+const MH_WH = {
+  count:['Models', 'Models with this weapon', mhRange(1, 30).concat([40, 50, 60])],
+  A:['A', 'Attacks', mhRange(1, 10).concat([12, 15, 20]).map(String).concat(MH_DICE)],
+  skill:['BS', 'Ballistic Skill', mhRange(2, 6), v => v + '+'],
+  S:['S', 'Strength', mhRange(1, 24)],
+  AP:['AP', 'Armour Penetration', mhRange(0, 6).map(v => -v), mhApTxt],
+  D:['D', 'Damage', mhRange(1, 10).concat([12]).map(String).concat(MH_DICE)],
+  n:['Models', 'Models in this group', mhRange(1, 30).concat([40, 50, 60])],
+  T:['T', 'Toughness', mhRange(1, 20)],
+  Sv:['Sv', 'Save', [2, 3, 4, 5, 6, 7], mhSvTxt],
+  InSv:['InSv', 'Invulnerable save', [0, 2, 3, 4, 5, 6], mhSvTxt],
+  W:['W', 'Wounds', mhRange(1, 30).concat([36, 40, 50, 60])],
+  fnp:['FNP', 'Feel No Pain', [0, 2, 3, 4, 5, 6], mhSvTxt]
+};
+// the values of a wheel for a value now set: one the wheel lacks (built with the dice builder, or kept from an earlier screen) is put in
+// its place (a number among the numbers, dice after the dice)
+function mhWhVals(key, v){
+  const vals = MH_WH[key][2].slice();
+  if(vals.some(x => String(x) === String(v))) return vals;
+  if(typeof vals[0] === 'number'){ const x = +v; let i = vals.findIndex(y => key === 'AP' ? y < x : y > x); if(i < 0) i = vals.length; vals.splice(i, 0, x); }
+  else vals.push(String(v));
+  return vals;
+}
+const mhWhTxt = (key, v) => MH_WH[key][3] ? MH_WH[key][3](v) : String(v);
+// one wheel column: its label (or a button in its place), the column (role spinbutton); dice: the A and D wheels, whose selected row
+// tapped (or Enter) opens the dice builder
+const whCol = (id, labelHtml, vals, texts, i, aria, dice) => '<div class="dw">' + labelHtml + '<div class="dwb"><div class="dwv" role="spinbutton" tabindex="0" data-k="' + esc(id) + '" data-wh="' + esc(id) + '" data-i="' + i + '" data-vals="' + esc(JSON.stringify(vals)) + '"' + (dice ? ' data-dice="1"' : '') + ' aria-label="' + esc(aria) + '" aria-valuemin="0" aria-valuemax="' + (texts.length - 1) + '" aria-valuenow="' + i + '" aria-valuetext="' + esc(texts[i]) + '">' +
+  '<i class="dwp"></i>' + texts.map((t, j) => '<span class="dwi' + (j === i ? ' cur' : '') + (t.length > 3 ? ' sm' : '') + '" aria-hidden="true">' + esc(t) + '</span>').join('') + '<i class="dwp"></i></div></div></div>';
+const MH_DIE_ICON = '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="1.5" width="13" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="5.3" cy="5.3" r="1.4" fill="currentColor"/><circle cx="10.7" cy="10.7" r="1.4" fill="currentColor"/><circle cx="8" cy="8" r="1.4" fill="currentColor"/></svg>';
+function whHtml(id, key, o, label, aria){
+  const vals = mhWhVals(key, o[key]), i = Math.max(0, vals.findIndex(x => String(x) === String(o[key]))), texts = vals.map(v => mhWhTxt(key, v)), dice = key === 'A' || key === 'D';
+  return whCol(id, dice ? '<button class="dwl dwd" data-mh="dice" data-wh="' + esc(id) + '" aria-label="' + esc(aria) + ': dice (D3 or D6, plus a number)">' + esc(label) + MH_DIE_ICON + '</button>' : '<span class="dwl" aria-hidden="true">' + esc(label) + '</span>',
+    vals, texts, i, aria + (dice ? '; Enter: dice' : ''), dice);
+}
+// a wheel stopped on row i: the value set (a wheel of the dice builder: its part of the dice, the preview)
+function whSet(el, i){
+  const vals = JSON.parse(el.dataset.vals || '[]'), v = vals[i];
+  if(v === undefined) return;
+  if(el.dataset.wh.startsWith('dice:')){ el.dataset.i = i; if(mhDiceB){ mhDiceB[el.dataset.wh.slice(5)] = v; mhDicePreview(); } return; }
+  const [kind, id, key] = el.dataset.wh.split(':'), o = (kind === 'w' ? mhS.weapons : mhS.defender.groups).find(x => x.id === id);
+  if(!o) return;
+  el.dataset.i = i; o[key] = mhVal(key, v);
+  mhRedraw();
+}
+/* ---- the dice builder (A and D): how many dice, D3 or D6, plus what: three small wheels and the value they make, Done or Cancel. Flat
+   numbers stay on the weapon's wheel. It gives what calc2.js parseDice reads: "D6", "2D3+1" … (verify/calc2-test.js: every one) ---- */
+let mhDiceB = null;
+const MH_DB = { n:[1, 2, 3, 4], f:[3, 6], k:mhRange(0, 6) };
+const mhDiceTxt = b => Calc2.diceText({ n:b.n, f:b.f, k:b.k });
+function mhDicePreview(){ const p = $('#mhDPrev'); if(p && mhDiceB) p.textContent = mhDiceTxt(mhDiceB); }
+function mhDiceOpen(wh){
+  const [kind, id, key] = String(wh).split(':'), o = kind === 'w' && mhS.weapons.find(x => x.id === id);
+  if(!o || !['A', 'D'].includes(key)) return;
+  const d = Calc2.parseDice(o[key]), dice = d && d.n;
+  mhDiceB = { wh, key, n:dice ? Math.max(1, Math.min(4, d.n)) : 1, f:dice ? d.f : 6, k:dice ? Math.max(0, Math.min(6, d.k)) : 0 };
+  // (dice the builder cannot make, kept from an earlier screen: D6-1, 5D3: said, so Done is not a surprise)
+  const cant = dice && Calc2.diceText(d) !== mhDiceTxt(mhDiceB) ? Calc2.diceText(d) : '';
+  const col = (p, label, texts) => whCol('dice:' + p, '<span class="dwl" aria-hidden="true">' + label + '</span>', MH_DB[p], texts, MH_DB[p].indexOf(mhDiceB[p]), label);
+  openSheet('Damage calculator', (key === 'A' ? 'Attacks' : 'Damage') + ': dice', '<div class="mh-db">' +
+    '<div class="mh-dprev" id="mhDPrev" aria-live="polite">' + esc(mhDiceTxt(mhDiceB)) + '</div>' +
+    '<div class="dws three" role="group" aria-label="Dice">' + col('n', 'Dice', MH_DB.n.map(String)) + col('f', 'Die', ['D3', 'D6']) + col('k', 'Plus', MH_DB.k.map(v => '+' + v)) + '</div>' +
+    (cant ? '<p class="mh-dnote">' + esc(cant) + ' can’t be built here; Done replaces it, Cancel keeps it.</p>' : '') +
+    '<p class="mh-psub">D3: a D6 halved, rounding up (1-2, 3-4, 5-6). A plain number: on the weapon’s wheel.</p>' +
+    '<div class="mh-dbtns"><button class="mh-btn" data-close>Cancel</button><button class="mh-btn pri" data-mh="diceDone">Done</button></div></div>');
+  // (one way to discard: Cancel, not also the popup's Close; Escape and a swipe down close it too. openSheet and hideSheet show Close again)
+  const ft = $('#sheet .sh-foot'); if(ft) ft.hidden = true;
+  whInit($('#sheetIn'));
+}
+// Done: what the builder's wheels show now, each its nearest row (one still turning included: the row in the middle, as the preview);
+// then focus back on the weapon's A or D wheel (drawn again with the new value)
+function mhDiceDone(){
+  const b = mhDiceB; mhDiceB = null; if(!b) return closeSheet();
+  for(const p of ['n', 'f', 'k']){ const el = document.querySelector('#sheetIn .dwv[data-wh="dice:' + p + '"]'); if(!el) continue;
+    const vals = MH_DB[p], i = Math.max(0, Math.min(vals.length - 1, Math.round(el.scrollTop / WH_ROW))); b[p] = vals[i]; }
+  const [, id, key] = b.wh.split(':'), o = mhS.weapons.find(x => x.id === id);
+  if(o) o[key] = mhDiceTxt(b);
+  closeSheet(); mhRedraw();
+  const w = document.querySelector('#mhIn .dwv[data-k="' + CSS.escape(b.wh) + '"]'); if(w) w.focus({ preventScroll:true });
+}
+function whInit(root){
+  for(const el of (root || document).querySelectorAll('.dwv[data-wh]')){
+    if(el._wh) continue; el._wh = true;
+    const rows = [...el.querySelectorAll('.dwi')], at = () => Math.max(0, Math.min(rows.length - 1, Math.round(el.scrollTop / WH_ROW)));
+    el.scrollTop = (+el.dataset.i) * WH_ROW;
+    let t = null, held = false, shown = +el.dataset.i;
+    const mark = () => { const i = at(); if(i === shown) return; rows[shown] && rows[shown].classList.remove('cur'); rows[i].classList.add('cur'); shown = i;
+      el.setAttribute('aria-valuenow', i); el.setAttribute('aria-valuetext', rows[i].textContent);
+      if(mhDiceB && el.dataset.wh.startsWith('dice:')){ mhDiceB[el.dataset.wh.slice(5)] = JSON.parse(el.dataset.vals)[i]; mhDicePreview(); } };   // (the dice builder's preview: the row in the middle, while it turns)
+    // (a wheel no longer on the screen, drawn away while its column was still settling, changes nothing)
+    const settle = () => { el._moving = false; if(held || !el.isConnected) return; const i = at(); if(Math.abs(el.scrollTop - i * WH_ROW) > 1){ el.scrollTo({ top:i * WH_ROW, behavior:'smooth' }); return; }
+      if(i !== +el.dataset.i) whSet(el, i); };
+    const later = ms => { clearTimeout(t); t = setTimeout(settle, ms); };
+    el.addEventListener('scroll', () => { el._moving = true; mark(); later(180); }, { passive:true });
+    el.addEventListener('scrollend', () => later(40));
+    el.addEventListener('pointerdown', () => { held = true; });
+    for(const ev of ['pointerup', 'pointercancel', 'touchend']) el.addEventListener(ev, () => { held = false; later(180); }, { passive:true });
+    el.addEventListener('keydown', e => { const d = { ArrowUp:1, ArrowRight:1, ArrowDown:-1, ArrowLeft:-1, PageUp:5, PageDown:-5 }[e.key];   // (the old wheels' keys: up goes to the next value)
+      let i = at(); if(e.key === 'Home') i = 0; else if(e.key === 'End') i = rows.length - 1; else if(d) i = Math.max(0, Math.min(rows.length - 1, i + d)); else return;
+      e.preventDefault(); el.scrollTo({ top:i * WH_ROW, behavior:'smooth' }); later(400); });
+    if(el.dataset.dice) el.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); mhDiceOpen(el.dataset.wh); } });
+    el.addEventListener('click', e => { const r = e.target.closest('.dwi'); if(!r) return; const j = rows.indexOf(r);
+      if(j === at() && j === +el.dataset.i && el.dataset.dice && !el._moving){ mhDiceOpen(el.dataset.wh); return; }   // (A or D: the value set, tapped: the dice builder)
+      el.scrollTo({ top:j * WH_ROW, behavior:'smooth' }); later(400); });
+  }
+}
+// a wheel kept through a redraw takes the value the state has now, unless it is turning; its rows changed (a value typed): drawn again
+function whSync(o, f){
+  if(o._moving) return o;
+  if(o.dataset.vals !== f.dataset.vals){ o.replaceWith(f); return f; }
+  if(o.dataset.i !== f.dataset.i){ o.dataset.i = f.dataset.i; o.scrollTop = +f.dataset.i * WH_ROW; }
+  return o;
+}
+// the live element o made like the fresh one f, keeping every wheel that is in both (its scroll, its momentum): what holds no wheel is
+// swapped whole; children are matched by data-k, else by place
+function mhMorph(o, f){
+  if(o.nodeType !== 1 || f.nodeType !== 1 || o.tagName !== f.tagName || (o.dataset.k || '') !== (f.dataset.k || '')){ o.replaceWith(f); return; }
+  if(o.matches('.dwv')){ whSync(o, f); return; }
+  if(!o.querySelector('.dwv') || !f.querySelector('.dwv')){ if(!o.isEqualNode(f)) o.replaceWith(f); return; }
+  for(const a of [...o.attributes]) if(!f.hasAttribute(a.name)) o.removeAttribute(a.name);
+  for(const a of [...f.attributes]) if(o.getAttribute(a.name) !== a.value) o.setAttribute(a.name, a.value);
+  const kOf = n => n.nodeType === 1 && n.dataset.k ? n.dataset.k : null;
+  const oc = [...o.childNodes], fc = [...f.childNodes], byK = new Map(), loose = [];
+  for(const n of oc){ const k = kOf(n); if(k && !byK.has(k)) byK.set(k, n); else if(!k) loose.push(n); }
+  let li = 0; const pair = fc.map(n => { const k = kOf(n); const m = k ? byK.get(k) : loose[li++]; if(k) byK.delete(k); return m || null; });
+  const kept = new Set(pair.filter(Boolean));
+  for(const n of oc) if(!kept.has(n)) n.remove();   // (first, so the kept ones need not move)
+  fc.forEach((n, j) => { const m = pair[j], at = j < o.childNodes.length ? o.childNodes[j] : null;
+    if(!m){ o.insertBefore(n, at); return; }
+    if(m !== at) o.insertBefore(m, at);
+    mhMorph(m, n); });
+}
+
+/* ---- the inputs: each weapon a line of wheels, each group of the target a line of wheels; the rest in folds that say what is set ---- */
 const mhChip = (on, act, label, val, attrs) => '<button class="mh-chip' + (on ? ' on' : '') + '" data-mh="' + act + '" ' + (attrs || '') + ' aria-pressed="' + !!on + '">' + label + (on && val ? ' <b>' + esc(val) + '</b>' : '') + '</button>';
 const mhSeg = (act, attrs, opts, cur0) => '<div class="mh-seg" role="group">' + opts.map(([v, t]) => '<button class="' + (String(v) === String(cur0) ? 'on' : '') + '" data-mh="' + act + '" ' + attrs + ' data-val="' + v + '" aria-pressed="' + (String(v) === String(cur0)) + '">' + t + '</button>').join('') + '</div>';
 const mhTog = (on, act, attrs, label) => '<button class="mh-tog' + (on ? ' on' : '') + '" role="switch" aria-checked="' + !!on + '" aria-label="' + esc(label) + '" data-mh="' + act + '" ' + (attrs || '') + '></button>';
-const MH_RR = [['none', '—'], ['1s', '1s'], ['all', 'Fails']];
-const MH_RRW = [['unit', 'Unit'], ['none', '—'], ['1s', '1s'], ['all', 'Fails']];
-const MH_MODS = [[-2, '−2'], [-1, '−1'], [0, '0'], [1, '+1'], [2, '+2']];
-function mhWeaponCard(w, i){
-  const n = mhS.weapons.length, sk = w.melee ? 'WS' : 'BS', at = 'data-i="' + i + '"';
+const mhOpt = (t, ctl, col) => '<div class="mh-opt' + (col ? ' col' : '') + '"><div class="t">' + t + '</div>' + ctl + '</div>';
+const MH_RR = [['none', '—'], ['1s', '1s'], ['all', 'Fails'], ['crit', 'Non-crits']];
+const MH_RRW = [['unit', 'Unit']].concat(MH_RR);
+const MH_RRTXT = { '1s':'1s', all:'fails', crit:'non-crits' };
+const MH_MOD1 = [[-1, '−1'], [0, '0'], [1, '+1']];
+const MH_SKMOD = [-3, -2, -1, 0, 1, 2, 3].map(v => [v, mhPlus(v)]);
+const MH_SVMOD = [-3, -2, -1, 0, 1, 2, 3].map(v => [v, mhPlus(v)]);
+const MH_CRIT = [2, 3, 4, 5, 6].map(v => [v, v + '+']);
+// (a fold opened by hand: kept open while the screen is drawn again; folds are closed on a fresh screen)
+const mhOpen = new Set();
+const mhFold = (key, title, on, body) => '<details class="mh-fold" data-mhfold="' + esc(key) + '"' + (mhOpen.has(key) ? ' open' : '') + '><summary>' + MH_CHEV + '<span class="ft">' + title + '</span>' +
+  '<span class="fs' + (on.length ? ' on' : '') + '">' + esc(on.length ? on.join(' · ') : 'none') + '</span></summary><div class="mh-box">' + body + '</div></details>';
+// what a weapon has on beyond its characteristics (the fold's line)
+function mhWeaponOn(w){
+  const on = [];
+  if(w.lethal) on.push('Lethal'); if(w.sustained) on.push('Sustained ' + w.sustained); if(w.dev) on.push('Dev. Wounds'); if(w.twin) on.push('Twin-linked');
+  if(w.torrent) on.push('Torrent'); if(w.blast) on.push('Blast' + (w.blast > 1 ? ' ' + w.blast : '')); if(w.melta) on.push('Melta ' + w.melta); if(w.anti) on.push('Anti-' + w.anti + '+');
+  if(w.precision && mhHasChar()) on.push('Precision'); if(w.ignoresCover && !w.melee) on.push('Ignores Cover');
+  if(w.critHit !== 6) on.push('Crit hits ' + w.critHit + '+'); if(w.critWound !== 6) on.push('Crit wounds ' + w.critWound + '+');
+  if(w.hitMod) on.push(mhPlus(w.hitMod) + ' hit'); if(w.woundMod) on.push(mhPlus(w.woundMod) + ' wound'); if(w.skillMod) on.push((w.melee ? 'WS ' : 'BS ') + mhPlus(w.skillMod));
+  if(w.rrHit !== 'unit') on.push('re-roll hits: ' + (MH_RRTXT[w.rrHit] || 'none')); if(w.rrWound !== 'unit') on.push('re-roll wounds: ' + (MH_RRTXT[w.rrWound] || 'none'));
+  return on;
+}
+function mhWeaponLine(w, i){
+  const n = mhS.weapons.length, at = 'data-i="' + i + '"', id = 'w:' + w.id + ':', sk = w.melee ? 'WS' : 'BS';
   const ab = [
     mhChip(w.lethal, 'flag', 'Lethal Hits', '', at + ' data-key="lethal"'),
     mhChip(!!w.sustained, 'pickAb', 'Sustained Hits', w.sustained, at + ' data-key="sustained"'),
     mhChip(w.dev, 'flag', 'Dev. Wounds', '', at + ' data-key="dev"'),
+    mhChip(!!w.anti, 'anti', 'Anti-', w.anti ? w.anti + '+' : '', at + ' data-key="anti" aria-label="Anti-: ' + (w.anti ? 'critical wound on ' + w.anti + '+' : 'off') + '"'),
     mhChip(w.twin, 'flag', 'Twin-linked', '', at + ' data-key="twin"'),
     mhChip(w.torrent, 'flag', 'Torrent', '', at + ' data-key="torrent"'),
     mhChip(!!w.blast, 'pickAb', 'Blast', w.blast > 1 ? w.blast : '', at + ' data-key="blast"'),
-    mhChip(!!w.melta, 'pickAb', 'Melta', w.melta, at + ' data-key="melta"'),
-    mhChip(!!w.anti, 'pickAb', 'Anti', w.anti ? w.anti + '+' : '', at + ' data-key="anti"')
+    mhChip(!!w.melta, 'pickAb', 'Melta', w.melta, at + ' data-key="melta"')
   ];
   if(mhHasChar()) ab.push(mhChip(w.precision, 'flag', 'Precision', '', at + ' data-key="precision"'));
   if(!w.melee) ab.push(mhChip(w.ignoresCover, 'flag', 'Ignores Cover', '', at + ' data-key="ignoresCover"'));
-  const own = w.hitMod || w.woundMod || w.rrHit !== 'unit' || w.rrWound !== 'unit';
-  return '<div class="mh-card" data-wcard="' + i + '">' +
-    '<div class="mh-chead"><i class="mh-dot" style="background:' + mhColor(i) + '"></i>' +
+  const body = '<div class="mh-chips">' + ab.join('') + '</div>' +
+    mhOpt('Critical hit on', mhSeg('wSet', at + ' data-key="critHit"', MH_CRIT, w.critHit)) +
+    mhOpt('Critical wound on', mhSeg('wSet', at + ' data-key="critWound"', MH_CRIT, w.critWound)) +
+    mhOpt('Hit roll', mhSeg('wSet', at + ' data-key="hitMod"', MH_MOD1, w.hitMod)) +
+    mhOpt('Wound roll', mhSeg('wSet', at + ' data-key="woundMod"', MH_MOD1, w.woundMod)) +
+    mhOpt(sk + ' improved (+) / worsened (−)', mhSeg('wSet', at + ' data-key="skillMod"', MH_SKMOD, w.skillMod), true) +
+    mhOpt('Re-roll hits', mhSeg('wSet', at + ' data-key="rrHit"', MH_RRW, w.rrHit), true) +
+    mhOpt('Re-roll wounds', mhSeg('wSet', at + ' data-key="rrWound"', MH_RRW, w.rrWound), true) +
+    '<p class="mh-note">Hit and wound roll modifiers here are added to the unit’s. “Non-crits”: every result that is not a critical is re-rolled, successes too.</p>';
+  return '<div class="mh-line" data-k="' + esc(id) + '" data-wline="' + i + '">' +
+    '<div class="mh-lh"><i class="mh-dot" style="background:' + mhColor(i) + '"></i>' +
     '<input class="mh-name" data-mhname="w" ' + at + ' value="' + esc(w.name) + '" placeholder="Weapon ' + (i + 1) + '" aria-label="Weapon name" autocomplete="off">' +
     '<button class="mh-mini mh-kind" data-mh="kind" ' + at + ' aria-label="Ranged or melee: ' + (w.melee ? 'melee' : 'ranged') + '">' + (w.melee ? 'Melee' : 'Ranged') + '</button>' +
     (i ? '<button class="mh-mini" data-mh="wUp" ' + at + ' aria-label="Resolve earlier">' + MH_ICON.up + '</button>' : '') +
     '<button class="mh-mini" data-mh="wCopy" ' + at + ' aria-label="Duplicate">' + MH_ICON.copy + '</button>' +
     (n > 1 ? '<button class="mh-mini" data-mh="wDel" ' + at + ' aria-label="Remove">' + MH_ICON.del + '</button>' : '') + '</div>' +
-    '<div class="mh-stats">' + mhStat('w' + i, 'count', 'Models', '×' + w.count) + mhStat('w' + i, 'A', 'A', w.A) + mhStat('w' + i, 'skill', sk, w.skill + '+') +
-    mhStat('w' + i, 'S', 'S', w.S) + mhStat('w' + i, 'AP', 'AP', mhApTxt(w.AP)) + mhStat('w' + i, 'D', 'D', w.D) + '</div>' +
-    '<div class="mh-chips">' + ab.join('') + '</div>' +
-    '<details class="mh-more" data-mhmore="' + i + '"' + (own || mhOpen.has(w.id) ? ' open' : '') + '><summary>' + MH_CHEV + 'This weapon only' + (own ? ' · <span class="mh-ch">changed</span>' : '') + '</summary><div class="mh-box">' +
-      '<div class="mh-opt col"><div class="t">Hit roll modifier <small>added to the unit’s</small></div>' + mhSeg('wSet', at + ' data-key="hitMod"', MH_MODS, w.hitMod) + '</div>' +
-      '<div class="mh-opt col"><div class="t">Wound roll modifier <small>added to the unit’s</small></div>' + mhSeg('wSet', at + ' data-key="woundMod"', MH_MODS, w.woundMod) + '</div>' +
-      '<div class="mh-opt col"><div class="t">Re-roll hits</div>' + mhSeg('wSet', at + ' data-key="rrHit"', MH_RRW, w.rrHit) + '</div>' +
-      '<div class="mh-opt col"><div class="t">Re-roll wounds</div>' + mhSeg('wSet', at + ' data-key="rrWound"', MH_RRW, w.rrWound) + '</div>' +
-    '</div></details></div>';
+    '<div class="dws" data-k="ws" role="group" aria-label="' + esc(mhWName(w, i)) + '">' + ['count', 'A', 'skill', 'S', 'AP', 'D'].map(k => whHtml(id + k, k, w, k === 'skill' ? sk : MH_WH[k][0], (k === 'skill' ? (w.melee ? 'Weapon Skill' : 'Ballistic Skill') : MH_WH[k][1]) + ', ' + mhWName(w, i))).join('') + '</div>' +
+    mhFold('w:' + w.id, 'Abilities', mhWeaponOn(w), body) + '</div>';
 }
-// (a weapon's own fold, opened by hand: kept open while the screen is drawn again)
-const mhOpen = new Set();
-function mhGroupCard(g, i){
-  const n = mhS.defender.groups.length, at = 'data-i="' + i + '"';
-  return '<div class="mh-card" data-gcard="' + i + '">' +
-    '<div class="mh-chead">' + (n > 1 ? '<span class="mh-badge">' + (i + 1) + '</span>' : '') +
-    '<input class="mh-name" data-mhname="g" ' + at + ' value="' + esc(g.name) + '" placeholder="' + esc(mhGName(Object.assign({}, g, { name:'' }), i)) + '" aria-label="Group name" autocomplete="off">' +
-    '<button class="mh-chip sm' + (g.char ? ' on' : '') + '" data-mh="gChar" ' + at + ' aria-pressed="' + g.char + '">Character</button>' +
-    (i ? '<button class="mh-mini" data-mh="gUp" ' + at + ' aria-label="Earlier in the allocation order">' + MH_ICON.up + '</button>' : '') +
-    (n > 1 ? '<button class="mh-mini" data-mh="gDel" ' + at + ' aria-label="Remove group">' + MH_ICON.del + '</button>' : '') + '</div>' +
-    '<div class="mh-stats">' + (g.char ? '<div class="mh-stat" aria-label="One model"><span class="k">Models</span><span class="v">1</span></div>' : mhStat('g' + i, 'n', 'Models', g.n)) +
-    mhStat('g' + i, 'T', 'T', g.T) + mhStat('g' + i, 'Sv', 'Sv', mhSvTxt(g.Sv)) + mhStat('g' + i, 'InSv', 'InSv', mhSvTxt(g.InSv)) +
-    mhStat('g' + i, 'W', 'W', g.W) + mhStat('g' + i, 'fnp', 'FNP', mhSvTxt(g.fnp)) + '</div>' +
-    '<div class="mh-chips">' + mhChip(!!g.fnpM, 'pickG', 'FNP vs mortal wounds', g.fnpM ? g.fnpM + '+' : '', at + ' data-key="fnpM"') + '</div></div>';
+function mhGroupLine(g, i){
+  const n = mhS.defender.groups.length, at = 'data-i="' + i + '"', id = 'g:' + g.id + ':', nm = mhGName(g, i);
+  return '<div class="mh-line" data-k="' + esc(id) + '" data-gline="' + i + '">' +
+    (n > 1 ? '<div class="mh-lh"><span class="mh-badge">' + (i + 1) + '</span>' +
+      '<input class="mh-name" data-mhname="g" ' + at + ' value="' + esc(g.name) + '" placeholder="' + esc(mhGName(Object.assign({}, g, { name:'' }), i)) + '" aria-label="Group name" autocomplete="off">' +
+      '<button class="mh-chip sm' + (g.char ? ' on' : '') + '" data-mh="gChar" ' + at + ' aria-pressed="' + g.char + '">Character</button>' +
+      (i ? '<button class="mh-mini" data-mh="gUp" ' + at + ' aria-label="Earlier in the allocation order">' + MH_ICON.up + '</button>' : '') +
+      '<button class="mh-mini" data-mh="gDel" ' + at + ' aria-label="Remove group">' + MH_ICON.del + '</button></div>' : '') +
+    '<div class="dws" data-k="ws" role="group" aria-label="' + esc(nm) + '">' + ['n', 'T', 'Sv', 'InSv', 'W', 'fnp'].map(k => k === 'n' && g.char ? '<div class="dw"><span class="dwl" aria-hidden="true">Models</span><div class="dwb one" aria-label="One model">1</div></div>' :
+      whHtml(id + k, k, g, MH_WH[k][0], MH_WH[k][1] + ', ' + nm)).join('') + '</div></div>';
 }
 function mhCrOptions(){
   const o = [['off', 'Off'], ['auto', 'Auto (best)'], ['first', 'First failed roll']];
@@ -2396,64 +2603,52 @@ function mhCrOptions(){
   return o;
 }
 const mhSel = (act, opts, cur0, label) => '<select class="mh-sel" data-mhsel="' + act + '" aria-label="' + esc(label) + '">' + opts.map(([v, t]) => '<option value="' + esc(v) + '"' + (String(v) === String(cur0) ? ' selected' : '') + '>' + esc(t) + '</option>').join('') + '</select>';
-const mhBand = (id, t, sub) => '<div class="mh-band"><h2 id="' + id + '">' + t + '</h2><span>' + sub + '</span></div>';
+const mhBand = (id, t, btn) => '<div class="mh-band"><h2 id="' + id + '">' + t + '</h2>' + (btn || '') + '</div>';
+const MH_CAP_NOTE = 'Core Rules 02.02.01: “Hit rolls and wound rolls can never be modified by more than -1 or +1.” The unit’s and a weapon’s modifiers are added up, then kept within −1 to +1. BS and WS can be improved or worsened by any amount: “BS cannot be 1+ (or better) or 7+ (or worse)”, WS the same.';
 function mhInputsHtml(){
   const A = mhS.attacker, Df = mhS.defender;
   const defCr = [['off', 'Off'], ['auto', 'Auto (best)'], ['first', 'First failed save']].concat(mhS.weapons.map((w, i) => [String(i), 'vs ' + mhWName(w, i)]));
-  return '<section aria-labelledby="mhA">' + mhBand('mhA', 'Attacker', 'resolved top to bottom') + '<div class="mh-panel">' +
-    mhS.weapons.map(mhWeaponCard).join('') +
-    '<div class="mh-rowbtns"><button class="mh-btn wide" data-mh="wAdd"><span class="pl">+</span>Add weapon</button></div></div></section>' +
-    '<section aria-labelledby="mhR">' + mhBand('mhR', 'Rolls', 'the attacking unit’s') + '<div class="mh-panel">' +
-    '<div class="mh-opt col"><div class="t">Hit roll modifier</div>' + mhSeg('aSet', 'data-key="hitMod"', MH_MODS, A.hitMod) + '</div>' +
-    '<div class="mh-opt col"><div class="t">Wound roll modifier</div>' + mhSeg('aSet', 'data-key="woundMod"', MH_MODS, A.woundMod) + '</div>' +
-    '<div class="mh-opt"><div class="t">Re-roll hits</div>' + mhSeg('aSet', 'data-key="rrHit"', MH_RR, A.rrHit) + '</div>' +
-    '<div class="mh-opt"><div class="t">Re-roll wounds</div>' + mhSeg('aSet', 'data-key="rrWound"', MH_RR, A.rrWound) + '</div>' +
-    '<div class="mh-opt"><div class="t">Re-roll one hit roll<small>one die, any value, once</small></div>' + mhTog(A.oneHit, 'aTog', 'data-key="oneHit"', 'Re-roll one hit roll') + '</div>' +
-    '<div class="mh-opt"><div class="t">Re-roll one wound roll<small>one die, any value, once</small></div>' + mhTog(A.oneWound, 'aTog', 'data-key="oneWound"', 'Re-roll one wound roll') + '</div>' +
-    '<div class="mh-opt"><div class="t">Command Re-roll<small>one hit, wound or damage roll</small></div>' + mhSel('aCr', mhCrOptions(), A.cr, 'Attacker’s Command Re-roll') + '</div>' +
-    '<p class="mh-note">Modifiers are added up with no cap (the 11th edition Core Rules); only BS and WS stay within 2+ to 6+, and an unmodified 1 always fails.</p>' +
-    '</div></section>' +
-    '<section aria-labelledby="mhD">' + mhBand('mhD', 'Defender', Df.groups.length > 1 ? 'allocation order top to bottom' : 'one profile, or add a Leader') + '<div class="mh-panel">' +
-    Df.groups.map(mhGroupCard).join('') +
-    '<div class="mh-rowbtns"><button class="mh-btn wide" data-mh="gAdd"><span class="pl">+</span>Add group</button></div>' +
-    (Df.groups.length > 1 ? '<div class="mh-opt" style="margin-top:6px"><div class="t">Allocation order<small>CHARACTER groups always last</small></div>' + mhSeg('dSet', 'data-key="order"', [['auto', 'Best'], ['listed', 'As listed']], Df.order) + '</div>' : '') +
-    '<div class="mh-chips" style="margin-top:12px">' + mhChip(Df.cover, 'dFlag', 'Benefit of Cover', '', 'data-key="cover"') + mhChip(Df.stealth, 'dFlag', 'Stealth', '', 'data-key="stealth"') + mhChip(Df.dMinus, 'dFlag', '−1 Damage', '', 'data-key="dMinus"') + '</div>' +
-    '<div class="mh-opt col" style="margin-top:6px"><div class="t">Save roll modifier</div>' + mhSeg('dSet', 'data-key="saveMod"', MH_MODS, Df.saveMod) + '</div>' +
-    '<div class="mh-opt"><div class="t">Command Re-roll<small>one save roll</small></div>' + mhSel('dCr', defCr, Df.cr, 'Defender’s Command Re-roll') + '</div>' +
-    '</div></section>';
+  const aOn = [];
+  if(A.hitMod) aOn.push(mhPlus(A.hitMod) + ' hit'); if(A.woundMod) aOn.push(mhPlus(A.woundMod) + ' wound'); if(A.skillMod) aOn.push('BS/WS ' + mhPlus(A.skillMod));
+  if(A.rrHit !== 'none') aOn.push('re-roll hits: ' + MH_RRTXT[A.rrHit]); if(A.rrWound !== 'none') aOn.push('re-roll wounds: ' + MH_RRTXT[A.rrWound]);
+  if(A.oneHit) aOn.push('one hit'); if(A.oneWound) aOn.push('one wound'); if(A.cr !== 'off') aOn.push('Command Re-roll');
+  const dOn = [];
+  if(Df.cover) dOn.push('Cover'); if(Df.stealth) dOn.push('Stealth'); if(Df.dMinus) dOn.push('−1 Damage'); if(Df.saveMod) dOn.push(mhPlus(Df.saveMod) + ' save');
+  Df.groups.forEach((g, i) => { if(g.fnpM) dOn.push((Df.groups.length > 1 ? mhGName(g, i) + ' ' : '') + 'FNP ' + g.fnpM + '+ vs mortals'); });
+  if(Df.cr !== 'off') dOn.push('Command Re-roll'); if(Df.groups.length > 1 && Df.order === 'listed') dOn.push('order as listed');
+  const unit = mhOpt('Hit roll', mhSeg('aSet', 'data-key="hitMod"', MH_MOD1, A.hitMod)) +
+    mhOpt('Wound roll', mhSeg('aSet', 'data-key="woundMod"', MH_MOD1, A.woundMod)) +
+    mhOpt('BS/WS improved (+) / worsened (−)', mhSeg('aSet', 'data-key="skillMod"', MH_SKMOD, A.skillMod), true) +
+    mhOpt('Re-roll hits', mhSeg('aSet', 'data-key="rrHit"', MH_RR, A.rrHit), true) +
+    mhOpt('Re-roll wounds', mhSeg('aSet', 'data-key="rrWound"', MH_RR, A.rrWound), true) +
+    mhOpt('Re-roll one hit roll<small>one die, once</small>', mhTog(A.oneHit, 'aTog', 'data-key="oneHit"', 'Re-roll one hit roll')) +
+    mhOpt('Re-roll one wound roll<small>one die, once</small>', mhTog(A.oneWound, 'aTog', 'data-key="oneWound"', 'Re-roll one wound roll')) +
+    mhOpt('Command Re-roll<small>one hit, wound or damage roll</small>', mhSel('aCr', mhCrOptions(), A.cr, 'Attacker’s Command Re-roll')) +
+    '<p class="mh-note">' + MH_CAP_NOTE + ' An unmodified 1 always fails. “Non-crits”: every result that is not a critical is re-rolled, successes too.</p>';
+  const def = '<div class="mh-chips">' + mhChip(Df.cover, 'dFlag', 'Benefit of Cover', '', 'data-key="cover"') + mhChip(Df.stealth, 'dFlag', 'Stealth', '', 'data-key="stealth"') + mhChip(Df.dMinus, 'dFlag', '−1 Damage', '', 'data-key="dMinus"') + '</div>' +
+    mhOpt('Save roll', mhSeg('dSet', 'data-key="saveMod"', MH_SVMOD, Df.saveMod), true) +
+    Df.groups.map((g, i) => mhOpt('Feel No Pain vs mortal wounds' + (Df.groups.length > 1 ? '<small>' + esc(mhGName(g, i)) + '</small>' : ''), mhSeg('gSet', 'data-i="' + i + '" data-key="fnpM"', [[0, '–']].concat(mhRange(2, 6).map(v => [v, v + '+'])), g.fnpM), true)).join('') +
+    (Df.groups.length > 1 ? mhOpt('Allocation order<small>CHARACTER groups always last</small>', mhSeg('dSet', 'data-key="order"', [['auto', 'Best'], ['listed', 'As listed']], Df.order)) : '') +
+    mhOpt('Command Re-roll<small>one save roll</small>', mhSel('dCr', defCr, Df.cr, 'Defender’s Command Re-roll')) +
+    '<p class="mh-note">Core Rules 02.02.01: “Hit rolls and wound rolls can never be modified by more than -1 or +1.” GW gives no such cap for save rolls: the save roll modifiers are added up as they are. An unmodified 1 always fails.</p>';
+  return '<section data-k="att" aria-labelledby="mhA">' + mhBand('mhA', 'Attacker', mhS.weapons.length < 12 ? '<button class="mh-add" data-mh="wAdd"><span class="pl">+</span>Weapon</button>' : '') + '<div class="mh-panel" data-k="ap">' +
+    mhS.weapons.map(mhWeaponLine).join('') + mhFold('unit', 'Unit rolls', aOn, unit) + '</div></section>' +
+    '<section data-k="def" aria-labelledby="mhD">' + mhBand('mhD', 'Target', Df.groups.length < 6 ? '<button class="mh-add" data-mh="gAdd"><span class="pl">+</span>Group</button>' : '') + '<div class="mh-panel" data-k="dp">' +
+    Df.groups.map(mhGroupLine).join('') + mhFold('def', 'Target rules', dOn, def) + '</div></section>';
 }
 
-/* ---- the picker: a popup of values, or one typed ---- */
-const mhRange = (a, b) => Array.from({ length:b - a + 1 }, (x, i) => a + i);
+/* ---- the picker: a popup of values (the abilities with a value) ---- */
 const MH_PICK = {
-  count:{ t:'Models with this weapon', sub:'each makes the weapon’s attacks', opts:mhRange(1, 20).map(v => [v, '×' + v]), custom:'int', min:1, max:100 },
-  A:{ t:'Attacks (A)', sub:'a number or dice: D3, D6, 2D6, D6+1 …', opts:[1, 2, 3, 4, 5, 6, 8, 10, 12, 'D3', 'D6', 'D3+1', 'D3+3', 'D6+1', 'D6+2', 'D6+3', '2D6', '3D3'].map(v => [v, v]), custom:'dice' },
-  skill:{ t:'Skill (BS/WS)', sub:'the hit roll needed', opts:mhRange(2, 6).map(v => [v, v + '+']) },
-  S:{ t:'Strength (S)', opts:mhRange(1, 20).concat([22, 24]).map(v => [v, v]), custom:'int', min:1, max:30 },
-  AP:{ t:'Armour Penetration (AP)', opts:mhRange(0, 6).map(v => [-v, mhApTxt(-v)]) },
-  D:{ t:'Damage (D)', sub:'a number or dice', opts:[1, 2, 3, 4, 5, 6, 'D3', 'D6', 'D3+1', 'D3+2', 'D6+1', 'D6+2', 'D3+3', 'D6+3', '2D6', '3D3'].map(v => [v, v]), custom:'dice' },
-  n:{ t:'Models in this group', opts:mhRange(1, 20).concat([25, 30]).map(v => [v, v]), custom:'int', min:1, max:100 },
-  T:{ t:'Toughness (T)', opts:mhRange(1, 16).map(v => [v, v]), custom:'int', min:1, max:30 },
-  Sv:{ t:'Save (Sv)', opts:mhRange(2, 6).map(v => [v, v + '+']).concat([[7, 'None']]) },
-  InSv:{ t:'Invulnerable save', opts:[[0, 'None']].concat(mhRange(2, 6).map(v => [v, v + '+'])) },
-  W:{ t:'Wounds (W)', opts:mhRange(1, 24).map(v => [v, v]), custom:'int', min:1, max:60 },
-  fnp:{ t:'Feel No Pain', sub:'each wound that would be lost is ignored on this roll (24.12)', opts:[[0, 'None']].concat(mhRange(2, 6).map(v => [v, v + '+'])) },
-  fnpM:{ t:'Feel No Pain vs mortal wounds', sub:'used for [DEVASTATING WOUNDS] when better than the other one', opts:[[0, 'None']].concat(mhRange(2, 6).map(v => [v, v + '+'])) },
   sustained:{ t:'Sustained Hits X', sub:'extra hits for each critical hit (24.36)', opts:[['', 'Off'], ['1', '1'], ['2', '2'], ['3', '3'], ['D3', 'D3']] },
   blast:{ t:'Blast X', sub:'X more attacks per weapon for every 5 models in the target (24.05)', opts:[[0, 'Off'], [1, 'Blast'], [2, '2'], [3, '3']] },
   melta:{ t:'Melta X', sub:'the target within half range: +X Damage (24.25)', opts:[[0, 'Off']].concat(mhRange(1, 6).map(v => [v, v])) },
-  anti:{ t:'Anti-X Y+', sub:'the target has the keyword: an unmodified wound roll of Y+ is a critical wound (24.03)', opts:[[0, 'Off']].concat(mhRange(2, 6).map(v => [v, v + '+'])) }
+  anti:{ t:'Anti-X Y+', sub:'the target has the keyword: “an unmodified wound roll of Y+ is a critical wound” (24.03)', opts:[[0, 'Off']].concat(mhRange(2, 6).map(v => [v, v + '+'])) }
 };
 let mhSheetCb = null;
 function mhPicker(key, cur0, cb){
   const P = MH_PICK[key]; mhSheetCb = cb;
   openSheet('Damage calculator', P.t, '<p class="mh-psub">' + (P.sub || '') + '</p>' +
-    '<div class="mh-grid">' + P.opts.map(([v, t]) => '<button class="' + (String(v) === String(cur0) ? 'on' : '') + (/^(Off|None)$/.test(t) ? ' off' : '') + '" data-mh="sheetPick" data-val="' + esc(v) + '" aria-pressed="' + (String(v) === String(cur0)) + '">' + esc(t) + '</button>').join('') + '</div>' +
-    (P.custom ? '<form class="mh-custom"><input id="mhIn1" inputmode="' + (P.custom === 'int' ? 'numeric' : 'text') + '" autocomplete="off" autocapitalize="characters" placeholder="' + (P.custom === 'int' ? 'Other number' : 'e.g. 2D3+1') + '" aria-label="Other value"><button class="mh-btn" type="submit">Set</button></form><div class="mh-err" id="mhErr"></div>' : ''));
-  const f = document.querySelector('#sheetIn form.mh-custom');
-  if(f) f.onsubmit = e => { e.preventDefault(); const v = $('#mhIn1').value.trim();
-    if(P.custom === 'int'){ const x = parseInt(v, 10); if(!/^\d+$/.test(v) || x < P.min || x > P.max){ $('#mhErr').textContent = 'A whole number from ' + P.min + ' to ' + P.max + '.'; return; } mhPickDone(x); }
-    else { const d = Calc2.parseDice(v); if(!d){ $('#mhErr').textContent = 'Write it like 3, D6, 2D6 or D3+1.'; return; } mhPickDone(Calc2.diceText(d)); } };
+    '<div class="mh-grid">' + P.opts.map(([v, t]) => '<button class="' + (String(v) === String(cur0) ? 'on' : '') + (/^(Off|None)$/.test(t) ? ' off' : '') + '" data-mh="sheetPick" data-val="' + esc(v) + '" aria-pressed="' + (String(v) === String(cur0)) + '">' + esc(t) + '</button>').join('') + '</div>');
 }
 function mhPickDone(v){ const cb = mhSheetCb; mhSheetCb = null; if(cb) cb(v); closeSheet(); mhRedraw(); }
 
@@ -2464,8 +2659,9 @@ function mhInput(){
   const dcr = fixed(Df.cr) ? Df.cr : (+Df.cr < mhS.weapons.length ? { w:+Df.cr } : 'off');
   return {
     weapons:mhS.weapons.map((w, i) => ({ name:mhWName(w, i), melee:w.melee, count:w.count, A:w.A, skill:w.skill, S:w.S, AP:w.AP, D:w.D, lethal:w.lethal, sustained:w.sustained, dev:w.dev, twin:w.twin,
-      torrent:w.torrent, blast:w.blast, melta:w.melta, anti:w.anti, precision:w.precision && mhHasChar(), ignoresCover:w.ignoresCover && !w.melee, hitMod:w.hitMod, woundMod:w.woundMod, rrHit:w.rrHit, rrWound:w.rrWound })),
-    attacker:{ hitMod:A.hitMod, woundMod:A.woundMod, rrHit:A.rrHit, rrWound:A.rrWound, oneHit:A.oneHit ? 'auto' : 'off', oneWound:A.oneWound ? 'auto' : 'off', cr },
+      torrent:w.torrent, blast:w.blast, melta:w.melta, anti:w.anti, precision:w.precision && mhHasChar(), ignoresCover:w.ignoresCover && !w.melee, critHit:w.critHit, critWound:w.critWound,
+      hitMod:w.hitMod, woundMod:w.woundMod, skillMod:w.skillMod, rrHit:w.rrHit, rrWound:w.rrWound })),
+    attacker:{ hitMod:A.hitMod, woundMod:A.woundMod, skillMod:A.skillMod, rrHit:A.rrHit, rrWound:A.rrWound, oneHit:A.oneHit ? 'auto' : 'off', oneWound:A.oneWound ? 'auto' : 'off', cr },
     defender:{ groups:Df.groups.map((g, i) => ({ name:mhGName(g, i), n:g.n, T:g.T, Sv:g.Sv, InSv:g.InSv, W:g.W, fnp:g.fnp, fnpM:g.fnpM, char:g.char })),
       cover:!!Df.cover, stealth:!!Df.stealth, dMinus:Df.dMinus ? 1 : 0, saveMod:+Df.saveMod || 0, cr:dcr, order:Df.order === 'listed' ? Df.groups.map((g, i) => i) : 'auto' }
   };
@@ -2537,7 +2733,7 @@ function mhBarsSvg(d, by){
   // (the long tail of the wound chart, under 0.05% at the end, trimmed so the bars stay readable)
   let lo = 0, hi = d.length - 1;
   if(by === 'wounds'){ while(hi > 0 && d[hi] < 5e-4) hi--; }
-  const n = hi - lo + 1, W = 340, H = 150, pad = 18, bw = (W - 4) / n, mx = Math.max(...d.slice(lo, hi + 1)) || 1;
+  const n = hi - lo + 1, W = 340, H = 120, pad = 18, bw = (W - 4) / n, mx = Math.max(...d.slice(lo, hi + 1)) || 1;
   let mode = lo; for(let k = lo; k <= hi; k++) if(d[k] > d[mode]) mode = k;
   const gap = Math.min(2, bw * 0.2), step = n > 24 ? Math.ceil(n / 12) : n > 12 ? 2 : 1;
   let s = '<svg viewBox="0 0 ' + W + ' ' + (H + pad + 4) + '" role="img" aria-label="Chance of each number of ' + by + '">';
@@ -2580,7 +2776,7 @@ function mhFunnelHtml(r){
   const W = r.weapons;
   const stages = [['Attacks', w => w.attacks], ['Hits', w => w.hits], ['Wounds', w => w.wounds], ['Through saves', w => w.unsaved + w.mortalsTo], ['Damage dealt', w => w.woundsLost], ['Models destroyed', w => w.killed]];
   const tot = stages.map(([, f]) => W.reduce((a, w) => a + f(w), 0));
-  const mx = Math.max(...tot.slice(0, 4), 1e-9), VW = 340, BH = 24, GAP = 46, top = 16;
+  const mx = Math.max(...tot.slice(0, 4), 1e-9), VW = 340, BH = 18, GAP = 40, top = 16;
   let s = '<svg viewBox="0 0 ' + VW + ' ' + (top + stages.length * (BH + GAP) - GAP + 4) + '" role="img" aria-label="Average count at each step">';
   const geom = stages.map((st, i) => ({ v:tot[i], wd:i < 4 ? Math.max(3, tot[i] / mx * VW) : null }));
   // (the last two steps, in wounds and models rather than dice: the width of the step before, scaled by their share)
@@ -2590,7 +2786,7 @@ function mhFunnelHtml(r){
     const y = top + i * (BH + GAP), wd = geom[i].wd, x0 = (VW - wd) / 2;
     if(i){ const p = geom[i - 1], py = y - GAP, px0 = (VW - p.wd) / 2;
       s += '<path d="M' + px0 + ',' + py + 'L' + (px0 + p.wd) + ',' + py + 'L' + (x0 + wd) + ',' + y + 'L' + x0 + ',' + y + 'Z" fill="var(--surface2)" opacity=".75"/>';
-      s += '<text x="' + VW / 2 + '" y="' + (y - GAP + 16) + '" text-anchor="middle" font-size="12" font-family="var(--f-body)" fill="var(--fg2)">' + esc(mhConnector(i, tot)) + '</text>'; }
+      s += '<text x="' + VW / 2 + '" y="' + (y - GAP + 15) + '" text-anchor="middle" font-size="12" font-family="var(--f-body)" fill="var(--fg2)">' + esc(mhConnector(i, tot)) + '</text>'; }
     let x = x0; const vals = W.map(w => f(w)), sum = vals.reduce((a, b) => a + b, 0) || 1;
     vals.forEach((v, k) => { const ww = wd * v / sum; if(ww > 0.2) s += '<rect x="' + x.toFixed(2) + '" y="' + y + '" width="' + Math.max(0.5, ww - (k < vals.length - 1 ? 1.5 : 0)).toFixed(2) + '" height="' + BH + '" rx="4" fill="' + mhColor(k) + '"/>'; x += ww; });
     s += '<text x="0" y="' + (y - 5) + '" font-size="12" font-family="var(--f-head)" font-weight="600" letter-spacing=".08em" fill="var(--muted)">' + label.toUpperCase() + '</text>' +
@@ -2617,30 +2813,36 @@ function mhDie(v, kind, rr){
     MH_PIPS[v].map(([x, y]) => '<circle cx="' + x + '" cy="' + y + '" r="2.3" fill="' + pip + '"/>').join('') +
     (rr ? '<circle cx="22" cy="6" r="6" fill="var(--fg)"/><path d="M19.4 6.6a2.7 2.7 0 1 0 .9-2.4" fill="none" stroke="var(--bg)" stroke-width="1.5" stroke-linecap="round"/><path d="M19.2 2.9v1.8h1.8" fill="none" stroke="var(--bg)" stroke-width="1.3"/>' : '') + '</svg>';
 }
-const mhDice = (label, faces, rr) => '<div class="mh-dice">' + (label ? '<span class="gl">' + esc(label) + '</span>' : '') + faces.map((f, i) => mhDie(i + 1, f, rr && f === 'F' && (rr === 'all' || (rr === '1s' && i === 0)))).join('') + '</div>';
+const mhRerolled = (rr, f, i) => rr === 'crit' ? f !== 'C' : f === 'F' && (rr === 'all' || (rr === '1s' && i === 0));
+const mhDice = (label, faces, rr) => '<div class="mh-dice">' + (label ? '<span class="gl">' + esc(label) + '</span>' : '') + faces.map((f, i) => mhDie(i + 1, f, rr && mhRerolled(rr, f, i))).join('') + '</div>';
+const mhRrTxt = (rr, twin) => rr === 'all' ? 'failed rolls' + (twin ? ' (Twin-linked)' : '') : rr === 'crit' ? 'every roll that is not a critical' : '1s';
+// a roll's modifier as used: the total, kept within −1…+1 (02.02.01)
+const mhModTxt = (m, raw, roll) => raw ? (raw !== m ? mhPlus(raw) + ' to the ' + roll + ' roll, ' + mhPlus(m) + ' after the cap' : mhPlus(m) + ' to the ' + roll + ' roll') : '';
 const mhStp = (t, out, body) => '<div class="mh-stp"><div class="sh"><b>' + t + '</b><span class="out">' + out + '</span></div>' + body + '</div>';
 function mhWorkHtml(r){
   const Df = mhS.defender;
-  return '<div class="mh-work">' + mhBand('mhW', 'How it’s worked out', 'weapon by weapon') + r.weapons.map((w, k) => {
+  return '<div class="mh-work">' + mhBand('mhW', 'How it’s worked out', '<span>weapon by weapon: tap one</span>') + r.weapons.map((w, k) => {
     const steps = [];
     const aTxt = (w.count > 1 ? w.count + ' models × A' : 'A') + w.A + (w.blastAdd ? ', +' + w.blastAdd + ' each from Blast' : '');
     steps.push(mhStp('Attacks', mhFx(w.attacks), '<p>' + aTxt + (w.attacksMin !== w.attacksMax ? ' · between ' + w.attacksMin + ' and ' + w.attacksMax : '') + '</p>' + (w.blastAdd ? '<p class="rule">[BLAST] 24.05: +' + w.blastAdd + ' attack dice per weapon (' + r.totalModels + ' models in the target)</p>' : '')));
     if(w.torrent) steps.push(mhStp('Hit roll', mhFx(w.hits), '<p>[TORRENT]: every attack hits; no roll, so no critical hits (24.37, 01.05.01).</p>'));
     else {
-      const need = Math.max(2, w.bs - w.hitMod), hp = w.hitP.S + w.hitP.C;
+      const need = Math.max(2, w.bs - w.hitMod), hp = w.hitP.S + w.hitP.C, sk = w.ranged ? 'BS' : 'WS';
       let why = w.skill + '+ to hit';
-      if(w.cover) why += ', cover makes it ' + w.bs + '+ (13.08)';
-      if(w.hitMod) why += ', ' + mhPlus(w.hitMod) + ' to the roll' + (need !== w.bs ? ': ' + Math.min(6, need) + '+' : '');
+      if(w.skillMod || w.cover) why += ', ' + sk + (w.skillMod ? ' ' + (w.skillMod > 0 ? 'improved' : 'worsened') + ' by ' + Math.abs(w.skillMod) : '') + (w.cover ? (w.skillMod ? ' and' : '') + ' worsened by 1 for cover (13.08)' : '') + ': ' + w.bs + '+';
+      if(w.hitModRaw) why += ', ' + mhModTxt(w.hitMod, w.hitModRaw, 'hit') + (need !== w.bs ? ': ' + Math.min(6, need) + '+' : '');
+      if(w.critHit !== 6) why += ', critical hit on ' + w.critHit + '+';
       const sus = w.sus ? ' · Sustained Hits ' + w.sus + ': +' + mhFx(w.hits - (w.attacks * (w.hitP.S + w.hitP.C)), 1) + ' hits' : '';
       steps.push(mhStp('Hit roll', mhFx(w.hits) + '<small> hits</small>', mhDice('', w.hitFaces, w.rrHit) +
-        '<p>' + why + (w.rrHit !== 'none' ? '; re-roll ' + (w.rrHit === 'all' ? 'failed rolls' : '1s') : '') + ' → ' + mhPct(hp, 1) + ' hit, ' + mhPct(w.hitP.C, 1) + ' critical' + sus + (w.lethal ? ' · Lethal Hits: ' + mhFx(w.crits) + ' wound automatically' : '') + '</p>' +
-        '<p class="rule">05.01: an unmodified 1 fails, an unmodified 6 is a critical hit; roll modifiers have no cap in this edition, BS stays within 2+…6+ (02.02.01)' + (w.lethal ? '; [LETHAL HITS] 24.23' : '') + (w.sus ? '; [SUSTAINED HITS] 24.36' : '') + '</p>'));
+        '<p>' + why + (w.rrHit !== 'none' ? '; re-roll ' + mhRrTxt(w.rrHit) : '') + ' → ' + mhPct(hp, 1) + ' hit, ' + mhPct(w.hitP.C, 1) + ' critical' + sus + (w.lethal ? ' · Lethal Hits: ' + mhFx(w.crits) + ' wound automatically' : '') + '</p>' +
+        '<p class="rule">05.01: an unmodified 1 fails, an unmodified ' + (w.critHit !== 6 ? w.critHit + '+ (the rule set here)' : '6') + ' is a critical hit; the hit roll’s modifiers within −1…+1, BS/WS within 2+…6+ (02.02.01)' + (w.lethal ? '; [LETHAL HITS] 24.23' : '') + (w.sus ? '; [SUSTAINED HITS] 24.36' : '') + '</p>'));
     }
     const wr = w.woundP.map(x => mhDice(w.woundP.length > 1 ? 'vs T' + x.T : '', x.faces, w.rrWound)).join('');
-    const wTxt = w.woundP.length ? w.woundP.map(x => 'S' + w.S + ' vs T' + x.T + ': ' + x.need + '+' + (w.woundMod ? ', ' + mhPlus(w.woundMod) + ' to the roll' : '') + ' → ' + mhPct(x.S + x.C, 1) + ' per die').join('; ') : 'no wound rolls';
+    const wTxt = w.woundP.length ? w.woundP.map(x => 'S' + w.S + ' vs T' + x.T + ': ' + x.need + '+' + (w.woundModRaw ? ', ' + mhModTxt(w.woundMod, w.woundModRaw, 'wound') : '') + ' → ' + mhPct(x.S + x.C, 1) + ' per die').join('; ') : 'no wound rolls';
+    const cwTxt = w.critWound === 6 ? '' : ' · critical wound on ' + w.critWound + '+' + (w.anti && w.critWoundSet !== 6 ? ' (the lower of Anti- ' + w.anti + '+ and ' + w.critWoundSet + '+)' : w.anti ? ' (Anti-)' : '');
     steps.push(mhStp('Wound roll', mhFx(w.wounds) + '<small> wounds</small>', wr +
-      '<p>' + wTxt + (w.rrWound !== 'none' ? '; re-roll ' + (w.rrWound === 'all' ? 'failed rolls' + (w.twin ? ' (Twin-linked)' : '') : '1s') : '') + (w.anti ? ' · Anti ' + w.anti + '+: critical on ' + w.anti + '+' : '') + (w.dev ? ' · ' + mhFx(w.dev, 2) + ' critical wounds become mortal wounds' : '') + '</p>' +
-      '<p class="rule">05.02' + (r.groups.length > 1 ? ', T of the bodyguard models left, then the Leader’s (05.02.01, 19.02)' : '') + (w.anti ? '; [ANTI] 24.03' : '') + (w.twin ? '; [TWIN-LINKED] 24.38' : '') + (w.dev ? '; [DEVASTATING WOUNDS] 24.10' : '') + '</p>'));
+      '<p>' + wTxt + (w.rrWound !== 'none' ? '; re-roll ' + mhRrTxt(w.rrWound, w.twin) : '') + cwTxt + (w.dev ? ' · ' + mhFx(w.dev, 2) + ' critical wounds become mortal wounds' : '') + '</p>' +
+      '<p class="rule">05.02; the wound roll’s modifiers within −1…+1 (02.02.01)' + (r.groups.length > 1 ? ', T of the bodyguard models left, then the Leader’s (05.02.01, 19.02)' : '') + (w.anti ? '; [ANTI] 24.03' : '') + (w.twin ? '; [TWIN-LINKED] 24.38' : '') + (w.dev ? '; [DEVASTATING WOUNDS] 24.10' : '') + '</p>'));
     const sv = r.groups.map((g, gi) => mhDice(r.groups.length > 1 ? (g.name.length > 8 ? g.name.slice(0, 7) + '…' : g.name) : '', w.saveFaces[gi].map(f => f === 'F' ? 'S' : 'F'), null)).join('');
     const svTxt2 = r.groups.map(g => { const arm = g.Sv <= 6 ? 'Sv ' + g.Sv + '+' + (w.AP ? ' with AP ' + mhApTxt(w.AP) : '') : 'no save'; return (r.groups.length > 1 ? g.name + ': ' : '') + arm + (g.InSv <= 6 ? ', invulnerable ' + g.InSv + '+' : ''); }).join(' · ');
     steps.push(mhStp('Saves', mhFx(w.unsaved) + '<small> fail</small>', sv + '<p>' + esc(svTxt2) + (Df.saveMod ? ' · ' + mhPlus(Df.saveMod) + ' to the save roll' : '') + '. Lit dice get through.</p>' +
@@ -2657,8 +2859,8 @@ function mhWorkHtml(r){
     if(tk.crWound > 1e-6) used.push('Command Re-roll on a wound roll ' + mhPct(tk.crWound));
     if(tk.crDmg > 1e-6) used.push('Command Re-roll on a damage roll ' + mhPct(tk.crDmg));
     if(tk.def > 1e-6) used.push('the defender’s Command Re-roll ' + mhPct(tk.def));
-    return '<div class="mh-wk"><h4><i class="mh-dot" style="background:' + mhColor(k) + '"></i>' + esc(w.name) + '<small>' + (w.count > 1 ? w.count + '× ' : '') + 'A ' + esc(w.A) + ' · ' + w.skill + '+ · S' + w.S + ' · AP' + mhApTxt(w.AP) + ' · D ' + esc(w.D) + '</small></h4>' + steps.join('') +
-      (used.length ? '<div class="mh-stp"><p class="rule">Single re-rolls on this weapon: ' + used.join(' · ') + '.</p></div>' : '') + '</div>';
+    return '<details class="mh-wk"><summary><h4><i class="mh-dot" style="background:' + mhColor(k) + '"></i>' + esc(w.name) + '<small>' + (w.count > 1 ? w.count + '× ' : '') + 'A ' + esc(w.A) + ' · ' + w.skill + '+ · S' + w.S + ' · AP' + mhApTxt(w.AP) + ' · D ' + esc(w.D) + ' → ' + mhFx(w.killed, 2) + '</small>' + MH_CHEV + '</h4></summary>' + steps.join('') +
+      (used.length ? '<div class="mh-stp"><p class="rule">Single re-rolls on this weapon: ' + used.join(' · ') + '.</p></div>' : '') + '</details>';
   }).join('') + '<div class="mh-keyrow"><span><i style="background:var(--accent)"></i>good for the attacker</span><span><i style="background:var(--surface2);box-shadow:inset 0 0 0 1px var(--line)"></i>fails</span><span><i style="box-shadow:inset 0 0 0 2px var(--mh-crit)"></i>critical</span><span>↻ re-rolled</span></div></div>';
 }
 function mhPlanHtml(r){
@@ -2670,45 +2872,56 @@ function mhPlanHtml(r){
   if(P.def.type !== 'off') items.push('<b>Defender’s Command Re-roll</b>: ' + (P.def.type === 'first' ? 'the first save that fails' : 'a failed save against ' + esc(W[P.def.w] ? W[P.def.w].name : '?')) + (r.auto.def ? ' (picked as best for the defender)' : '') + '; the lowest save die, re-rolled when it would fail.');
   if(r.groups.length > 1) items.push('<b>Allocation order</b>: ' + P.order.map(i => esc(r.groups[i].name)).join(' → ') + (mhS.defender.order === 'auto' ? ' (the order that loses the fewest models)' : '') + '. The same order for every weapon; mortal wounds follow it too (06.02).');
   items.push('Weapons are resolved in the order listed; [LETHAL HITS] is always taken; [MELTA] means the target is within half range; cover worsens BS by 1 for ranged weapons (13.08), [IGNORES COVER] removes it unless the target has Stealth (24.18, Dec 2026 errata).');
-  items.push('Hit and wound roll modifiers are added up with no cap (the 11th edition Core Rules); BS and WS stay within 2+ to 6+.');
+  items.push('Hit and wound roll modifiers: the unit’s and the weapon’s added up, then kept within −1 to +1 (02.02.01: “Hit rolls and wound rolls can never be modified by more than -1 or +1”). BS/WS improved or worsened by any amount, cover’s worsening included, then kept within 2+ to 6+ (“BS cannot be 1+ (or better) or 7+ (or worse)”). GW gives no such cap for save rolls: save roll modifiers are added up as they are. Critical hits and wounds count the unmodified roll; an unmodified 1 always fails (05.01, 05.02).');
+  if(W.some(w => w.rrHit === 'crit' || w.rrWound === 'crit')) items.push('“Non-crits”: every hit or wound roll that is not a critical is re-rolled, successes too; a die is never re-rolled twice (01.05.02), so nothing is left for a one-die re-roll on those rolls.');
   if(mhS.defender.dMinus) items.push('−1 Damage is taken off every attack’s Damage, the mortal wounds of [DEVASTATING WOUNDS] included, never below 1.');
   items.push('“Auto” tries every weapon and roll for a single re-roll and keeps the one that destroys the most models on average (the defender: the fewest). At the table you choose after seeing the dice, so you can do slightly better than this.');
-  return '<div class="mh-box2 mh-plan"><h3>Choices made</h3><ul>' + items.map(x => '<li>' + x + '</li>').join('') + '</ul></div>';
+  return '<details class="mh-box2 mh-plan"><summary><h3>Choices made</h3>' + MH_CHEV + '</summary><ul>' + items.map(x => '<li>' + x + '</li>').join('') + '</ul></details>';
 }
 
 /* ---- the screen ---- */
 function screenDamage(){
   return '<div class="mh" id="mh"><div class="sec-h"><h2>Damage calculator</h2><button class="textbtn" data-mh="reset">Reset</button></div>' +
-    '<p class="mh-lead">Set by hand: nothing here comes from your list or its rules. Exact odds, every combination of dice counted.</p>' +
+    '<p class="mh-lead">Set by hand, nothing from your list. Exact odds: every combination of dice counted.</p>' +
     '<div id="mhIn">' + mhInputsHtml() + '</div>' +
-    '<section class="mh-res" id="mhRes" aria-labelledby="mhRh"><div class="mh-band"><h2 id="mhRh">Result</h2><span>the attack sequence, Core Rules 05</span></div><div id="mhResult">' + (mhLast && mhLastKey === JSON.stringify(mhInput()) ? mhResultHtml(mhLast) : '') + '</div></section>' +
+    '<section class="mh-res" id="mhRes" aria-labelledby="mhRh">' + mhBand('mhRh', 'Result', '<span>the attack sequence, Core Rules 05</span>') + '<div id="mhResult">' + (mhLast && mhLastKey === JSON.stringify(mhInput()) ? mhResultHtml(mhLast) : '') + '</div></section>' +
     '<div class="mh-dock" id="mhDock"><button data-mh="toResult" aria-label="Go to the result"></button></div></div>';
 }
-// after the screen is drawn: the answer (worked out again only when the inputs changed)
-function mhAfter(){ if(mhLast && mhLastKey === JSON.stringify(mhInput())){ mhDockHtml(mhLast); mhBindChart(); } else mhCompute(); }
-// the inputs drawn again in place (the answer stays until the new one is in)
-function mhRedraw(){ mhSave(); const box = $('#mhIn'); if(cur.s !== 'damage' || !box){ return; } box.innerHTML = mhInputsHtml(); mhCompute(); }
-const mhPathOf = p => p[0] === 'w' ? mhS.weapons[+p.slice(1)] : mhS.defender.groups[+p.slice(1)];
+// after the screen is drawn: the wheels at their values (in the first frame), the answer (worked out again only when the inputs changed)
+function mhAfter(){ whInit($('#mhIn')); if(mhLast && mhLastKey === JSON.stringify(mhInput())){ mhDockHtml(mhLast); mhBindChart(); } else mhCompute(); }
+// the inputs drawn again in place around the wheels (one still turning keeps turning); the answer stays until the new one is in
+function mhRedraw(){
+  mhSave(); const box = $('#mhIn'); if(cur.s !== 'damage' || !box) return;
+  const tpl = document.createElement('template'); tpl.innerHTML = '<div id="mhIn">' + mhInputsHtml() + '</div>';
+  mhMorph(box, tpl.content.firstChild);
+  whInit(box);
+  // (a wheel moved with its line, a weapon put earlier, lost its place: back on its row)
+  for(const el of box.querySelectorAll('.dwv[data-wh]')) if(!el._moving && Math.abs(el.scrollTop - +el.dataset.i * WH_ROW) > 1) el.scrollTop = +el.dataset.i * WH_ROW;
+  mhCompute();
+}
 const mhVal = (key, v) => ['A', 'D', 'sustained'].includes(key) ? String(v) : +v;
 // (a weapon moved or removed: a single re-roll set on one weapon turns to Auto)
 function mhFixRefs(){ const A = mhS.attacker, Df = mhS.defender; if(!['off', 'auto', 'first'].includes(A.cr)) A.cr = 'auto'; if(!['off', 'auto', 'first'].includes(Df.cr)) Df.cr = 'auto'; }
 function mhClick(el){
   const ds = el.dataset, a = ds.mh, i = +ds.i, key = ds.key, W = mhS.weapons, G = mhS.defender.groups;
   if(a === 'sheetPick') return mhPickDone(ds.val);
-  if(a === 'pick'){ const o = mhPathOf(ds.path); if(!o) return; mhPicker(key, o[key], v => { o[key] = mhVal(key, v); if(key === 'n') o.n = Math.max(1, o.n); }); return; }
+  if(a === 'dice') return mhDiceOpen(ds.wh);
+  if(a === 'diceDone') return mhDiceDone();
   if(a === 'pickAb'){ const w = W[i]; mhPicker(key, w[key], v => { w[key] = mhVal(key, v); }); return; }
-  if(a === 'pickG'){ const g = G[i]; mhPicker(key, g[key], v => { g[key] = +v; }); return; }
+  // [ANTI]: off → on at 4+; on → its Y+ (or Off) picked
+  if(a === 'anti'){ const w = W[i]; if(!w.anti){ w.anti = 4; return mhRedraw(); } mhPicker('anti', w.anti, v => { w.anti = +v; }); return; }
   if(a === 'flag'){ W[i][key] = !W[i][key]; return mhRedraw(); }
   if(a === 'kind'){ W[i].melee = !W[i].melee; return mhRedraw(); }
   if(a === 'wAdd'){ const last = W[W.length - 1]; W.push(mhWeapon({ melee:last ? last.melee : false })); mhRedraw();
-    const c = document.querySelector('#mhIn [data-wcard="' + (W.length - 1) + '"]'); if(c) c.scrollIntoView({ block:'center', behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); return; }
+    const c = document.querySelector('#mhIn [data-wline="' + (W.length - 1) + '"]'); if(c) c.scrollIntoView({ block:'nearest', behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); return; }
   if(a === 'wCopy'){ const c = JSON.parse(JSON.stringify(W[i])); c.id = mhUid(); c.name = c.name ? c.name + ' (2)' : ''; W.splice(i + 1, 0, c); mhFixRefs(); return mhRedraw(); }
   if(a === 'wDel'){ W.splice(i, 1); mhFixRefs(); return mhRedraw(); }
   if(a === 'wUp'){ const t = W[i]; W[i] = W[i - 1]; W[i - 1] = t; mhFixRefs(); return mhRedraw(); }
-  if(a === 'wSet'){ W[i][key] = /Mod$/.test(key) ? +ds.val : ds.val; return mhRedraw(); }
-  if(a === 'aSet'){ mhS.attacker[key] = /Mod$/.test(key) ? +ds.val : ds.val; return mhRedraw(); }
+  if(a === 'wSet'){ W[i][key] = /^rr/.test(key) ? ds.val : +ds.val; return mhRedraw(); }
+  if(a === 'aSet'){ mhS.attacker[key] = /^rr/.test(key) ? ds.val : +ds.val; return mhRedraw(); }
   if(a === 'aTog'){ mhS.attacker[key] = !mhS.attacker[key]; return mhRedraw(); }
   if(a === 'dSet'){ mhS.defender[key] = key === 'saveMod' ? +ds.val : ds.val; return mhRedraw(); }
+  if(a === 'gSet'){ G[i][key] = +ds.val; return mhRedraw(); }
   if(a === 'dFlag'){ mhS.defender[key] = !mhS.defender[key]; return mhRedraw(); }
   if(a === 'gAdd'){ const g0 = G[0]; G.push(mhGroup({ n:1, T:g0.T, Sv:g0.Sv, W:Math.max(4, g0.W), InSv:4, char:!mhHasChar() })); return mhRedraw(); }
   if(a === 'gDel'){ G.splice(i, 1); return mhRedraw(); }
@@ -2717,12 +2930,13 @@ function mhClick(el){
   if(a === 'view'){ mhS.view[key] = ds.val; mhSave(); if(mhLast){ const box = $('#mhResult'); if(box){ box.innerHTML = mhResultHtml(mhLast); mhBindChart(); } } return; }
   if(a === 'toResult'){ const s = $('#mhRes'); if(s) scrollTo(0, s.getBoundingClientRect().top + scrollY - $('#top').getBoundingClientRect().bottom - 8); return; }
   if(a === 'reset'){ const was = JSON.stringify(mhS); mhS = mhFresh(); mhOpen.clear(); mhRedraw(); scrollTo(0, 0);
-    toastUndo('Calculator reset', () => { mhS = JSON.parse(was); mhRedraw(); return 'Restored'; }); return; }
+    toastUndo('Calculator reset', () => { mhS = mhMigrate(JSON.parse(was)); mhRedraw(); return 'Restored'; }); return; }
 }
-// a select (the Command Re-rolls) and a name typed
+// a select (the Command Re-rolls), a name typed (its value attribute kept with it, so a redraw around the wheels leaves the box being
+// typed in where it is), a fold opened or closed
 function mhChange(el){ const k = el.dataset.mhsel; if(k === 'aCr') mhS.attacker.cr = el.value; else if(k === 'dCr') mhS.defender.cr = el.value; mhRedraw(); }
-function mhName(el){ const o = el.dataset.mhname === 'w' ? mhS.weapons[+el.dataset.i] : mhS.defender.groups[+el.dataset.i]; if(!o) return; o.name = el.value.slice(0, 40); mhSave(); mhCompute(); }
-
+function mhName(el){ const o = el.dataset.mhname === 'w' ? mhS.weapons[+el.dataset.i] : mhS.defender.groups[+el.dataset.i]; if(!o) return; o.name = el.value.slice(0, 40); el.setAttribute('value', o.name); mhSave(); mhCompute(); }
+function mhFoldToggle(d){ const k = d.dataset.mhfold; if(d.open) { mhOpen.add(k); d.setAttribute('open', ''); } else mhOpen.delete(k); }
 /* ---------- the sources of a unit's lines ----------
    Which rules, abilities and stratagems give a unit its lines under its weapons (unitMods), as data.js BOXES has them. (The helpers' "dm"
    names are the retired Damage tab's, whose sources these were.) ---- */
@@ -4773,6 +4987,7 @@ function openSheet(label, title, html, popped){
   if(!nested){ sheetReturn = document.activeElement; sheetStack.length = 0; }
   else if(!popped && sheetNow) sheetStack.push(sheetNow);
   sheetNow = [label, title, html];
+  { const ft = $('#sheet .sh-foot'); if(ft) ft.hidden = false; }
   const prev = sheetStack[sheetStack.length - 1];
   $('#sheetIn').innerHTML = '<div class="grab" aria-hidden="true"></div>' + (prev ? '<button class="sback" data-sback>‹ ' + esc(prev[1]) + '</button>' : '') +
     (label ? '<p class="lbl">' + label + '</p>' : '') + '<h2 id="sheetTitle">' + esc(title) + '</h2>' + html;
@@ -4788,6 +5003,7 @@ function openSheet(label, title, html, popped){
 }
 function hideSheet(){
   if($('#sheetHost').hidden) return;
+  { const ft = $('#sheet .sh-foot'); if(ft) ft.hidden = false; }   // (a popup that hid its Close: the dice builder's)
   sheetStack.length = 0; sheetNow = null;
   $('#sheetHost').hidden = true;
   $('#sheet').style.removeProperty('--drag');
@@ -4873,7 +5089,7 @@ function showEnhancement(key){
 (() => {
   const sh = $('#sheet');
   let y0 = null, dy = 0;
-  sh.addEventListener('touchstart', e => { y0 = $('#sheetIn').scrollTop <= 0 ? e.touches[0].clientY : null; dy = 0; }, { passive:true });
+  sh.addEventListener('touchstart', e => { y0 = $('#sheetIn').scrollTop <= 0 && !e.target.closest('.dwv') ? e.touches[0].clientY : null; dy = 0; }, { passive:true });   // (a wheel in the popup, the dice builder's, turns; it does not drag the popup)
   sh.addEventListener('touchmove', e => {
     if(y0 == null) return;
     dy = e.touches[0].clientY - y0;
@@ -5018,7 +5234,7 @@ document.addEventListener('click', e => {
 document.addEventListener('toggle', e => {
   const d = e.target;
   if(!d.dataset) return;
-  if(d.dataset.mhmore){ const w = mhS.weapons[+d.dataset.mhmore]; if(w){ if(d.open) mhOpen.add(w.id); else mhOpen.delete(w.id); } return; }   // the calculator: a weapon's own fold
+  if(d.dataset.mhfold){ mhFoldToggle(d); return; }   // the calculator: a fold (a weapon's abilities, the unit's rolls, the target's rules)
   if(d.dataset.ckfold){ if(d.open) openStrats.add(d.dataset.ckfold); else openStrats.delete(d.dataset.ckfold); saveSession(); return; }   // a Phase checklist fold
   if(d.dataset.tgfold){ if(d.open) openStrats.add(d.dataset.tgfold); else openStrats.delete(d.dataset.tgfold); saveSession(); return; }   // a datasheet's When targeted fold
   if(d.dataset.stratId){

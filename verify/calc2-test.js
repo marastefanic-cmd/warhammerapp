@@ -1,5 +1,6 @@
 /* verify/calc2-test.js: the gate step "calc": the damage calculator's engine (calc2.js) against
    1. hand-worked cases (exact fractions, worked out on paper from the Core Rules);
+   1a. BS/WS modifiers, the hit/wound modifier cap, critical thresholds, [ANTI] with them, re-rolls of every non-critical;
    1b. the cases of the retired engine's test (verify/calc-test.js, until 19 Dec 2026) that still apply to a calculator set by hand,
        each the same input and the same value worked out by hand, now exact;
    2. cross-checks of whole distributions against a brute-force dice simulation written separately below (it rolls
@@ -74,11 +75,20 @@ const ev = (weapons, groups, att, def) => C.evaluate({ weapons, attacker:att || 
   near(hit({ melee:true }, { cover:true }), 2 / 3, 1e-12, 'no cover in melee');
   near(hit({ skill:6 }, { cover:true }), 1 / 6, 1e-12, 'BS 6+ stays 6+');
 }
-{ // roll modifiers have no cap in 11th (02.02.01 caps only characteristics): +2 to wound with 6+ needed → 4+; -3 to hit at
-  // 3+ → only an unmodified 6 hits; an unmodified 1 always fails even at +3
-  near(ev([W({ torrent:true, S:2 })], [G({ T:4 })], { woundMod:2 }).models[1], 1 / 2, 1e-12, 'wound +2');
-  near(ev([W({ S:8 })], [G()], { hitMod:-3 }).models[1], 1 / 6 * 5 / 6, 1e-12, 'hit -3');
-  near(ev([W({ S:8 })], [G()], { hitMod:3 }).models[1], 5 / 6 * 5 / 6, 1e-12, 'hit +3');
+{ // 02.02.01: "Hit rolls and wound rolls can never be modified by more than -1 or +1. After all the cumulative modifiers to such a
+  // roll have been calculated, if the total modifier would be: -2 or worse, it is changed to -1. +2 or better, it is changed to +1."
+  // +2 to wound with 6+ needed (S2 v T4) → +1: 5+ (1/3); -3 to hit at 3+ → -1: 4+ (1/2); +3 to hit at 3+ → +1: 2+ (5/6)
+  near(ev([W({ torrent:true, S:2 })], [G({ T:4 })], { woundMod:2 }).models[1], 1 / 3, 1e-12, 'cap: wound +2 is +1');
+  near(ev([W({ S:8 })], [G()], { hitMod:-3 }).models[1], 1 / 2 * 5 / 6, 1e-12, 'cap: hit -3 is -1');
+  near(ev([W({ S:8 })], [G()], { hitMod:3 }).models[1], 5 / 6 * 5 / 6, 1e-12, 'cap: hit +3 is +1');
+  // the TOTAL of the unit's and the weapon's: +1 and +1 → +1; +1 and -2 → -1 (3+ → 4+); +2 and -1 → +1 (3+ → 2+)
+  near(ev([W({ torrent:true, S:2, woundMod:1 })], [G({ T:4 })], { woundMod:1 }).models[1], 1 / 3, 1e-12, 'cap: wound +1 +1 is +1');
+  near(ev([W({ S:8, hitMod:-2 })], [G()], { hitMod:1 }).models[1], 1 / 2 * 5 / 6, 1e-12, 'cap: hit +1 -2 is -1');
+  near(ev([W({ S:8, hitMod:-1 })], [G()], { hitMod:2 }).models[1], 5 / 6 * 5 / 6, 1e-12, 'cap: hit +2 -1 is +1');
+  { const s = C.summarize(ev([W({ hitMod:1, woundMod:-3 })], [G()], { hitMod:1 })).weapons[0];
+    ok(s.hitMod === 1 && s.hitModRaw === 2 && s.woundMod === -1 && s.woundModRaw === -3, 'cap: the summary keeps the total and the capped value ' + JSON.stringify([s.hitMod, s.hitModRaw, s.woundMod, s.woundModRaw])); }
+  // an unmodified 1 always fails at +1 even with BS 2+
+  near(ev([W({ S:8, skill:2 })], [G()], { hitMod:1 }).models[1], 5 / 6 * 5 / 6, 1e-12, 'cap: unmodified 1 fails at +1');
   // save +1 with Sv4+ AP-1: 4+ again; invulnerable 4+ v AP-3 with Sv3+
   near(ev([W({ torrent:true, S:8, AP:-1 })], [G({ Sv:4 })], {}, { saveMod:1 }).models[1], 5 / 6 * 1 / 2, 1e-12, 'save mod');
   near(ev([W({ torrent:true, S:8, AP:-3 })], [G({ Sv:3, InSv:4 })]).models[1], 5 / 6 * 1 / 2, 1e-12, 'invuln');
@@ -125,6 +135,72 @@ const ev = (weapons, groups, att, def) => C.evaluate({ weapons, attacker:att || 
   console.log('  big case:', r.states, 'states,', r.runs, 'runs,', r.ms, 'ms; E models', r.mean.models.toFixed(4));
 }
 
+/* ---------- 1a. BS/WS modifiers, critical thresholds, [ANTI] with them, re-rolls of every non-critical ---------- */
+{ // BS/WS improved (+) or worsened (-) by any amount, then 2+..6+ (02.02.01: "BS cannot be 1+ (or better) or 7+ (or worse)"; WS the same).
+  // S8 v T4: 5/6 wound, one W1 model, no save
+  const hit = (w, a, d) => ev([W(Object.assign({ S:8 }, w))], [G()], a, d).models[1] / (5 / 6);
+  near(hit({ skill:4 }, { skillMod:1 }), 2 / 3, 1e-12, 'BS 4+ improved by 1: 3+');
+  near(hit({ skill:3, skillMod:1 }, { skillMod:2 }), 5 / 6, 1e-12, 'BS 3+ improved by 3: 2+ (not 0+), an unmodified 1 fails');
+  near(hit({ skill:5, skillMod:-1 }, { skillMod:-2 }), 1 / 6, 1e-12, 'BS 5+ worsened by 3: 6+ (not 8+)');
+  near(hit({ skill:3, skillMod:-2 }, {}, { cover:true }), 1 / 6, 1e-12, 'BS 3+ worsened by 2 and by cover: 6+');
+  near(hit({ skill:3, skillMod:-3 }, {}, { cover:true }), 1 / 6, 1e-12, 'BS 3+ worsened by 3 and by cover: 6+ (not 7+)');
+  near(hit({ skill:4, skillMod:1 }, {}, { cover:true }), 1 / 2, 1e-12, 'BS 4+ improved by 1, worsened by cover: 4+');
+  near(hit({ skill:2, melee:true }, { skillMod:2 }), 5 / 6, 1e-12, 'WS 2+ improved by 2: 2+');
+  // BS and the hit modifier together: BS 4+ improved by 2 (2+), -2 to hit capped at -1: 3+
+  near(hit({ skill:4, skillMod:2 }, { hitMod:-2 }), 2 / 3, 1e-12, 'BS improved by 2, hit -2 capped: 3+');
+}
+{ // critical hits on 5+ (a rule that says so) with [SUSTAINED HITS 1] and [LETHAL HITS]: BS 4+, S3 v T6 (6+), 10 W1 models, no save.
+  // one attack: 5-6 (1/3) a critical hit: it wounds automatically and adds 1 hit, which wounds on 6 (1/6); 4 (1/6) a hit, wounds 1/6
+  const r = ev([W({ skill:4, S:3, critHit:5, sustained:'1', lethal:true })], [G({ n:10, T:6 })]);
+  near(r.pools[0].crits, 1 / 3, 1e-12, 'crit hit 5+: criticals'); near(r.pools[0].hits, 1 / 3 * 2 + 1 / 6, 1e-12, 'crit hit 5+: hits with Sustained Hits 1');
+  near(r.models[2], 1 / 3 * 1 / 6, 1e-12, 'crit hit 5+, lethal + sustained: 2'); near(r.models[1], 1 / 3 * 5 / 6 + 1 / 6 * 1 / 6, 1e-12, 'crit hit 5+, lethal + sustained: 1');
+  near(r.mean.models, 15 / 36, 1e-12, 'crit hit 5+, lethal + sustained: mean');
+  // a critical hit is a hit whatever the BS (05.01.01 FAQ: "Does a 4+ hit? Yes"): BS 6+ with critical hits on 5+ hits on 5+
+  near(ev([W({ skill:6, critHit:5 })], [G({ n:10 })]).pools[0].hits, 1 / 3, 1e-12, 'crit hit 5+ at BS 6+: 5+ hits');
+  // ... and -1 to hit does not stop a critical: BS 5+ at -1 needs a modified 5 (an unmodified 6), but 5 is a critical
+  near(ev([W({ skill:5, critHit:5 })], [G({ n:10 })], { hitMod:-1 }).pools[0].hits, 1 / 3, 1e-12, 'crit hit 5+ at -1');
+  // an unmodified 1 always fails (05.01): critical hits on 2+ are 5/6 (Lethal Hits on, so criticals are counted apart)
+  { const p = ev([W({ skill:4, critHit:2, lethal:true })], [G({ n:10 })]).pools[0]; near(p.hits, 5 / 6, 1e-12, 'crit hit 2+: hits'); near(p.crits, 5 / 6, 1e-12, 'crit hit 2+: a 1 fails'); }
+  // out of range: 6. Lethal Hits, BS 4+, S1 v T8 (6+): a 6 wounds automatically (1/6), a 4-5 (1/3) wounds on a 6: 2/9
+  near(ev([W({ skill:4, critHit:9, lethal:true, S:1 })], [G({ n:10, T:8 })]).pools[0].wounds, 1 / 6 + 1 / 3 * 1 / 6, 1e-12, 'crit hit 9: taken as 6');
+}
+{ // critical wounds on 5+ with [DEVASTATING WOUNDS]: torrent, S4 v T4 (4+), Sv 2+, D1, W1: 5-6 (1/3) a mortal wound, the model
+  // destroyed; 4 (1/6) a wound, saved but on a 1 (1/6)
+  const r = ev([W({ torrent:true, critWound:5, dev:true })], [G({ n:5, Sv:2 })]);
+  near(r.pools[0].dev, 1 / 3, 1e-12, 'crit wound 5+: mortal wounds'); near(r.models[1], 1 / 3 + 1 / 36, 1e-12, 'crit wound 5+ dev: destroyed');
+  // a critical wound is a wound whatever the S and T: S1 v T8 (6+) with critical wounds on 4+: 1/2
+  near(ev([W({ torrent:true, S:1, critWound:4 })], [G({ T:8 })]).models[1], 1 / 2, 1e-12, 'crit wound 4+ at 6+ to wound');
+}
+{ // [ANTI-X Y+] with a critical-wound threshold: the lower of the two. Torrent S1 v T8 (6+), Sv 2+, Dev. Wounds, W1
+  const f = w => ev([W(Object.assign({ torrent:true, S:1, dev:true }, w))], [G({ T:8, Sv:2 })]).models[1];
+  near(f({ anti:4, critWound:5 }), 1 / 2, 1e-12, 'anti 4+ and crit wound 5+: 4+');
+  near(f({ anti:5, critWound:3 }), 2 / 3, 1e-12, 'anti 5+ and crit wound 3+: 3+');
+  near(f({ anti:6, critWound:6 }), 1 / 6, 1e-12, 'anti 6+ and crit wound 6+: 6+');
+  near(f({ critWound:4 }), 1 / 2, 1e-12, 'no anti, crit wound 4+: 4+');
+  near(f({ anti:2 }), 5 / 6, 1e-12, 'anti 2+: 2+ (a 1 fails)');
+  ok(C.summarize(ev([W({ anti:4, critWound:5 })], [G()])).weapons[0].critWound === 4, 'summary: the critical wound used');
+}
+{ // re-roll every result that is not a critical ("non-crits"): BS 3+ with [SUSTAINED HITS 1], one attack:
+  // critical 1/6 + 5/6 × 1/6 = 11/36; a normal hit 5/6 × 3/6 = 15/36; expected hits 15/36 + 2 × 11/36 = 37/36
+  const p = ev([W({ sustained:'1' })], [G({ n:10 })], { rrHit:'crit' }).pools[0];
+  near(p.crits, 11 / 36, 1e-12, 'non-crits re-rolled: critical hits'); near(p.hits, 37 / 36, 1e-12, 'non-crits re-rolled: hits');
+  // the weapon's own setting over the unit's; a weapon that asks for the unit's takes it
+  near(ev([W({ sustained:'1', rrHit:'none' })], [G({ n:10 })], { rrHit:'crit' }).pools[0].crits, 1 / 6, 1e-12, 'non-crits: weapon override none');
+  near(ev([W({ sustained:'1', rrHit:'unit' })], [G({ n:10 })], { rrHit:'crit' }).pools[0].crits, 11 / 36, 1e-12, 'non-crits: weapon takes the unit\'s');
+  near(ev([W({ sustained:'1', rrHit:'crit' })], [G({ n:10 })]).pools[0].crits, 11 / 36, 1e-12, 'non-crits: the weapon\'s own');
+  // wound rolls with Dev. Wounds: torrent S4 v T4, Sv 2+, W1: critical 11/36 (a mortal wound); normal 5/6 × 2/6 = 10/36, saved but on a 1
+  const r = ev([W({ torrent:true, dev:true })], [G({ Sv:2 })], { rrWound:'crit' });
+  near(r.pools[0].dev, 11 / 36, 1e-12, 'non-crits re-rolled: critical wounds'); near(r.models[1], 11 / 36 + 10 / 36 / 6, 1e-12, 'non-crits re-rolled: dev destroyed');
+  // with Twin-linked: the re-roll asked for (every non-critical) stands
+  near(ev([W({ torrent:true, dev:true, twin:true, rrWound:'crit' })], [G({ Sv:2 })]).pools[0].dev, 11 / 36, 1e-12, 'non-crits with Twin-linked');
+  // with a critical threshold of 5+: critical 1/3 + 2/3 × 1/3 = 5/9 on hits
+  near(ev([W({ critHit:5, lethal:true })], [G({ n:10 })], { rrHit:'crit' }).pools[0].crits, 5 / 9, 1e-12, 'non-crits with crit hits 5+');
+  // fishing costs normal hits: BS 4+, one attack: 1/6 + 5/6 × 1/2 = 7/12 (3/4 when re-rolling fails only); and nothing is left for
+  // "re-roll one hit roll": every die but a critical has been re-rolled already (01.05.02)
+  near(ev([W({ skill:4 })], [G({ n:10 })], { rrHit:'crit' }).pools[0].hits, 7 / 12, 1e-12, 'non-crits: BS 4+ hits');
+  near(ev([W({ skill:4 })], [G({ n:10 })], { rrHit:'crit', oneHit:'first' }).pools[0].hits, 7 / 12, 1e-12, 'non-crits then one hit roll: nothing');
+}
+
 /* ---------- 1b. carried over from the retired engine's test (verify/calc-test.js): the same inputs, the values worked out by hand ---------- */
 { const P = (weapons, groups, att, def) => ev(weapons, groups, att, def).pools[0], BIG = [G({ n:100, W:1 })];
   // 20 bolter shots, BS 3+, S4 vs T4 (4+), Sv 3+ vs AP 0 (1-2 fail): 20 × 2/3 × 1/2 × 1/3
@@ -162,9 +238,9 @@ const ev = (weapons, groups, att, def) => C.evaluate({ weapons, attacker:att || 
   // ... but not against a unit with Stealth (24.18, GW's rules site 9 Dec 2026: "If that unit has Stealth, [Ignores Cover] has no effect.")
   near(P([W({ count:60, skill:4, ignoresCover:true })], BIG, {}, { cover:true, stealth:true }).hits, 20, 1e-9, 'carried: ignores cover vs Stealth: hits');
   near(P([W({ count:60, skill:4 })], BIG, {}, { cover:true, stealth:true }).hits, 20, 1e-9, 'carried: Stealth without ignores cover: hits');
-  // +1 to hit on 4+: 3+; an unmodified 1 still fails at +2
+  // +1 to hit on 4+: 3+; +2 to hit on 3+ is +1 (02.02.01): 2+, an unmodified 1 still fails
   near(P([W({ count:60, skill:4 })], BIG, { hitMod:1 }).hits, 40, 1e-9, 'carried: +1 to hit: hits');
-  near(P([W({ count:60, skill:3 })], BIG, { hitMod:2 }).hits, 50, 1e-9, 'carried: +2 to hit on 3+: hits');
+  near(P([W({ count:60, skill:3 })], BIG, { hitMod:2 }).hits, 50, 1e-9, 'carried: +2 to hit on 3+ (capped at +1): hits');
   // -1 to hit (a Damaged band, by hand): 4+ hits on 5+
   near(P([W({ count:60, skill:4 })], BIG, { hitMod:-1 }).hits, 20, 1e-9, 'carried: damaged -1: hits');
   // +1 to wound: S4 vs T4 on 3+
@@ -202,6 +278,22 @@ const ev = (weapons, groups, att, def) => C.evaluate({ weapons, attacker:att || 
   near(ev([W({ count:60, torrent:true, twin:true })], [G({ n:100 })]).pools[0].wounds, 45, 1e-9, 'contract: Twin-linked true');
   // a number given as text, as a select gives it: the same as the number
   near(ev([W({ count:6, torrent:true, S:'8' })], [G({ n:10 })], { woundMod:'0' }, { saveMod:'0' }).pools[0].wounds, 5, 1e-9, 'contract: numbers as text');
+  // the fields the page sends since 21 Dec 2026: critHit, critWound, skillMod (unit and weapon), the re-roll mode 'crit'; as numbers or text
+  near(ev([W({ skill:4, critHit:'5', lethal:true })], [G({ n:10 })]).pools[0].crits, 1 / 3, 1e-12, 'contract: critHit as text');
+  near(ev([W({ torrent:true, S:1, critWound:5 })], [G({ T:8 })]).pools[0].wounds, 1 / 3, 1e-12, 'contract: critWound');
+  near(ev([W({ count:60, skill:4, skillMod:'1' })], [G({ n:100 })], { skillMod:0 }).pools[0].hits, 40, 1e-9, 'contract: skillMod as text');
+  near(ev([W({ skill:4, lethal:true, rrHit:'unit' })], [G({ n:10 })], { rrHit:'crit' }).pools[0].crits, 11 / 36, 1e-12, 'contract: re-roll non-crits, the unit\'s');
+  near(ev([W({ skill:4, rrHit:'often' })], [G({ n:10 })]).pools[0].hits, 1 / 2, 1e-12, 'contract: an unknown re-roll mode is none');
+  // the dice builder (A and D): 1-4 dice, D3 or D6, +0…+6 (app.html MH_DB), its text by diceText: every one parses back to itself, and
+  // as A and as D its mean is n × (2 or 3.5) + k (the mean of D3 is 2: 1-2, 3-4, 5-6)
+  { let bad = [];
+    for(const n of [1, 2, 3, 4]) for(const f of [3, 6]) for(let k = 0; k <= 6; k++){
+      const t = C.diceText({ n, f, k }), d = C.parseDice(t), m = n * (f === 3 ? 2 : 3.5) + k;
+      if(!d || d.n !== n || d.f !== f || d.k !== k || C.diceText(d) !== t) { bad.push(t); continue; }
+      const r = ev([W({ torrent:true, S:8, A:t, D:t })], [G({ n:100, W:100, T:4 })]);
+      if(Math.abs(r.pools[0].attacks - m) > 1e-9 || Math.abs(C.summarize(r).weapons[0].dmgMean - m) > 1e-9) bad.push(t + ' mean');
+    }
+    ok(!bad.length, 'dice builder: all 56 values parse and give their mean: ' + bad.join(', ')); }
 }
 
 /* ---------- 2. brute force ---------- */
@@ -229,17 +321,21 @@ function sim(input, plan, N, seed){
     input.weapons.forEach((w, k) => {
       if(cur(false) < 0) return;
       const ranged = !w.melee, cover = ranged && (D.cover || D.stealth) && !(w.ignoresCover && !D.stealth);
-      const bs = Math.min(6, Math.max(2, (w.skill || 3) + (cover ? 1 : 0)));
-      const hm = (A.hitMod || 0) + (w.hitMod || 0), wm = (A.woundMod || 0) + (w.woundMod || 0);
-      const rrH = A.rrHit || 'none', rrW = w.twin ? 'all' : (A.rrWound || 'none');
+      const bs = Math.min(6, Math.max(2, (w.skill || 3) - (A.skillMod || 0) - (w.skillMod || 0) + (cover ? 1 : 0)));
+      const cap = v => Math.max(-1, Math.min(1, v));
+      const hm = cap((A.hitMod || 0) + (w.hitMod || 0)), wm = cap((A.woundMod || 0) + (w.woundMod || 0));
+      const own = (x, u) => x && x !== 'unit' ? x : (u || 'none');
+      const rrH = own(w.rrHit, A.rrHit), rrW0 = own(w.rrWound, A.rrWound), rrW = rrW0 === 'crit' ? 'crit' : w.twin ? 'all' : rrW0;
+      const cH = w.critHit >= 2 && w.critHit <= 6 ? w.critHit : 6;
+      const again = (rr, o, x) => rr === 'crit' ? o !== 'C' : o === 'F' && (rr === 'all' || (rr === '1s' && x === 1));
       let n = 0; const aR = dice(w.A || 1); for(let i = 0; i < (w.count || 1); i++) n += aR() + (w.blast ? Math.floor(total / 5) * w.blast : 0);
       // hit rolls
-      const hitF = x => x === 1 ? 'F' : x === 6 ? 'C' : x + hm >= bs ? 'S' : 'F';
+      const hitF = x => x === 1 ? 'F' : x >= cH ? 'C' : x + hm >= bs ? 'S' : 'F';
       let hd = [];
       for(let i = 0; i < n; i++){
         if(w.torrent){ hd.push({ o:'S', rr:true }); continue; }
         let x = d6(), o = hitF(x), rr = false;
-        if(o === 'F' && (rrH === 'all' || (rrH === '1s' && x === 1))){ x = d6(); o = hitF(x); rr = true; }
+        if(again(rrH, o, x)){ x = d6(); o = hitF(x); rr = true; }
         hd.push({ o, rr });
       }
       if(!w.torrent){
@@ -249,10 +345,10 @@ function sim(input, plan, N, seed){
       let wd = 0, auto = 0; const sus = w.sustained ? dice(w.sustained) : null;
       for(const d of hd){ if(d.o === 'F') continue; if(d.o === 'C' && w.lethal) auto++; else wd++; if(d.o === 'C' && sus) wd += sus(); }
       // wound rolls
-      const T = unitT(), S = w.S || 4, need = S >= 2 * T ? 2 : S > T ? 3 : S === T ? 4 : 2 * S <= T ? 6 : 5, crit = w.anti ? Math.min(6, w.anti) : 6;
+      const T = unitT(), S = w.S || 4, need = S >= 2 * T ? 2 : S > T ? 3 : S === T ? 4 : 2 * S <= T ? 6 : 5, crit = Math.min(w.anti >= 2 ? w.anti : 6, w.critWound >= 2 && w.critWound <= 6 ? w.critWound : 6);
       const wF = x => x === 1 ? 'F' : x >= crit ? 'C' : x + wm >= need ? 'S' : 'F';
       const wdd = [];
-      for(let i = 0; i < wd; i++){ let x = d6(), o = wF(x), rr = false; if(o === 'F' && (rrW === 'all' || (rrW === '1s' && x === 1))){ o = wF(d6()); rr = true; } wdd.push({ o, rr }); }
+      for(let i = 0; i < wd; i++){ let x = d6(), o = wF(x), rr = false; if(again(rrW, o, x)){ o = wF(d6()); rr = true; } wdd.push({ o, rr }); }
       if(ow && al(plan.ow, k)){ const d = wdd.find(d => d.o === 'F' && !d.rr); if(d){ d.o = wF(d6()); d.rr = true; ow = false; } }
       if(cr && al(plan.cr, k, 'wound')){ const d = wdd.find(d => d.o === 'F' && !d.rr); if(d){ d.o = wF(d6()); d.rr = true; cr = false; } }
       let normal = auto, devc = 0;
@@ -302,6 +398,11 @@ cross('sustained D3, re-roll all, save +1, torrent', { weapons:[W({ count:6, A:'
   attacker:{ rrHit:'all', rrWound:'all', woundMod:1 }, defender:{ groups:[G({ n:10, W:1, T:3, Sv:6 })], saveMod:1, stealth:true, cr:{ w:0 } } }, N);
 cross('vehicle, big damage, CR everywhere', { weapons:[W({ count:2, A:'1', skill:3, S:14, AP:-3, D:'D6+1', twin:true }), W({ count:2, A:'D6', skill:4, S:9, AP:-2, D:'3', sustained:'1', lethal:true, dev:true })],
   attacker:{ cr:'auto', oneHit:'auto' }, defender:{ groups:[G({ n:2, W:12, T:10, Sv:3, InSv:5 })], cr:'auto' } }, N);
+cross('crit thresholds, anti, non-crit re-rolls, capped modifiers, BS modifiers', { weapons:[W({ count:5, A:'2', skill:4, S:4, AP:-1, D:'1', critHit:5, sustained:'1', lethal:true, hitMod:1, skillMod:-1 }),
+    W({ count:3, A:'2', skill:3, S:5, AP:-2, D:'2', critWound:5, anti:4, dev:true, rrWound:'1s' }), W({ count:2, A:'D3', skill:3, S:6, AP:0, D:'D3', rrHit:'all', critWound:5, dev:true, twin:true })],
+  attacker:{ hitMod:2, woundMod:-3, skillMod:1, rrHit:'crit', rrWound:'crit', oneHit:'first', cr:'auto' }, defender:{ groups:[G({ n:8, W:1, T:4, Sv:4 }), G({ char:true, W:4, T:5, Sv:3, InSv:4 })], cover:true, cr:'first' } }, N);
+cross('non-crit wound re-rolls with one-die re-rolls', { weapons:[W({ count:10, A:'1', skill:3, S:4, AP:-1, D:'1', critWound:4, dev:true }), W({ count:4, A:'1', skill:4, S:8, AP:-2, D:'D6', critHit:4, lethal:true, woundMod:1 })],
+  attacker:{ rrWound:'crit', oneWound:'first', oneHit:'first', hitMod:-2 }, defender:{ groups:[G({ n:6, W:2, T:5, Sv:3, fnp:6 })] } }, N);
 
 log0('calc: ' + (fail ? fail + ' FAILED, ' + pass + ' passed' : 'all ' + pass + ' checks passed') + ' (calc2.js: hand-worked exact cases, the retired engine\'s cases that apply, the page\'s contract, distributions against a dice simulation)');
 for(const l of LOG) log0(l);

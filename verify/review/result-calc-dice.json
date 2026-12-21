@@ -1,0 +1,38 @@
+[
+ {
+  "key": "dice builder for A and D",
+  "where": "app.html whCol, whHtml, whSet, whInit (data-dice), mhDiceOpen, mhDicePreview, mhDiceDone, MH_DB, the popup's touchstart",
+  "verdict": "fix",
+  "why": "What works. The “…” row and the text box are gone. The die-icon label, a tap on the selected value, and Enter/Space on the wheel all open the builder. Cancel, the popup's Close and Escape each leave the value unchanged: I opened the builder on D6-1, turned Plus to +3 and closed it each way, and D was still D6-1 in mhS and in localStorage. The swipe-down change only skips touches that start on a .dwv; other popups contain no .dwv, so they are unaffected. dice-builder-320.png fits at 320 wide. Three problems:\n(1) Done takes a stale value while a builder wheel is still turning. In my Playwright probe on the freshly built index.html, the builder was open on 3D6. Plus was scrolled smoothly toward +5 and Done tapped 120 ms later. At that moment the wheel's middle row read +4 and the preview read 3D6, and Done set A = 3D6. A fast flick followed by Done applies a value different from the one the wheels show. Fix: in mhDiceDone, read each builder wheel's nearest row (Math.round(scrollTop / WH_ROW)), or wait for it to settle, before building the text.\n(2) Keyboard focus is lost after Done. Focus the A wheel, press Enter, change Dice with ArrowUp, then press Enter on Done: A becomes 4D6 and document.activeElement is BODY. The new value is not in the wheel's list, so whSync replaces the wheel and sheetReturn is no longer connected. Escape, by contrast, does return focus to the wheel. Restore focus to the new wheel element (same data-wh) after mhRedraw.\n(3) Cancel and Close side by side (dice-builder.png). The full-width Close at the bottom does what Cancel does: it discards. The old picker applied a value as soon as you tapped it, so someone who has built 2D6+1 and taps Close expecting it to stick loses the change without being told. Hide the sheet's own Close for this popup, or give the popup a single way to discard."
+ },
+ {
+  "key": "no flat-number die in the builder",
+  "where": "app.html MH_DB",
+  "verdict": "ok",
+  "why": "Plain numbers stay on the weapon's wheel (A 1-10, 12, 15, 20; D 1-10, 12), and the builder says so. All 56 builder values (1-4 × D3/D6 × +0…+6), generated with Calc2.diceText, parse back to themselves. I checked each in calc2.js myself: as A against W1 models, E[models] = (n·2 or n·3.5 + k)·5/6; as D against one W31 model, E[wounds] is the same. 56 of 56 exact. The D3 line, “a D6 halved, rounding up”, matches GW: “D3: Roll one D6 and halve the result (rounding up).” (core-rules.txt:181)."
+ },
+ {
+  "key": "what the builder cannot make",
+  "where": "app.html MH_DB, mhDiceOpen; mhMigrate",
+  "verdict": "ok",
+  "why": "In my probe a saved state with A 5D3 / D D6-1 and A 3D6 / D D3+7 loads unchanged: mhS, mhInput and each wheel's selected row read 5D3, D6-1, 3D6, D3+7. Nothing is changed unless Done is pressed. Note: opened on D6-1, the builder's preview reads “D6” (count and plus clamped), and nothing says that D6-1 cannot be built. Done would replace it with D6. It is not silent, since Done is an explicit act, but a line such as “D6-1 can't be built here” would make it plain."
+ },
+ {
+  "key": "the gate",
+  "where": "verify/calc2-test.js 1c, verify/render.js calc-dice",
+  "verdict": "ok",
+  "why": "calc2-test: 234/234. Full node verify/run.js (no --accept): 30 steps pass and 1 fails. The one failure is the snapshots step (all four lists). Screens at 390 and at 320: 558 screens each, 0 failures, including calc-dice and calc-first-screen. Comparing section by section, the new snapshots differ from the committed ones only in “damage · BASES Damage”. first-open-dice.png: the weapon and target wheel lines are still above the answer bar. Generated files restored."
+ },
+ {
+  "key": "arrow keys (review fix)",
+  "where": "app.html whInit keydown",
+  "verdict": "ok",
+  "why": "app.html:2481 is back to the 19e1ac6^ map {ArrowUp:1, ArrowRight:1, ArrowDown:-1, ArrowLeft:-1, PageUp:5, PageDown:-5}. In my probe ArrowUp on the builder's Dice wheel turned 3D6 into 4D6, and render.js checks T 4 → 5 with ArrowUp."
+ },
+ {
+  "key": "save-modifier note (review fix)",
+  "where": "app.html mhInputsHtml (Target rules note), mhPlanHtml",
+  "verdict": "ok",
+  "why": "The note now quotes 02.02.01 verbatim (“Hit rolls and wound rolls can never be modified by more than -1 or +1.”, core-rules.txt:334) and says “GW gives no such cap for save rolls”, which is accurate. The charge-roll cap is a different cap and is not misstated. Choices made says the same."
+ }
+]
