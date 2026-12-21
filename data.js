@@ -22332,6 +22332,7 @@ const AGREE = {
     "a|1bjt3gu":{"b":[0]},
     "a|1bkqfjb":{"b":["A"]},
     "a|1blqxbg":{"d":["A"]},
+    "a|1bp1g6n":{"d":[0,0]},
     "a|1c2pjdd":{"b":["A"]},
     "a|1c6nny8":{"d":[0]},
     "a|1cel7e3":{"b":["A"]},
