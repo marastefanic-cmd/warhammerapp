@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <style>:root{padding-top:env(safe-area-inset-top,0px)}img{max-width:100%}</style>
 <title>Kunnin’ Kodex</title>
-<script>window.WH_BUILD = 'd4a40c1efa';</script>
+<script>window.WH_BUILD = '69ba6e3b96';</script>
 </head>
 <body>
 <style>
@@ -1092,12 +1092,12 @@ a.btn.askclaude{display:inline-flex; align-items:center; justify-content:center;
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="verified.js?v=d4a40c1efa"></script>
-<script src="data.js?v=d4a40c1efa"></script>
-<script src="calc2.js?v=d4a40c1efa"></script>
-<script src="effects.js?v=d4a40c1efa"></script>
-<script src="builder.js?v=d4a40c1efa"></script>
-<script src="import.js?v=d4a40c1efa"></script>
+<script src="verified.js?v=69ba6e3b96"></script>
+<script src="data.js?v=69ba6e3b96"></script>
+<script src="calc2.js?v=69ba6e3b96"></script>
+<script src="effects.js?v=69ba6e3b96"></script>
+<script src="builder.js?v=69ba6e3b96"></script>
+<script src="import.js?v=69ba6e3b96"></script>
 <script>
 'use strict';
 const D = window.WH_DATA;
@@ -1701,6 +1701,13 @@ function ruleFor(label){
   const src = key => (D.ruleSrc || {})[key] || 'Core rule';   // the Orks terms say where they come from
   for(const [re, key] of D.ruleAliases) if(re.test(clean)) return { name:clean, key, text:D.rules[key], src:src(key) };
   if(D.rules[clean]) return { name:clean, key:clean, text:D.rules[clean], src:src(clean) };
+  // (an army rule of another faction a unit of the list has, by its datasheet's Faction keyword: the Adeptus Mechanicus' Doctrina Imperatives on a
+  // Tech-priest Dominus Questor Forgepact's Mechanicus Allies lets into an Imperial Knights list. Its GW words and source, opened from the unit's
+  // Rules line; no line, summary or box of it is placed in that list: whether it applies there is not guessed)
+  let us = []; try { us = (army() || {}).units || []; } catch(e){ us = []; }
+  for(const [fk, F] of Object.entries(D.factions || {})){ if(F === f || !us.some(u => (u.kw || []).includes('Faction: ' + F.name))) continue;
+    const r = (F.armyRules || []).find(x => x.name.toLowerCase() === lc && !x.coreTwin);
+    if(r) return { name:r.name, key:r.name, text:r.text, table:r.table, tableAt:r.tableAt, note:r.note, src:F.name + ' army rule', other:fk }; }
   return null;
 }
 const ruleKey = label => (ruleFor(label) || {}).key;
