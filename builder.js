@@ -1351,6 +1351,10 @@ function finish(B, army, u, units, out){
   const ruleList0 = uniq(exRules).filter(r => known.has(typo(r))).map(r => known.get(typo(r)) === r || typo(known.get(typo(r))) === r ? r : known.get(typo(r))), ruleList = ruleList0;
   // (a weapon ability a mark adds, SUSTAINED HITS 1: its rule, Sustained Hits)
   const markRules = [...marks.values()].flatMap(m => Object.keys(m.from)).filter(k => /^[A-Z][A-Z -]+/.test(k) && k === k.toUpperCase()).map(k => ruleOfKw(B.D, k)).filter(Boolean);
+  // (and the rule that marks it, its why: Omnispex for the Skitarii Rangers' [IGNORES COVER]. The owner's rule, "A unit's Rules line lists every
+  // weapon ability of the weapons it carries" (all it carries: one a rule or its wargear gives too), so a mark's weapon ability is put on the
+  // Rules line where the export does not name it (result-admech admech-1221|rangers-rules-line))
+  const markWhy = {}; for(const m of marks.values()) for(const [k, v] of Object.entries(m.from)){ const r = /^[A-Z][A-Z -]+/.test(k) && k === k.toUpperCase() ? ruleOfKw(B.D, k) : null; if(r && !markWhy[r]) markWhy[r] = v; }
   // (a core ability a part's own ability gives that part's model, where the unit meets its condition: the Slaughterbound's Lord of the
   // Eightbound, "If this model is attached to a WORLD EATERS POSSESSED unit …, this model has the Deep Strike and Scouts 6" abilities")
   const kwAll = P.flatMap(p => p.kw || []), esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -1359,14 +1363,14 @@ function finish(B, army, u, units, out){
   let rules;
   if(!multi){
     const ds = P[0].rules || [], spelt = r => ds.find(x => typo(x) === typo(r)) || r;
-    const extra = uniq(ruleList.map(spelt)).filter(r => !ds.includes(r));
+    const extra = uniq(ruleList.map(spelt).concat(markRules.filter(r => !ruleList.some(x => typo(x) === typo(r))).map(spelt))).filter(r => !ds.includes(r));
     rules = ds.concat(extra);
     const wrows = rows.ranged.concat(rows.melee).map(x => { const m = marks.get(x); return { name:x.row.name, kw:(m && m.set.kw) || x.row.kw || [] }; });
     // (an enhancement or upgrade of the unit whose words give the rule by name, "[Sustained Hits 1: …]": that one, as verify/tables.js
     // says for a list's own, before a weapon that has it of its own: Furious Assault on the Deathwing Knights)
     const enhNames = r => { const esc = lc(r).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), re = new RegExp('\\*\\*' + esc + '\\*\\*|\\[' + esc + '[\\]\\s-]');
       const x = (u._enh || []).find(y => re.test(lc(y.e.text || ''))); return x ? x.e.name : null; };
-    const w = {}; for(const r of extra){ const en = enhWhy[r] || enhWhy[typo(r)] || enhNames(r); if(en){ w[r] = en; continue; } const hit = wrows.find(x => x.kw.some(k => lc(k).startsWith(lc(r)))); if(hit) w[r] = 'its wargear (' + hit.name + ')'; }
+    const w = {}; for(const r of extra){ const en = enhWhy[r] || enhWhy[typo(r)] || enhNames(r); if(en){ w[r] = en; continue; } if(markWhy[r] && !ruleList.some(x => typo(x) === typo(r))){ w[r] = String(markWhy[r]); continue; } const hit = wrows.find(x => x.kw.some(k => lc(k).startsWith(lc(r)))); if(hit) w[r] = 'its wargear (' + hit.name + ')'; }
     // (a weapon ability of the row's weapons none of the unit's weapons has: not its rule, 12 Dec 2026. A datasheet's rules hold the
     // weapon abilities of every option of it: the Hive Tyrant's Blast is its heavy venom cannon's and Stranglethorn cannon's, not the rule
     // of one with a monstrous bonesword and lash whip and monstrous scything talons. Kept where a mark, an enhancement or one of its own
@@ -1384,7 +1388,7 @@ function finish(B, army, u, units, out){
     const givenBy = r => P.some((p, i) => givenAt(i, r));
     const gwHas = r => P.some(p => (p.rules || []).some(x => typo(x) === typo(r))) || markRules.some(x => typo(x) === typo(r)) || exWhy[r] || givenBy(r);
     // (and each part's own CORE ABILITIES the export does not name, Azrael's Leader: in GW's order with the rest)
-    const ruleList = uniq(ruleList0.filter(gwHas).concat(P.every(p => p.loadout) ? P.flatMap(p => p.rules || []).filter(r => (B.D.rules || {})[r] !== undefined && !ruleList0.some(x => typo(x) === typo(r))) : []));
+    const ruleList = uniq(ruleList0.filter(gwHas).concat(markRules.filter(r => !ruleList0.some(x => typo(x) === typo(r))), P.every(p => p.loadout) ? P.flatMap(p => p.rules || []).filter(r => (B.D.rules || {})[r] !== undefined && !ruleList0.some(x => typo(x) === typo(r))) : []));
     const page = r => own0.has(r) && order0.some(x => typo(x) === r);
     // (GW's order, as verify/gw-order.js gives it from the pages, where every part is a catalogue row read from GW's pages (loadout): each
     // part's CORE ABILITIES in turn, then the ARMY RULES, then the rules no page of theirs names, as the export has them)

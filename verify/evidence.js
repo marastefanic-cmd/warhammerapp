@@ -147,6 +147,9 @@ for(const [key, src] of S){
     if(ncQ.some(q => q.includes(n.slice(0, 40)))) continue;
     if(/\bselect one (?:visible )?enemy unit\b/.test(E.norm(u.prevS || '')) && /\b(?:models in that unit|that unit's)\b/.test(n) && !/\btargets? that (?:enemy )?unit\b/.test(n)) continue;
     if(X.enemyLeadThat(u, n)) continue;   // (a bullet about the attacks of the enemy unit its line names: the defence side)
+    // (a sentence reader 1 holds as an enemy unit's attacks made worse, a defence box of its words with foe: the defence side, "That unit must
+    // take a Leadership test: if that test is passed, …, each time a model in that unit makes an attack, subtract 1 from the Hit roll" (Lord of Machines))
+    if((o.d || []).some(b => b.foe && E.norm(b.quote) === n)) continue;
     for(const [id, p] of X.findFx(n).fx) if(!(src.type === 'core' && src.wkw && E.FX[id] && E.FX[id].label(p) === '[' + src.wkw + ']') && !have.includes(id + ':' + p) && !have.some(h => h.startsWith(id + ':'))) fail('G4', key + ' ' + src.name, id + ' ' + p + ' in “' + u.s.slice(0, 90) + '” is in no box');
   }
 }

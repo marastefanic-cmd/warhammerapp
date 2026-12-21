@@ -69,7 +69,9 @@ gives it Blast and Heavy, which New Recruit leaves out): each keyword of GW's we
 (`RULES`: SUSTAINED HITS 1 is Sustained Hits, ANTI-INFANTRY 4+ Anti; an alias's keyword its own name: PISTOL, Pistol), after the entries
 the line has, in the weapons' order (`verify/tables.js` `weaponRules`, applied by `--write`; the gate's table form holds it). A keyword
 with no rule in the glossary (ONE SHOT, CONVERSION) is no entry. builder.js keeps a row's entries the unit's own weapons have, so an
-import gives the same line. The unit's sheet shows the whole line on its Rules row (the weapons keep their keyword chips too).
+import gives the same line. Every one it carries (the owner, 21 Dec 2026: "all it carries"): a weapon ability a rule or a piece of wargear
+gives its weapons is an entry too, the rule named as why (builder.js markRules: the Skitarii Rangers' Omnispex [IGNORES COVER], Ignores
+Cover; result-admech admech-1221|rangers-rules-line). The unit's sheet shows the whole line on its Rules row (the weapons keep their keyword chips too).
 
 **GW's words.** A datasheet ability's text (its wargear abilities, Damaged bands and boxes too) is its Wahapedia datasheet page's, read
 by the one page reader every script shares (`verify/gw-order.js`: `wahaSectionsOf` on the datasheet cut out of its page, `pageAbility`),

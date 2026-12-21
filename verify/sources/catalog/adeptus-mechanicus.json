@@ -3036,7 +3036,7 @@
     {
      "name": "Monocular Targeting Helms",
      "text": "Each time a model in this unit makes an attack with a neutron fusil against a **MONSTER** or **VEHICLE** unit, that attack has the **[IGNORES COVER]** ability.",
-     "sumAtk": "vs MONSTER or VEHICLE units: [IGNORES COVER]",
+     "sumAtk": "vs MONSTER or VEHICLE units: neutron fusil gains [IGNORES COVER]",
      "sumAtkOf": "4d95542c"
     }
    ],
@@ -3804,7 +3804,7 @@
     {
      "name": "Searing Conflagration",
      "text": "Each time a model in this unit makes an attack with a phosphor torch that targets an enemy unit within range of an objective marker, re-roll a **Wound roll** of 1. If this unit is also within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, each time such an attack targets such a unit, you can re-roll the Wound roll instead.",
-     "sumAtk": "vs an enemy unit within range of an objective marker: re-roll Wound rolls of 1 (re-roll Wound rolls if this unit is also within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)",
+     "sumAtk": "phosphor torch vs an enemy unit within range of an objective marker: re-roll Wound rolls of 1 (re-roll Wound rolls if this unit is also within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)",
      "sumAtkOf": "54fe61cb"
     }
    ],
@@ -7268,7 +7268,7 @@
      "when": "Fight phase, just after an enemy unit has selected its targets.",
      "target": "One **CULT MECHANICUS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
      "effect": "Until the end of the phase, each time a **CULT MECHANICUS** model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.",
-     "gist": "a CULT MECHANICUS unit the attacking unit targeted: a destroyed CULT MECHANICUS model that has not fought this phase fights on a 4+, then is removed",
+     "gist": "a CULT MECHANICUS unit the attacking unit targeted: each time a CULT MECHANICUS model of it that has not fought this phase is destroyed, on a D6 roll of 4+ it is not removed: it can fight after the attacking unit has finished its attacks, then is removed",
      "gistOf": "7814b59e"
     },
     {

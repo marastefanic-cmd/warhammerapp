@@ -198,6 +198,9 @@ function gaps(b, src, side, others, ctx){
         // sentence defines ("that model is damaged: while damaged"))
         if(/^if any of the following apply\b/.test(pn) && S.on.some(([id]) => id === 'objective' || id === 'anyOf')) continue;
         if(/^,?\s*(?:that unit|this unit|your unit|it|that model|this model) suffers\b/i.test(after)) continue;
+        // (and another outcome of the test, "if that test is failed, that unit is not eligible to shoot this phase" (Lord of Machines): its own
+        // clause, listed as not counted, not a condition of the passed test's effect)
+        if(/^if that test is failed$/.test(pn) && /^,?\s*that unit is not eligible to\b/i.test(after)) continue;
         if(/^,?\s*that [^.]*? is said to be\b/i.test(after)) continue;
         { const w = /^while (\w+)$/.exec(pn); if(w && new RegExp('\\bis ' + w[1] + '\\b').test(words)) continue; }
         if(/^if (?:it|you|they) do(?:es)?\b/.test(pn)){ if(!S.ids.has('used') && !S.ids.has('bearerUses') && !quotedHas(/\bif (?:it|you|they) do/) && !S.q.length) out.push('“' + ph + '” and no used condition'); continue; }
@@ -233,6 +236,9 @@ function gaps(b, src, side, others, ctx){
     // (where the unit it selects must be, "select one visible enemy unit within 18" of this unit" (Divinator-class Auspexes): the selected target's,
     // its targetSelected condition)
     if(S.ids.has('targetSelected') && /\bselect (?:one|up to one) (?:visible )?enemy (?:[a-z]+ )?unit $/.test(words.slice(Math.max(0, m.index - 45), m.index))) continue;
+    // (and where the enemy unit whose attacks a foe box makes worse must be, "select one enemy VEHICLE unit within 12" of and visible to the bearer"
+    // (Lord of Machines): which unit, not a condition of its attacks)
+    if(b.foe && /\bselect (?:one|up to one) (?:visible )?enemy (?:[a-z]+ )?unit $/.test(words.slice(Math.max(0, m.index - 45), m.index))) continue;
     if(/^[^.]*?\bis said to be\b/.test(words.slice(m.index))) continue;   // (a definition: "… is said to be within Synapse Range")
     const said = S.on.some(([id, p]) => (id === 'aura' && +p === N) || (id === 'nearFriendly' && p && +p.d === N) || (C[id] && C[id].pats.some(re => { const r = re.exec(words); return r && r[0].includes('within ' + N + '"'); })))
       || S.q.some(q => q.includes('within ' + N + '"')) || (b.reach && ['aura', 'selected'].includes(b.mark));

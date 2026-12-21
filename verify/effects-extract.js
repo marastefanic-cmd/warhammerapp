@@ -289,8 +289,20 @@ const EVERY_FRIENDLY = /^(?:ranged |melee )?attacks that target that enemy unit\
 // any other sentence its words are not about an enemy unit, and nothing is read from them
 const ENEMY_THAT = /\bthat unit cannot have the benefit of cover\b/;
 const enemySelectedBefore = u => /\bselect one (?:visible )?enemy unit\b/.test(norm([u.prevS || '', u.lead || ''].join(' ')));
+// the part of a rule's text a sentence is in, for "you can use this ability": its own, not an ability the rule gives that follows it ("Friendly
+// TECH-PRIEST models have: - 4+ InSv. - Feel No Pain 5+. Friendly TECH-PRIEST models have the following ability: Baffling Data Screed: …, you can
+// use this ability. …" (War-Form Mantles): the 4+ InSv is no use of Baffling Data Screed). The parts: the lines before a line that ends "the
+// following ability:", and each granted ability from there; a text with no such line is one part
+function ownPart(text, s){
+  const L = String(text || '').split('\n'), cut = L.findIndex(l => /\bthe following abilit(?:y|ies):\s*$/i.test(l.replace(/\*\*/g, '')));
+  if(cut < 0) return String(text || '');
+  const at = L.findIndex(l => l.includes(String(s || '').slice(0, 40)));
+  return (at >= 0 && at < cut ? L.slice(0, cut) : L.slice(cut)).join('\n');
+}
 // a sentence about attacks on an enemy unit it names itself ("While an enemy unit is unravelling, each time an attack targets that unit, …")
-const ENEMY_TGT = /\b(?:while|if) an enemy unit\b[^.]*?,\s*each time an attack targets that unit\b/;
+// (and a state an earlier sentence gives an enemy unit, "While a unit is marked, friendly ADEPTUS MECHANICUS units’ attacks that target that unit can
+// re-roll wound rolls." (Vengeance of the Machine Cult): your units' attacks on it)
+const ENEMY_TGT = /\b(?:while|if) an enemy unit\b[^.]*?,\s*each time an attack targets that unit\b|^while a unit is [a-z-]+, friendly [^.]*?\battacks that target that unit\b/;
 function reachOf(V, s){
   // (the first friendly unit phrase with keywords: "models from your army with a Bondsman ability … select one friendly ARMIGER model")
   let t = s, u = null;
@@ -570,7 +582,7 @@ function extract(src, ctx){
       if(pool) box.pool = pool; }
     // (a rule the unit uses, its words "… you can use this ability. If you do, …" anywhere in it (Try Dat Button!'s roll): each of its
     // boxes is had only when it is used)
-    if(src.type !== 'strat' && /\b(?:you|it|this model|this unit) can use this ability\b/.test(norm(src.text || '')) && !on.some(x => x[0] === 'used')) on.push(['used', true]);
+    if(src.type !== 'strat' && /\b(?:you|it|this model|this unit) can use this ability\b/.test(norm(ownPart(src.text, u.s))) && !on.some(x => x[0] === 'used')) on.push(['used', true]);
     // (its tag, the database's: "Once per battle")
     if(/\bonce per battle\b/i.test(src.tag || '') && !on.some(x => x[0] === 'oncePerBattle')) on.unshift(['oncePerBattle', true]);
     if(/\bonce per turn\b/i.test(src.tag || '') && !on.some(x => x[0] === 'oncePerTurn')) on.unshift(['oncePerTurn', true]);
@@ -780,7 +792,11 @@ function defenceOf(src, us, V, ctx){
     if(!u.bullet && u.first) prev = null;
     if(/^\s*example:/.test(n) || /\bfast dice rolling\b/.test(n)) continue;
     if(ENEMY_TGT.test(n)){ prev = null; continue; }   // (an attack on an enemy unit the sentence names: the attack side's, above)
-    const enemyThat = /\bselect one (?:visible )?enemy unit\b/.test(norm(u.prevS || '') + ' ' + n) && /\b(?:models in that unit|that unit's)\b/.test(n) && !/\btargets? that (?:enemy )?unit\b/.test(n) || enemyLeadThat(u, n);
+    // (and a sentence that opens with the test the enemy unit an earlier sentence selects must take, "select one enemy **VEHICLE** unit within 12"
+    // … That unit must take a Leadership test: if that test is passed, until the end of the phase, each time a model in that unit makes an attack,
+    // subtract 1 from the Hit roll; …" (Lord of Machines): that enemy unit's attacks, the defence side's (foe), not this unit's)
+    const enemyTest = /^that unit must take a leadership test: if that test is passed,[^.]*?\beach time a model in that unit makes an attack\b/.test(n) && /\bselect one (?:visible )?enemy\b[^.]*?\bunit\b/.test(norm(u.prevS || ''));
+    const enemyThat = /\bselect one (?:visible )?enemy unit\b/.test(norm(u.prevS || '') + ' ' + n) && /\b(?:models in that unit|that unit's)\b/.test(n) && !/\btargets? that (?:enemy )?unit\b/.test(n) || enemyLeadThat(u, n) || enemyTest;
     let inCtx = DEF_OF(u, n) || defenceLead(u) || DEF_CTX.some(re => re.test(n)) || enemyThat || (u.bullet && !!u.lead && DEFENCE.concat(DEF_CTX).some(re => re.test(norm(u.lead))))
       || (src.type === 'strat' && DEF_CTX.slice(6, 8).some(re => re.test(norm(src.when || ''))))
       || (/^if (?:it|you|they) do(?:es)?\b/.test(n) && DEF_CTX.some(re => re.test(norm(u.prevS || u.lead || ''))));
@@ -820,7 +836,7 @@ function defenceOf(src, us, V, ctx){
     { const cp = /^\+\d+CP\b/.exec(plainCase(u.s)); if(cp) on.push(['q', cp[0]]); }
     if(whenQ && !on.some(x => x[0] === 'q' && x[1] === whenQ)) on.push(['q', whenQ]);
     if(src.type === 'strat'){ const tg = plainCase(src.target || '').replace(/\.\s*$/, ''); if(/\bwithin (?:engagement range|\d+") of\b/.test(norm(tg)) && !on.some(x => x[0] === 'q' && x[1] === tg)) on.push(['q', tg]); }
-    if(/^if (?:it|you) do(?:es)?\b/.test(n) || /\bif (?:it|you) do(?:es)?:\s*$/.test(norm(u.lead || '')) || /\b(?:you|it|this model|this unit) can use this ability\b/.test(norm(src.text || ''))){ if(!on.some(x => x[0] === 'used')) on.push(['used', true]); }
+    if(/^if (?:it|you) do(?:es)?\b/.test(n) || /\bif (?:it|you) do(?:es)?:\s*$/.test(norm(u.lead || '')) || /\b(?:you|it|this model|this unit) can use this ability\b/.test(norm(ownPart(src.text, u.s)))){ if(!on.some(x => x[0] === 'used')) on.push(['used', true]); }
     if(/\bonce per battle\b(?! round)/i.test(src.tag || '') && !on.some(x => x[0] === 'oncePerBattle')) on.unshift(['oncePerBattle', true]);
     if(/\bonce per turn\b/i.test(src.tag || '') && !on.some(x => x[0] === 'oncePerTurn')) on.unshift(['oncePerTurn', true]);
     if(src.pickOf && !on.some(x => x[0] === 'opt')){ const at = /^(At the start of [^,]+|In your [^,]+ phase)/i.exec(plainCase(src.pickOf.text)); on.unshift(['opt', src.pickOf.name + ': the one selected' + (at ? ' (' + at[1].replace(/^./, c => c.toLowerCase()) + ')' : '')]); }
@@ -831,6 +847,10 @@ function defenceOf(src, us, V, ctx){
     if((pickLead || u.or) && u.lead){ const q = plainCase(u.lead).replace(/:\s*$/, ''); if(!on.some(x => x[0] === 'q' && x[1] === q)) on.push(['q', q]); }
     // (a condition inside another one's words is said once)
     on = on.filter((x, j) => !(x[0] === 'q' && on.some((y, k) => k !== j && y[0] === 'q' && y[1] !== x[1] && y[1].includes(x[1]))));
+    // (Lord of Machines' failed test, "; if that test is failed, that unit is not eligible to shoot this phase": no condition of the passed test's
+    // −1, a clause of its own, not counted (the enemy unit's eligibility))
+    if(enemyTest){ on = on.filter(x => !(x[0] === 'q' && /^if that test is failed\b/i.test(x[1])));
+      const fl = /;\s*(if that test is failed, that unit is not eligible to shoot this phase)\.?$/i.exec(plainCase(u.s)); if(fl) dnc.push({ quote:fl[1], why:E.DNC.eligibility.why }); }
     // the kind of attack, clause by clause ("subtract 1 from the Hit roll and, until the end of the phase, that enemy unit's ranged weapons
     // have [HAZARDOUS]": two boxes)
     const segs = n.split(/(?:,? and,? |; )(?=(?:until|that|each|all|models|melee|ranged|on a)\b)/);
@@ -854,7 +874,7 @@ function defenceOf(src, us, V, ctx){
     let reach = reachOf(V, u.s) || (u.lead ? reachOf(V, u.lead) : null) || (u.prevS && /^(?:that|those|models in that|until)\b/.test(n) ? reachOf(V, u.prevS) : null);
     let byTag = false;
     if(!reach && src.tagText && /\ba model is affected by this ability\b|\bthat model\b/.test(n)){ reach = reachOf(V, src.tagText); byTag = !!reach; if(byTag && !on.some(x => x[0] === 'selected')) on.push(['selected', true]); }
-    const foe = (FOE.test(n) || enemyLeadThat(u, n)) && !/\btargets? (?:this|your|the bearer|that [a-z ]+?) (?:unit|model)\b/.test(n) && (src.type !== 'strat' || stateEnemy(u, n));
+    const foe = (FOE.test(n) || enemyLeadThat(u, n) || enemyTest) && !/\btargets? (?:this|your|the bearer|that [a-z ]+?) (?:unit|model)\b/.test(n) && (src.type !== 'strat' || stateEnemy(u, n));
     const models = defModels(u.s, on);
     // (Lone Operative, or a defence while within N" of other friendly units: its own, those units are where it is, not who has it)
     if(on.some(x => x[0] === 'nearFriendly') || df.every(([id]) => id === 'loneOp')) reach = null;

@@ -203,7 +203,7 @@
    },
    "adeptus-mechanicus/hastarii-fusiliers": {
     "Monocular Targeting Helms": {
-     "sumAtk": "vs MONSTER or VEHICLE units: [IGNORES COVER]",
+     "sumAtk": "vs MONSTER or VEHICLE units: neutron fusil gains [IGNORES COVER]",
      "sumAtkOf": "4d95542c"
     }
    },
@@ -215,7 +215,7 @@
    },
    "adeptus-mechanicus/pteraxii-sterylizors": {
     "Searing Conflagration": {
-     "sumAtk": "vs an enemy unit within range of an objective marker: re-roll Wound rolls of 1 (re-roll Wound rolls if this unit is also within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)",
+     "sumAtk": "phosphor torch vs an enemy unit within range of an objective marker: re-roll Wound rolls of 1 (re-roll Wound rolls if this unit is also within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)",
      "sumAtkOf": "54fe61cb"
     }
    },
@@ -386,7 +386,7 @@
       "gistOf": "33e16998"
      },
      "Verse of Vengeance": {
-      "gist": "a CULT MECHANICUS unit the attacking unit targeted: a destroyed CULT MECHANICUS model that has not fought this phase fights on a 4+, then is removed",
+      "gist": "a CULT MECHANICUS unit the attacking unit targeted: each time a CULT MECHANICUS model of it that has not fought this phase is destroyed, on a D6 roll of 4+ it is not removed: it can fight after the attacking unit has finished its attacks, then is removed",
       "gistOf": "7814b59e"
      },
      "Tribute of Emphatic Veneration": {

@@ -243,13 +243,13 @@
   "kind": "ability-sumAtk",
   "where": "catalog · adeptus-mechanicus/hastarii-fusiliers · Monocular Targeting Helms",
   "judgement": {
-   "sumAtk": "vs MONSTER or VEHICLE units: [IGNORES COVER]"
+   "sumAtk": "vs MONSTER or VEHICLE units: neutron fusil gains [IGNORES COVER]"
   },
   "source": {
    "ability": "Monocular Targeting Helms",
    "text": "Each time a model in this unit makes an attack with a neutron fusil against a **MONSTER** or **VEHICLE** unit, that attack has the **[IGNORES COVER]** ability."
   },
-  "key": "b44a4b8c8a66e427"
+  "key": "c2f3ec83a42d77f3"
  },
  {
   "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
@@ -271,13 +271,13 @@
   "kind": "ability-sumAtk",
   "where": "catalog · adeptus-mechanicus/pteraxii-sterylizors · Searing Conflagration",
   "judgement": {
-   "sumAtk": "vs an enemy unit within range of an objective marker: re-roll Wound rolls of 1 (re-roll Wound rolls if this unit is also within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)"
+   "sumAtk": "phosphor torch vs an enemy unit within range of an objective marker: re-roll Wound rolls of 1 (re-roll Wound rolls if this unit is also within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)"
   },
   "source": {
    "ability": "Searing Conflagration",
    "text": "Each time a model in this unit makes an attack with a phosphor torch that targets an enemy unit within range of an objective marker, re-roll a **Wound roll** of 1. If this unit is also within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, each time such an attack targets such a unit, you can re-roll the Wound roll instead."
   },
-  "key": "de35f992defc4a4a"
+  "key": "6e41fb8726088287"
  },
  {
   "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
@@ -338,16 +338,30 @@
  {
   "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
   "army": "catalog",
-  "kind": "enhancement-sumAtk",
+  "kind": "enhancement-sumDef",
   "where": "Cohort Cybernetica · Lord of Machines",
   "judgement": {
-   "sumAtk": "Once per turn, at the start of your opponent’s Shooting phase: one enemy VEHICLE unit within 12\" of and visible to the bearer takes a Leadership test; if passed, −1 to its Hit rolls this phase; if failed, it is not eligible to shoot this phase"
+   "sumDef": "Once per turn, at the start of your opponent’s Shooting phase: one enemy VEHICLE unit within 12\" of and visible to the bearer takes a Leadership test; if passed, −1 to its Hit rolls this phase; if failed, it is not eligible to shoot this phase"
   },
   "source": {
    "enhancement": "Lord of Machines",
    "text": "**TECH-PRIEST** model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit within 12\" of and visible to the bearer. That unit must take a **Leadership test**: if that test is passed, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**; if that test is failed, that unit is not eligible to shoot this phase."
   },
-  "key": "51484fb03ca013c6"
+  "key": "70d0757da5e763bf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumFoe",
+  "where": "Cohort Cybernetica · Lord of Machines",
+  "judgement": {
+   "sumFoe": "Once per turn, at the start of your opponent’s Shooting phase: one enemy VEHICLE unit within 12\" of and visible to the bearer takes a Leadership test; if passed, −1 to its Hit rolls this phase; if failed, it is not eligible to shoot this phase"
+  },
+  "source": {
+   "enhancement": "Lord of Machines",
+   "text": "**TECH-PRIEST** model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit within 12\" of and visible to the bearer. That unit must take a **Leadership test**: if that test is passed, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**; if that test is failed, that unit is not eligible to shoot this phase."
+  },
+  "key": "b31089ef43fbc4f8"
  },
  {
   "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
@@ -719,13 +733,13 @@
   "kind": "strat-gist",
   "where": "Adeptus Mechanicus · Data-Psalm Conclave · Verse of Vengeance",
   "judgement": {
-   "gist": "a CULT MECHANICUS unit the attacking unit targeted: a destroyed CULT MECHANICUS model that has not fought this phase fights on a 4+, then is removed"
+   "gist": "a CULT MECHANICUS unit the attacking unit targeted: each time a CULT MECHANICUS model of it that has not fought this phase is destroyed, on a D6 roll of 4+ it is not removed: it can fight after the attacking unit has finished its attacks, then is removed"
   },
   "source": {
    "stratagem": "Verse of Vengeance",
    "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **CULT MECHANICUS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a **CULT MECHANICUS** model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
   },
-  "key": "0bd229269c647015"
+  "key": "24706a3b3190234b"
  },
  {
   "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
@@ -1330,6 +1344,62 @@
   "key": "4659bd75ed82e4a1"
  },
  {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Adeptus Mechanicus army rule · Doctrina Imperatives",
+  "judgement": {
+   "sumAtk": "If Protector Imperative is active: ranged weapons gain [HEAVY] and +1 BS; if Conqueror Imperative is active: ranged weapons gain [ASSAULT], melee weapons +1 WS, and if BATTLELINE or within 6\" of one: +1 AP"
+  },
+  "source": {
+   "rule": "Doctrina Imperatives",
+   "text": "At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below.\nProtector Imperative: - Ranged weapons equipped by models in this unit have the **[HEAVY]** ability.\n- Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n- Each time a melee attack targets this unit, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, subtract 1 from the **Hit roll**.\nConqueror Imperative: - Ranged weapons equipped by models in this unit have the **[ASSAULT]** ability.\n- Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n- Each time a model in this unit makes an attack, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "432ebc2dde7ae73a"
+ },
+ {
+  "next": "helper: an army rule summary of a faction with no list, approved before ee70581 with the same text and listed for the review (result-admech admech-1221|helpers-army-rules)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Adeptus Mechanicus army rule · Strategic Commander",
+  "judgement": {
+   "sumOv": "Start of each round, if a model with this ability is your WARLORD: +1CP"
+  },
+  "source": {
+   "rule": "Strategic Commander",
+   "text": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP."
+  },
+  "key": "81bce240ff924f83"
+ },
+ {
+  "next": "helper: an army rule summary of a faction with no list, approved before ee70581 with the same text and listed for the review (result-admech admech-1221|helpers-army-rules)",
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Adeptus Mechanicus army rule · Doctrina Imperatives",
+  "judgement": {
+   "sumDef": "Protector Imperative ⇒ If Protector Imperative is active, BATTLELINE or within 6\" of one: −1 to Hit rolls vs melee"
+  },
+  "source": {
+   "rule": "Doctrina Imperatives",
+   "text": "At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below.\nProtector Imperative: - Ranged weapons equipped by models in this unit have the **[HEAVY]** ability.\n- Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n- Each time a melee attack targets this unit, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, subtract 1 from the **Hit roll**.\nConqueror Imperative: - Ranged weapons equipped by models in this unit have the **[ASSAULT]** ability.\n- Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n- Each time a model in this unit makes an attack, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "fb1fd0463c8580b8"
+ },
+ {
+  "next": "helper: an army rule summary of a faction with no list, approved before ee70581 with the same text and listed for the review (result-admech admech-1221|helpers-army-rules)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Adeptus Mechanicus army rule · Doctrina Imperatives",
+  "judgement": {
+   "sumOv": "Pick one at the start of each round: Protector Imperative; Conqueror Imperative"
+  },
+  "source": {
+   "rule": "Doctrina Imperatives",
+   "text": "At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below.\nProtector Imperative: - Ranged weapons equipped by models in this unit have the **[HEAVY]** ability.\n- Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n- Each time a melee attack targets this unit, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, subtract 1 from the **Hit roll**.\nConqueror Imperative: - Ranged weapons equipped by models in this unit have the **[ASSAULT]** ability.\n- Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n- Each time a model in this unit makes an attack, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "c5e7d55750092360"
+ },
+ {
   "next": "a decision to check (Adeptus Mechanicus catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
   "key": "admech|doctrina-gap",
   "where": "The known gap: the 9 Dec Faction Pack and Doctrina Imperatives",
@@ -1369,7 +1439,7 @@
   "next": "a decision to check (Adeptus Mechanicus catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
   "key": "admech|forgepact-build",
   "where": "Imperial Knights · Questor Forgepact · Mechanicus Allies: built, not refused",
-  "decision": "GW (the IK Faction Pack 1.3, as data.js holds it): “Mechanicus Allies: You can include TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.” Until today such a unit was refused, quoted, while the app had no Adeptus Mechanicus datasheets (the owner's decision, result-next.json). With the catalogue, decided by rule 2 (its literal words): a unit of those names is built into the Imperial Knights list from the Adeptus Mechanicus catalogue; a name is the unit whose datasheet has every keyword of one bold name (TECH-PRIEST and DOMINUS; MARSHAL; RANGERS; VANGUARD); the 500 points count those units, enhancements included (Core Rules 25.04), the cap now of any one name (restrictions.json anyOf; it was written with all five keywords at once, which no unit could meet); a unit the words do not name (a Tech-Priest Enginseer, a Kastelan) is not recognized, refused, and so is any Adeptus Mechanicus unit in another Imperial Knights detachment. Not decided here and so not changed: Iconoclast Fiefdom's Wretched Thralls (“- You can include DAMNED units …”, Chaos Knights) stays refused as before. What the app does not do: in an Imperial Knights list, the Adeptus Mechanicus units' Faction ability Doctrina Imperatives is on their Rules line (GW's datasheets) but no line of it is placed, the army rule being the Adeptus Mechanicus army's (FACTIONS adeptus-mechanicus) and not the Imperial Knights army's, and tapping its name says “No rule text stored for Doctrina Imperatives” (app.html ruleFor reads the list's own faction); GW's words of the rule carry no Army Faction condition, so whether it applies in an Imperial Knights army is not guessed either way (no summary, no line): a question for the owner if it matters."
+  "decision": "GW (the IK Faction Pack 1.3, as data.js holds it): “Mechanicus Allies: You can include TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.” Until today such a unit was refused, quoted, while the app had no Adeptus Mechanicus datasheets (the owner's decision, result-next.json). With the catalogue, decided by rule 2 (its literal words): a unit of those names is built into the Imperial Knights list from the Adeptus Mechanicus catalogue; a name is the unit whose datasheet has every keyword of one bold name (TECH-PRIEST and DOMINUS; MARSHAL; RANGERS; VANGUARD); the 500 points count those units, enhancements included (Core Rules 25.04), the cap now of any one name (restrictions.json anyOf; it was written with all five keywords at once, which no unit could meet); a unit the words do not name (a Tech-Priest Enginseer, a Kastelan) is not recognized, refused, and so is any Adeptus Mechanicus unit in another Imperial Knights detachment. Not decided here and so not changed: Iconoclast Fiefdom's Wretched Thralls (“- You can include DAMNED units …”, Chaos Knights) stays refused as before. In an Imperial Knights list the Adeptus Mechanicus units' Faction ability Doctrina Imperatives is on their Rules line (GW's datasheets), and tapping it opens GW's words of the Adeptus Mechanicus army rule with its source, “Adeptus Mechanicus army rule” (app.html ruleFor: a label not found in the list's own faction opens the army rule of a faction one of the list's units has by its datasheet's Faction keyword; the reviewer's better decision, result-admech admech|forgepact-build, taken by the coordinator); no line, summary or box of it is placed in that list: GW's words of the rule carry no Army Faction condition, so whether it applies in an Imperial Knights army is not guessed either way. Strategic Commander opens the Imperial Knights' own army rule of the same words."
  },
  {
   "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
@@ -1435,5 +1505,10 @@
   "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
   "where": "round 2, after reader 2 and agree (7479450)",
   "change": "The boxes reader 2 does not confirm (agree class B, “not counted here: see the rule”) are drawn as one line with no options: Doctrina Imperatives’ two attack boxes (its defence box is agreed, its option line Protector Imperative kept), Battle Protocols’ defence box, Noospheric Transference’s two defence boxes. Their summaries for those placements are now one plain line each (LM): Doctrina Imperatives sumAtk “If Protector Imperative is active: [HEAVY] and +1 BS; if Conqueror Imperative is active: [ASSAULT] and +1 WS, and if BATTLELINE or within 6\" of one: +1 AP” (was the approved two option lines; the same words but the option names and “and”), Battle Protocols sumDef “If Aegis Protocol: KASTELAN ROBOTS +1 T” (the approved option line’s text without “Aegis Protocol ⇒”), Noospheric Transference sumDef “If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T; if it has HALO OVERRIDE and Muted Servomotors is picked: Stealth”. LN: Belicosa-class Capacitor Vanes and Sanctified Ordnance say “+6\" range” as the counted label does (was “Range”). import-test 7b': purge-goes-the-foe built and held to what it builds (2145 pts said over 2000, the Datasmith and Kastelan Robots M 8\" from Cyber-psalm Programming, the Rangers’ five ranged weapons [IGNORES COVER] from Omnispex, Necromechanic and Martial Signatum Amplificator on their bearers, Belisarius Cawl the Warlord); the Rangers with an omnispex built (2005 pts, the omnispex model’s Omnispex given, no Enhanced data-tether)."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "round 3, result-admech (1e75e8b)",
+  "change": "The reviewer's 12 fixes. Summaries: Monocular Targeting Helms and Searing Conflagration name their weapon (the box is not counted, so no weapon prefix is drawn); Lord of Machines a sumFoe (the bearer's enemy line) and a sumDef (the When targeted line on every unit, the enemy's attacks made worse), no sumAtk, same words; Verse of Vengeance's gist in the reviewer's words; Doctrina Imperatives' plain sumAtk names ranged and melee weapons (the reviewer's words; the line is one source line, drawn under both kinds of weapon). Boxes (verify/effects-extract.js; reader 2 and agree to be re-run): a|1f4q0h3 Lord of Machines, the enemy unit's attacks on the defence side (foe, −1 to Hit rolls if its Leadership test is passed; the failed test's “not eligible to shoot” not counted), only for a sentence that opens “That unit must take a Leadership test: if that test is passed, … each time a model in that unit makes an attack” after an earlier one selects an enemy unit (the Necrons' Animus Damper, worded otherwise, unchanged); r|1e6sg18 War-Form Mantles, no “used” (ownPart: “you can use this ability” read only in the part of the rule a sentence is in, not an ability the rule gives after “the following ability:”), which also drops the same wrong “used” from a|1dw0mdq, the Dark Angels' Standard of the Emperor Ascendant (Gladius Task Force), whose “Feel No Pain 5+” is no use of its Ancient Exhortation (AGREE d:[0] there today); s|pxk015 Vengeance of the Machine Cult on the attack side (nc atk: friendly ADEPTUS MECHANICUS units' attacks on a marked unit). No other box changed. The gate reads the new foe box: verify/evidence.js G4 skips a sentence held as a foe defence box of its words; verify/coverage.js (DC) takes “if that test is failed, that unit is not eligible to …” as the test’s other outcome, not a condition, and a foe box’s “select one enemy … unit within N inches” as which unit, not a range condition. Lord of Machines’ sumFoe is held as stale by LM until its foe box is agreed (today unconfirmed, drawn as When targeted lines). app.html ruleFor: the fallback above (decision admech|forgepact-build). verify/helpers.js: the army rules of a catalogued faction no list has are items (army “catalog”): Doctrina Imperatives' sumAtk (round 2, to check), its sumDef and sumOv and Strategic Commander's sumOv (approved before ee70581, the same text; listed here for the review as the coordinator asked); for the other factions, 8 new items (Imperial Knights' Code Chivalric 3, Chaos Knights' Harbingers of Dread 4, Thousand Sons' Cabal of Sorcerers 1) in verify/review/todo-army-rules.json; Chaos Space Marines' Dark Pacts was approved already. builder.js: a weapon ability a rule or wargear gives a unit's weapons (markRules) is put on its Rules line with that rule as why, single and attached units (the owner's rule, “all it carries”): the imported Rangers get Ignores Cover (import-test 7b' holds it); build-parity: the 15 built lists byte for byte, no other list changes; docs/tables.md says so."
  }
 ]

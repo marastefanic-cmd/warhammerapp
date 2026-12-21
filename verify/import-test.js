@@ -1729,7 +1729,7 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
    Cohort Cybernetica and Eradication Cohort; not a built-in list: 2145 pts at GW's points of 9 Dec, over its Strike Force's 2000, decision
    admech|purge-not-built-in) built unit by unit and model by model (New Recruit's "Skitarii Ranger w/ arc rifle", "Ironstrider Ballistarius
    (Twin cognis lascannon)"), said to be over its points, its values a rule changes marked by that rule (Omnispex's [IGNORES COVER],
-   Cyber-psalm Programming's +2" M; agreed since 7479450); and lists built by hand from GW's datasheets on that export: the DATA-PSALM tag
+   Cyber-psalm Programming's +2" M; agreed since 7479450; its Rangers' Rules line with Ignores Cover); and lists built by hand from GW's datasheets on that export: the DATA-PSALM tag
    (Data-Psalm Conclave by GW's points page, Luminen Auto-choir by its rule), both refused quoting GW; Belisarius Cawl and Thulia Ghuld with a
    Tech-Priest Enginseer the Warlord (Supreme Commander, Core Rules 25.04); a Cybernetica Datasmith attached to nothing (a Support unit must be,
    Core Rules 25.04); Skitarii Rangers with two arc rifles refused (“1 Skitarii Ranger’s galvanic rifle can be replaced with 1 arc rifle.”), with
@@ -1743,8 +1743,11 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
     ok(r.ok && r.army.pointsUsed === 2145 && JSON.stringify(r.army.detachments) === JSON.stringify(['cohort-cybernetica', 'eradication-cohort']) && (r.army.illegal || []).some(x => x.kind === 'points' && /2145 pts/.test(x.text))
       && dk && dk.pts === 355 && dk.enhancement === 'Martial Signatum Amplificator' && (dk.stats || []).length === 2 && dk.stats.every(st => st.M === '8"' && (st.from || {}).M === 'Cyber-psalm Programming')
       && rg && (rg.ranged || []).length === 5 && rg.ranged.every(w => (w.kw || []).includes('IGNORES COVER') && (w.from || {})['IGNORES COVER'] === 'Omnispex')
+      // (and Ignores Cover on its Rules line: the owner's rule, every weapon ability it carries, one its wargear gives too; result-admech
+      // admech-1221|rangers-rules-line)
+      && (rg.rules || []).includes('Ignores Cover')
       && en && en.pts === 105 && en.enhancement === 'Necromechanic' && cw && cw.pts === 245 && cw.warlord,
-      'catalogue import: purge-goes-the-foe builds at 2145 pts (over 2000, said so), its Cyber-psalm Programming M 8" and Omnispex [IGNORES COVER] marked, its enhancements on their bearers: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.illegal, dk && [dk.pts, dk.enhancement, dk.stats], rg && (rg.ranged || []).map(w => [w.name, w.kw, w.from]), en && [en.pts, en.enhancement], cw && [cw.pts, cw.warlord]] : r.errors));
+      'catalogue import: purge-goes-the-foe builds at 2145 pts (over 2000, said so), its Cyber-psalm Programming M 8" and Omnispex [IGNORES COVER] marked, its enhancements on their bearers: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.illegal, dk && [dk.pts, dk.enhancement, dk.stats], rg && (rg.ranged || []).map(w => [w.name, w.kw, w.from]), rg && rg.rules, en && [en.pts, en.enhancement], cw && [cw.pts, cw.warlord]] : r.errors));
     report.push('catalogue import (Adeptus Mechanicus, 9 Dec): purge-goes-the-foe → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.length + ' refusals: ' + r.errors.slice(0, 3).join('; '))); }
   let n = 0; const nid = () => 'am' + (++n), sl = x => String(x).toLowerCase().replace(/\W+/g, '-');
   const wpn = (name, k) => ({ id:nid(), name, type:'upgrade', number:k || 1, entryId:'test::' + sl(name) });
