@@ -284,6 +284,16 @@ const ev = (weapons, groups, att, def) => C.evaluate({ weapons, attacker:att || 
   near(ev([W({ count:60, skill:4, skillMod:'1' })], [G({ n:100 })], { skillMod:0 }).pools[0].hits, 40, 1e-9, 'contract: skillMod as text');
   near(ev([W({ skill:4, lethal:true, rrHit:'unit' })], [G({ n:10 })], { rrHit:'crit' }).pools[0].crits, 11 / 36, 1e-12, 'contract: re-roll non-crits, the unit\'s');
   near(ev([W({ skill:4, rrHit:'often' })], [G({ n:10 })]).pools[0].hits, 1 / 2, 1e-12, 'contract: an unknown re-roll mode is none');
+  // the dice builder (A and D): 1-4 dice, D3 or D6, +0…+6 (app.html MH_DB), its text by diceText: every one parses back to itself, and
+  // as A and as D its mean is n × (2 or 3.5) + k (the mean of D3 is 2: 1-2, 3-4, 5-6)
+  { let bad = [];
+    for(const n of [1, 2, 3, 4]) for(const f of [3, 6]) for(let k = 0; k <= 6; k++){
+      const t = C.diceText({ n, f, k }), d = C.parseDice(t), m = n * (f === 3 ? 2 : 3.5) + k;
+      if(!d || d.n !== n || d.f !== f || d.k !== k || C.diceText(d) !== t) { bad.push(t); continue; }
+      const r = ev([W({ torrent:true, S:8, A:t, D:t })], [G({ n:100, W:100, T:4 })]);
+      if(Math.abs(r.pools[0].attacks - m) > 1e-9 || Math.abs(C.summarize(r).weapons[0].dmgMean - m) > 1e-9) bad.push(t + ' mean');
+    }
+    ok(!bad.length, 'dice builder: all 56 values parse and give their mean: ' + bad.join(', ')); }
 }
 
 /* ---------- 2. brute force ---------- */

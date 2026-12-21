@@ -761,6 +761,10 @@ html.lt{--mh-s1:#257de0; --mh-s2:#f47230; --mh-s3:#00b894; --mh-s4:#f2a600; --mh
 .dws{display:grid; grid-template-columns:repeat(6, minmax(0, 1fr)); gap:5px}
 .dw{display:grid; align-content:end; gap:2px; min-width:0}
 .dwl{font:600 11px/1.15 var(--f-head); letter-spacing:.06em; text-transform:uppercase; color:var(--muted); text-align:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+/* (A and D: the label is the dice builder's button, 32px tall for a thumb, the line's height unchanged) */
+button.dwl.dwd{display:flex; align-items:center; justify-content:center; gap:3px; height:32px; margin:-10px 0 -9px; padding:0; border-radius:7px; color:var(--fg2); position:relative}
+button.dwl.dwd svg{width:12px; height:12px; flex:none; color:var(--accent)}
+button.dwl.dwd:active{background:var(--surface2)}
 .dwb{position:relative; border-radius:10px; background:var(--surface2)}
 .dwb::after{content:''; position:absolute; left:3px; right:3px; top:36px; height:36px; border-radius:7px; box-shadow:inset 0 0 0 2px var(--accent); pointer-events:none}
 .dwb.one{height:108px; display:grid; place-items:center; font:700 20px/1 var(--f-head); color:var(--muted)}
@@ -771,7 +775,6 @@ html.lt{--mh-s1:#257de0; --mh-s2:#f47230; --mh-s3:#00b894; --mh-s4:#f2a600; --mh
 .dwp{display:block; height:36px}
 .dwi{display:grid; place-items:center; height:36px; scroll-snap-align:center; font:700 20px/1 var(--f-head); font-variant-numeric:tabular-nums; color:var(--muted); cursor:pointer; user-select:none; -webkit-user-select:none; white-space:nowrap}
 .dwi.sm{font-size:15px; letter-spacing:-.01em}
-.dwi.oth{font-size:18px}
 .dwi.cur{color:var(--fg)}
 /* folds: a weapon's abilities, the unit's rolls, the target's rules; the line says what is on */
 details.mh-fold{margin-top:4px}
@@ -888,11 +891,12 @@ details.mh-box2 > summary h3{margin:0; flex:1}
 .mh-grid button.off{font-size:15px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
 .mh-grid button.on.off{color:var(--accent-ink)}
 .mh-grid button:active{transform:scale(.96)}
-.mh-custom{display:flex; gap:8px; margin-top:12px}
-.mh-custom input{flex:1; min-width:0; height:46px; border-radius:10px; border:0; background:var(--surface2); color:var(--fg); padding:0 12px; font:700 19px/1 var(--f-head); letter-spacing:.03em}
-.mh-custom input:focus{outline:2px solid var(--accent)}
-.mh-custom .mh-btn{min-height:46px}
-.mh-err{color:var(--bad, #e66); font-size:12.5px; min-height:18px; margin-top:4px}
+.mh-db{max-width:360px; margin:0 auto}
+.mh-dprev{text-align:center; font:700 44px/1.1 var(--f-head); font-variant-numeric:tabular-nums; letter-spacing:.02em; color:var(--accent); margin:2px 0 8px}
+.dws.three{grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px}
+.mh-db .dwb{background:var(--surface2)}
+.mh-dbtns{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px}
+.mh-btn.pri{background:var(--accent); color:var(--accent-ink); box-shadow:none}
 @media (max-width:359px){
   .dws{gap:3px}
   .dwi{font-size:18px} .dwi.sm{font-size:13px}
@@ -2388,15 +2392,14 @@ const MH_ICON = {
 const WH_ROW = 36;   // px: one row of a wheel (.dwi)
 const mhRange = (a, b) => Array.from({ length:b - a + 1 }, (x, i) => a + i);
 const MH_DICE = ['D3', 'D3+1', 'D3+2', 'D3+3', 'D6', 'D6+1', 'D6+2', 'D6+3', '2D3', '2D6', '3D3', '3D6'];
-const MH_OTHER = '…';   // (the last row of the A and D wheels: type a value)
 // each wheel: [label, what it is, values, text of a value]
 const MH_WH = {
   count:['Models', 'Models with this weapon', mhRange(1, 30).concat([40, 50, 60])],
-  A:['A', 'Attacks', mhRange(1, 10).concat([12, 15, 20]).map(String).concat(MH_DICE, [MH_OTHER])],
+  A:['A', 'Attacks', mhRange(1, 10).concat([12, 15, 20]).map(String).concat(MH_DICE)],
   skill:['BS', 'Ballistic Skill', mhRange(2, 6), v => v + '+'],
   S:['S', 'Strength', mhRange(1, 24)],
   AP:['AP', 'Armour Penetration', mhRange(0, 6).map(v => -v), mhApTxt],
-  D:['D', 'Damage', mhRange(1, 10).concat([12]).map(String).concat(MH_DICE, [MH_OTHER])],
+  D:['D', 'Damage', mhRange(1, 10).concat([12]).map(String).concat(MH_DICE)],
   n:['Models', 'Models in this group', mhRange(1, 30).concat([40, 50, 60])],
   T:['T', 'Toughness', mhRange(1, 20)],
   Sv:['Sv', 'Save', [2, 3, 4, 5, 6, 7], mhSvTxt],
@@ -2404,28 +2407,60 @@ const MH_WH = {
   W:['W', 'Wounds', mhRange(1, 30).concat([36, 40, 50, 60])],
   fnp:['FNP', 'Feel No Pain', [0, 2, 3, 4, 5, 6], mhSvTxt]
 };
-// the values of a wheel for a value now set: one the wheel lacks (typed, or kept from an earlier screen) is put in its place
+// the values of a wheel for a value now set: one the wheel lacks (built with the dice builder, or kept from an earlier screen) is put in
+// its place (a number among the numbers, dice after the dice)
 function mhWhVals(key, v){
   const vals = MH_WH[key][2].slice();
   if(vals.some(x => String(x) === String(v))) return vals;
   if(typeof vals[0] === 'number'){ const x = +v; let i = vals.findIndex(y => key === 'AP' ? y < x : y > x); if(i < 0) i = vals.length; vals.splice(i, 0, x); }
-  else vals.splice(vals.length - 1, 0, String(v));
+  else vals.push(String(v));
   return vals;
 }
-const mhWhTxt = (key, v) => v === MH_OTHER ? v : MH_WH[key][3] ? MH_WH[key][3](v) : String(v);
+const mhWhTxt = (key, v) => MH_WH[key][3] ? MH_WH[key][3](v) : String(v);
+// one wheel column: its label (or a button in its place), the column (role spinbutton); dice: the A and D wheels, whose selected row
+// tapped (or Enter) opens the dice builder
+const whCol = (id, labelHtml, vals, texts, i, aria, dice) => '<div class="dw">' + labelHtml + '<div class="dwb"><div class="dwv" role="spinbutton" tabindex="0" data-k="' + esc(id) + '" data-wh="' + esc(id) + '" data-i="' + i + '" data-vals="' + esc(JSON.stringify(vals)) + '"' + (dice ? ' data-dice="1"' : '') + ' aria-label="' + esc(aria) + '" aria-valuemin="0" aria-valuemax="' + (texts.length - 1) + '" aria-valuenow="' + i + '" aria-valuetext="' + esc(texts[i]) + '">' +
+  '<i class="dwp"></i>' + texts.map((t, j) => '<span class="dwi' + (j === i ? ' cur' : '') + (t.length > 3 ? ' sm' : '') + '" aria-hidden="true">' + esc(t) + '</span>').join('') + '<i class="dwp"></i></div></div></div>';
+const MH_DIE_ICON = '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="1.5" width="13" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="5.3" cy="5.3" r="1.4" fill="currentColor"/><circle cx="10.7" cy="10.7" r="1.4" fill="currentColor"/><circle cx="8" cy="8" r="1.4" fill="currentColor"/></svg>';
 function whHtml(id, key, o, label, aria){
-  const vals = mhWhVals(key, o[key]), i = Math.max(0, vals.findIndex(x => String(x) === String(o[key]))), texts = vals.map(v => mhWhTxt(key, v));
-  return '<div class="dw"><span class="dwl" aria-hidden="true">' + esc(label) + '</span><div class="dwb"><div class="dwv" role="spinbutton" tabindex="0" data-k="' + esc(id) + '" data-wh="' + esc(id) + '" data-i="' + i + '" data-vals="' + esc(JSON.stringify(vals)) + '" aria-label="' + esc(aria) + '" aria-valuemin="0" aria-valuemax="' + (texts.length - 1) + '" aria-valuenow="' + i + '" aria-valuetext="' + esc(texts[i]) + '">' +
-    '<i class="dwp"></i>' + texts.map((t, j) => '<span class="dwi' + (j === i ? ' cur' : '') + (t.length > 3 ? ' sm' : '') + (t === MH_OTHER ? ' oth' : '') + '" aria-hidden="true">' + esc(t) + '</span>').join('') + '<i class="dwp"></i></div></div></div>';
+  const vals = mhWhVals(key, o[key]), i = Math.max(0, vals.findIndex(x => String(x) === String(o[key]))), texts = vals.map(v => mhWhTxt(key, v)), dice = key === 'A' || key === 'D';
+  return whCol(id, dice ? '<button class="dwl dwd" data-mh="dice" data-wh="' + esc(id) + '" aria-label="' + esc(aria) + ': dice (D3 or D6, plus a number)">' + esc(label) + MH_DIE_ICON + '</button>' : '<span class="dwl" aria-hidden="true">' + esc(label) + '</span>',
+    vals, texts, i, aria + (dice ? '; Enter: dice' : ''), dice);
 }
-// a wheel stopped on row i: the value set (the "…" row of A or D: the picker, to type one; the wheel goes back to the value set)
+// a wheel stopped on row i: the value set (a wheel of the dice builder: its part of the dice, the preview)
 function whSet(el, i){
-  const [kind, id, key] = el.dataset.wh.split(':'), o = (kind === 'w' ? mhS.weapons : mhS.defender.groups).find(x => x.id === id);
   const vals = JSON.parse(el.dataset.vals || '[]'), v = vals[i];
-  if(!o || v === undefined) return;
-  if(v === MH_OTHER){ el.scrollTo({ top:+el.dataset.i * WH_ROW, behavior:'smooth' }); mhPicker(key, o[key], x => { o[key] = mhVal(key, x); }); return; }
+  if(v === undefined) return;
+  if(el.dataset.wh.startsWith('dice:')){ el.dataset.i = i; if(mhDiceB){ mhDiceB[el.dataset.wh.slice(5)] = v; mhDicePreview(); } return; }
+  const [kind, id, key] = el.dataset.wh.split(':'), o = (kind === 'w' ? mhS.weapons : mhS.defender.groups).find(x => x.id === id);
+  if(!o) return;
   el.dataset.i = i; o[key] = mhVal(key, v);
   mhRedraw();
+}
+/* ---- the dice builder (A and D): how many dice, D3 or D6, plus what: three small wheels and the value they make, Done or Cancel. Flat
+   numbers stay on the weapon's wheel. It gives what calc2.js parseDice reads: "D6", "2D3+1" … (verify/calc2-test.js: every one) ---- */
+let mhDiceB = null;
+const MH_DB = { n:[1, 2, 3, 4], f:[3, 6], k:mhRange(0, 6) };
+const mhDiceTxt = b => Calc2.diceText({ n:b.n, f:b.f, k:b.k });
+function mhDicePreview(){ const p = $('#mhDPrev'); if(p && mhDiceB) p.textContent = mhDiceTxt(mhDiceB); }
+function mhDiceOpen(wh){
+  const [kind, id, key] = String(wh).split(':'), o = kind === 'w' && mhS.weapons.find(x => x.id === id);
+  if(!o || !['A', 'D'].includes(key)) return;
+  const d = Calc2.parseDice(o[key]), dice = d && d.n;
+  mhDiceB = { wh, key, n:dice ? Math.max(1, Math.min(4, d.n)) : 1, f:dice ? d.f : 6, k:dice ? Math.max(0, Math.min(6, d.k)) : 0 };
+  const col = (p, label, texts) => whCol('dice:' + p, '<span class="dwl" aria-hidden="true">' + label + '</span>', MH_DB[p], texts, MH_DB[p].indexOf(mhDiceB[p]), label);
+  openSheet('Damage calculator', (key === 'A' ? 'Attacks' : 'Damage') + ': dice', '<div class="mh-db">' +
+    '<div class="mh-dprev" id="mhDPrev" aria-live="polite">' + esc(mhDiceTxt(mhDiceB)) + '</div>' +
+    '<div class="dws three" role="group" aria-label="Dice">' + col('n', 'Dice', MH_DB.n.map(String)) + col('f', 'Die', ['D3', 'D6']) + col('k', 'Plus', MH_DB.k.map(v => '+' + v)) + '</div>' +
+    '<p class="mh-psub">D3: a D6 halved, rounding up (1-2, 3-4, 5-6). A plain number: on the weapon’s wheel.</p>' +
+    '<div class="mh-dbtns"><button class="mh-btn" data-close>Cancel</button><button class="mh-btn pri" data-mh="diceDone">Done</button></div></div>');
+  whInit($('#sheetIn'));
+}
+function mhDiceDone(){
+  const b = mhDiceB; mhDiceB = null; if(!b) return closeSheet();
+  const [, id, key] = b.wh.split(':'), o = mhS.weapons.find(x => x.id === id);
+  if(o) o[key] = mhDiceTxt(b);
+  closeSheet(); mhRedraw();
 }
 function whInit(root){
   for(const el of (root || document).querySelectorAll('.dwv[data-wh]')){
@@ -2443,10 +2478,13 @@ function whInit(root){
     el.addEventListener('scrollend', () => later(40));
     el.addEventListener('pointerdown', () => { held = true; });
     for(const ev of ['pointerup', 'pointercancel', 'touchend']) el.addEventListener(ev, () => { held = false; later(180); }, { passive:true });
-    el.addEventListener('keydown', e => { const d = { ArrowUp:-1, ArrowLeft:-1, ArrowDown:1, ArrowRight:1, PageUp:-5, PageDown:5 }[e.key];
+    el.addEventListener('keydown', e => { const d = { ArrowUp:1, ArrowRight:1, ArrowDown:-1, ArrowLeft:-1, PageUp:5, PageDown:-5 }[e.key];   // (the old wheels' keys: up goes to the next value)
       let i = at(); if(e.key === 'Home') i = 0; else if(e.key === 'End') i = rows.length - 1; else if(d) i = Math.max(0, Math.min(rows.length - 1, i + d)); else return;
       e.preventDefault(); el.scrollTo({ top:i * WH_ROW, behavior:'smooth' }); later(400); });
-    el.addEventListener('click', e => { const r = e.target.closest('.dwi'); if(r){ el.scrollTo({ top:rows.indexOf(r) * WH_ROW, behavior:'smooth' }); later(400); } });
+    if(el.dataset.dice) el.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); mhDiceOpen(el.dataset.wh); } });
+    el.addEventListener('click', e => { const r = e.target.closest('.dwi'); if(!r) return; const j = rows.indexOf(r);
+      if(j === at() && j === +el.dataset.i && el.dataset.dice && !el._moving){ mhDiceOpen(el.dataset.wh); return; }   // (A or D: the value set, tapped: the dice builder)
+      el.scrollTo({ top:j * WH_ROW, behavior:'smooth' }); later(400); });
   }
 }
 // a wheel kept through a redraw takes the value the state has now, unless it is turning; its rows changed (a value typed): drawn again
@@ -2580,17 +2618,15 @@ function mhInputsHtml(){
     Df.groups.map((g, i) => mhOpt('Feel No Pain vs mortal wounds' + (Df.groups.length > 1 ? '<small>' + esc(mhGName(g, i)) + '</small>' : ''), mhSeg('gSet', 'data-i="' + i + '" data-key="fnpM"', [[0, '–']].concat(mhRange(2, 6).map(v => [v, v + '+'])), g.fnpM), true)).join('') +
     (Df.groups.length > 1 ? mhOpt('Allocation order<small>CHARACTER groups always last</small>', mhSeg('dSet', 'data-key="order"', [['auto', 'Best'], ['listed', 'As listed']], Df.order)) : '') +
     mhOpt('Command Re-roll<small>one save roll</small>', mhSel('dCr', defCr, Df.cr, 'Defender’s Command Re-roll')) +
-    '<p class="mh-note">Save roll modifiers are added up with no cap: Core Rules 02.02.01 caps hit and wound rolls only. An unmodified 1 always fails.</p>';
+    '<p class="mh-note">Core Rules 02.02.01: “Hit rolls and wound rolls can never be modified by more than -1 or +1.” GW gives no such cap for save rolls: the save roll modifiers are added up as they are. An unmodified 1 always fails.</p>';
   return '<section data-k="att" aria-labelledby="mhA">' + mhBand('mhA', 'Attacker', mhS.weapons.length < 12 ? '<button class="mh-add" data-mh="wAdd"><span class="pl">+</span>Weapon</button>' : '') + '<div class="mh-panel" data-k="ap">' +
     mhS.weapons.map(mhWeaponLine).join('') + mhFold('unit', 'Unit rolls', aOn, unit) + '</div></section>' +
     '<section data-k="def" aria-labelledby="mhD">' + mhBand('mhD', 'Target', Df.groups.length < 6 ? '<button class="mh-add" data-mh="gAdd"><span class="pl">+</span>Group</button>' : '') + '<div class="mh-panel" data-k="dp">' +
     Df.groups.map(mhGroupLine).join('') + mhFold('def', 'Target rules', dOn, def) + '</div></section>';
 }
 
-/* ---- the picker: a popup of values, or one typed (the A and D wheels' last row; the abilities with a value) ---- */
+/* ---- the picker: a popup of values (the abilities with a value) ---- */
 const MH_PICK = {
-  A:{ t:'Attacks (A)', sub:'a number or dice: D3, D6, 2D6, D6+1 …', opts:[1, 2, 3, 4, 5, 6, 8, 10, 12, 'D3', 'D6', 'D3+1', 'D3+3', 'D6+1', 'D6+2', 'D6+3', '2D6', '3D3'].map(v => [v, v]), custom:'dice' },
-  D:{ t:'Damage (D)', sub:'a number or dice', opts:[1, 2, 3, 4, 5, 6, 'D3', 'D6', 'D3+1', 'D3+2', 'D6+1', 'D6+2', 'D3+3', 'D6+3', '2D6', '3D3'].map(v => [v, v]), custom:'dice' },
   sustained:{ t:'Sustained Hits X', sub:'extra hits for each critical hit (24.36)', opts:[['', 'Off'], ['1', '1'], ['2', '2'], ['3', '3'], ['D3', 'D3']] },
   blast:{ t:'Blast X', sub:'X more attacks per weapon for every 5 models in the target (24.05)', opts:[[0, 'Off'], [1, 'Blast'], [2, '2'], [3, '3']] },
   melta:{ t:'Melta X', sub:'the target within half range: +X Damage (24.25)', opts:[[0, 'Off']].concat(mhRange(1, 6).map(v => [v, v])) },
@@ -2600,11 +2636,7 @@ let mhSheetCb = null;
 function mhPicker(key, cur0, cb){
   const P = MH_PICK[key]; mhSheetCb = cb;
   openSheet('Damage calculator', P.t, '<p class="mh-psub">' + (P.sub || '') + '</p>' +
-    '<div class="mh-grid">' + P.opts.map(([v, t]) => '<button class="' + (String(v) === String(cur0) ? 'on' : '') + (/^(Off|None)$/.test(t) ? ' off' : '') + '" data-mh="sheetPick" data-val="' + esc(v) + '" aria-pressed="' + (String(v) === String(cur0)) + '">' + esc(t) + '</button>').join('') + '</div>' +
-    (P.custom ? '<form class="mh-custom"><input id="mhIn1" inputmode="text" autocomplete="off" autocapitalize="characters" placeholder="e.g. 2D3+1" aria-label="Other value"><button class="mh-btn" type="submit">Set</button></form><div class="mh-err" id="mhErr"></div>' : ''));
-  const f = document.querySelector('#sheetIn form.mh-custom');
-  if(f) f.onsubmit = e => { e.preventDefault(); const v = $('#mhIn1').value.trim();
-    const d = Calc2.parseDice(v); if(!d){ $('#mhErr').textContent = 'Write it like 3, D6, 2D6 or D3+1.'; return; } mhPickDone(Calc2.diceText(d)); };
+    '<div class="mh-grid">' + P.opts.map(([v, t]) => '<button class="' + (String(v) === String(cur0) ? 'on' : '') + (/^(Off|None)$/.test(t) ? ' off' : '') + '" data-mh="sheetPick" data-val="' + esc(v) + '" aria-pressed="' + (String(v) === String(cur0)) + '">' + esc(t) + '</button>').join('') + '</div>');
 }
 function mhPickDone(v){ const cb = mhSheetCb; mhSheetCb = null; if(cb) cb(v); closeSheet(); mhRedraw(); }
 
@@ -2828,7 +2860,7 @@ function mhPlanHtml(r){
   if(P.def.type !== 'off') items.push('<b>Defender’s Command Re-roll</b>: ' + (P.def.type === 'first' ? 'the first save that fails' : 'a failed save against ' + esc(W[P.def.w] ? W[P.def.w].name : '?')) + (r.auto.def ? ' (picked as best for the defender)' : '') + '; the lowest save die, re-rolled when it would fail.');
   if(r.groups.length > 1) items.push('<b>Allocation order</b>: ' + P.order.map(i => esc(r.groups[i].name)).join(' → ') + (mhS.defender.order === 'auto' ? ' (the order that loses the fewest models)' : '') + '. The same order for every weapon; mortal wounds follow it too (06.02).');
   items.push('Weapons are resolved in the order listed; [LETHAL HITS] is always taken; [MELTA] means the target is within half range; cover worsens BS by 1 for ranged weapons (13.08), [IGNORES COVER] removes it unless the target has Stealth (24.18, Dec 2026 errata).');
-  items.push('Hit and wound roll modifiers: the unit’s and the weapon’s added up, then kept within −1 to +1 (02.02.01: “Hit rolls and wound rolls can never be modified by more than -1 or +1”). BS/WS improved or worsened by any amount, cover’s worsening included, then kept within 2+ to 6+ (“BS cannot be 1+ (or better) or 7+ (or worse)”). Save roll modifiers have no cap. Critical hits and wounds count the unmodified roll; an unmodified 1 always fails (05.01, 05.02).');
+  items.push('Hit and wound roll modifiers: the unit’s and the weapon’s added up, then kept within −1 to +1 (02.02.01: “Hit rolls and wound rolls can never be modified by more than -1 or +1”). BS/WS improved or worsened by any amount, cover’s worsening included, then kept within 2+ to 6+ (“BS cannot be 1+ (or better) or 7+ (or worse)”). GW gives no such cap for save rolls: save roll modifiers are added up as they are. Critical hits and wounds count the unmodified roll; an unmodified 1 always fails (05.01, 05.02).');
   if(W.some(w => w.rrHit === 'crit' || w.rrWound === 'crit')) items.push('“Non-crits”: every hit or wound roll that is not a critical is re-rolled, successes too; a die is never re-rolled twice (01.05.02), so nothing is left for a one-die re-roll on those rolls.');
   if(mhS.defender.dMinus) items.push('−1 Damage is taken off every attack’s Damage, the mortal wounds of [DEVASTATING WOUNDS] included, never below 1.');
   items.push('“Auto” tries every weapon and roll for a single re-roll and keeps the one that destroys the most models on average (the defender: the fewest). At the table you choose after seeing the dice, so you can do slightly better than this.');
@@ -2861,6 +2893,8 @@ function mhFixRefs(){ const A = mhS.attacker, Df = mhS.defender; if(!['off', 'au
 function mhClick(el){
   const ds = el.dataset, a = ds.mh, i = +ds.i, key = ds.key, W = mhS.weapons, G = mhS.defender.groups;
   if(a === 'sheetPick') return mhPickDone(ds.val);
+  if(a === 'dice') return mhDiceOpen(ds.wh);
+  if(a === 'diceDone') return mhDiceDone();
   if(a === 'pickAb'){ const w = W[i]; mhPicker(key, w[key], v => { w[key] = mhVal(key, v); }); return; }
   // [ANTI]: off → on at 4+; on → its Y+ (or Off) picked
   if(a === 'anti'){ const w = W[i]; if(!w.anti){ w.anti = 4; return mhRedraw(); } mhPicker('anti', w.anti, v => { w.anti = +v; }); return; }
@@ -5041,7 +5075,7 @@ function showEnhancement(key){
 (() => {
   const sh = $('#sheet');
   let y0 = null, dy = 0;
-  sh.addEventListener('touchstart', e => { y0 = $('#sheetIn').scrollTop <= 0 ? e.touches[0].clientY : null; dy = 0; }, { passive:true });
+  sh.addEventListener('touchstart', e => { y0 = $('#sheetIn').scrollTop <= 0 && !e.target.closest('.dwv') ? e.touches[0].clientY : null; dy = 0; }, { passive:true });   // (a wheel in the popup, the dice builder's, turns; it does not drag the popup)
   sh.addEventListener('touchmove', e => {
     if(y0 == null) return;
     dy = e.touches[0].clientY - y0;
