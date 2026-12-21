@@ -782,11 +782,9 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
   // - calc-wheel: a row of a wheel tapped (S 8) is the value set, shown in the middle row, kept, and changes the answer; the arrow keys turn a
   //   wheel (role spinbutton); a wheel still turning is not interrupted when the screen is drawn again (a chip tapped meanwhile): the same
   //   element, and its value taken
-  // - calc-dice: the A wheel's dice button opens the dice builder (three wheels: dice, die, plus; the value they make, large); 2 · D6 · +1
-  //   and Done: the weapon's A is 2D6+1, the engine's input too, the A wheel shows it, the answer is calc2.js's; opened again (by tapping
-  //   the value set) and Cancel: nothing changed; the popup fits without sideways scroll; its wheels take the arrow keys as the others; a flick
-  //   then Done at once saves what the wheels and the preview show then, and focus is back on the A wheel; the popup's Close is hidden while
-  //   the builder is open (Cancel discards), back for the next popup; opened on D6-1 it says it can't build it, and Cancel keeps it
+  // - calc-dice: A and D are two wheels each (dice — D3 … 6D6, and a number): 2D6 then +3 tapped gives A 2D6+3, the engine's input too, the
+  //   value in the label, the answer calc2.js's; — then 12 gives a flat 12; ArrowUp 13; values kept from an earlier screen (5D3, D6-1) load
+  //   unchanged over a reload, shown on the wheels as they are, and said under the weapon; D3+7 is on the wheels (no note)
   // - calc-migrate: a state kept by the earlier screen (two weapons, a +2 hit modifier, no critical thresholds) loads with its weapons, the
   //   modifier within −1…+1 and criticals on 6+; one that is not a state this screen wrote loads the fresh one
   // - calc-chip: an ability chip tapped is pressed (aria-pressed), and the answer changes; tapped again, the answer is back; the −1 Damage chip
@@ -841,66 +839,41 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       // a redraw while the A wheel turns (Lethal Hits tapped): the same wheel, still turning, and its value taken once it stops
       const turn = await page.evaluate(s => { const el = document.querySelector(s); el.__probe = 1; const i = [...el.querySelectorAll('.dwi')].findIndex(r => r.textContent === '3');
         el.scrollTo({ top:i * WH_ROW, behavior:'smooth' }); navAt = -1e9; document.querySelector('#mh [data-mh="flag"][data-i="0"][data-key="lethal"]').click();
-        return { same:document.querySelector(s) === el, lethal:mhS.weapons[0].lethal }; }, wheel('A'));
+        return { same:document.querySelector(s) === el, lethal:mhS.weapons[0].lethal }; }, wheel('A:n'));
       await page.waitForFunction(() => mhS.weapons[0].A === '3', null, { timeout:10000, polling:50 }).catch(() => {}); await settle();
-      const t2 = await page.evaluate(s => ({ probe:document.querySelector(s).__probe, A:mhS.weapons[0].A }), wheel('A'));
+      const t2 = await page.evaluate(s => ({ probe:document.querySelector(s).__probe, A:mhS.weapons[0].A }), wheel('A:n'));
       if(!turn.same || !turn.lethal || t2.probe !== 1 || t2.A !== '3') fail('calc-wheel', A, 'a redraw while A turns', JSON.stringify({ turn, t2 }));
-      await page.evaluate(() => { navAt = -1e9; mhS.weapons[0].lethal = false; mhS.weapons[0].A = '2'; mhRedraw(); }); await settle(); await still(wheel('A'));
+      await page.evaluate(() => { navAt = -1e9; mhS.weapons[0].lethal = false; mhS.weapons[0].A = '2'; mhRedraw(); }); await settle(); await still(wheel('A:n'));
     }
-    // the dice builder: 2 · D6 · +1, Done; then Cancel
-    { const sw = p => '#sheetIn .dwv[data-wh="dice:' + p + '"]';
-      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="dice"][data-wh^="w:"][data-wh$=":A"]').click(); });
-      await page.waitForFunction(() => !!document.querySelector('#sheetIn #mhDPrev'), null, { timeout:10000, polling:50 }).catch(() => {});
-      const o1 = await page.evaluate(() => ({ open:!$('#sheetHost').hidden, prev:($('#mhDPrev') || {}).textContent, wheels:document.querySelectorAll('#sheetIn .dwv[role="spinbutton"]').length,
-        wide:Math.max(0, ...[...document.querySelectorAll('#sheetIn *')].map(e => Math.ceil(e.getBoundingClientRect().right) - innerWidth)) }));
-      for(const [p, t] of [['n', '2'], ['f', 'D6'], ['k', '+1']]){
-        await page.evaluate(([s, t]) => { navAt = -1e9; [...document.querySelector(s).querySelectorAll('.dwi')].find(r => r.textContent === t).click(); }, [sw(p), t]);   // (navAt: a tap just after the popup opened is dropped on purpose)
-        await page.waitForTimeout(600); await still(sw(p)); }
-      await page.waitForFunction(() => ($('#mhDPrev') || {}).textContent === '2D6+1', null, { timeout:10000, polling:50 }).catch(() => {});
-      const prev = await page.evaluate(() => ($('#mhDPrev') || {}).textContent);
-      // its wheels' keys as the others': ArrowUp on Plus → 2D6+2, ArrowDown → 2D6+1
-      const key = async k => { await page.evaluate(([s, k]) => { const el = document.querySelector(s); el.focus(); el.dispatchEvent(new KeyboardEvent('keydown', { key:k, bubbles:true })); }, [sw('k'), k]); await page.waitForTimeout(600); await still(sw('k')); return page.evaluate(() => ($('#mhDPrev') || {}).textContent); };
-      const up = await key('ArrowUp'), down = await key('ArrowDown');
-      if(up !== '2D6+2' || down !== '2D6+1') fail('calc-dice', A, 'the builder\'s arrow keys', JSON.stringify({ up, down }));
-      await page.evaluate(() => { navAt = -1e9; document.querySelector('#sheetIn [data-mh="diceDone"]').click(); }); await settle(); await still(wheel('A'));
-      const d = await page.evaluate(s => ({ shut:$('#sheetHost').hidden, A:mhS.weapons[0].A, input:mhInput().weapons[0].A, parsed:!!Calc2.parseDice(mhInput().weapons[0].A), shown:(document.querySelector(s + ' .dwi.cur') || {}).textContent,
-        big:(document.querySelector('#mhResult .mh-hero .big b') || {}).textContent, want:(Math.round(Calc2.evaluate(mhInput()).mean.models * 10) / 10).toFixed(1) }), wheel('A'));
-      if(!o1.open || o1.wheels !== 3 || o1.prev !== 'D6' || o1.wide > 0 || prev !== '2D6+1' || !d.shut || d.A !== '2D6+1' || d.input !== '2D6+1' || !d.parsed || d.shown !== '2D6+1' || d.big !== d.want)
-        fail('calc-dice', A, '2 · D6 · +1, Done', JSON.stringify({ o1, prev, d }));
-      // opened by tapping the value set; 3 dice, Cancel: unchanged
-      await page.waitForTimeout(400);
-      await page.evaluate(s => { navAt = -1e9; document.querySelector(s + ' .dwi.cur').click(); }, wheel('A'));
-      await page.waitForFunction(() => !!document.querySelector('#sheetIn #mhDPrev'), null, { timeout:10000, polling:50 }).catch(() => {});
-      const o2 = await page.evaluate(() => ($('#mhDPrev') || {}).textContent);
-      await page.evaluate(s => { navAt = -1e9; [...document.querySelector(s).querySelectorAll('.dwi')].find(r => r.textContent === '3').click(); }, sw('n')); await page.waitForTimeout(600); await still(sw('n'));
-      const p3 = await page.evaluate(() => ($('#mhDPrev') || {}).textContent);
-      await page.evaluate(() => { navAt = -1e9; document.querySelector('#sheetIn [data-close]').click(); }); await settle();
-      const c = await page.evaluate(() => ({ shut:$('#sheetHost').hidden, A:mhS.weapons[0].A }));
-      if(o2 !== '2D6+1' || p3 !== '3D6+1' || !c.shut || c.A !== '2D6+1') fail('calc-dice', A, 'Cancel', JSON.stringify({ o2, p3, c }));
-      // a flick, then Done at once (120 ms): what is saved is what the wheels and the preview show at that moment; focus back on the A wheel;
-      // the popup's own Close hidden (Cancel is the way to discard), shown again for the next popup
-      await page.evaluate(s => { navAt = -1e9; document.querySelector(s).focus(); document.querySelector(s).dispatchEvent(new KeyboardEvent('keydown', { key:'Enter', bubbles:true })); }, wheel('A'));
-      await page.waitForFunction(() => !!document.querySelector('#sheetIn #mhDPrev'), null, { timeout:10000, polling:50 }).catch(() => {});
-      const foot = await page.evaluate(() => { const f = document.querySelector('#sheet .sh-foot'); return !!f && !f.getClientRects().length; });
-      await page.evaluate(s => document.querySelector(s).scrollTo({ top:5 * WH_ROW, behavior:'smooth' }), sw('k'));
-      await page.waitForTimeout(120);
-      const fl = await page.evaluate(s => { const el = document.querySelector(s), rows = el.querySelectorAll('.dwi'), mid = rows[Math.round(el.scrollTop / WH_ROW)].textContent, prev = $('#mhDPrev').textContent;
-        navAt = -1e9; document.querySelector('#sheetIn [data-mh="diceDone"]').click(); return { mid, prev, A:mhS.weapons[0].A, focus:(document.activeElement && document.activeElement.dataset || {}).wh || document.activeElement.tagName }; }, sw('k'));
-      if(!foot || fl.A !== fl.prev || fl.A !== '2D6' + (fl.mid === '+0' ? '' : fl.mid) || !/^w:.*:A$/.test(fl.focus)) fail('calc-dice', A, 'a flick, then Done', JSON.stringify({ foot, fl }));
-      await settle();
-      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="pickAb"][data-i="0"][data-key="sustained"]').click(); });
-      const foot2 = await page.evaluate(() => { const f = document.querySelector('#sheet .sh-foot'); return !!f && !!f.getClientRects().length; });
-      await page.evaluate(() => closeSheet());
-      if(!foot2) fail('calc-dice', A, 'Close after the builder', 'the next popup has no Close');
-      // opened on dice it cannot make (D6-1): it says so; Cancel keeps it
-      await page.evaluate(() => { mhS.weapons[0].D = 'D6-1'; mhRedraw(); }); await settle();
-      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="dice"][data-wh^="w:"][data-wh$=":D"]').click(); });
-      await page.waitForFunction(() => !!document.querySelector('#sheetIn #mhDPrev'), null, { timeout:10000, polling:50 }).catch(() => {});
-      const note = await page.evaluate(() => (document.querySelector('#sheetIn .mh-dnote') || {}).textContent || '');
-      await page.evaluate(() => { navAt = -1e9; document.querySelector('#sheetIn [data-close]').click(); });
-      const kd = await page.evaluate(() => mhS.weapons[0].D);
-      if(!/^D6-1 can’t be built here; Done replaces it, Cancel keeps it\.$/.test(note) || kd !== 'D6-1') fail('calc-dice', A, 'opened on D6-1', JSON.stringify({ note, kd }));
-      await page.evaluate(() => { mhS.weapons[0].A = '2'; mhS.weapons[0].D = '1'; mhRedraw(); }); await settle(); await still(wheel('A')); }
+    // A and D, each two wheels (dice, number): 2D6+3, then flat 12, the arrow keys; legacy values kept as they are, said
+    { const tap = async (k, t) => { await page.evaluate(([s, t]) => { navAt = -1e9; const r = [...document.querySelector(s).querySelectorAll('.dwi')].find(r => r.textContent === t); if(r) r.click(); }, [wheel(k), t]);
+        await page.waitForTimeout(700); await settle(); await still(wheel(k)); };
+      const read = () => page.evaluate(() => { const lab = k => (document.querySelector('#mh [data-wline="0"] .dwpair .dwv[data-wh$=":' + k + ':d"]').closest('.dwpair').querySelector('.dwl b') || {}).textContent;
+        const cur = s => (document.querySelector('#mh [data-wline="0"] .dwv[data-wh$="' + s + '"] .dwi.cur') || {}).textContent;
+        return { A:mhS.weapons[0].A, D:mhS.weapons[0].D, inA:mhInput().weapons[0].A, inD:mhInput().weapons[0].D, labA:lab('A'), labD:lab('D'), Ad:cur(':A:d'), An:cur(':A:n'), Dd:cur(':D:d'), Dn:cur(':D:n'),
+          odd:(document.querySelector('#mh [data-wline="0"] .mh-odd') || {}).textContent || '', big:(document.querySelector('#mhResult .mh-hero .big b') || {}).textContent,
+          want:(Math.round(Calc2.evaluate(mhInput()).mean.models * 10) / 10).toFixed(1) }; });
+      await tap('A:d', '2D6'); await tap('A:n', '+3');
+      const r1 = await read();
+      if(r1.A !== '2D6+3' || r1.inA !== '2D6+3' || r1.labA !== '2D6+3' || r1.Ad !== '2D6' || r1.An !== '+3' || r1.odd || r1.big !== r1.want) fail('calc-dice', A, 'A 2D6+3 by the wheels', JSON.stringify(r1));
+      await tap('A:d', '—'); await tap('A:n', '12');
+      const r2 = await read();
+      if(r2.A !== '12' || r2.inA !== '12' || r2.labA !== '12' || r2.Ad !== '—' || r2.An !== '12' || r2.big !== r2.want) fail('calc-dice', A, 'A flat 12 by the wheels', JSON.stringify(r2));
+      await page.evaluate(s => { const el = document.querySelector(s); el.focus(); el.dispatchEvent(new KeyboardEvent('keydown', { key:'ArrowUp', bubbles:true })); }, wheel('A:n'));
+      await page.waitForFunction(() => mhS.weapons[0].A === '13', null, { timeout:10000, polling:50 }).catch(() => {}); await settle();
+      const r3 = await read();
+      if(r3.A !== '13') fail('calc-dice', A, 'A arrow up from 12', JSON.stringify(r3));
+      // legacy values (typed at 7d256a3, or odd): loaded unchanged over a reload, shown as they are on the wheels, said under the weapon
+      await page.evaluate(() => { mhS.weapons[0].A = '5D3'; mhS.weapons[0].D = 'D6-1'; mhSave(); });
+      await page.reload(); await page.evaluate(() => document.fonts.ready);
+      await page.evaluate(A => { hideSheet(); go({ s:'damage', army:A }); }, A); await settle();
+      const r4 = await read();
+      if(r4.A !== '5D3' || r4.D !== 'D6-1' || r4.inA !== '5D3' || r4.inD !== 'D6-1' || r4.labA !== '5D3' || r4.labD !== 'D6-1' || r4.Ad !== '5D3' || r4.An !== '+0' || r4.Dd !== 'D6' || r4.Dn !== '−1' ||
+        !/A 5D3 and D D6-1: kept as they are/.test(r4.odd) || r4.big !== r4.want) fail('calc-dice', A, 'legacy 5D3, D6-1', JSON.stringify(r4));
+      await page.evaluate(() => { mhS.weapons[0].A = 'D3+7'; mhS.weapons[0].D = '1'; mhRedraw(); }); await settle();
+      const r5 = await read();
+      if(r5.A !== 'D3+7' || r5.labA !== 'D3+7' || r5.Ad !== 'D3' || r5.An !== '+7' || r5.odd) fail('calc-dice', A, 'D3+7', JSON.stringify(r5));
+      await page.evaluate(() => { mhS.weapons[0].A = '2'; mhS.weapons[0].D = '1'; mhRedraw(); }); await settle(); await still(wheel('A:n')); }
     // a chip
     { const b0 = (await answer()).big;
       await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="flag"][data-i="0"][data-key="lethal"]').click(); }); await settle();

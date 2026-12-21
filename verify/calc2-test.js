@@ -284,16 +284,23 @@ const ev = (weapons, groups, att, def) => C.evaluate({ weapons, attacker:att || 
   near(ev([W({ count:60, skill:4, skillMod:'1' })], [G({ n:100 })], { skillMod:0 }).pools[0].hits, 40, 1e-9, 'contract: skillMod as text');
   near(ev([W({ skill:4, lethal:true, rrHit:'unit' })], [G({ n:10 })], { rrHit:'crit' }).pools[0].crits, 11 / 36, 1e-12, 'contract: re-roll non-crits, the unit\'s');
   near(ev([W({ skill:4, rrHit:'often' })], [G({ n:10 })]).pools[0].hits, 1 / 2, 1e-12, 'contract: an unknown re-roll mode is none');
-  // the dice builder (A and D): 1-4 dice, D3 or D6, +0…+6 (app.html MH_DB), its text by diceText: every one parses back to itself, and
-  // as A and as D its mean is n × (2 or 3.5) + k (the mean of D3 is 2: 1-2, 3-4, 5-6)
-  { let bad = [];
-    for(const n of [1, 2, 3, 4]) for(const f of [3, 6]) for(let k = 0; k <= 6; k++){
+  // A and D on the page: two wheels each (app.html MH_PD, MH_PFLAT, MH_PPLUS): dice —, D3, D6, 2D3, 2D6, 3D3, 3D6, 4D6, 5D6, 6D6 and a
+  // number: with no dice the value (A 1-40, D 1-20), with dice +0…+10. Every value they make, as the page writes it (diceText): parses back
+  // to itself, and as A and as D gives the exact mean (n × 2 or 3.5 + k; a flat number itself)
+  { const bad = []; let n0 = 0;
+    const PD = [[0, 0], [1, 3], [1, 6], [2, 3], [2, 6], [3, 3], [3, 6], [4, 6], [5, 6], [6, 6]];
+    for(const [n, f] of PD) for(const k of n ? Array.from({ length:11 }, (x, i) => i) : Array.from({ length:40 }, (x, i) => i + 1)){
+      n0++;
       const t = C.diceText({ n, f, k }), d = C.parseDice(t), m = n * (f === 3 ? 2 : 3.5) + k;
-      if(!d || d.n !== n || d.f !== f || d.k !== k || C.diceText(d) !== t) { bad.push(t); continue; }
-      const r = ev([W({ torrent:true, S:8, A:t, D:t })], [G({ n:100, W:100, T:4 })]);
-      if(Math.abs(r.pools[0].attacks - m) > 1e-9 || Math.abs(C.summarize(r).weapons[0].dmgMean - m) > 1e-9) bad.push(t + ' mean');
+      if(!d || d.n !== n || (n && d.f !== f) || d.k !== k || C.diceText(d) !== t){ bad.push(t); continue; }
+      const p = ev([W({ torrent:true, S:8, A:t, D:(n || k <= 20) ? t : '1' })], [G({ n:300, W:400, T:4 })]), sm = C.summarize(p).weapons[0];
+      if(Math.abs(p.pools[0].attacks - m) > 1e-9 || ((n || k <= 20) && Math.abs(sm.dmgMean - m) > 1e-9)) bad.push(t + ' mean');
     }
-    ok(!bad.length, 'dice builder: all 56 values parse and give their mean: ' + bad.join(', ')); }
+    ok(!bad.length && n0 === 9 * 11 + 40, 'A/D wheels: all ' + n0 + ' values parse and give their mean: ' + bad.join(', ')); }
+  // values kept from an earlier screen that the wheels show as they are: 5D3, D6-1, D3+12 parse to themselves and their mean
+  // (as D: D never less than 1, 02.02.01, so D6-1 is 1, 1, 2, 3, 4, 5: 16/6)
+  for(const [t, m] of [['5D3', 10], ['D6-1', 16 / 6], ['D3+12', 14]]){ const d = C.parseDice(t); ok(d && C.diceText(d) === t, 'kept value parses: ' + t);
+    near(C.summarize(ev([W({ torrent:true, S:8, D:t })], [G({ n:3, W:40, T:4 })])).weapons[0].dmgMean, m, 1e-9, 'kept value as D: ' + t); }
 }
 
 /* ---------- 2. brute force ---------- */

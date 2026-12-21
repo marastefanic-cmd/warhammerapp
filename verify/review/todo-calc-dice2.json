@@ -1,0 +1,38 @@
+[
+ {
+  "next": "a change to check (the owner, 21 Dec 2026, on the dice builder of build 2026-12-21.3: “the D6+X D3+X or no D anything in the damage and attack amount is a little iffy UI? doesnt allow for all possible options to setup? and also it can definitely be done better”)",
+  "kind": "change",
+  "where": "app.html whV, whCol, whPair, mhSplit, mhJoin, mhOdd, whSet, mhWeaponWheels, MH_PD/MH_PFLAT/MH_PPLUS, the .dwb.pair/.dwpair/.dws.ad/.mh-odd CSS; removed: the dice popup (mhDiceOpen/mhDiceDone/MH_DB), the die-icon labels, the hidden Close, the popup's wheel exception, MH_DICE and the A/D entries of MH_WH",
+  "change": "No popup: A and D are each two wheels side by side in one box with one highlight across both: dice (—, D3, D6, 2D3, 2D6, 3D3, 3D6, 4D6, 5D6, 6D6) and a number. With “—” the number is the value (A 1-40, D 1-20); with dice it is what is added, +0…+10. The label reads the value they make, e.g. “A 2D6+3”. Turning the dice from — to dice makes the number +0; from dice to — the number added becomes the value (at least 1); dice to dice keeps it. The value is written as calc2.js diceText writes it (D6, 2D6+3), which the engine reads. Each wheel is a spinbutton with the old arrow keys (ArrowUp to the next row)."
+ },
+ {
+  "next": "a decision to check (layout: two mock-ups)",
+  "kind": "decision",
+  "where": "app.html mhWeaponWheels; scratchpad calc-shots/dice2-one-390.png, dice2-one-320.png (chosen), dice2-two-390.png, dice2-two-320.png (rejected)",
+  "judgement": "Chosen: one row, Models · A (dice | number) · BS · S · AP · D (dice | number), A and D twice as wide (grid 1-2-1-1-1-2). Rejected: two rows (Models, BS, S, AP; then A and D as pairs). The one row reads left to right as the datasheet does, keeps the weapon line's height, and keeps both wheel lines and the target on the first screen at 390 and 320. The two rows add a 130px row, put the target's wheels under the answer bar at 320 (calc-first-screen would fail), and leave a hole beside the four. The cost of the one row: each half of a pair is about 31px wide at 320 (42px at 390), enough for “2D6”, “+10” at the wheels' 20px type; the wheels are turned by vertical swipes and 36px rows."
+ },
+ {
+  "next": "a finding to check (the A and D values on GW's datasheets)",
+  "kind": "decision",
+  "where": "verify/sources/catalog/*.json (13 faction catalogues, every datasheet row held to GW's datasheets by the gate), data.js, verify/.cache/waha/*.html",
+  "judgement": "A: flat 1-10, 12, 14, 15, 16, 18, 20, 30; D3, D3+1, D3+3, D3+6, D6, D6+1, D6+2, D6+3, D6+4, D6+6, 2D3, 2D6, 2D6+2, 3D3, 3D6, 3D6+3. D: flat 1-6, 8, 9, 10, 12; D3, D3+1, D3+2, D3+3, D6, D6+1, D6+2, D6+3, D6+4, D6+6, D6+8, 2D3. The Wahapedia pages add 2D6+3 (in a rule's text). No minus values (no D6-1), no more than 3 dice, no other forms (no D6×2, no D2). The wheels cover all of them and more (up to 6D6, +10, A 40, D 20)."
+ },
+ {
+  "next": "a decision to check (values the wheels lack)",
+  "kind": "decision",
+  "where": "app.html whPair, mhOdd, mhWeaponWheels (.mh-odd); mhMigrate (unchanged: values read with parseDice)",
+  "judgement": "A kept value the two wheels do not list (typed at 7d256a3 or earlier, e.g. 5D3, D6-1, D3+12, A 50) loads unchanged: its dice and its number are put on the wheels as they are (5D3 after 6D6; −1 before +0; 12 after +10), the label shows it, and a line under the weapon says e.g. “A 5D3 and D D6-1: kept as they are (not on the wheels’ list; turning a wheel changes it).” Nothing changes it until a wheel is turned. render.js checks 5D3 and D6-1 over a reload."
+ },
+ {
+  "next": "a change to check (the gate)",
+  "kind": "change",
+  "where": "verify/calc2-test.js 1c; verify/render.js calc-dice, calc-wheel",
+  "change": "calc2-test: every value the A/D wheels make (9 dice × +0…+10, and 1-40 flat: 139) parses back to itself and, as A and as D, gives the exact mean; 5D3, D6-1, D3+12 parse to themselves and give their mean as D (240 checks). render.js calc-dice: 2D6 then +3 tapped: mhS and the engine's input 2D6+3, the label 2D6+3, the answer calc2.js's; — then 12: flat 12; ArrowUp: 13; 5D3 and D6-1 over a reload: unchanged, shown on the wheels, the line under the weapon; D3+7: on the wheels, no line. calc-wheel turns the A number wheel (A:n). calc-first-screen unchanged and passing."
+ },
+ {
+  "next": "a note for the owner (not changed)",
+  "kind": "decision",
+  "where": "calc2.js build() (aD: diceDist(aD, 0))",
+  "judgement": "calc2.js lets a random A roll be 0 (D6-1 rolled 1), while D is never less than 1. GW 02.02.01 says “A cannot be less than 1” after modifiers. No GW datasheet has a minus A, so the wheels cannot make one; only a kept value could. Left as it was."
+ }
+]
