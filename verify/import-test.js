@@ -976,7 +976,7 @@ if(L('6-bigs')){
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
   // (Imperial Knights, catalogued since 13 Dec 2026, is held on this data.js, below: the fixture has its lists' rows of 11 Dec, not its catalogue)
   // (Chaos Knights, catalogued since 13 Dec 2026, the same: every enhancement of its read detachments placed on this data.js)
-  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons', 'chaos-space-marines', 'emperors-children', 'necrons', 'adeptus-mechanicus', 'orks'].includes(x.faction));
+  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons', 'chaos-space-marines', 'emperors-children', 'necrons', 'adeptus-mechanicus', 'orks', 'ultramarines'].includes(x.faction));
     // (Chaos Space Marines, catalogued since 14 Dec 2026: every enhancement placed. Pactbound Zealots' three marked ones, "HERETIC ASTARTES
     // TZEENTCH model only." and the like, on a datasheet with no mark of its own, that mark its Marks of Chaos keyword; Murdertalon Raiders'
     // two, "CHAOS LORD WITH JUMP PACK model only.", by the owner's ruling of 14 Dec 2026 (nameMeans), held in 7b'''')
@@ -999,6 +999,10 @@ if(L('6-bigs')){
     // Kill Kommanda's and Kaptin's Hat's "LEADER: …" lines on a Big Mek)
     { const okU = CA.unplaced(DL).filter(x => x.faction === 'orks').map(x => x.detachment + '/' + x.enhancement);
       ok(!okU.length, 'the unread enhancements of the Orks’ read detachments: none, got ' + JSON.stringify(okU)); }
+    // (Ultramarines, catalogued since 21 Dec 2026: every enhancement of its seventeen read detachments placed, Blade of Ultramar's four and the
+    // Space Marines codex's the Dark Angels' catalogue has too among them)
+    { const umU = CA.unplaced(DL).filter(x => x.faction === 'ultramarines').map(x => x.detachment + '/' + x.enhancement);
+      ok(!umU.length, 'the unread enhancements of the Ultramarines’ read detachments: none, got ' + JSON.stringify(umU)); }
     { const ckU = CA.unplaced(DL).filter(x => x.faction === 'chaos-knights');
       ok(!ckU.length, 'the unread enhancements of the Chaos Knights’ read detachments: none, got ' + JSON.stringify(ckU.map(x => x.detachment + '/' + x.enhancement))); }
     // (Thousand Sons, catalogued since 13 Dec 2026: every enhancement placed; Servants of Change's Thicket of Bladed Bone, "SPAWN unit only.",
@@ -1331,13 +1335,14 @@ if(L('6-bigs')){
 /* 7. the factions whose lists left the app (11 Dec 2026, the owner's "ship lists first") and have no catalogue yet: a phone import of any of them (WH_IMPORT.make on
    this data.js, the app's own path) refused with one message that names the faction and says it is not in the app yet; no crash, nothing
    built. Their exports are the test-only fixtures (verify/sources/fixtures/nr-json) */
-{ const IN_APP = 'Adeptus Custodes, Adeptus Mechanicus, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Necrons, Orks, Thousand Sons, Tyranids and World Eaters';
+{ const IN_APP = 'Adeptus Custodes, Adeptus Mechanicus, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Necrons, Orks, Thousand Sons, Tyranids, Ultramarines and World Eaters';
   ok(and(Object.values(DL.factions).map(f => f.name).sort()) === IN_APP, 'the factions the app imports are ' + IN_APP + ': got ' + and(Object.values(DL.factions).map(f => f.name).sort()));
   // (Emperor's Children back with its catalogue since 20 Dec 2026: its fixture export, defilers-and-friends, is held in 7b''''')
   // (Necrons back with its catalogue since 20 Dec 2026: its fixture export, u-w0t-m8, is held in 7b'''''' and is the built-in list again)
   // (Adeptus Mechanicus back with its catalogue since 20 Dec 2026: its fixture export, purge-goes-the-foe, is held in 7b''''''')
   // (Orks back with its catalogue since 21 Dec 2026: its fixture exports, shooty and simple-but-effective, are held in 7b'''''''')
-  for(const [id, fac] of [['nerf-when', 'Ultramarines']]){
+  // (Ultramarines back with its catalogue since 21 Dec 2026: its fixture export, nerf-when, is held in 7b''''''''')
+  for(const [id, fac] of []){
     const want = ['faction ' + fac + ' is not in the app yet: the app imports ' + IN_APP + ' lists'];
     let r; try { r = I.make(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8')), DL, { id:'local-test', date:DATE }); } catch(e){ r = { ok:false, errors:['crashed: ' + e.message] }; }
     ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'not in the app yet: ' + id + ' (' + fac + '): want ' + JSON.stringify(want) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
@@ -1845,6 +1850,33 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   ok(!r8.ok && r8.errors.includes('leader attachment Warboss + Kommandos not imported: Warboss can be attached to BOYZ, BREAKA BOYZ and NOBZ (Core Rules 19.01)'),
     'Orks: a Warboss without Kill Kommanda leading Kommandos refused: ' + JSON.stringify(r8.ok ? 'imported' : r8.errors.filter(other)));
   report.push('Orks by hand: ' + [r1, r2, r3, r4, r5, r6, r7, r8].map(r => r.ok ? 'IMPORTED' : (r.errors.find(other) || 'only values a rule changes')).join(' | '));
+}
+
+/* 7b'''''''''. Ultramarines back with their 9 Dec 2026 catalogue (21 Dec 2026): their fixture export (the owner's Nerf when of 11 Dec, 2140 pts at
+   GW's points, so no built-in list) recognised unit by unit, and refused, each unit named with what GW's datasheet does not have: New Recruit's
+   names of 11 Dec that GW's datasheets (Wahapedia, 21 Dec) print otherwise ("The Emperor's Sword", GW's "Emperor’s Sword"; "Force weapon
+   [Psychic]"; the Gauntlets of Ultramar's two "➤" profiles; "Master-crafted power weapon", GW's Bladeguard "Master-crafted Power Sword";
+   the Eradicators' and the Chainfist's "HUNTER:Monster/Vehicle" profiles), never guessed (verify/review/todo-ultramarines.json); and, on that
+   export with GW's names written in by hand, Roboute Guilliman not the Warlord refused (Supreme Commander) */
+{ const FXU = () => FXEXP('nerf-when'), ren = (s, from, to) => { if(s.name === from) s.name = to; for(const p of s.profiles || []) if(p.name === from) p.name = to; for(const c of s.selections || []) ren(c, from, to); };
+  const r0 = impOn(DL, FXU()), heads = ['unit Roboute Guilliman not imported: Roboute Guilliman with Hand of Dominion and The Emperor\'s Sword is not what GW’s datasheet Roboute Guilliman allows',
+    'unit Librarian in Phobos Armour not imported: Librarian in Phobos Armour with Bolt Pistol, Force weapon [Psychic] and Smite is not what GW’s datasheet Librarian in Phobos Armour allows',
+    'unit Marneus Calgar + Wardens of Ultramar + Bladeguard Veteran Squad not imported: Marneus Calgar with Gauntlets of Ultramar, ➤ Gauntlets of Ultramar and ➤ Gauntlets of Ultramar (Overhead Smash) is not what GW’s datasheet Marneus Calgar allows',
+    'unit Marneus Calgar + Wardens of Ultramar + Bladeguard Veteran Squad not imported: Bladeguard Veteran Sergeant with Master-crafted power weapon and Neo-volkite Pistol and 5× Bladeguard Veterans with Heavy Bolt Pistol and Master-crafted power weapon is not what GW’s datasheet Bladeguard Veteran Squad allows',
+    'unit Eradicator Squad with Melta Rifles not imported: Eradicator with Bolt Pistol, Ceramite Fists, ➤ Melta Rifle HUNTER:Monster/Vehicle and Melta Rifle',
+    'unit Deathwatch Terminator Squad not imported: 3× Deathwatch Terminator w/ Heavy Weapon with Plasma Cannon, Chainfist and ➤ Chainfist - Hunter: Monster/Vehicle is not what GW’s datasheet Deathwatch Terminator Squad allows'];
+  ok(!r0.ok && r0.errors.length === heads.length && heads.every((h, i) => r0.errors[i].startsWith(h)),
+    'catalogue import: nerf-when refused at New Recruit’s names GW’s datasheets do not print, each unit named: ' + JSON.stringify(r0.ok ? 'imported' : r0.errors));
+  report.push('catalogue import (Ultramarines, 9 Dec): nerf-when → ' + (r0.ok ? r0.army.units.length + ' units, ' + r0.army.pointsUsed + ' pts' : r0.errors.length + ' refusals: ' + r0.errors.map(e => e.split(' not imported')[0]).join('; ')));
+  const j = FXU(), F0 = j.roster.forces[0];
+  F0.selections = F0.selections.filter(x => x.type === 'upgrade' || ['Roboute Guilliman', 'Impulsor', 'Librarian in Phobos Armour'].includes(x.name));
+  for(const s of F0.selections){ ren(s, 'The Emperor\'s Sword', 'Emperor’s Sword'); ren(s, 'Force weapon [Psychic]', 'Force Weapon'); }
+  const rg = F0.selections.find(s => s.name === 'Roboute Guilliman'), wl = rg.selections.find(s => s.name === 'Warlord');
+  rg.selections.splice(rg.selections.indexOf(wl), 1); F0.selections.find(s => s.name === 'Librarian in Phobos Armour').selections.push(wl);
+  const r1 = impOn(DL, j);
+  ok(!r1.ok && r1.errors.includes('unit Roboute Guilliman not imported: GW’s datasheet Roboute Guilliman says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Librarian in Phobos Armour'),
+    'Ultramarines: Roboute Guilliman not the Warlord refused, quoting Supreme Commander: ' + JSON.stringify(r1.ok ? 'imported' : r1.errors));
+  report.push('Ultramarines by hand: ' + (r1.ok ? 'IMPORTED' : r1.errors.join('; ')));
 }
 
 /* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of

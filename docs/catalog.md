@@ -162,6 +162,23 @@ every attack that turn; Adrenaline Junkies' advance/fall-back move; Powers of da
 "for each model embarked", Beastscent's disembarking unit and Super Runts' Scavenged Shivs (the unit Zodgrod leads) not counted; Mow 'Em Down's
 "(e.g. [CLEAVE 1] becomes [CLEAVE 2])" no effect.
 
+**Ultramarines** (21 Dec 2026), from `verify/from-waha.js` as the Dark Angels (Wahapedia's Space Marines page filtered to the Ultramarines,
+`waha` space-marines/ultramarines, each datasheet page's Ultramarines variant, `wahaChapter` UL; the ADEPTUS ASTARTES and ULTRAMARINES rows,
+`catalogFactions`): 88 datasheets (the Space Marines codex's, the eight Ultramarines ones, the Deathwatch's that Deathwatch Support lets in, Forge
+World's Thunderhawk Gunship and Astraeus; the 28 the page marks Warhammer Legends left out) and 17 detachments (the codex's fifteen, Blade of
+Ultramar, Deathwatch Support), all read (`aiRead`). Its datasheet pages were fetched on 21 Dec 2026, when Wahapedia had GW's Space Marines Faction
+Updates v1.7 of 9 Dec 2026 written in but for two errata, which verify/sources/gw-dec9-datasheets.json applies (the Chaplain on Bike's Twin Bolt Rifle
+[ASSAULT], the Talonstrike Kill Team's composition, as the Dark Angels'); GW's Printed Product Updates 1.1 (14 Oct 2026) is in Wahapedia's words.
+The Dark Angels' work is reused, not written again: a summary or gist the Dark Angels' catalogue has for the same GW words is copied word for word
+into the hand file (its fingerprint and its approval are the words', so both carry over), BOXES are keyed by a rule's name and words (the Dark
+Angels' boxes are the Ultramarines' too), and the Dark Angels' base, composition and keyword declarations are repeated for the same rows; the
+Ultramarines' own summaries are the removed Nerf when list's where GW's words are the same, else written for it (verify/review/todo-ultramarines.json).
+A stratagem id the Dark Angels' detachment of the same name already has takes the faction after it (`armour-of-contempt-gladius-task-force-ultramarines`;
+verify/from-waha.js, verify/tables.js stratIds). Blade of Ultramar's Restrictions are an `exclude` entry, as Wrath of the Rock's; Deathwatch Support and
+Space Marine Chapters as the Dark Angels'. The Victrix Honour Guard's page has no WARGEAR OPTIONS of its own: the "WARGEAR OPTIONS / per Banner of
+Macragge / 15" lines of its costs are a cost, not an option (verify/waha-catalog.js). Nerf when (2140 pts at GW's points) stays a fixture: its 11 Dec
+export is refused at six units whose New Recruit names GW's datasheets print otherwise (import-test 7b''''''''').
+
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's
 `origin` says so, they are not rebuilt, and the gate step `catalog` holds every row to GW's pages (below).

@@ -1565,6 +1565,38 @@
     "lines": "341",
     "quote": "Titanic feet Melee 4 4+ 7 -1 2"
    }
+  },
+  {
+   "faction": "ultramarines",
+   "datasheet": "ultramarines/chaplain-on-bike",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Twin Bolt Rifle",
+   "values": {},
+   "kw": [
+    "TWIN-LINKED",
+    "ASSAULT",
+    "RAPID FIRE 2"
+   ],
+   "gw": {
+    "file": "gw-site/space-marines-updates.txt",
+    "lines": "22-23",
+    "quote": "Chaplain on Bike, Twin Bolt Rifle Add [Assault]."
+   }
+  },
+  {
+   "faction": "ultramarines",
+   "datasheet": "ultramarines/talonstrike-kill-team",
+   "op": "composition",
+   "models": {
+    "Kill Team Intercessor with Jump Pack": 4,
+    "Kill Team Heavy Intercessor with Jump Pack": 5
+   },
+   "gw": {
+    "file": "gw-site/deathwatch-updates.txt",
+    "lines": "23-26",
+    "quote": "Unit Composition Sergeant with Jump Pack - 1 model Kill Team Intercessor with Jump Pack - 4 models Heavy Intercessor with Jump Pack - 5 models"
+   }
   }
  ]
 }

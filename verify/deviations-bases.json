@@ -206,6 +206,152 @@
   "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: the guide’s one line with \"Legion\" is the Chaos Space Marines’ Legionaries (line 2175); verify/.cache/waha/ds/dark-angels_Damned-Legionnaires.html: \"Legionnaire Sergeant, Legionnaire (⌀32mm)\"."
  },
  {
+  "datasheet": "ultramarines/captain-on-bike",
+  "row": "Captain on Bike",
+  "guide": null,
+  "app": "90×52mm Oval",
+  "waha": "verify/.cache/waha/ds/ultramarines_Captain-on-Bike.html",
+  "reason": "GW's base size guide has no row for the Captain on Bike (SPACE MARINES section, lines 3550-3667, has \"Chaplain on Bike\" but no Captain on Bike; DEATHWATCH none either); the app has Wahapedia's datasheet base, as for every unit the guide lacks.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: no line with \"Captain on Bike\" (line 2704: \"Chaplain on Bike  90x52.5mm Oval Base\", a different datasheet); verify/.cache/waha/ds/ultramarines_Captain-on-Bike.html: \"(⌀90 x 52mm)\"."
+ },
+ {
+  "datasheet": "ultramarines/decimus-kill-team",
+  "row": "Deathwatch Veteran with Xenophase Blade and Special-Issue Bolt Pistol",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
+  },
+  "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2283 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/ultramarines_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "ultramarines/decimus-kill-team",
+  "row": "Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-Issue Bolt Pistol and Knives and Fists",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
+  },
+  "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2283 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/ultramarines_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "ultramarines/decimus-kill-team",
+  "row": "Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
+  },
+  "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2283 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/ultramarines_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "ultramarines/decimus-kill-team",
+  "row": "Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans"
+  },
+  "reason": "GW's base size guide gives the Decimus Kill Team's models in two rows, \"Kill Team Sergeant and Deathwatch Veterans\" and \"Gravis Veterans\"; this model (Wahapedia's datasheet names each Deathwatch Veteran by its wargear) is a Deathwatch Veteran, so the first row.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2283 (DEATHWATCH): \"Decimus Kill Team: Kill Team Sergeant and Deathwatch Veterans  32mm\"; verify/.cache/waha/ds/ultramarines_Decimus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "ultramarines/damned-legionnaires",
+  "row": "Legionnaire Sergeant",
+  "guide": null,
+  "app": "32mm",
+  "waha": "verify/.cache/waha/ds/ultramarines_Damned-Legionnaires.html",
+  "reason": "GW’s base size guide has no row for the Damned Legionnaires (SPACE MARINES section, lines 2677-2800, DEATHWATCH 2278-; no \"Legionnaire\" in any of them); the app has Wahapedia’s datasheet base, as for every unit the guide lacks.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: the guide’s one line with \"Legion\" is the Chaos Space Marines’ Legionaries (line 2175); verify/.cache/waha/ds/ultramarines_Damned-Legionnaires.html: \"Legionnaire Sergeant, Legionnaire (⌀32mm)\"."
+ },
+ {
+  "datasheet": "ultramarines/damned-legionnaires",
+  "row": "Legionnaire",
+  "guide": null,
+  "app": "32mm",
+  "waha": "verify/.cache/waha/ds/ultramarines_Damned-Legionnaires.html",
+  "reason": "GW’s base size guide has no row for the Damned Legionnaires (SPACE MARINES section, lines 2677-2800, DEATHWATCH 2278-; no \"Legionnaire\" in any of them); the app has Wahapedia’s datasheet base, as for every unit the guide lacks.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: the guide’s one line with \"Legion\" is the Chaos Space Marines’ Legionaries (line 2175); verify/.cache/waha/ds/ultramarines_Damned-Legionnaires.html: \"Legionnaire Sergeant, Legionnaire (⌀32mm)\"."
+ },
+ {
+  "datasheet": "ultramarines/spectrus-kill-team",
+  "row": "Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fists",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Spectrus Kill Team: Kill Team Infiltrators with bolt sniper rifles"
+  },
+  "reason": "GW's base size guide gives the Spectrus Kill Team's Kill Team Infiltrators with bolt sniper rifles a 40mm base of their own; Wahapedia's datasheet prints 32mm for this profile. GW's guide is followed (the app shows 40mm).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2288 (DEATHWATCH): \"Spectrus Kill Team: Kill Team Infiltrators with bolt sniper rifles  40mm\"; verify/.cache/waha/ds/ultramarines_Spectrus-Kill-Team.html: \"(⌀32mm)\" on the profile (Wahapedia's, not followed)."
+ },
+ {
+  "datasheet": "ultramarines/spectrus-kill-team",
+  "row": "Kill Team Infiltrator with Deathwatch Occulus Bolt Carbine, Bolt Pistol and Paired Combat Blades",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Spectrus Kill Team"
+  },
+  "reason": "GW's base size guide gives the Spectrus Kill Team one row (32mm) and a row of its own for the Infiltrators with bolt sniper rifles (40mm); this model has no bolt sniper rifle, so the unit's row.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2287 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/ultramarines_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "ultramarines/spectrus-kill-team",
+  "row": "Kill Team Infiltrator with Special-Issue Bolt Pistol and Combat Knife",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Spectrus Kill Team"
+  },
+  "reason": "GW's base size guide gives the Spectrus Kill Team one row (32mm) and a row of its own for the Infiltrators with bolt sniper rifles (40mm); this model has no bolt sniper rifle, so the unit's row.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2287 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/ultramarines_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "ultramarines/spectrus-kill-team",
+  "row": "Kill Team Infiltrator with Deathwatch Marksman Bolt Carbine, Bolt Pistol and Ceramite Fists",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Spectrus Kill Team"
+  },
+  "reason": "GW's base size guide gives the Spectrus Kill Team one row (32mm) and a row of its own for the Infiltrators with bolt sniper rifles (40mm); this model has no bolt sniper rifle, so the unit's row.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2287 (DEATHWATCH): \"Spectrus Kill Team  32mm\"; verify/.cache/waha/ds/ultramarines_Spectrus-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "ultramarines/talonstrike-kill-team",
+  "row": "Kill Team Sergeant with Jump Pack",
+  "guide": {
+   "section": "DEATHWATCH",
+   "entry": "Talonstrike Kill Team"
+  },
+  "reason": "GW's base size guide gives the Talonstrike Kill Team one row (32mm) and a row of its own for the Kill Team Heavy Intercessors with Jump Packs (40mm); this model is not a Heavy Intercessor, so the unit's row (the guide's lookup would take the Heavy Intercessors' row for the Intercessor by its words).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2289 (DEATHWATCH): \"Talonstrike Kill Team  32mm\"; verify/.cache/waha/ds/ultramarines_Talonstrike-Kill-Team.html: \"(⌀32mm)\" on its profile."
+ },
+ {
+  "datasheet": "ultramarines/marneus-calgar",
+  "row": "Marneus Calgar",
+  "guide": {
+   "section": "SPACE MARINES",
+   "entry": "Marneus Calgar in Armour of Antilochus"
+  },
+  "reason": "GW's base size guide names the Marneus Calgar datasheet by its model, \"Marneus Calgar in Armour of Antilochus\" (the guide's only Marneus Calgar row; the datasheet's weapons are the Gauntlets of Ultramar of that model, its Victrix Honour Guard a row of their own).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2752 (SPACE MARINES): \"Marneus Calgar in Armour of Antilochus  50mm\", line 2786: \"Victrix Honour Guard  40mm\"; verify/.cache/waha/ds/ultramarines_Marneus-Calgar.html: \"(⌀50mm)\"."
+ },
+ {
+  "datasheet": "ultramarines/wardens-of-ultramar",
+  "row": "Dainal Komelius",
+  "guide": {
+   "section": "SPACE MARINES",
+   "entry": "Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha"
+  },
+  "reason": "GW’s datasheet (Wahapedia) names this model Dainal Komelius on its profile and Dainal Kornelius in its UNIT COMPOSITION (“Dainal Kornelius model”, “Dainal Kornelius is equipped with:”), as GW’s base size guide and New Recruit do (the Nerf when fixture export, “Dainal Kornelius”): the same model of the same unit, the guide’s row for it (28.5mm), as Wahapedia’s datasheet has it. The profile keeps GW’s printed name.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 2790-2791 (SPACE MARINES): \"Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha  28.5mm\"; verify/.cache/waha/ds/ultramarines_Wardens-of-Ultramar-1.html: profile \"Dainal Komelius\" (⌀28.5mm), UNIT COMPOSITION \"1 Dainal Kornelius model\"; verify/sources/fixtures/nr-json/nerf-when.json: model \"Dainal Kornelius\"."
+ },
+ {
+  "datasheet": "ultramarines/kaius-konorius",
+  "row": "Kaius Konorius",
+  "guide": null,
+  "app": "40mm",
+  "waha": "verify/.cache/waha/ds/ultramarines_Kaius-Konorius.html",
+  "reason": "GW’s base size guide has no row for Kaius Konorius (SPACE MARINES section, lines 2677-2800, and DEATHWATCH: no “Konorius” or “Kaius”); the app has Wahapedia’s datasheet base, as for every unit the guide lacks.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: no line with \"Konorius\"; verify/.cache/waha/ds/ultramarines_Kaius-Konorius.html: \"(⌀40mm)\"."
+ },
+ {
   "datasheet": "chaos-space-marines/dark-commune",
   "row": "Other Models",
   "guide": {

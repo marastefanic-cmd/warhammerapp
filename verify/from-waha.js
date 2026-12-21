@@ -188,9 +188,11 @@ function readCatalogue() {
       // (a Hunter profile keeps its "(Hunter: …)" mark where the row's name has none, a catalogue row's "Hunter" (hunter: true))
       const hm = w.hunter && typeof w.hunter === 'string' ? ' (Hunter: ' + w.hunter + ')' : '';
       const pname = w.group ? (pick ? '➤ ' : '') + g + ' - ' + (pr0 ? pr0.name + (w.hunter && !/HUNTER:/i.test(pr0.name) ? hm : '') : w.profile + hm) : g;
+      // (GW's "ANTI-<span>non-</span>MONSTER/VEHICLE", Captain Titus' Master-crafted Chainsword: one keyword, [ANTI-non-MONSTER/VEHICLE 2+], as GW
+      // writes [ANTI-non-VEHICLE 4+] in Hellfire Rounds; the page's spans no space inside it)
       let s = wsel.find(x => x.name === g && x._kind === kind);
       if (!s) { s = { id: id(), name: g, type: 'upgrade', number: 1, profiles: [], rules: [], _kind: kind }; wsel.push(s); }
-      s.profiles.push({ id: id(), name: pname, typeName: kind === 'ranged' ? 'Ranged Weapons' : 'Melee Weapons', characteristics: [['Range', w.range], ['A', w.A], [kind === 'ranged' ? 'BS' : 'WS', /^[-–]$/.test(w.skill) ? 'N/A' : w.skill], ['S', w.S], ['AP', w.AP], ['D', w.D], ['Keywords', w.kw.map(k => String(k).replace(/\bnon-\s+/i, 'non-')).join(', ')]].map(([k, v]) => ({ name: k, $text: v == null ? '' : String(v) })) });
+      s.profiles.push({ id: id(), name: pname, typeName: kind === 'ranged' ? 'Ranged Weapons' : 'Melee Weapons', characteristics: [['Range', w.range], ['A', w.A], [kind === 'ranged' ? 'BS' : 'WS', /^[-–]$/.test(w.skill) ? 'N/A' : w.skill], ['S', w.S], ['AP', w.AP], ['D', w.D], ['Keywords', w.kw.map(k => String(k).replace(/\bnon-\s+/i, 'non-').replace(/\bANTI-\s+(?=non-)/i, 'ANTI-')).join(', ')]].map(([k, v]) => ({ name: k, $text: v == null ? '' : String(v) })) });
       for (const k of w.kw) { const b = ruleName(D, k); if (b && !s.rules.some(r => r.name === b)) s.rules.push({ id: id(), name: b }); }
     }
     for (const s of wsel) { delete s._kind; if (!s.rules.length) delete s.rules; }
@@ -429,7 +431,9 @@ function build() {
     // (GW's name over Wahapedia's heading: the detachment's name and id GW's, Wahapedia's kept as waha)
     let id0 = id1;
     if (gn) { const w = d.nr || d.name; delete d.nr; const o = { name: typo(gn.gw), waha: typo(w) }; for (const [k, v] of Object.entries(d)) if (!(k in o)) o[k] = v; Object.keys(d).forEach(k => delete d[k]); Object.assign(d, o); id0 = slug(gn.gw); }
-    for (const s of d.stratagems || []) { if (s.gist === null) delete s.gist; if (taken.has(s.id)) s.id = s.id + '-' + id0; taken.add(s.id); }
+    // (and that id another faction's detachment of the same name has too, a Space Marines Chapter's: the faction's after it, the Ultramarines'
+    // Gladius Task Force Armour of Contempt, armour-of-contempt-gladius-task-force-ultramarines beside the Dark Angels')
+    for (const s of d.stratagems || []) { if (s.gist === null) delete s.gist; if (taken.has(s.id)) s.id = s.id + '-' + id0; if (taken.has(s.id)) s.id = s.id + '-' + faction; taken.add(s.id); }
     detachmentRows[id0] = d;
   }
   // GW's Faction Pack Rules Updates over Wahapedia's words for the detachments the catalogue adds (as applyPack for the datasheets): an

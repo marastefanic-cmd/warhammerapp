@@ -80,6 +80,12 @@
    "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
+   "id": "pack:ultramarines",
+   "label": "GW Printed Product Updates Space Marines",
+   "file": "verify/.cache/gw/eng_14-10_wh40k_printed_product_updates_space_marines_updates-91hillwcff-wzs8qnozam.pdf",
+   "sha256": "98c2b114e4e4b33ea385c7115bb9acba83c32ae4e17f753a3d73ef20c7d45d1f"
+  },
+  {
    "id": "pack:adeptus-mechanicus",
    "label": "GW Faction Pack Adeptus Mechanicus",
    "file": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.pdf",
@@ -176,6 +182,12 @@
    "sha256": "9394d8bbe4abb5687419fd2cd9c4f9aa7858a08c8de5a58e51686d9d61c63e73"
   },
   {
+   "id": "gwsite:space-marines-updates",
+   "label": "GW rules site, space-marines rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/space-marines-updates.txt",
+   "sha256": "a84f2c2de1a88f3ce51c6531d5ec4dd1f18bfaa4efcb34adde8dceb0c2256267"
+  },
+  {
    "id": "waha:world-eaters",
    "label": "Wahapedia world-eaters (text)",
    "file": "verify/.cache/waha/world-eaters.txt",
@@ -252,6 +264,12 @@
    "label": "Wahapedia orks (text)",
    "file": "verify/.cache/waha/orks.txt",
    "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "id": "waha:ultramarines",
+   "label": "Wahapedia ultramarines (text)",
+   "file": "verify/.cache/waha/ultramarines.txt",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
   },
   {
    "id": "wahafaq:wahahtml:world-eaters",
@@ -408,6 +426,18 @@
    "label": "Wahapedia orks",
    "file": "verify/.cache/waha/orks.html",
    "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
+  },
+  {
+   "id": "wahafaq:wahahtml:ultramarines",
+   "label": "Wahapedia ultramarines (its FAQ and errata)",
+   "file": "verify/.cache/waha/ultramarines.html",
+   "sha256": "099dc040920edcd5aab041de19f901863efcc0e589fe6bd659ec69141762dfa6"
+  },
+  {
+   "id": "wahahtml:ultramarines",
+   "label": "Wahapedia ultramarines",
+   "file": "verify/.cache/waha/ultramarines.html",
+   "sha256": "099dc040920edcd5aab041de19f901863efcc0e589fe6bd659ec69141762dfa6"
   },
   {
    "id": "wahafaq:wahahtml:core",
@@ -26022,6 +26052,1980 @@
    "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
   },
   {
+   "item": "ultramarines / detachment:gladius-task-force",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/enhancement:Standard of the Emperor Ascendant",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/enhancement:Standard of the Emperor Ascendant",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/enhancement:Laurels of Triumph",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/enhancement:Laurels of Triumph",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/enhancement:Adept of the Codex",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/enhancement:Adept of the Codex",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/enhancement:Artificer Armour",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/enhancement:Artificer Armour",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:armour-of-contempt-gladius-task-force-ultramarines",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:armour-of-contempt-gladius-task-force-ultramarines",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:armour-of-contempt-gladius-task-force-ultramarines",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:a-worthy-death-gladius-task-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (A WORTHY DEATH)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:a-worthy-death-gladius-task-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (A WORTHY DEATH)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:a-worthy-death-gladius-task-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (A WORTHY DEATH)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:might-of-angels-gladius-task-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (MIGHT OF ANGELS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:might-of-angels-gladius-task-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (MIGHT OF ANGELS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:might-of-angels-gladius-task-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (MIGHT OF ANGELS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:adaptive-strategy-gladius-task-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (ADAPTIVE STRATEGY)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:adaptive-strategy-gladius-task-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (ADAPTIVE STRATEGY)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:adaptive-strategy-gladius-task-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (ADAPTIVE STRATEGY)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:storm-of-devastation-gladius-task-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (STORM OF DEVASTATION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:storm-of-devastation-gladius-task-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (STORM OF DEVASTATION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:storm-of-devastation-gladius-task-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (STORM OF DEVASTATION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:responsive-tactics-gladius-task-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (RESPONSIVE TACTICS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:responsive-tactics-gladius-task-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (RESPONSIVE TACTICS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gladius-task-force/stratagem:responsive-tactics-gladius-task-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gladius Task Force 3DP (RESPONSIVE TACTICS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/enhancement:Imperium’s Sword",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/enhancement:Imperium’s Sword",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/enhancement:Furious Assault",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/enhancement:Furious Assault",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/stratagem:armour-of-contempt-assault-brethren",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/stratagem:armour-of-contempt-assault-brethren",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/stratagem:armour-of-contempt-assault-brethren",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/stratagem:gene-wrought-might-assault-brethren",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP (GENE-WROUGHT MIGHT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/stratagem:gene-wrought-might-assault-brethren",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP (GENE-WROUGHT MIGHT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/stratagem:gene-wrought-might-assault-brethren",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP (GENE-WROUGHT MIGHT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/stratagem:duty-in-death-assault-brethren",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP (DUTY IN DEATH)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/stratagem:duty-in-death-assault-brethren",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP (DUTY IN DEATH)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:assault-brethren/stratagem:duty-in-death-assault-brethren",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Assault Brethren 1DP (DUTY IN DEATH)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/enhancement:Laurels of Vigilance",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/enhancement:Laurels of Vigilance",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/enhancement:Tactical Insight",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/enhancement:Tactical Insight",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/stratagem:armour-of-contempt-tactical-brethren-ultramarines",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/stratagem:armour-of-contempt-tactical-brethren-ultramarines",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/stratagem:armour-of-contempt-tactical-brethren-ultramarines",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/stratagem:domination-fire-tactical-brethren",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP (DOMINATION FIRE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/stratagem:domination-fire-tactical-brethren",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP (DOMINATION FIRE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/stratagem:domination-fire-tactical-brethren",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP (DOMINATION FIRE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/stratagem:masterful-tactics-tactical-brethren",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP (MASTERFUL TACTICS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/stratagem:masterful-tactics-tactical-brethren",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP (MASTERFUL TACTICS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tactical-brethren/stratagem:masterful-tactics-tactical-brethren",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tactical Brethren 1DP (MASTERFUL TACTICS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/enhancement:Master-forged Firearms",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/enhancement:Master-forged Firearms",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/enhancement:Honour of Vigilance",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/enhancement:Honour of Vigilance",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/stratagem:armour-of-contempt-devastator-brethren-ultramarines",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/stratagem:armour-of-contempt-devastator-brethren-ultramarines",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/stratagem:armour-of-contempt-devastator-brethren-ultramarines",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/stratagem:storm-of-fire-devastator-brethren",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP (STORM OF FIRE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/stratagem:storm-of-fire-devastator-brethren",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP (STORM OF FIRE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/stratagem:storm-of-fire-devastator-brethren",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP (STORM OF FIRE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/stratagem:hail-of-vengeance-devastator-brethren",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP (HAIL OF VENGEANCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/stratagem:hail-of-vengeance-devastator-brethren",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP (HAIL OF VENGEANCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:devastator-brethren/stratagem:hail-of-vengeance-devastator-brethren",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Devastator Brethren 1DP (HAIL OF VENGEANCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/enhancement:Champion of the First Company",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/enhancement:Champion of the First Company",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/enhancement:Corporeum Reliquary",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/enhancement:Corporeum Reliquary",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude-terminator-storm-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP (TACTICAL DREADNOUGHT FORTITUDE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude-terminator-storm-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP (TACTICAL DREADNOUGHT FORTITUDE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/stratagem:tactical-dreadnought-fortitude-terminator-storm-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP (TACTICAL DREADNOUGHT FORTITUDE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/stratagem:merciless-veterans-terminator-storm-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP (MERCILESS VETERANS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/stratagem:merciless-veterans-terminator-storm-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP (MERCILESS VETERANS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/stratagem:merciless-veterans-terminator-storm-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP (MERCILESS VETERANS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/stratagem:gunship-extraction-terminator-storm-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP (GUNSHIP EXTRACTION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/stratagem:gunship-extraction-terminator-storm-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP (GUNSHIP EXTRACTION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:terminator-storm-force/stratagem:gunship-extraction-terminator-storm-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Terminator Storm Force 1DP (GUNSHIP EXTRACTION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/enhancement:Martial Paragon",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/enhancement:Martial Paragon",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/enhancement:Spearpoint War Leader",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/enhancement:Spearpoint War Leader",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/stratagem:relentless-assault-tacticus-attack-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/stratagem:relentless-assault-tacticus-attack-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/stratagem:relentless-assault-tacticus-attack-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/stratagem:transhuman-swiftness-tacticus-attack-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP (TRANSHUMAN SWIFTNESS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/stratagem:transhuman-swiftness-tacticus-attack-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP (TRANSHUMAN SWIFTNESS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/stratagem:transhuman-swiftness-tacticus-attack-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP (TRANSHUMAN SWIFTNESS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/stratagem:tactical-focus-tacticus-attack-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP (TACTICAL FOCUS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/stratagem:tactical-focus-tacticus-attack-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP (TACTICAL FOCUS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-attack-force/stratagem:tactical-focus-tacticus-attack-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Attack Force 1DP (TACTICAL FOCUS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/enhancement:Cyber-familiar",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/enhancement:Cyber-familiar",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/enhancement:Tempered in Battle (Aura)",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/enhancement:Tempered in Battle (Aura)",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/stratagem:for-the-emperor-tacticus-firestorm-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP (FOR THE EMPEROR!)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/stratagem:for-the-emperor-tacticus-firestorm-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP (FOR THE EMPEROR!)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/stratagem:for-the-emperor-tacticus-firestorm-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP (FOR THE EMPEROR!)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/stratagem:relentless-assault-tacticus-firestorm-force-ultramarines",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/stratagem:relentless-assault-tacticus-firestorm-force-ultramarines",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/stratagem:relentless-assault-tacticus-firestorm-force-ultramarines",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP (RELENTLESS ASSAULT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/stratagem:point-blank-brutality-tacticus-firestorm-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP (POINT-BLANK BRUTALITY)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/stratagem:point-blank-brutality-tacticus-firestorm-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP (POINT-BLANK BRUTALITY)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:tacticus-firestorm-force/stratagem:point-blank-brutality-tacticus-firestorm-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Tacticus Firestorm Force 1DP (POINT-BLANK BRUTALITY)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/enhancement:Venator Omni-auspex",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/enhancement:Venator Omni-auspex",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/enhancement:Execute and Redeploy",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/enhancement:Execute and Redeploy",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/stratagem:strike-from-the-shadows-phobos-shadow-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/stratagem:strike-from-the-shadows-phobos-shadow-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/stratagem:strike-from-the-shadows-phobos-shadow-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/stratagem:mortis-snares-phobos-shadow-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP (MORTIS SNARES)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/stratagem:mortis-snares-phobos-shadow-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP (MORTIS SNARES)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/stratagem:mortis-snares-phobos-shadow-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP (MORTIS SNARES)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/stratagem:tactical-withdrawal-phobos-shadow-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP (TACTICAL WITHDRAWAL)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/stratagem:tactical-withdrawal-phobos-shadow-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP (TACTICAL WITHDRAWAL)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shadow-force/stratagem:tactical-withdrawal-phobos-shadow-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shadow Force 1DP (TACTICAL WITHDRAWAL)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/enhancement:Seal of Shrouding",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/enhancement:Seal of Shrouding",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/enhancement:Venator Omni-auspex",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/enhancement:Venator Omni-auspex",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/stratagem:strike-from-the-shadows-phobos-shock-force-ultramarines",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/stratagem:strike-from-the-shadows-phobos-shock-force-ultramarines",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/stratagem:strike-from-the-shadows-phobos-shock-force-ultramarines",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP (STRIKE FROM THE SHADOWS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/stratagem:transhuman-reactions-phobos-shock-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP (TRANSHUMAN REACTIONS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/stratagem:transhuman-reactions-phobos-shock-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP (TRANSHUMAN REACTIONS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/stratagem:transhuman-reactions-phobos-shock-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP (TRANSHUMAN REACTIONS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/stratagem:umbral-evasion-phobos-shock-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP (UMBRAL EVASION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/stratagem:umbral-evasion-phobos-shock-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP (UMBRAL EVASION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:phobos-shock-force/stratagem:umbral-evasion-phobos-shock-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Phobos Shock Force 1DP (UMBRAL EVASION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/enhancement:Indefatigable Fortitude",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/enhancement:Indefatigable Fortitude",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/enhancement:Relentless Advance",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/enhancement:Relentless Advance",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/stratagem:annihilating-force-gravis-linebreaker-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/stratagem:annihilating-force-gravis-linebreaker-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/stratagem:annihilating-force-gravis-linebreaker-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/stratagem:purgation-push-gravis-linebreaker-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP (PURGATION PUSH)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/stratagem:purgation-push-gravis-linebreaker-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP (PURGATION PUSH)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/stratagem:purgation-push-gravis-linebreaker-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP (PURGATION PUSH)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/stratagem:armoured-impact-gravis-linebreaker-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP (ARMOURED IMPACT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/stratagem:armoured-impact-gravis-linebreaker-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP (ARMOURED IMPACT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-linebreaker-force/stratagem:armoured-impact-gravis-linebreaker-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Linebreaker Force 1DP (ARMOURED IMPACT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/enhancement:Immovable Conquerors",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/enhancement:Immovable Conquerors",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/enhancement:Narthecis Gauntlet",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/enhancement:Narthecis Gauntlet",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/stratagem:annihilating-force-gravis-siege-force-ultramarines",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/stratagem:annihilating-force-gravis-siege-force-ultramarines",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/stratagem:annihilating-force-gravis-siege-force-ultramarines",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP (ANNIHILATING FORCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/stratagem:stand-unyielding-gravis-siege-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP (STAND UNYIELDING)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/stratagem:stand-unyielding-gravis-siege-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP (STAND UNYIELDING)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/stratagem:stand-unyielding-gravis-siege-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP (STAND UNYIELDING)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/stratagem:suppression-volleys-gravis-siege-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP (SUPPRESSION VOLLEYS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/stratagem:suppression-volleys-gravis-siege-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP (SUPPRESSION VOLLEYS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gravis-siege-force/stratagem:suppression-volleys-gravis-siege-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gravis Siege Force 1DP (SUPPRESSION VOLLEYS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/enhancement:Supercharged Engines",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/enhancement:Supercharged Engines",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/enhancement:Auspex Triangulation Shrines",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/enhancement:Auspex Triangulation Shrines",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/stratagem:wind-swift-evasion-stormlance-task-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP (WIND-SWIFT EVASION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/stratagem:wind-swift-evasion-stormlance-task-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP (WIND-SWIFT EVASION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/stratagem:wind-swift-evasion-stormlance-task-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP (WIND-SWIFT EVASION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/stratagem:sudden-onslaught-stormlance-task-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP (SUDDEN ONSLAUGHT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/stratagem:sudden-onslaught-stormlance-task-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP (SUDDEN ONSLAUGHT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/stratagem:sudden-onslaught-stormlance-task-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP (SUDDEN ONSLAUGHT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/stratagem:hurtling-targets-stormlance-task-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP (HURTLING TARGETS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/stratagem:hurtling-targets-stormlance-task-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP (HURTLING TARGETS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:stormlance-task-force/stratagem:hurtling-targets-stormlance-task-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Stormlance Task Force 1DP (HURTLING TARGETS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/enhancement:Artificer Sarcophagus",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/enhancement:Artificer Sarcophagus",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/enhancement:Venerable Champion (Aura)",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/enhancement:Venerable Champion (Aura)",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/stratagem:adamantine-terror-ironclad-champions",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP (ADAMANTINE TERROR)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/stratagem:adamantine-terror-ironclad-champions",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP (ADAMANTINE TERROR)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/stratagem:adamantine-terror-ironclad-champions",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP (ADAMANTINE TERROR)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/stratagem:mercy-is-weakness-ironclad-champions",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP (MERCY IS WEAKNESS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/stratagem:mercy-is-weakness-ironclad-champions",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP (MERCY IS WEAKNESS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/stratagem:mercy-is-weakness-ironclad-champions",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP (MERCY IS WEAKNESS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/stratagem:upstoppable-advance-ironclad-champions",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP (UPSTOPPABLE ADVANCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/stratagem:upstoppable-advance-ironclad-champions",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP (UPSTOPPABLE ADVANCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironclad-champions/stratagem:upstoppable-advance-ironclad-champions",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironclad Champions 1DP (UPSTOPPABLE ADVANCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/enhancement:Linebreaker Onslaught",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/enhancement:Linebreaker Onslaught",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/enhancement:Damocles-class Uplink",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/enhancement:Damocles-class Uplink",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/stratagem:aggressive-disembarkation-gauntlet-task-force-ultramarines",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP (AGGRESSIVE DISEMBARKATION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/stratagem:aggressive-disembarkation-gauntlet-task-force-ultramarines",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP (AGGRESSIVE DISEMBARKATION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/stratagem:aggressive-disembarkation-gauntlet-task-force-ultramarines",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP (AGGRESSIVE DISEMBARKATION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/stratagem:duty-is-never-done-gauntlet-task-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP (DUTY IS NEVER DONE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/stratagem:duty-is-never-done-gauntlet-task-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP (DUTY IS NEVER DONE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/stratagem:duty-is-never-done-gauntlet-task-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP (DUTY IS NEVER DONE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/stratagem:storm-and-secure-gauntlet-task-force",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP (STORM AND SECURE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/stratagem:storm-and-secure-gauntlet-task-force",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP (STORM AND SECURE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:gauntlet-task-force/stratagem:storm-and-secure-gauntlet-task-force",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Gauntlet Task Force 1DP (STORM AND SECURE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/enhancement:Redoubtable Machine Spirit",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/enhancement:Redoubtable Machine Spirit",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/enhancement:Gunnery Honours",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/enhancement:Gunnery Honours",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/stratagem:layered-ceramite-ironstorm-spearhead",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP (LAYERED CERAMITE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/stratagem:layered-ceramite-ironstorm-spearhead",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP (LAYERED CERAMITE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/stratagem:layered-ceramite-ironstorm-spearhead",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP (LAYERED CERAMITE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/stratagem:might-of-the-machine-spirit-ironstorm-spearhead",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP (MIGHT OF THE MACHINE SPIRIT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/stratagem:might-of-the-machine-spirit-ironstorm-spearhead",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP (MIGHT OF THE MACHINE SPIRIT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/stratagem:might-of-the-machine-spirit-ironstorm-spearhead",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP (MIGHT OF THE MACHINE SPIRIT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/stratagem:headhunter-doctrine-ironstorm-spearhead",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP (HEADHUNTER DOCTRINE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/stratagem:headhunter-doctrine-ironstorm-spearhead",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP (HEADHUNTER DOCTRINE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:ironstorm-spearhead/stratagem:headhunter-doctrine-ironstorm-spearhead",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Ironstorm Spearhead 1DP (HEADHUNTER DOCTRINE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/enhancement:Student of the Codex",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/enhancement:Student of the Codex",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/enhancement:Armour of Antoninus",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/enhancement:Armour of Antoninus",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/enhancement:Oath of Macragge",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/enhancement:Oath of Macragge",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/enhancement:Veteran of Behemoth",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/enhancement:Veteran of Behemoth",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:armour-of-contempt-blade-of-ultramar",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:armour-of-contempt-blade-of-ultramar",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:armour-of-contempt-blade-of-ultramar",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (ARMOUR OF CONTEMPT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:exemplary-vigilance",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (EXEMPLARY VIGILANCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:exemplary-vigilance",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (EXEMPLARY VIGILANCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:exemplary-vigilance",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (EXEMPLARY VIGILANCE)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:ultramarian-adaptivity",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (ULTRAMARIAN ADAPTIVITY)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:ultramarian-adaptivity",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (ULTRAMARIAN ADAPTIVITY)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:ultramarian-adaptivity",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (ULTRAMARIAN ADAPTIVITY)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:courage-and-honour",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (COURAGE AND HONOUR!)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:courage-and-honour",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (COURAGE AND HONOUR!)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:courage-and-honour",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (COURAGE AND HONOUR!)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:practical-tactics",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (PRACTICAL TACTICS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:practical-tactics",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (PRACTICAL TACTICS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:practical-tactics",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (PRACTICAL TACTICS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:tactical-foresight",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (TACTICAL FORESIGHT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:tactical-foresight",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (TACTICAL FORESIGHT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:blade-of-ultramar/stratagem:tactical-foresight",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Blade of Ultramar 3DP (TACTICAL FORESIGHT)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support",
+   "field": "name",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/rule",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/enhancement:Beacon Angelis",
+   "field": "pts",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/enhancement:Beacon Angelis",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:kraken-rounds-deathwatch-support",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (KRAKEN ROUNDS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:kraken-rounds-deathwatch-support",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (KRAKEN ROUNDS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:kraken-rounds-deathwatch-support",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (KRAKEN ROUNDS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:dragonfire-rounds-deathwatch-support",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (DRAGONFIRE ROUNDS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:dragonfire-rounds-deathwatch-support",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (DRAGONFIRE ROUNDS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:dragonfire-rounds-deathwatch-support",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (DRAGONFIRE ROUNDS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:hellfire-rounds-deathwatch-support",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (HELLFIRE ROUNDS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:hellfire-rounds-deathwatch-support",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (HELLFIRE ROUNDS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:hellfire-rounds-deathwatch-support",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (HELLFIRE ROUNDS)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:blackstar-extraction-deathwatch-support",
+   "field": "when",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (BLACKSTAR EXTRACTION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:blackstar-extraction-deathwatch-support",
+   "field": "target",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (BLACKSTAR EXTRACTION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / detachment:deathwatch-support/stratagem:blackstar-extraction-deathwatch-support",
+   "field": "effect",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Deathwatch Support 1DP (BLACKSTAR EXTRACTION)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
    "item": "world-eaters / armyRule:Blessings of Khorne",
    "field": "text",
    "doc": "waha:world-eaters",
@@ -26721,6 +28725,41 @@
    "doc": "waha:orks",
    "where": "Wahapedia orks § Army Rules (Special Move Types)",
    "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "ultramarines / armyRule:Combat Doctrines",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Army Rules (Combat Doctrines)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / armyRule:Transhuman Strategist",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Army Rules (Transhuman Strategist)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / armyRule:Librarius",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Army Rules (Librarius)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / armyRule:Space Marine Chapters",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Army Rules (Space Marine Chapters)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
+  },
+  {
+   "item": "ultramarines / armyRule:Special Move Types",
+   "field": "text",
+   "doc": "waha:ultramarines",
+   "where": "Wahapedia ultramarines § Army Rules (Special Move Types)",
+   "sha256": "6e691794d7caaa75f69d236e0f3a8b252a99f102493d815c54094db7e6a2a243"
   },
   {
    "item": "healybois / norn-assimilator / ability:Protean Purpose",

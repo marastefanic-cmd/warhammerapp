@@ -1692,7 +1692,9 @@ const references = (file, keys) => { const code = fs.readFileSync(path.join(ROOT
 function stratIds(D){
   const seen = new Set(D.coreStratagems.map(x => x.id)), out = [];
   for(const [fk, f] of Object.entries(D.factions)) for(const [dk, d] of Object.entries(f.detachments || {})) for(const x of d.stratagems || []){
-    const want = seen.has(slug(x.name)) ? slug(x.name) + '-' + dk : slug(x.name);
+    // (and, where that id is another faction's detachment of the same name's too, a Space Marines Chapter's Gladius Task Force: the faction's
+    // after it, as verify/from-waha.js writes it)
+    const w0 = seen.has(slug(x.name)) ? slug(x.name) + '-' + dk : slug(x.name), want = seen.has(w0) ? w0 + '-' + fk : w0;
     if(x.id !== want) out.push('the stratagem id of ' + fk + ' · ' + d.name + ' · ' + x.name + ' is "' + x.id + '", its name gives "' + want + '"');
     seen.add(x.id); }
   return out;

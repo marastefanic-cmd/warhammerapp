@@ -1,0 +1,394 @@
+[
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · ultramarines/captain-titus · Press the Attack",
+  "judgement": {
+   "sumAtk": "Melee attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] ([SUSTAINED HITS 1] with the assault doctrine)"
+  },
+  "source": {
+   "ability": "Press the Attack",
+   "text": "This unit’s melee attacks have:\n- **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.\n- Or: If the **assault doctrine** is active for this unit, **[SUSTAINED HITS 1]**."
+  },
+  "key": "d62ebeeb8bc381b7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · ultramarines/captain-titus · Righteous Fury",
+  "judgement": {
+   "sumAtk": "Once per battle (per army), if used in the Fight phase: +1 S in melee"
+  },
+  "source": {
+   "ability": "Righteous Fury",
+   "text": "In the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 **S**, and when this unit has fought:\n- This model **heals** D3 wounds.\n- Or: If this model **destroyed** an enemy model this phase, this model **heals** 2D3 wounds."
+  },
+  "key": "31d94fce3252dcd9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · ultramarines/captain-titus · Righteous Fury",
+  "judgement": {
+   "sumOv": "Once per battle (per army), in the Fight phase: +1 S in melee; when this unit has fought, this model heals D3 wounds (2D3 if it destroyed an enemy model this phase)"
+  },
+  "source": {
+   "ability": "Righteous Fury",
+   "text": "In the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 **S**, and when this unit has fought:\n- This model **heals** D3 wounds.\n- Or: If this model **destroyed** an enemy model this phase, this model **heals** 2D3 wounds."
+  },
+  "key": "f40b10a71c7031c4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · ultramarines/captain-titus · Honour of Ultramar",
+  "judgement": {
+   "sumDef": "In the Fight phase, if this unit has not been selected to fight: when this model is destroyed, it stays on a 2+ until this unit has fought or the phase ends"
+  },
+  "source": {
+   "ability": "Honour of Ultramar",
+   "text": "In the fight phase, when this model is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6:\n- On a 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield."
+  },
+  "key": "ac5c658dff41816e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · ultramarines/chief-librarian-tigurius · Prescience",
+  "judgement": {
+   "sumSt": "In your Movement phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): +1 Sv until the start of your next turn"
+  },
+  "source": {
+   "ability": "Prescience",
+   "text": "In your Movement phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit has +1 **Sv** until the start of your next turn."
+  },
+  "key": "177ae2d0340fc8d4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · ultramarines/chief-librarian-tigurius · Hood of Hellfire",
+  "judgement": {
+   "sumDef": "Feel No Pain 4+ vs Psychic Attacks and mortal wounds"
+  },
+  "source": {
+   "ability": "Hood of Hellfire",
+   "text": "This unit has **Feel No Pain 4+** against **psychic attacks** and **mortal wounds**."
+  },
+  "key": "bf4b320a60d38a9c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · ultramarines/kaius-konorius · Veteran Bodyguard",
+  "judgement": {
+   "sumDef": "While attached: other CHARACTER models in this unit have Feel No Pain 4+"
+  },
+  "source": {
+   "ability": "Veteran Bodyguard",
+   "text": "While this model is **attached** to a unit, other **CHARACTER** models in this unit have **Feel No Pain 4+**."
+  },
+  "key": "4ae55d9d2f3027a8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · ultramarines/kaius-konorius · Calgar’s Champion",
+  "judgement": {
+   "sumAtk": "This model vs CHARACTER units: re-roll Hit rolls of 1 and Wound rolls of 1"
+  },
+  "source": {
+   "ability": "Calgar’s Champion",
+   "text": "This model’s attacks that target a **CHARACTER** unit can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1."
+  },
+  "key": "f398a2c22c7dd02c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · ultramarines/victrix-honour-guard · Honour Guard of Macragge",
+  "judgement": {
+   "sumDef": "−1 to Wound rolls vs attacks on this unit"
+  },
+  "source": {
+   "ability": "Honour Guard of Macragge",
+   "text": "Attacks that target this unit have -1 to **wound rolls**."
+  },
+  "key": "fccf744129023ac5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · ultramarines/victrix-honour-guard · Banner of Macragge",
+  "judgement": {
+   "sumAtk": "Once per battle (per army), if used, when this unit is selected to fight: +1 A and +1 S in melee"
+  },
+  "source": {
+   "ability": "Banner of Macragge",
+   "text": "- At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.\n- (Once per battle, per army) When this unit is **selected to fight**, you can use this ability. If you do, this unit’s melee attacks have +1 **A** and **S**."
+  },
+  "key": "52584a022e76711c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · ultramarines/victrix-honour-guard · Banner of Macragge",
+  "judgement": {
+   "sumOv": "Once per battle (per army), when this unit is selected to fight: +1 A and +1 S in melee"
+  },
+  "source": {
+   "ability": "Banner of Macragge",
+   "text": "- At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.\n- (Once per battle, per army) When this unit is **selected to fight**, you can use this ability. If you do, this unit’s melee attacks have +1 **A** and **S**."
+  },
+  "key": "4bee6b8ac3b1e1be"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Ultramarines · Blade of Ultramar · Exemplary Vigilance",
+  "judgement": {
+   "gist": "ranged attacks gain [IGNORES COVER]"
+  },
+  "source": {
+   "stratagem": "Exemplary Vigilance",
+   "text": "WHEN: Your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to shoot**.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Your unit’s ranged attacks have **[IGNORES COVER]**."
+  },
+  "key": "e9d80980ca9a0936"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Ultramarines · Blade of Ultramar · Ultramarian Adaptivity",
+  "judgement": {
+   "gist": "one ADEPTUS ASTARTES unit gets one combat doctrine active until your next Command phase"
+  },
+  "source": {
+   "stratagem": "Ultramarian Adaptivity",
+   "text": "WHEN: Your Command phase.\nTARGET: One friendly **ADEPTUS ASTARTES** unit.\nEFFECT: Select one **combat doctrine**. That **combat doctrine** is active for your unit until the start of your next Command phase."
+  },
+  "key": "f4b68e416f2ac93a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Ultramarines · Blade of Ultramar · Courage and Honour!",
+  "judgement": {
+   "gist": "melee attacks gain [LANCE]"
+  },
+  "source": {
+   "stratagem": "Courage and Honour!",
+   "text": "WHEN: Fight phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to fight**.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Your unit’s melee attacks have **[Lance]**."
+  },
+  "key": "ae274c8a8276012f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Ultramarines · Blade of Ultramar · Practical Tactics",
+  "judgement": {
+   "gist": "an enemy unit ends a move within 8\": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3\""
+  },
+  "source": {
+   "stratagem": "Practical Tactics",
+   "text": "WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly **unengaged ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.\nTARGET: That **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.\nEFFECT: Your unit can make a **normal move** of up to D3+3\"."
+  },
+  "key": "1ef09b444eaab4a8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Ultramarines · Blade of Ultramar · Tactical Foresight",
+  "judgement": {
+   "gist": "attacks against this unit with S greater than its T get −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Tactical Foresight",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.\nTARGET: That **ADEPTUS ASTARTES** unit.\nEFFECT: Attacks that target your unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**."
+  },
+  "key": "43fa6b4ee1f04810"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Blade of Ultramar · Armour of Antoninus",
+  "judgement": {
+   "sumDef": "This model: 2+ Sv; Feel No Pain 5+"
+  },
+  "source": {
+   "enhancement": "Armour of Antoninus",
+   "text": "**ADEPTUS ASTARTES** model only. This model has:\n- 2+ **Sv**.\n- **Feel No Pain 5+**."
+  },
+  "key": "0a696e442bd55c60"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Blade of Ultramar · Oath of Macragge",
+  "judgement": {
+   "sumAtk": "This model: +1 S and +1 AP in melee (+2 S and +2 AP with the assault doctrine)"
+  },
+  "source": {
+   "enhancement": "Oath of Macragge",
+   "text": "**ADEPTUS ASTARTES** model only. This model’s melee attacks have:\n- +1 **S** and **AP**.\n- Or: If the **assault doctrine** is active for this unit, +2 **S** and **AP**."
+  },
+  "key": "2d507a94c1fa66c5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Blade of Ultramar · Veteran of Behemoth",
+  "judgement": {
+   "sumAtk": "Ranged attacks gain [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "enhancement": "Veteran of Behemoth",
+   "text": "**ADEPTUS ASTARTES** model only. This unit’s ranged attacks have **[Sustained Hits 1]**."
+  },
+  "key": "257f7736e97e9d60"
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|scope",
+  "where": "verify/sources/factions.json ultramarines; verify/sources/catalog/ultramarines.json",
+  "decision": "The catalogue is Wahapedia’s Space Marines page filtered to the Ultramarines (factions/space-marines/ultramarines), read as the Dark Angels’ is (wahaDs space-marines, wahaChapter UL, catalogFactions ADEPTUS ASTARTES and ULTRAMARINES, nameKeywordsFromLinks): 88 datasheets (80 the Dark Angels’ catalogue has too, the eight Ultramarines ones: Captain Titus, Cato Sicarius, Chief Librarian Tigurius, Kaius Konorius, Marneus Calgar, Victrix Honour Guard, Wardens of Ultramar, Roboute Guilliman; the ten Deathwatch datasheets Deathwatch Support lets in, priced on GW’s Deathwatch page, gwSitePage; Forge World’s Thunderhawk Gunship and Astraeus, which the page lists and GW prices) and 17 detachments (the page’s headings: the codex’s fifteen, Blade of Ultramar, Deathwatch Support). Left out: the 28 datasheets the page marks “(Warhammer Legends)” (verify/sources/catalog/ultramarines.json excluded), the page’s Boarding Actions section (no detachment of it is a heading the catalogue reads; its name keywords are not read, verify/waha-catalog.js), and nothing Crusade or Crucible is on the page. The other Chapters’ detachments GW’s points page prices (Ceramite Sentinels, Forgefather’s Seekers, Medusa’s Wrath, Shadowmark Talon, Spearpoint Task Force) are not on the Ultramarines’ page and are not in the catalogue."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|sources",
+  "where": "verify/.cache/waha/ultramarines.html, verify/.cache/waha/ds/ultramarines_*.html",
+  "decision": "Sources: Wahapedia’s Ultramarines page (fetched 21 Dec 2026; its text identical to the 13 Dec copy) and its 88 datasheet pages, all fetched on 21 Dec 2026 (the 13 Dec copies the Dark Angels’ catalogue reads still lacked GW’s Space Marines Faction Updates v1.7 of 9 Dec: the Land Raider Crusader’s Multi-melta D3+3, the Outrider Squad’s Twin Bolt Rifle BS 2+, the Aggressor Squad’s Auto Boltstorm Gauntlets [CLOSE-QUARTERS]; the 21 Dec pages have GW’s values). GW: its rules site’s Space Marines Faction Updates v1.7 (9 Dec 2026, verify/.cache/gw-site/space-marines-updates.txt) and points (space-marines.txt), its Deathwatch updates and points (deathwatch-updates.txt, deathwatch.txt) for the Deathwatch datasheets, the Space Marines Printed Product Updates 1.1 (14 Oct 2026, the factions.json pack: its five changes, Captain Titus’ Righteous Fury, Techmarine, Librarian in Terminator Armour’s CHARACTER and two of other Chapters, are already Wahapedia’s words). No BSData, no GW rules-site fetch."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|gw-errata-not-on-waha",
+  "where": "verify/sources/gw-dec9-datasheets.json (ultramarines)",
+  "decision": "Two GW errata Wahapedia’s 21 Dec pages do not have, applied over them (verify/gw-dec9-rows.js; GW wins): “Chaplain on Bike, Twin Bolt Rifle / Add [Assault].” (space-marines-updates.txt lines 22-23: the weapon’s keywords TWIN-LINKED, ASSAULT, RAPID FIRE 2, in the order the Outrider Squad’s same weapon has them on Wahapedia; the Rules line gains Assault) and the Talonstrike Kill Team’s Unit Composition (deathwatch-updates.txt lines 23-26: Kill Team Intercessor with Jump Pack 4, Heavy Intercessor with Jump Pack 5; declared in verify/deviations-catalog.json as the Dark Angels’). GW’s “Auto Boltstorm Gauntlets / Ranged Weapons, Auto Boltstorm Gauntlets / Remove [CLOSE-QUARTERS].” under Codex: Space Marines is the Aggressor Squad’s (Wahapedia has it); the Indomitor Kill Team’s Auto Boltstorm Gauntlets (Codex Supplement: Deathwatch, whose update does not name them) keep [CLOSE-QUARTERS] as GW’s Deathwatch datasheet prints them."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|reuse-dark-angels",
+  "where": "verify/sources/hand/catalog-ultramarines.json ai",
+  "decision": "The Dark Angels’ catalogue is reused, not duplicated in judgement: every summary (sumAtk/sumDef/sumSt/sumOv/sumFoe) of a datasheet ability and every gist and summary of a detachment the Dark Angels’ data.js rows have with exactly the same GW words is copied word for word (90 ability summaries on 64 rows; the sixteen shared detachments, whose rule, enhancement and stratagem texts and derived labels are identical to the Dark Angels’). An approval is keyed on the judgement and its words, so these carry the Dark Angels’ sign-offs; helpers lists 19 new items only. The Nerf when list’s approved summaries (verify/sources/rows/ultramarines.json before ee70581) are reused where GW’s words are unchanged: Thunderhawk Insertion, Primarch of the XIII, Leader of Astartes, Strategium Command. Blade of Ultramar’s Armour of Contempt, Exemplary Vigilance (Storm of Devastation’s words), Ultramarian Adaptivity (Adaptive Strategy’s), Courage and Honour! (Might of Angels’), Armour of Antoninus (Artificer Armour’s) and Oath of Macragge (Laurels of Triumph’s) reuse those gists and summaries word for word; the items whose name differs are new helper items."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|army-rules",
+  "where": "data.js FACTIONS ultramarines armyRules",
+  "decision": "The army rules are Wahapedia’s Ultramarines page’s five (Combat Doctrines with its FAQ’s page, Transhuman Strategist, Librarius, Space Marine Chapters, Special Move Types), whose words are the Dark Angels’ word for word: copied with their summaries and labels. No “allies” field (the pre-ee70581 Ultramarines block had allies Deathwatch / Mission Tactics for a list’s New Recruit role “Allies: Deathwatch”): as the Dark Angels, the Deathwatch datasheets are catalogue rows of the faction (catalogFactions takes ADEPTUS ASTARTES), let in by Deathwatch Support’s Restrictions entries."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|restrictions",
+  "where": "verify/sources/restrictions.json",
+  "decision": "Blade of Ultramar’s “**Restrictions:** Your army can include **ULTRAMARINES** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.” is an exclude entry (ADEPTUS ASTARTES with a Faction keyword other than ADEPTUS ASTARTES / ULTRAMARINES refused), as Wrath of the Rock’s; Deathwatch Support is no exception to it (the owner’s “Refuse (strict)” for Wrath of the Rock). Deathwatch Support’s three entries, Space Marine Chapters’ chapters entry with its Deathwatch Support exception and the two notRestrictions lines are the Dark Angels’ with the faction’s id, restored as they were before ee70581. Mastered Doctrines’ first sentence (MARNEUS CALGAR) allows, it does not restrict."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|summaries-new",
+  "where": "verify/sources/hand/catalog-ultramarines.json ai (19 helper items)",
+  "decision": "New summaries, each in the form the Dark Angels’ and Orks’ approved ones of the same shape take: Captain Titus (Press the Attack’s pick-one [SUSTAINED HITS 1] as Laurels of Triumph’s; Righteous Fury once per battle per army, the heals in its sumOv; Honour of Ultramar as Belial’s Strikes of Retribution), Chief Librarian Tigurius (Prescience as a sumSt, lines LM: its +1 Sv is a stat line; Hood of Hellfire as Lion El’Jonson’s FNP form), Kaius Konorius (Veteran Bodyguard; Calgar’s Champion as the Watch Master’s), Victrix Honour Guard (Honour Guard of Macragge as Command Squad’s; Banner of Macragge’s once per battle +1 A and S); Blade of Ultramar’s Veteran of Behemoth, Practical Tactics (as Swift as the Eagle’s), Tactical Foresight, and the renamed copies above. Abilities with no number the app counts (Codex Adept, Master Tactician, Author of the Codex, Knight Champion of Macragge, Honour or Death, Captain of the Honour Guard, Glory of Ultramar, Telepathic Assault, Mastered Doctrines, Student of the Codex) have no summary, as the Dark Angels’ of the same kind (Masterful Tactician, Strategic Acumen, Codex Discipline, Adept of the Codex)."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|names",
+  "where": "verify/sources/catalog/ultramarines.json",
+  "decision": "Names: no list of the owner’s has an Ultramarines datasheet, so every row has GW’s names as Wahapedia prints them (docs/catalog.md: New Recruit’s only where a list of the faction has the datasheet). The Nerf when fixture export (11 Dec, test-only) shows New Recruit names GW’s 21 Dec datasheets print otherwise, and its import is refused at those units, each named, never guessed: “The Emperor’s Sword” (GW: Emperor’s Sword), “Force weapon [Psychic]”, the Gauntlets of Ultramar’s “➤ Gauntlets of Ultramar (Overhead Smash)”, “Master-crafted power weapon” (GW’s Bladeguard: Master-crafted Power Sword), “➤ Melta Rifle HUNTER:Monster/Vehicle”, “➤ Chainfist - Hunter: Monster/Vehicle” (import-test 7b’’’’’’’’’). The Dark Angels’ rows carry New Recruit’s names of these from The Risen; reusing another faction’s row names is not something docs/catalog.md provides for, so this is left for the owner (unresolved)."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|wardens-name",
+  "where": "verify/deviations-bases.json ultramarines/wardens-of-ultramar",
+  "decision": "GW’s Wardens of Ultramar page prints the model “Dainal Komelius” on its profile and “Dainal Kornelius” in its UNIT COMPOSITION and wargear line; GW’s base size guide and New Recruit say Kornelius. The profile keeps GW’s printed “Dainal Komelius” (Wahapedia’s words, not corrected by the app); its base is the guide’s Kornelius row (28.5mm), declared. Not resolved which spelling GW intends: shown as GW prints both."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|bases",
+  "where": "verify/deviations-bases.json",
+  "decision": "Marneus Calgar’s base is the guide’s “Marneus Calgar in Armour of Antilochus” (50mm), the pre-ee70581 declaration restored; Kaius Konorius has no guide row: Wahapedia’s 40mm, declared as the Captain on Bike is; the Dark Angels’ declarations for the same Deathwatch, Captain on Bike and Damned Legionnaires rows repeated for the Ultramarines’ rows."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|name-keywords",
+  "where": "verify/deviations-keywords.json",
+  "decision": "28 rows with no name keyword declared, as the Dark Angels’ and Orks’: no GW rule or LEADER / SUPPORT bold keyword on the Ultramarines’ pages links to them, and no list of the owner’s has them (the Dark Angels’ Land Raiders and Repulsors get theirs from The Deathwing army rule’s bold words, which the Ultramarines do not have, their Impulsor from The Risen’s export). Roboute Guilliman and the Impulsor among them, whose New Recruit category a test-only fixture shows."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|stratagem-ids",
+  "where": "verify/from-waha.js, verify/tables.js",
+  "decision": "Stratagem ids are unique across data.js (check.js). The Dark Angels already have both “armour-of-contempt” and “armour-of-contempt-gladius-task-force” (and six other suffixed ids): the Ultramarines’ copy of such a stratagem takes the faction after its detachment, “armour-of-contempt-gladius-task-force-ultramarines” (seven stratagems); tables.js stratIds gives the same rule, so no id of another faction changes."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|victrix-costs",
+  "where": "verify/waha-catalog.js sheet",
+  "decision": "The Victrix Honour Guard page has no WARGEAR OPTIONS section; the lines “WARGEAR OPTIONS / per Banner of Macragge / 15” are its costs block (GW’s points page prints the same: “WARGEAR OPTIONS per Banner of Macragge 15 pts”). Read as a cost (points.wargear Banner of Macragge 15), not as unread option sentences; the Chapter Ancient’s Banner of Macragge is GW’s default wargear (“The Chapter Ancient is equipped with: Banner of Macragge; …”). No other datasheet of data.js has such a page."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|built-in-list",
+  "where": "verify/import-test.js 7b’’’’’’’’’",
+  "decision": "No built-in list: the only Ultramarines export, Nerf when (fixture, 11 Dec 2026), is 2140 pts at GW’s points (over Strike Force’s 2000) and has two DEATHWATCH KILL TEAM units in Deathwatch Support (GW: “up to one”). It stays a fixture; section 7 no longer refuses it as “not in the app yet”."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|dark-angels-stale",
+  "where": "verify/sources/catalog/dark-angels.json (not changed)",
+  "decision": "Found, not changed (out of scope): the Dark Angels’ catalogue rows of the shared datasheets were built from Wahapedia’s 13 Dec pages and lack GW’s Space Marines v1.7 errata of 9 Dec (Land Raider Crusader Multi-melta D3+3, GW D3+2; Outrider Squad Twin Bolt Rifle BS 2+, GW 3+; Aggressor Squad Auto Boltstorm Gauntlets with [CLOSE-QUARTERS], GW removes it; Chaplain on Bike Twin Bolt Rifle without [ASSAULT]). The Dark Angels’ gwSite is dark-angels, whose updates page does not repeat the Codex: Space Marines errata. For the owner: refresh the Dark Angels’ pages or add these to gw-dec9-datasheets.json."
+ },
+ {
+  "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
+  "key": "ultramarines-1221|agree-reader2",
+  "where": "verify/agree.js",
+  "decision": "Reader 1’s boxes of the Ultramarines’ own abilities and Blade of Ultramar are new in BOXES (effects-migrate --write); the shared ones are keyed by name and words and so the Dark Angels’ already. Reader 2 and agree are not run here (the caller runs them): agree fails until then (readings2.json out of date)."
+ },
+ {
+  "next": "a change to check (Ultramarines catalogue, 21 Dec 2026)",
+  "where": "verify/waha-catalog.js",
+  "change": "sheet(): a WARGEAR OPTIONS section that is only cost lines (“per <item>” / a number) is no options section. Only ultramarines/victrix-honour-guard changes (every data.js datasheet checked)."
+ },
+ {
+  "next": "a change to check (Ultramarines catalogue, 21 Dec 2026)",
+  "where": "verify/from-waha.js, verify/tables.js",
+  "change": "A stratagem id that its detachment suffix still leaves taken takes the faction after it; the same rule in tables.js stratIds. No id of an existing faction changes (from-waha dark-angels output identical with and without the change)."
+ },
+ {
+  "next": "a change to check (Ultramarines catalogue, 21 Dec 2026)",
+  "where": "verify/from-waha.js (weapon keywords)",
+  "change": "GW’s “ANTI-<span>non-</span>MONSTER/VEHICLE 2+” (Captain Titus’ Master-crafted Chainsword, the first datasheet weapon of data.js with a non- Anti keyword) was read “ANTI- non-MONSTER/VEHICLE 2+”, which effects.js /^(NON-)?(.+?) (\\d)\\+$/ would read as the keyword “- NON-MONSTER/VEHICLE”: now one keyword, [ANTI-non-MONSTER/VEHICLE 2+], as GW writes Hellfire Rounds’ [ANTI-non-VEHICLE 4+]. No other row changes (no other weapon keyword of data.js has “- non”)."
+ },
+ {
+  "next": "a change to check (Ultramarines catalogue, 21 Dec 2026)",
+  "where": "verify/import-test.js",
+  "change": "Section 7: Ultramarines in IN_APP, no export left “not in the app yet”; the unplaced filter and a check that every Ultramarines read detachment’s enhancement is placed; 7b’’’’’’’’’: the Nerf when fixture refused at its six New Recruit names, and Roboute Guilliman not the Warlord refused quoting Supreme Commander."
+ },
+ {
+  "next": "a change to check (Ultramarines catalogue, 21 Dec 2026)",
+  "where": "data.js",
+  "change": "FACTIONS ultramarines (army rules, 17 detachments: catalog-write needs a line inside the detachments object, a comment), DATASHEETS (88 rows), BOXES (effects-migrate --write), CHECKLIST (derive --write), BUILD_INDEX (build-index --write: restrictions and two enhancement labels)."
+ },
+ {
+  "next": "a change to check (Ultramarines catalogue, 21 Dec 2026)",
+  "where": "verify/sources/*",
+  "change": "factions.json ultramarines; waha-datasheets.txt (88 pages); gw-dec9-datasheets.json (2 changes); restrictions.json (Blade of Ultramar, Deathwatch Support, Space Marine Chapters, 2 notRestrictions); catalog/ultramarines.json; hand/catalog-ultramarines.json; deviations-bases (15), -catalog (3), -keywords (28)."
+ }
+]
