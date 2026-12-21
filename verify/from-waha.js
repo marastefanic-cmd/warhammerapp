@@ -431,7 +431,9 @@ function build() {
     if (!row) bad('no catalogue row');
     const items = [];
     for (const x of h.weapons || []) {
-      const w = (row[x.kind] || []).find(r => (r.group ? r.group + ' - ' + r.name : r.name) === x.gw) || bad('no ' + x.kind + ' weapon ' + x.gw);
+      // (a row whose weapon already has New Recruit's name, an earlier run's row the rows were named by: the same)
+      const full = r => r.group ? r.group + ' - ' + r.name : r.name, nrFull = x.nr.group ? x.nr.group + ' - ' + x.nr.name : x.nr.name;
+      const w = (row[x.kind] || []).find(r => full(r) === x.gw) || (row[x.kind] || []).find(r => full(r) === nrFull) || bad('no ' + x.kind + ' weapon ' + x.gw);
       const oldItem = w.group || w.name, was = x.gw;
       if (x.nr.group) w.group = x.nr.group; else delete w.group; w.name = x.nr.name;
       items.push([oldItem, w.group || w.name]);
@@ -442,7 +444,9 @@ function build() {
     for (const [o, n] of items) { if (o === n || [].concat(row.ranged || [], row.melee || []).some(r => (r.group || r.name) === o)) continue;
       const q = v => JSON.stringify(v).slice(1, -1);
       for (const f of ['options', 'loadout']) if (row[f]) row[f] = JSON.parse(JSON.stringify(row[f]).split('"' + q(o) + '"').join('"' + q(n) + '"')); }
-    for (const x of h.profiles || []) { const st = (row.stats || []).find(r => r.name === x.gw) || bad('no profile ' + x.gw); st.name = x.nr;
+    for (const x of h.profiles || []) { const st = (row.stats || []).find(r => r.name === x.gw) || (row.stats || []).find(r => r.name === x.nr) || bad('no profile ' + x.gw); st.name = x.nr;
+      // (and the model a keyword of only some models names by its profile, kwOnly: "Psyker": "Dainal Komelius")
+      if (row.kwOnly) for (const [k, v] of Object.entries(row.kwOnly)) row.kwOnly[k] = String(v).split(' and ').map(n => n === x.gw ? x.nr : n).join(' and ');
       handApplied.push({ id, field: 'stats[' + x.gw + '].name', app: x.nr, was: x.gw, why: h.why }); }
   }
   // the detachments the catalogue adds (data.js lacks them): as data.js gets them, but for verify/derive.js's labels; a detachment's GW

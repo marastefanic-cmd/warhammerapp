@@ -114,6 +114,20 @@
  {
   "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
   "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · ultramarines/marneus-calgar · Thunderhawk Insertion",
+  "judgement": {
+   "sumOv": "At Declare Battle Formations: one friendly GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike"
+  },
+  "source": {
+   "ability": "Thunderhawk Insertion",
+   "text": "In the Declare Battle Formations step, you can select one friendly **GRAVIS/PHOBOS/TACTICUS** unit. That unit has **Deep Strike**."
+  },
+  "key": "87a124ba60f4b745"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
   "kind": "ability-sumDef",
   "where": "catalog · ultramarines/victrix-honour-guard · Honour Guard of Macragge",
   "judgement": {
@@ -152,6 +166,48 @@
    "text": "- At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.\n- (Once per battle, per army) When this unit is **selected to fight**, you can use this ability. If you do, this unit’s melee attacks have +1 **A** and **S**."
   },
   "key": "4bee6b8ac3b1e1be"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · ultramarines/wardens-of-ultramar · Strategium Command",
+  "judgement": {
+   "sumOv": "After deployment: redeploy up to 3 friendly ADEPTUS ASTARTES units, Strategic Reserves allowed"
+  },
+  "source": {
+   "ability": "Strategium Command",
+   "text": "When both players have deployed their armies, you can redeploy up to three friendly **ADEPTUS ASTARTES** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in **strategic reserves**."
+  },
+  "key": "1f1811f71dac7f89"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · ultramarines/roboute-guilliman · Primarch of the XIII",
+  "judgement": {
+   "sumAtk": "Friendly ADEPTUS ASTARTES within 6\" of Roboute Guilliman: re-roll Hit rolls of 1 and Wound rolls of 1"
+  },
+  "source": {
+   "ability": "Primarch of the XIII",
+   "text": "While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit’s attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1."
+  },
+  "key": "ea543885a6dd1f2d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · ultramarines/roboute-guilliman · Leader of Astartes",
+  "judgement": {
+   "sumDef": "Within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative"
+  },
+  "source": {
+   "ability": "Leader of Astartes",
+   "text": "While this unit is within 3\" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**."
+  },
+  "key": "97da3116348b5c31"
  },
  {
   "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
@@ -201,13 +257,13 @@
   "kind": "strat-gist",
   "where": "Ultramarines · Blade of Ultramar · Practical Tactics",
   "judgement": {
-   "gist": "an enemy unit ends a move within 8\": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3\""
+   "gist": "an enemy unit ends a move within 8\": a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3\""
   },
   "source": {
    "stratagem": "Practical Tactics",
    "text": "WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly **unengaged ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.\nTARGET: That **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.\nEFFECT: Your unit can make a **normal move** of up to D3+3\"."
   },
-  "key": "1ef09b444eaab4a8"
+  "key": "0db6bb912dc3cf26"
  },
  {
   "next": "helper: an AI-written text to check (Ultramarines catalogue read, 21 Dec 2026)",
@@ -287,7 +343,7 @@
   "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
   "key": "ultramarines-1221|reuse-dark-angels",
   "where": "verify/sources/hand/catalog-ultramarines.json ai",
-  "decision": "The Dark Angels’ catalogue is reused, not duplicated in judgement: every summary (sumAtk/sumDef/sumSt/sumOv/sumFoe) of a datasheet ability and every gist and summary of a detachment the Dark Angels’ data.js rows have with exactly the same GW words is copied word for word (90 ability summaries on 64 rows; the sixteen shared detachments, whose rule, enhancement and stratagem texts and derived labels are identical to the Dark Angels’). An approval is keyed on the judgement and its words, so these carry the Dark Angels’ sign-offs; helpers lists 19 new items only. The Nerf when list’s approved summaries (verify/sources/rows/ultramarines.json before ee70581) are reused where GW’s words are unchanged: Thunderhawk Insertion, Primarch of the XIII, Leader of Astartes, Strategium Command. Blade of Ultramar’s Armour of Contempt, Exemplary Vigilance (Storm of Devastation’s words), Ultramarian Adaptivity (Adaptive Strategy’s), Courage and Honour! (Might of Angels’), Armour of Antoninus (Artificer Armour’s) and Oath of Macragge (Laurels of Triumph’s) reuse those gists and summaries word for word; the items whose name differs are new helper items."
+  "decision": "The Dark Angels’ catalogue is reused, not duplicated in judgement: every summary (sumAtk/sumDef/sumSt/sumOv/sumFoe) of a datasheet ability and every gist and summary of a detachment the Dark Angels’ data.js rows have with exactly the same GW words is copied word for word (95 ability summaries on 64 rows (round 3: the review’s count; 90 was a slip); the sixteen shared detachments, whose rule, enhancement and stratagem texts and derived labels are identical to the Dark Angels’). An approval is keyed on the judgement and its words, so these carry the Dark Angels’ sign-offs; helpers lists 19 new items only. The Nerf when list’s approved summaries (verify/sources/rows/ultramarines.json before ee70581) are reused where GW’s words are unchanged: Thunderhawk Insertion, Primarch of the XIII, Leader of Astartes, Strategium Command. Blade of Ultramar’s Armour of Contempt, Exemplary Vigilance (Storm of Devastation’s words), Ultramarian Adaptivity (Adaptive Strategy’s), Courage and Honour! (Might of Angels’), Armour of Antoninus (Artificer Armour’s) and Oath of Macragge (Laurels of Triumph’s) reuse those gists and summaries word for word; the items whose name differs are new helper items."
  },
  {
   "next": "a decision to check (Ultramarines catalogue, 21 Dec 2026; decided in the order given: the repo’s rulings and precedents, else the literal newest GW text, else GW’s words shown or a refusal quoting them)",
@@ -441,5 +497,61 @@
   "next": "a change to check (Ultramarines round 2, 21 Dec 2026)",
   "where": "verify/deviations-numbers.json",
   "change": "4 entries: the Ultramarines’ Assault Intercessors with Jump Packs profile and Bladeguard Master-crafted power weapon (wahaName), the Dark Angels’ Land Raider Crusader D and Outrider BS (GW over the 13 Dec page)."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 3, 21 Dec 2026; the review result-ultramarines.json and the coordinator’s decisions)",
+  "key": "ultramarines-1221-r3|friendly",
+  "where": "verify/sources/hand/catalog-ultramarines.json ai",
+  "decision": "The four summaries reused from the Nerf when list each dropped GW’s “friendly”, a deciding condition: restored. Leader of Astartes (GW: “While this unit is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative.”): “Within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative” (Lion El’Jonson’s Dark Angels Bodyguard’s, word for word); Primarch of the XIII (“While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, …”): “Friendly ADEPTUS ASTARTES within 6\" of Roboute Guilliman: re-roll Hit rolls of 1 and Wound rolls of 1”; Thunderhawk Insertion (“select one friendly GRAVIS/PHOBOS/TACTICUS unit”): “… one friendly GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike”; Strategium Command (“redeploy up to three friendly ADEPTUS ASTARTES units”): “… redeploy up to 3 friendly ADEPTUS ASTARTES units, …”. And this catalogue’s own Practical Tactics gist (TARGET “That … unit”, WHEN “a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit”): “… a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3\"”. The reused count is 95 summaries on 64 rows."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 3, 21 Dec 2026; the review result-ultramarines.json and the coordinator’s decisions)",
+  "key": "ultramarines-1221-r3|deathwatch-exception",
+  "where": "verify/sources/restrictions.json; builder.js restrictionErrors; verify/build-index.js",
+  "decision": "GW’s Deathwatch faction updates v1.7 (9 Dec 2026, verify/.cache/gw-site/deathwatch-updates.txt, Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section, “Change to:”): “This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.” “Change to:” texts are followed literally and the newest GW text wins (the owner’s standing rule); the 8 Dec 2026 ruling “Refuse (strict)” read the older words (“This an exception to the Space Marine Chapters Army Rules.”) and is superseded. Blade of Ultramar’s, Wrath of the Rock’s, Darkflight Pursuit’s and Inner Circle Task Force’s exclude entries get an except: with Deathwatch Support in the list, a DEATHWATCH unit is let through, exactly as far as GW’s sentence reaches (the units Deathwatch Allies lets in, whose number its own count entry holds: one KILL TEAM, one CHARACTER). import-test section 8: Blade of Ultramar + Deathwatch Support + Deathwatch Veterans builds, without Deathwatch Support refused; Wrath of the Rock the same."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 3, 21 Dec 2026; the review result-ultramarines.json and the coordinator’s decisions)",
+  "key": "ultramarines-1221-r3|rules-line-abilities",
+  "where": "verify/tables.js abilityWeaponKw, withWeaponRules; verify/catalog.js",
+  "decision": "Owner’s rule, a Rules line lists every weapon ability the unit carries, a rule’s included: every DATASHEETS row’s line gains the weapon abilities a datasheet ability always gives (one fixed reading, verify/tables.js abilityWeaponKw: an ability line that is all of it, “This unit’s [ranged|melee] attacks have **[X]**.”, first or in an ability of bullets only, or a plain bullet under “This unit’s melee attacks have:”; no ability with a tag or a condition). Rows that change (25): dark-angels azrael +Sustained Hits, watch-captain-artemis +Sustained Hits, apothecary-biologis +Lethal Hits, chaplain, chaplain-in-terminator-armour, chaplain-with-jump-pack, chaplain-on-bike +Lance, lieutenant, lieutenant-in-phobos-armour +Lethal Hits, watch-master +Assault; orks nazdreg, big-mek (More Dakka’s first bullet), big-mek-in-mega-armour, big-mek-with-shokk-attack-gun, mek +Ignores Cover; ultramarines captain-titus +Sustained Hits and the nine Dark Angels shared rows’ same. Not given (a condition): Impenetrable Defence, Stand Vigil, Quicksilver Execution, Into the Fray, Knights of Caliban, Tide of Muscle, Even More Dakka, Special-issue Optics and Ammunition, Talonstrike Doctrines, More Dakka’s riled-up bullet, Press the Attack’s “Or:” bullet; tagged: Finest Hour, Warp Rift Firepower. No list unit’s line changes (the built-in lists’ Rules lines are the same), no BOXES change. verify/catalog.js accepts these entries beside the catalogue file’s line as it accepts the weapons’."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 3, 21 Dec 2026; the review result-ultramarines.json and the coordinator’s decisions)",
+  "key": "ultramarines-1221-r3|dainal",
+  "where": "verify/sources/hand/catalog-ultramarines.json nrNames",
+  "decision": "The profile “Dainal Komelius” takes New Recruit’s “Dainal Kornelius” (same values), the name GW’s own Wardens page prints in its UNIT COMPOSITION (“1 Dainal Kornelius model”) and wargear line (“Dainal Kornelius is equipped with: 1 Astropathic Blast; 1 Force Stave.”), as GW’s base size guide does; its kwOnly (“Psyker”) follows; the base is the guide’s Kornelius row (the declaration dropped); its numbers held to the page’s Komelius profile (deviations-numbers wahaName). Supersedes round 2’s “keep both”."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 3, 21 Dec 2026; the review result-ultramarines.json and the coordinator’s decisions)",
+  "key": "ultramarines-1221-r3|stale-value-wording",
+  "where": "builder.js (not changed)",
+  "decision": "The refusals of the fixture’s Plasma cannon S 9/10 and Thunder Hammer D2 say “… is changed by a rule the app cannot name: not imported”. Not changed: that branch is reached because a rule of the list could change the value (couldTouch), and nothing the import has says the export’s value is GW’s older one (no older GW values are in data.js but BUILD_INDEX gw, which makes an import accept the export’s value with GW’s taken, a change of what imports, not of words). A wording that said “differs from GW’s datasheet” there would be a guess where a rule of the list may be at work."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 3, 21 Dec 2026; the review result-ultramarines.json and the coordinator’s decisions)",
+  "key": "ultramarines-1221-r3|indomitor-quote",
+  "where": "verify/sources/catalog (indomitor-kill-team)",
+  "decision": "Quoted, as round 2: space-marines-updates.txt lines 17-21, “Codex: Space Marines / Errata / Auto Boltstorm Gauntlets / Ranged Weapons, Auto Boltstorm Gauntlets / Remove [CLOSE-QUARTERS].”; the Indomitor Kill Team is Codex Supplement: Deathwatch’s, whose update names no Auto Boltstorm Gauntlets: kept with [CLOSE-QUARTERS]."
+ },
+ {
+  "next": "a change to check (Ultramarines round 3, 21 Dec 2026)",
+  "where": "verify/build-index.js",
+  "change": "A detachment entry’s except, held as an army rule’s (the exception detachment exists, its words are in its rule text, its units bold in them) and written into BUILD_INDEX."
+ },
+ {
+  "next": "a change to check (Ultramarines round 3, 21 Dec 2026)",
+  "where": "builder.js",
+  "change": "restrictionErrors exclude: a part an exception in force names is let through."
+ },
+ {
+  "next": "a change to check (Ultramarines round 3, 21 Dec 2026)",
+  "where": "verify/from-waha.js",
+  "change": "nrNames: a row already named New Recruit’s (an earlier run’s) is found by that name; a renamed profile’s kwOnly follows."
+ },
+ {
+  "next": "a change to check (Ultramarines round 3, 21 Dec 2026)",
+  "where": "verify/import-test.js",
+  "change": "Section 8: four Deathwatch Support cases (Blade of Ultramar, Wrath of the Rock, each with and without it); 7b’’’’’’’’’: refused only at values a rule changes (Dainal Kornelius recognised)."
  }
 ]

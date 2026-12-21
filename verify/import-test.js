@@ -1254,6 +1254,19 @@ if(L('6-bigs')){
     said('Nerf when’s units without Deathwatch Support (copied: armyParts)', B.restrictionErrors(D, 'ultramarines', ['assault-brethren', 'terminator-storm-force'], a.battleSize, B.armyParts(D, a)),
       [SMC + ': the list includes units of ULTRAMARINES (Roboute Guilliman and Marneus Calgar (attached unit)) and DEATHWATCH (Deathwatch Terminator Squad)']);
   }
+  // a Chapter's detachment Restrictions and Deathwatch Support (GW's Deathwatch faction updates v1.7, 9 Dec 2026, "Change to:": "This is an
+  // exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."): Blade of
+  // Ultramar with Deathwatch Support and a Deathwatch Veterans unit builds; without Deathwatch Support, refused as before; the Dark Angels'
+  // Wrath of the Rock the same (parts given, data.js's own catalogue rows)
+  { const P = (f, k, o) => { const R = DL.datasheets[f + '/' + k]; return Object.assign({ name:R.name, dsKw:R.kw, kw:R.kw, facKw:R.kw, pts:100, warlord:false, enh:[] }, o || {}); };
+    const um = [P('ultramarines', 'captain', { warlord:true }), P('ultramarines', 'intercessor-squad'), P('ultramarines', 'deathwatch-veterans')];
+    said('Blade of Ultramar with Deathwatch Support and Deathwatch Veterans', B.restrictionErrors(DL, 'ultramarines', ['blade-of-ultramar', 'deathwatch-support'], 'Strike Force', um), []);
+    said('Blade of Ultramar with Deathwatch Veterans, no Deathwatch Support', B.restrictionErrors(DL, 'ultramarines', ['blade-of-ultramar'], 'Strike Force', um),
+      ['detachment Blade of Ultramar not imported: GW’s rule says “Restrictions: Your army can include ULTRAMARINES units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.”: the list includes Deathwatch Veterans (DEATHWATCH)']);
+    const da = [P('dark-angels', 'captain', { warlord:true }), P('dark-angels', 'deathwatch-veterans')];
+    said('Wrath of the Rock with Deathwatch Support and Deathwatch Veterans', B.restrictionErrors(DL, 'dark-angels', ['wrath-of-the-rock', 'deathwatch-support'], 'Strike Force', da), []);
+    said('Wrath of the Rock with Deathwatch Veterans, no Deathwatch Support', B.restrictionErrors(DL, 'dark-angels', ['wrath-of-the-rock'], 'Strike Force', da),
+      ['detachment Wrath of the Rock not imported: GW’s rule says “Restrictions: Your army can include DARK ANGELS units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.”: the list includes Deathwatch Veterans (DEATHWATCH)']); }
   // warlord (built): Lite knights with the Warlord on a Prosecutor Squad: refused (and by Core Rules 25.04, no CHARACTER; and by Trajann
   // Valoris's Supreme Commander, "If this model is in your army, it must be your WARLORD.")
   if(L('lite-knights')){
@@ -1856,19 +1869,18 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
    GW's points, so no built-in list) recognised unit by unit and model by model, New Recruit's names learned from it where GW's datasheet names
    a weapon or profile otherwise with the same values (verify/sources/hand/catalog-ultramarines.json nrNames: "The Emperor's Sword", "Force
    weapon [Psychic]", the Gauntlets of Ultramar's "➤ … (Overhead Smash)", the Bladeguard's "Master-crafted power weapon", the Eradicators'
-   and the Chainfist's HUNTER profiles, "Heavy intercessor Squad", "Reiver Squad", "Librarian in Phobos Armor"); refused naming Deathwatch
-   Support's words (two DEATHWATCH KILL TEAM units); with one of them, refused only at values a rule changes that the app cannot name yet and
-   at "Dainal Kornelius", the profile GW prints "Dainal Komelius" (both kept as GW prints them); and, by hand, Roboute Guilliman not the
-   Warlord refused (Supreme Commander) */
+   and the Chainfist's HUNTER profiles, "Heavy intercessor Squad", "Reiver Squad", "Librarian in Phobos Armor", "Dainal Kornelius"); refused naming Deathwatch
+   Support's words (two DEATHWATCH KILL TEAM units); with one of them, refused only at values a rule changes that the app cannot name yet
+   ("Dainal Kornelius", New Recruit's and GW's UNIT COMPOSITION's name of the profile GW heads "Dainal Komelius", learned too); and, by
+   hand, Roboute Guilliman not the Warlord refused (Supreme Commander) */
 { const FXU = () => FXEXP('nerf-when'), other = e => !/ is changed by a rule the app cannot name: not imported$/.test(e);
-  const KOR = 'model Dainal Kornelius on unit Marneus Calgar + Wardens of Ultramar + Bladeguard Veteran Squad not recognized (no profile of the datasheet Wardens of Ultramar has this name)';
   const r0 = impOn(DL, FXU());
   ok(!r0.ok && JSON.stringify(r0.errors) === JSON.stringify(['detachment Deathwatch Support not imported: GW’s rule says “You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.”: the list has 2 DEATHWATCH KILL TEAM units (Deathwatch Terminator Squad and Deathwatch Terminator Squad), over Strike Force’s 1']),
     'catalogue import: nerf-when recognised in full, refused naming Deathwatch Support: ' + JSON.stringify(r0.ok ? 'imported' : r0.errors));
   const j1 = FXU(), F1 = j1.roster.forces[0]; F1.selections.splice(F1.selections.findIndex(s => s.name === 'Deathwatch Terminator Squad'), 1);
   const r1 = impOn(DL, j1);
-  ok(!r1.ok && JSON.stringify(r1.errors.filter(other)) === JSON.stringify([KOR]),
-    'catalogue import: nerf-when with one Deathwatch Terminator Squad refused only at values a rule changes and Dainal Kornelius: ' + JSON.stringify(r1.ok ? 'imported' : r1.errors.filter(other)));
+  ok(!r1.ok && r1.errors.length && !r1.errors.filter(other).length,
+    'catalogue import: nerf-when with one Deathwatch Terminator Squad refused only at values a rule changes: ' + JSON.stringify(r1.ok ? 'imported' : r1.errors.filter(other)));
   report.push('catalogue import (Ultramarines, 9 Dec): nerf-when → ' + (r0.ok ? 'IMPORTED' : r0.errors.join('; ')) + ' | one Deathwatch Terminator Squad → ' + (r1.ok ? 'IMPORTED' : r1.errors.length + ' refusals'));
   const j = FXU(), F0 = j.roster.forces[0];
   F0.selections = F0.selections.filter(x => x.type === 'upgrade' || ['Roboute Guilliman', 'Impulsor', 'Librarian in Phobos Armour'].includes(x.name));

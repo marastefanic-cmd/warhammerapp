@@ -3772,7 +3772,7 @@ const FACTIONS = {
           { id:'exemplary-vigilance', name:'Exemplary Vigilance', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to shoot**.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Your unit’s ranged attacks have **[IGNORES COVER]**.', gist:'ranged attacks gain [IGNORES COVER]', gistOf:'b56e46ab' },
           { id:'ultramarian-adaptivity', name:'Ultramarian Adaptivity', cp:1, phases:['command'], turn:'your', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your Command phase.', target:'One friendly **ADEPTUS ASTARTES** unit.', effect:'Select one **combat doctrine**. That **combat doctrine** is active for your unit until the start of your next Command phase.', gist:'one ADEPTUS ASTARTES unit gets one combat doctrine active until your next Command phase', gistOf:'a4399b58' },
           { id:'courage-and-honour', name:'Courage and Honour!', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Fight phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to fight**.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Your unit’s melee attacks have **[Lance]**.', gist:'melee attacks gain [LANCE]', gistOf:'e30ea25c' },
-          { id:'practical-tactics', name:'Practical Tactics', cp:1, phases:['movement'], turn:'opp', needs:{ all:['Faction: Adeptus Astartes'], any:['Infantry','Mounted'] }, when:'Your opponent’s Movement phase, when an enemy unit ends a move within 8" of a friendly **unengaged ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.', target:'That **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.', effect:'Your unit can make a **normal move** of up to D3+3".', gist:'an enemy unit ends a move within 8": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3"', gistOf:'ecf012f6' },
+          { id:'practical-tactics', name:'Practical Tactics', cp:1, phases:['movement'], turn:'opp', needs:{ all:['Faction: Adeptus Astartes'], any:['Infantry','Mounted'] }, when:'Your opponent’s Movement phase, when an enemy unit ends a move within 8" of a friendly **unengaged ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.', target:'That **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.', effect:'Your unit can make a **normal move** of up to D3+3".', gist:'an enemy unit ends a move within 8": a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3"', gistOf:'ecf012f6' },
           { id:'tactical-foresight', name:'Tactical Foresight', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Attacks that target your unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', gist:'attacks against this unit with S greater than its T get −1 to Wound rolls', gistOf:'b077bdf2' }
         ]
       },
@@ -12874,7 +12874,7 @@ const DATASHEETS = {
     { name:'The Lion Helm', text:'This unit has 4+ **InSv**.', sumDef:'4+ invulnerable save', sumDefOf:'d0aab50a' },
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS' }
   ],
-  rules:['Leader','Combat Doctrines','Transhuman Strategist','Rapid Fire','Devastating Wounds','Anti'],
+  rules:['Leader','Combat Doctrines','Transhuman Strategist','Rapid Fire','Devastating Wounds','Anti','Sustained Hits'],
   kw:['Infantry','Character','Chapter Master','Epic Hero','Explosives','Deathwing','Imperium','Tacticus','Azrael','Faction: Adeptus Astartes','Faction: Dark Angels'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:150 }] }] },
   composition:[
@@ -12985,7 +12985,7 @@ const DATASHEETS = {
     { name:'Tactical Instinct', text:'This unit’s attacks have **[SUSTAINED HITS 1]**.', sumAtk:'[SUSTAINED HITS 1]', sumAtkOf:'87dcfda7' },
     { name:'Leader', text:'This model can be attached to the following units: DEATHWATCH VETERANS, DECIMUS KILL TEAM, FORTIS KILL TEAM' }
   ],
-  rules:['Feel No Pain 6+','Leader','Combat Doctrines','Transhuman Strategist','Torrent','Ignores Cover','Devastating Wounds','Anti'],
+  rules:['Feel No Pain 6+','Leader','Combat Doctrines','Transhuman Strategist','Torrent','Ignores Cover','Devastating Wounds','Anti','Sustained Hits'],
   kw:['Infantry','Captain','Character','Epic Hero','Kill Team','Explosives','Imperium','Watch Captain Artemis','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
@@ -13158,7 +13158,7 @@ const DATASHEETS = {
     { name:'Vivispectral Analysis Targeting', text:'This unit’s attacks have **[LETHAL HITS: non-VEHICLE]**.', sumAtk:'[LETHAL HITS: non-VEHICLE]', sumAtkOf:'c9efce51' },
     { name:'Support', text:'This model can be attached to the following units: AGGRESSOR SQUAD, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD' }
   ],
-  rules:['Support','Combat Doctrines','Close-quarters'],
+  rules:['Support','Combat Doctrines','Close-quarters','Lethal Hits'],
   kw:['Infantry','Apothecary','Character','Gravis','Imperium','Apothecary Biologis','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:60 }] }] },
   composition:[
@@ -13370,7 +13370,7 @@ const DATASHEETS = {
     { name:'Spiritual Leader', tag:'Once per battle round, per unit', text:'At the start of any phase, you can select one friendly **battle-shocked ADEPTUS ASTARTES** unit within 6" of this model. That unit is no longer **battle-shocked**.' },
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
   ],
-  rules:['Leader','Combat Doctrines','Close-quarters','Cleave'],
+  rules:['Leader','Combat Doctrines','Close-quarters','Cleave','Lance'],
   kw:['Infantry','Character','Explosives','Imperium','Tacticus','Chaplain','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:60 }] }] },
   composition:[
@@ -13398,7 +13398,7 @@ const DATASHEETS = {
     { name:'Relic Shield', text:'This model has +1 **W**.', sumSt:'+1 W', sumStOf:'09ab09df' },
     { name:'Leader', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, DEATHWING KNIGHTS, DEATHWING TERMINATOR SQUAD' }
   ],
-  rules:['Deep Strike','Leader','Combat Doctrines','Rapid Fire','Cleave'],
+  rules:['Deep Strike','Leader','Combat Doctrines','Rapid Fire','Cleave','Lance'],
   kw:['Infantry','Chaplain','Character','Imperium','Terminator','Deathwing','Chaplain in Terminator Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
@@ -13425,7 +13425,7 @@ const DATASHEETS = {
     { name:'Exhortation of Rage', text:'While this unit is at or **below half-strength**, this unit’s melee attacks can re-roll **wound rolls**.', sumAtk:'If this unit is at or Below Half-strength: re-roll Wound rolls in melee', sumAtkOf:'bb7490f4' },
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSORS WITH JUMP PACKS, VANGUARD VETERAN SQUAD WITH JUMP PACKS' }
   ],
-  rules:['Deep Strike','Leader','Combat Doctrines','Close-quarters','Cleave'],
+  rules:['Deep Strike','Leader','Combat Doctrines','Close-quarters','Cleave','Lance'],
   kw:['Infantry','Chaplain','Character','Explosives','Fly','Imperium','Jump Pack','Tacticus','Chaplain with Jump Pack','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
@@ -13657,7 +13657,7 @@ const DATASHEETS = {
     { name:'Storm Shield', text:'This model has a 4+ **InSv**.', sumDef:'This model: 4+ invulnerable save', sumDefOf:'a1b10cce' },
     { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS' }
   ],
-  rules:['Support','Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous'],
+  rules:['Support','Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous','Lethal Hits'],
   kw:['Infantry','Character','Explosives','Imperium','Tacticus','Lieutenant','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:50 }] }] },
   composition:[
@@ -13685,7 +13685,7 @@ const DATASHEETS = {
     { name:'Tactical Precision', text:'This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.', sumAtk:'[LETHAL HITS: non-MONSTER/VEHICLE]', sumAtkOf:'edbd6bc3' },
     { name:'Support', text:'This model can be attached to the following units: ELIMINATOR SQUAD, INCURSOR SQUAD, INFILTRATOR SQUAD, REIVER SQUAD' }
   ],
-  rules:['Deep Strike','Infiltrators','Scouts 6"','Support','Combat Doctrines','Precision','Close-quarters','Sustained Hits'],
+  rules:['Deep Strike','Infiltrators','Scouts 6"','Support','Combat Doctrines','Precision','Close-quarters','Sustained Hits','Lethal Hits'],
   kw:['Infantry','Character','Explosives','Imperium','Phobos','Smoke','Lieutenant in Phobos Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:40 }] }] },
   composition:[
@@ -13768,7 +13768,7 @@ const DATASHEETS = {
     { name:'Purgatus Quarry', text:'At the start of the first battle round, select up to one enemy unit to be this unit’s **hunted**:\n- This unit’s attacks that target this unit’s **hunted** unit can re-roll **wound rolls** of 1.\n- Each time this unit’s **hunted** is **destroyed**, select up to one enemy unit to be this unit’s **hunted**.', sumAtk:'vs this unit’s hunted (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1', sumAtkOf:'5b8adfd6', sumOv:'Start of the first battle round: pick up to one enemy unit as this unit’s hunted (a new one when it is destroyed); re-roll Wound rolls of 1 vs it', sumOvOf:'5b8adfd6' },
     { name:'Leader', text:'This model can be attached to the following units: DEATHWATCH VETERANS, DECIMUS KILL TEAM, FORTIS KILL TEAM' }
   ],
-  rules:['Leader','Transhuman Strategist','Combat Doctrines','Lance'],
+  rules:['Leader','Transhuman Strategist','Combat Doctrines','Lance','Assault'],
   kw:['Infantry','Captain','Character','Kill Team','Explosives','Imperium','Watch Master','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:105 }] }] },
   composition:[
@@ -13827,7 +13827,7 @@ const DATASHEETS = {
     { name:'Catechism of Fire', text:'In your Shooting phase, when this unit is **selected to shoot**, you can select one **visible** enemy unit. This unit’s ranged attacks that target that unit have **[DEVASTATING WOUNDS]**.', sumAtk:'Pick a visible enemy unit when this unit is selected to shoot: [DEVASTATING WOUNDS] vs it', sumAtkOf:'e7212f68' },
     { name:'Leader', text:'This model can be attached to the following units: OUTRIDER SQUAD, RAVENWING BLACK KNIGHTS' }
   ],
-  rules:['Leader','Combat Doctrines','Close-quarters','Twin-linked','Rapid Fire','Cleave','Assault'],
+  rules:['Leader','Combat Doctrines','Close-quarters','Twin-linked','Rapid Fire','Cleave','Assault','Lance'],
   kw:['Mounted','Chaplain','Character','Explosives','Imperium','Ravenwing','Chaplain on Bike','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:85 }] },{ from:3, to:null, models:[{ models:1, pts:95 }] }] },
   composition:[
@@ -17348,7 +17348,7 @@ const DATASHEETS = {
     { name:'Supreme Kunnin’', tag:'Once per phase, per army', text:'In your opponent’s Movement phase, when an enemy unit ends a move within 8" of this unit, if this unit is **unengaged**, this unit can:\n- Make a **normal move** of up to D6".\n- Or: If this unit is **riled up**, make a **normal move** of up to 5".' },
     { name:'Leader', text:'This model can be attached to the following units: MEGANOBZ' }
   ],
-  rules:['Deep Strike','Leader','Da Boss','Waaagh!','Hazardous','Lethal Hits','Rapid Fire','Blast','Torrent','Cleave','Extra Attacks','Twin-linked'],
+  rules:['Deep Strike','Leader','Da Boss','Waaagh!','Hazardous','Lethal Hits','Rapid Fire','Blast','Torrent','Cleave','Extra Attacks','Twin-linked','Ignores Cover'],
   kw:['Infantry','Character','Epic Hero','Mega Armour','Warboss','Nazdreg','Faction: Orks'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:175 }] }] },
   composition:[
@@ -17516,7 +17516,7 @@ const DATASHEETS = {
     { name:'Shokk-boosta', text:'In your Movement phase, when this unit is selected to make an **advance move**, you can use this ability. If you do:\n- This unit can change that **advance roll** to a 6.\n- This unit can move through all types of model.\n- When this unit ends that **advance move**, make a **hazard roll** for each model in this unit.' },
     { name:'Leader', text:'This model can be attached to the following units: BOYZ, BREAKA BOYZ, FLASH GITZ, LOOTAS, MEK GUNZ, NOBZ, TANKBUSTAS' }
   ],
-  rules:['Leader','Waaagh!','Hazardous','Anti'],
+  rules:['Leader','Waaagh!','Hazardous','Anti','Ignores Cover'],
   kw:['Infantry','Character','Explosives','Big Mek','Faction: Orks'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:100 }] },{ from:3, to:null, models:[{ models:1, pts:115 }] }] },
   composition:[
@@ -17551,7 +17551,7 @@ const DATASHEETS = {
     { name:'Kustom Force Field', text:'This unit has 4+ **InSv** against ranged attacks.', sumDef:'4+ invulnerable save against ranged attacks', sumDefOf:'e9dead84' },
     { name:'Leader', text:'This model can be attached to the following units: MEGANOBZ, MEK GUNZ' }
   ],
-  rules:['Leader','Waaagh!','Lethal Hits','Rapid Fire','Blast','Torrent','Hazardous','Close-quarters'],
+  rules:['Leader','Waaagh!','Lethal Hits','Rapid Fire','Blast','Torrent','Hazardous','Close-quarters','Ignores Cover'],
   kw:['Infantry','Big Mek','Character','Explosives','Mega Armour','Big Mek in Mega Armour','Faction: Orks'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 }] }] },
   composition:[
@@ -17578,7 +17578,7 @@ const DATASHEETS = {
     { name:'Support Shokka', text:'While this model is within 3" of a friendly **ORKS INFANTRY** unit (excluding **BIG MEK WITH SHOKK ATTACK GUN** units), this model has **Lone Operative**.', sumDef:'While this model is within 3" of a friendly ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative', sumDefOf:'bd31f0b0' },
     { name:'Leader', text:'This model can be attached to the following units: BOYZ, LOOTAS, MEK GUNZ, NOBZ, TANKBUSTAS' }
   ],
-  rules:['Leader','Waaagh!','Blast','Heavy'],
+  rules:['Leader','Waaagh!','Blast','Heavy','Ignores Cover'],
   kw:['Infantry','Big Mek','Character','Explosives','Big Mek with Shokk Attack Gun','Faction: Orks'],
   points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:110 }] },{ from:2, to:null, models:[{ models:1, pts:125 }] }] },
   composition:[
@@ -17684,7 +17684,7 @@ const DATASHEETS = {
     { name:'Clever Know-wotz', text:'In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ORKS VEHICLE** model (excluding **AIRCRAFT/TITANIC** models) within 3" of this model:\n- That **VEHICLE** model **heals** D3 wounds.\n- That **VEHICLE** model’s attacks have +1 to **hit rolls** until the start of your next Movement phase.', sumAtk:'If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3", not AIRCRAFT/TITANIC): +1 to Hit rolls', sumAtkOf:'e560cd58' },
     { name:'Support', text:'This model can be attached to the following units: BOYZ, FLASH GITZ, LOOTAS, MEK GUNZ, NOBZ, TANKBUSTAS' }
   ],
-  rules:['Support','Waaagh!','Close-quarters','Hazardous'],
+  rules:['Support','Waaagh!','Close-quarters','Hazardous','Ignores Cover'],
   kw:['Infantry','Character','Explosives','Mek','Faction: Orks'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:65 }] }] },
   composition:[
@@ -19912,7 +19912,7 @@ const DATASHEETS = {
     { name:'Honour of Ultramar', text:'In the fight phase, when this model is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6:\n- On a 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.', sumDef:'In the Fight phase, if this unit has not been selected to fight: when this model is destroyed, it stays on a 2+ until this unit has fought or the phase ends', sumDefOf:'85c2c452' },
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD' }
   ],
-  rules:['Feel No Pain 5+','Leader','Transhuman Strategist','Combat Doctrines','Close-quarters','Assault','Rapid Fire','Heavy','Anti'],
+  rules:['Feel No Pain 5+','Leader','Transhuman Strategist','Combat Doctrines','Close-quarters','Assault','Rapid Fire','Heavy','Anti','Sustained Hits'],
   kw:['Infantry','Captain','Character','Epic Hero','Explosives','Imperium','Tacticus','Captain Titus','Faction: Adeptus Astartes','Faction: Ultramarines'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:115 }] }] },
   composition:[
@@ -20026,7 +20026,7 @@ const DATASHEETS = {
   abilities:[
     { name:'Codex Adept', text:'The **assault doctrine**, **devastator doctrine** and **tactical doctrine** are active for this unit.' },
     { name:'Master Tactician', text:'In your Movement phase, you can select one **visible** friendly **ADEPTUS ASTARTES** unit within 9" of this model, and select one **combat doctrine**. That **combat doctrine** is active for that unit until the start of your next Command phase.' },
-    { name:'Thunderhawk Insertion', text:'In the Declare Battle Formations step, you can select one friendly **GRAVIS/PHOBOS/TACTICUS** unit. That unit has **Deep Strike**.', sumOv:'At Declare Battle Formations: one GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike', sumOvOf:'8ccb73ba' },
+    { name:'Thunderhawk Insertion', text:'In the Declare Battle Formations step, you can select one friendly **GRAVIS/PHOBOS/TACTICUS** unit. That unit has **Deep Strike**.', sumOv:'At Declare Battle Formations: one friendly GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike', sumOvOf:'8ccb73ba' },
     { name:'Leader', text:'This model can be attached to the following units: AGGRESSOR SQUAD, ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, VICTRIX HONOUR GUARD, VANGUARD VETERAN SQUAD' }
   ],
   rules:['Deep Strike','Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Twin-linked','Extra Attacks'],
@@ -20079,8 +20079,8 @@ const DATASHEETS = {
   name:'Wardens of Ultramar', faction:'ultramarines', role:'Epic Hero',
   stats:[
     { name:'Aemelia Minervas', M:'6"', T:'3', Sv:'4+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
-    { name:'Dainal Komelius', M:'6"', T:'3', Sv:'4+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
     { name:'Ancient Gadriel', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'2', InSv:'–', base:'40mm' },
+    { name:'Dainal Kornelius', M:'6"', T:'3', Sv:'4+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
     { name:'Gaius Silva', M:'6"', T:'3', Sv:'4+', W:'3', Ld:'6+', OC:'1', InSv:'5+', base:'28.5mm' },
     { name:'Lucia Vestha', M:'6"', T:'3', Sv:'4+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
     { name:'Veteran Sergeant Metaurus', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
@@ -20101,12 +20101,12 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Raise the Banner', text:'At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.' },
-    { name:'Strategium Command', text:'When both players have deployed their armies, you can redeploy up to three friendly **ADEPTUS ASTARTES** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in **strategic reserves**.', sumOv:'After deployment: redeploy up to 3 ADEPTUS ASTARTES units, Strategic Reserves allowed', sumOvOf:'c305f966' },
+    { name:'Strategium Command', text:'When both players have deployed their armies, you can redeploy up to three friendly **ADEPTUS ASTARTES** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in **strategic reserves**.', sumOv:'After deployment: redeploy up to 3 friendly ADEPTUS ASTARTES units, Strategic Reserves allowed', sumOvOf:'c305f966' },
     { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD' }
   ],
   rules:['Support','Combat Doctrines','Close-quarters','Psychic','Blast','Heavy','Rapid Fire','Assault','Precision'],
   kw:['Infantry','Epic Hero','Explosives','Imperium','Tacticus','Psyker','Wardens of Ultramar','Faction: Adeptus Astartes','Faction: Ultramarines'],
-  kwOnly:{ Psyker:'Dainal Komelius' },
+  kwOnly:{ Psyker:'Dainal Kornelius' },
   points:{ costs:[{ from:1, to:null, models:[{ models:6, pts:135 }] }] },
   composition:[
     { model:'Aemelia Minervas', min:1, max:1 },
@@ -20142,7 +20142,7 @@ const DATASHEETS = {
     { name:'Tactical Instinct', text:'This unit’s attacks have **[SUSTAINED HITS 1]**.', sumAtk:'[SUSTAINED HITS 1]', sumAtkOf:'87dcfda7' },
     { name:'Leader', text:'This model can be attached to the following units: DEATHWATCH VETERANS, DECIMUS KILL TEAM, FORTIS KILL TEAM' }
   ],
-  rules:['Feel No Pain 6+','Leader','Combat Doctrines','Transhuman Strategist','Torrent','Ignores Cover','Devastating Wounds','Anti'],
+  rules:['Feel No Pain 6+','Leader','Combat Doctrines','Transhuman Strategist','Torrent','Ignores Cover','Devastating Wounds','Anti','Sustained Hits'],
   kw:['Infantry','Captain','Character','Epic Hero','Kill Team','Explosives','Imperium','Watch Captain Artemis','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
@@ -20168,9 +20168,9 @@ const DATASHEETS = {
   abilities:[
     { name:'Supreme Commander', text:'If this model is in your army, it must be your **WARLORD**.' },
     { name:'Codex Adept', text:'The **assault doctrine**, **devastator doctrine** and **tactical doctrine** are active for this unit.' },
-    { name:'Primarch of the XIII', tag:'Aura', text:'While a friendly **ADEPTUS ASTARTES** unit is within 6" of this unit, that unit’s attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.', sumAtk:'Within 6" of Roboute Guilliman: ADEPTUS ASTARTES re-roll Hit rolls of 1 and Wound rolls of 1', sumAtkOf:'83d4b7b8' },
+    { name:'Primarch of the XIII', tag:'Aura', text:'While a friendly **ADEPTUS ASTARTES** unit is within 6" of this unit, that unit’s attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.', sumAtk:'Friendly ADEPTUS ASTARTES within 6" of Roboute Guilliman: re-roll Hit rolls of 1 and Wound rolls of 1', sumAtkOf:'83d4b7b8' },
     { name:'Author of the Codex', text:'In your Movement phase, you can select one **visible** friendly **ADEPTUS ASTARTES** unit within 12" of this model, and select one **combat doctrine**. That **combat doctrine** is active for that unit in addition to any other **combat doctrines** that are active for that unit until the start of your next Command phase.' },
-    { name:'Leader of Astartes', text:'While this unit is within 3" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.', sumDef:'Within 3" of an ADEPTUS ASTARTES INFANTRY unit: Lone Operative', sumDefOf:'21019393' }
+    { name:'Leader of Astartes', text:'While this unit is within 3" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.', sumDef:'Within 3" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative', sumDefOf:'21019393' }
   ],
   rules:['Feel No Pain 5+','Combat Doctrines','Transhuman Strategist','Rapid Fire','Sustained Hits','Devastating Wounds','Cleave','Lethal Hits'],
   kw:['Monster','Character','Epic Hero','Imperium','Mobile','Primarch','Faction: Adeptus Astartes','Faction: Ultramarines'],
@@ -20282,7 +20282,7 @@ const DATASHEETS = {
     { name:'Vivispectral Analysis Targeting', text:'This unit’s attacks have **[LETHAL HITS: non-VEHICLE]**.', sumAtk:'[LETHAL HITS: non-VEHICLE]', sumAtkOf:'c9efce51' },
     { name:'Support', text:'This model can be attached to the following units: AGGRESSOR SQUAD, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD' }
   ],
-  rules:['Support','Combat Doctrines','Close-quarters'],
+  rules:['Support','Combat Doctrines','Close-quarters','Lethal Hits'],
   kw:['Infantry','Apothecary','Character','Gravis','Imperium','Apothecary Biologis','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:60 }] }] },
   composition:[
@@ -20494,7 +20494,7 @@ const DATASHEETS = {
     { name:'Spiritual Leader', tag:'Once per battle round, per unit', text:'At the start of any phase, you can select one friendly **battle-shocked ADEPTUS ASTARTES** unit within 6" of this model. That unit is no longer **battle-shocked**.' },
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD' }
   ],
-  rules:['Leader','Combat Doctrines','Close-quarters','Cleave'],
+  rules:['Leader','Combat Doctrines','Close-quarters','Cleave','Lance'],
   kw:['Infantry','Character','Explosives','Imperium','Tacticus','Chaplain','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:60 }] }] },
   composition:[
@@ -20522,7 +20522,7 @@ const DATASHEETS = {
     { name:'Relic Shield', text:'This model has +1 **W**.', sumSt:'+1 W', sumStOf:'09ab09df' },
     { name:'Leader', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD' }
   ],
-  rules:['Deep Strike','Leader','Combat Doctrines','Rapid Fire','Cleave'],
+  rules:['Deep Strike','Leader','Combat Doctrines','Rapid Fire','Cleave','Lance'],
   kw:['Infantry','Chaplain','Character','Imperium','Terminator','Chaplain in Terminator Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
@@ -20549,7 +20549,7 @@ const DATASHEETS = {
     { name:'Exhortation of Rage', text:'While this unit is at or **below half-strength**, this unit’s melee attacks can re-roll **wound rolls**.', sumAtk:'If this unit is at or Below Half-strength: re-roll Wound rolls in melee', sumAtkOf:'bb7490f4' },
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSORS WITH JUMP PACKS, VANGUARD VETERAN SQUAD WITH JUMP PACKS' }
   ],
-  rules:['Deep Strike','Leader','Combat Doctrines','Close-quarters','Cleave'],
+  rules:['Deep Strike','Leader','Combat Doctrines','Close-quarters','Cleave','Lance'],
   kw:['Infantry','Chaplain','Character','Explosives','Fly','Imperium','Jump Pack','Tacticus','Chaplain with Jump Pack','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
@@ -20703,7 +20703,7 @@ const DATASHEETS = {
     { name:'Storm Shield', text:'This model has a 4+ **InSv**.', sumDef:'This model: 4+ invulnerable save', sumDefOf:'a1b10cce' },
     { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD' }
   ],
-  rules:['Support','Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous'],
+  rules:['Support','Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous','Lethal Hits'],
   kw:['Infantry','Character','Explosives','Imperium','Tacticus','Lieutenant','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:50 }] }] },
   composition:[
@@ -20731,7 +20731,7 @@ const DATASHEETS = {
     { name:'Tactical Precision', text:'This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.', sumAtk:'[LETHAL HITS: non-MONSTER/VEHICLE]', sumAtkOf:'edbd6bc3' },
     { name:'Support', text:'This model can be attached to the following units: ELIMINATOR SQUAD, INCURSOR SQUAD, INFILTRATOR SQUAD, REIVER SQUAD' }
   ],
-  rules:['Deep Strike','Infiltrators','Scouts 6"','Support','Combat Doctrines','Assault','Rapid Fire','Precision','Close-quarters','Sustained Hits'],
+  rules:['Deep Strike','Infiltrators','Scouts 6"','Support','Combat Doctrines','Assault','Rapid Fire','Precision','Close-quarters','Sustained Hits','Lethal Hits'],
   kw:['Infantry','Character','Explosives','Imperium','Phobos','Smoke','Lieutenant in Phobos Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:40 }] }] },
   composition:[
@@ -20814,7 +20814,7 @@ const DATASHEETS = {
     { name:'Purgatus Quarry', text:'At the start of the first battle round, select up to one enemy unit to be this unit’s **hunted**:\n- This unit’s attacks that target this unit’s **hunted** unit can re-roll **wound rolls** of 1.\n- Each time this unit’s **hunted** is **destroyed**, select up to one enemy unit to be this unit’s **hunted**.', sumAtk:'vs this unit’s hunted (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1', sumAtkOf:'5b8adfd6', sumOv:'Start of the first battle round: pick up to one enemy unit as this unit’s hunted (a new one when it is destroyed); re-roll Wound rolls of 1 vs it', sumOvOf:'5b8adfd6' },
     { name:'Leader', text:'This model can be attached to the following units: DEATHWATCH VETERANS, DECIMUS KILL TEAM, FORTIS KILL TEAM' }
   ],
-  rules:['Leader','Transhuman Strategist','Combat Doctrines','Lance'],
+  rules:['Leader','Transhuman Strategist','Combat Doctrines','Lance','Assault'],
   kw:['Infantry','Captain','Character','Kill Team','Explosives','Imperium','Watch Master','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:105 }] }] },
   composition:[
@@ -20873,7 +20873,7 @@ const DATASHEETS = {
     { name:'Catechism of Fire', text:'In your Shooting phase, when this unit is **selected to shoot**, you can select one **visible** enemy unit. This unit’s ranged attacks that target that unit have **[DEVASTATING WOUNDS]**.', sumAtk:'Pick a visible enemy unit when this unit is selected to shoot: [DEVASTATING WOUNDS] vs it', sumAtkOf:'e7212f68' },
     { name:'Leader', text:'This model can be attached to the following units: OUTRIDER SQUAD' }
   ],
-  rules:['Leader','Combat Doctrines','Close-quarters','Twin-linked','Rapid Fire','Cleave','Assault'],
+  rules:['Leader','Combat Doctrines','Close-quarters','Twin-linked','Rapid Fire','Cleave','Assault','Lance'],
   kw:['Mounted','Chaplain','Character','Explosives','Imperium','Chaplain on Bike','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:85 }] },{ from:3, to:null, models:[{ models:1, pts:95 }] }] },
   composition:[
@@ -21227,13 +21227,13 @@ const DATASHEETS = {
   points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:90 },{ models:10, pts:180 }] },{ from:3, to:null, models:[{ models:5, pts:100 },{ models:10, pts:190 }] }] },
   composition:[
     { model:'Assault Intercessor Sergeant with Jump Pack', min:1, max:1 },
-    { model:'Assault Intercessor with Jump Pack', min:4, max:9 }
+    { model:'Assault Intercessors with Jump Packs', min:4, max:9 }
   ],
   options:[
     { on:'Assault Intercessor Sergeant with Jump Pack', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Hand Flamer' },{ name:'Plasma pistol' },{ name:'Power fist' },{ name:'Power Weapon' }] },
-    { on:'Assault Intercessor with Jump Pack', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Plasma pistol' }] }
+    { on:'Assault Intercessors with Jump Packs', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Plasma pistol' }] }
   ],
-  loadout:{ lines:[{ model:'Assault Intercessor Sergeant with Jump Pack', names:['Assault Intercessor Sergeant with Jump Pack'], default:['Chainsword','Heavy Bolt Pistol'] },{ model:'Assault Intercessor with Jump Pack', names:['Assault Intercessor with Jump Pack'], default:['Chainsword','Heavy Bolt Pistol'] }], swaps:[{ lines:['Assault Intercessor Sergeant with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Hand Flamer'],['Plasma pistol']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant with Jump Pack can have their Heavy Bolt Pistol replaced with one of the following:' },{ lines:['Assault Intercessor Sergeant with Jump Pack'], from:['Chainsword'], to:[['Power fist'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant with Jump Pack can have their Chainsword replaced with one of the following:' },{ lines:['Assault Intercessor with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Plasma pistol']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Assault Intercessor with Jump Pack model can have their Heavy Bolt Pistol replaced with 1 Plasma Pistol.' }], adds:[] }
+  loadout:{ lines:[{ model:'Assault Intercessor Sergeant with Jump Pack', names:['Assault Intercessor Sergeant with Jump Pack'], default:['Chainsword','Heavy Bolt Pistol'] },{ model:'Assault Intercessors with Jump Packs', names:['Assault Intercessors with Jump Packs'], default:['Chainsword','Heavy Bolt Pistol'] }], swaps:[{ lines:['Assault Intercessor Sergeant with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Hand Flamer'],['Plasma pistol']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant with Jump Pack can have their Heavy Bolt Pistol replaced with one of the following:' },{ lines:['Assault Intercessor Sergeant with Jump Pack'], from:['Chainsword'], to:[['Power fist'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant with Jump Pack can have their Chainsword replaced with one of the following:' },{ lines:['Assault Intercessors with Jump Packs'], from:['Heavy Bolt Pistol'], to:[['Plasma pistol']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Assault Intercessor with Jump Pack model can have their Heavy Bolt Pistol replaced with 1 Plasma Pistol.' }], adds:[] }
 },
 'ultramarines/bladeguard-veteran-squad':{
   name:'Bladeguard Veteran Squad', faction:'ultramarines', role:'Infantry',
@@ -21442,8 +21442,8 @@ const DATASHEETS = {
 'ultramarines/eradicator-squad-with-melta-rifles':{
   name:'Eradicator Squad with Melta Rifles', faction:'ultramarines', role:'Infantry',
   stats:[
-    { name:'Eradicator Squad', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
-    { name:'Eradicator Sergeant', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+    { name:'Eradicator Sergeant', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
+    { name:'Eradicator Squad', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
   ],
   ranged:[
     { name:'Bolt pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
@@ -22027,8 +22027,8 @@ const DATASHEETS = {
 'ultramarines/scout-squad':{
   name:'Scout Squad', faction:'ultramarines', role:'Infantry',
   stats:[
-    { name:'Scout Squad', M:'6"', T:'4', Sv:'4+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
-    { name:'Scout Sergeant', M:'6"', T:'4', Sv:'4+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' }
+    { name:'Scout Sergeant', M:'6"', T:'4', Sv:'4+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
+    { name:'Scout Squad', M:'6"', T:'4', Sv:'4+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' }
   ],
   ranged:[
     { name:'Bolt pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
@@ -28855,10 +28855,10 @@ const BUILD_INDEX = {
     "chaos-space-marines/nightmare-hunt":[{"text":"UNIQUE: **NIGHTMARE**","check":{"kind":"tag","tag":"NIGHTMARE"},"page":"points page (Chaos Space Marines)"}],
     "chaos-space-marines/pactbound-zealots":[{"text":"When mustering your army, when you select a **HERETIC ASTARTES** unit to include in your army, if that unit is not an **EPIC HERO** and does not already have one of the following keywords, you must select one for that unit and note it on your Army Roster: **KHORNE**, **TZEENTCH**, **NURGLE**, **SLAANESH**, **CHAOS UNDIVIDED**.","check":{"kind":"mark","marks":["Khorne","Tzeentch","Nurgle","Slaanesh","Chaos Undivided"],"of":["Heretic Astartes"],"except":["Epic Hero"]}},{"text":"- You cannot select the **KHORNE** keyword for a **PSYKER** unit.","check":{"kind":"markNot","mark":["Khorne"],"not":["Psyker"]}},{"text":"- A **CHARACTER**/**EPIC HERO** unit can only be attached to a unit if both units share the same keyword from the list above.","check":{"kind":"markAttached","with":["Character","Epic Hero"],"marks":["Khorne","Tzeentch","Nurgle","Slaanesh","Chaos Undivided"]}}],
     "dark-angels":[{"rule":"Space Marine Chapters","text":"If an **ADEPTUS ASTARTES** unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the **ADEPTUS ASTARTES** and **ULTRAMARINES** Faction keywords,and is therefore from the Ultramarines Chapter.\nYou cannot include units from more than one Chapter in your army.","check":{"kind":"chapters","all":["Adeptus Astartes"]},"except":[{"detachment":"dark-angels/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
-    "dark-angels/darkflight-pursuit":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
+    "dark-angels/darkflight-pursuit":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]},"except":[{"detachment":"dark-angels/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
     "dark-angels/deathwatch-support":[{"text":"You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","check":{"kind":"count","with":["Deathwatch"],"only":true,"max":{"Incursion":{"Kill Team":1,"Character":1},"Strike Force":{"Kill Team":1,"Character":1},"Onslaught":{"Kill Team":1,"Character":1}}}},{"text":"When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Deathwatch"]}},{"text":"In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.","check":{"kind":"enhancements","units":["Deathwatch"]}}],
-    "dark-angels/inner-circle-task-force":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
-    "dark-angels/wrath-of-the-rock":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
+    "dark-angels/inner-circle-task-force":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]},"except":[{"detachment":"dark-angels/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
+    "dark-angels/wrath-of-the-rock":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]},"except":[{"detachment":"dark-angels/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
     "emperors-children":[{"rule":"Pact of Excess","text":"When mustering your army, unless specifically stated otherwise, you cannot select **LEGIONS OF EXCESS** as your Army Faction.","check":{"kind":"armyFaction","not":["Legions of Excess"]}},{"rule":"Pact of Excess","text":"When mustering your army, unless specifically stated otherwise, you cannot select **LEGIONS OF EXCESS** as your Army Faction.","check":{"kind":"faction","not":["Legions of Excess"]},"core":{"ref":"Core Rules 25.04 (Select Units)","text":"You can only select units with your faction keyword and units available to your **army faction**."},"except":[{"detachment":"emperors-children/carnival-of-excess","text":["You can include **LEGIONS OF EXCESS** units in your army, even though they do not have the **EMPEROR’S CHILDREN** Faction keyword."],"units":["Legions of Excess"]}]}],
     "emperors-children/carnival-of-excess":[{"text":"You can include **LEGIONS OF EXCESS** units in your army, even though they do not have the **EMPEROR’S CHILDREN** Faction keyword. The combined points cost of such units you can include in your army is:\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts","check":{"kind":"cap","with":["Legions of Excess"],"points":{"Incursion":500,"Strike Force":1000,"Onslaught":1500}}},{"text":"No **LEGIONS OF EXCESS** models from your army can be your **WARLORD**.","check":{"kind":"warlord","not":["Legions of Excess"]}}],
     "emperors-children/frenzied-host":[{"text":"This **detachment** has the **HOST** tag and cannot be taken with another **HOST** detachment.","check":{"kind":"tag","tag":"HOST"}}],
@@ -28877,7 +28877,7 @@ const BUILD_INDEX = {
     "thousand-sons/rubricae-phalanx":[{"text":"UNIQUE: **RUBRICAE**","check":{"kind":"tag","tag":"RUBRICAE"},"page":"points page (Thousand Sons)"}],
     "thousand-sons/servants-of-change":[{"text":"This **detachment** has the **MUTANT** tag and cannot be taken with another **MUTANT** detachment.","check":{"kind":"tag","tag":"MUTANT"}}],
     "ultramarines":[{"rule":"Space Marine Chapters","text":"If an **ADEPTUS ASTARTES** unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the **ADEPTUS ASTARTES** and **ULTRAMARINES** Faction keywords,and is therefore from the Ultramarines Chapter.\nYou cannot include units from more than one Chapter in your army.","check":{"kind":"chapters","all":["Adeptus Astartes"]},"except":[{"detachment":"ultramarines/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
-    "ultramarines/blade-of-ultramar":[{"text":"**Restrictions:** Your army can include **ULTRAMARINES** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Ultramarines"]}}],
+    "ultramarines/blade-of-ultramar":[{"text":"**Restrictions:** Your army can include **ULTRAMARINES** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Ultramarines"]},"except":[{"detachment":"ultramarines/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
     "ultramarines/deathwatch-support":[{"text":"You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","check":{"kind":"count","with":["Deathwatch"],"only":true,"max":{"Incursion":{"Kill Team":1,"Character":1},"Strike Force":{"Kill Team":1,"Character":1},"Onslaught":{"Kill Team":1,"Character":1}}}},{"text":"When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Deathwatch"]}},{"text":"In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.","check":{"kind":"enhancements","units":["Deathwatch"]}}],
     "world-eaters":[{"rule":"Pact of Blood","text":"When mustering your army, unless specifically stated otherwise, you cannot select **BLOOD LEGIONS** as your Army Faction.","check":{"kind":"armyFaction","not":["Blood Legions"]}},{"rule":"Pact of Blood","text":"When mustering your army, unless specifically stated otherwise, you cannot select **BLOOD LEGIONS** as your Army Faction.","check":{"kind":"faction","not":["Blood Legions"]},"core":{"ref":"Core Rules 25.04 (Select Units)","text":"You can only select units with your faction keyword and units available to your **army faction**."},"except":[{"detachment":"world-eaters/khorne-daemonkin","text":["You can include the **BLOOD LEGIONS** units in your army."],"units":["Blood Legions"]}]}],
     "world-eaters/brazen-engines":[{"text":"This **detachment** has the **ONSLAUGHT** tag and cannot be taken with another **ONSLAUGHT detachment**.","check":{"kind":"tag","tag":"ONSLAUGHT"}}],

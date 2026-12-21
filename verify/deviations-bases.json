@@ -333,16 +333,6 @@
   "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2752 (SPACE MARINES): \"Marneus Calgar in Armour of Antilochus  50mm\", line 2786: \"Victrix Honour Guard  40mm\"; verify/.cache/waha/ds/ultramarines_Marneus-Calgar.html: \"(⌀50mm)\"."
  },
  {
-  "datasheet": "ultramarines/wardens-of-ultramar",
-  "row": "Dainal Komelius",
-  "guide": {
-   "section": "SPACE MARINES",
-   "entry": "Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha"
-  },
-  "reason": "GW’s datasheet (Wahapedia) names this model Dainal Komelius on its profile and Dainal Kornelius in its UNIT COMPOSITION (“Dainal Kornelius model”, “Dainal Kornelius is equipped with:”), as GW’s base size guide and New Recruit do (the Nerf when fixture export, “Dainal Kornelius”): the same model of the same unit, the guide’s row for it (28.5mm), as Wahapedia’s datasheet has it. The profile keeps GW’s printed name.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 2790-2791 (SPACE MARINES): \"Wardens of Ultramar: Gaius Silva, Aemelia Minervas, Dainal Kornelius, Lucia Vestha  28.5mm\"; verify/.cache/waha/ds/ultramarines_Wardens-of-Ultramar-1.html: profile \"Dainal Komelius\" (⌀28.5mm), UNIT COMPOSITION \"1 Dainal Kornelius model\"; verify/sources/fixtures/nr-json/nerf-when.json: model \"Dainal Kornelius\"."
- },
- {
   "datasheet": "ultramarines/kaius-konorius",
   "row": "Kaius Konorius",
   "guide": null,

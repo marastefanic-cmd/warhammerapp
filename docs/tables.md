@@ -71,7 +71,9 @@ the line has, in the weapons' order (`verify/tables.js` `weaponRules`, applied b
 with no rule in the glossary (ONE SHOT, CONVERSION) is no entry. builder.js keeps a row's entries the unit's own weapons have, so an
 import gives the same line. Every one it carries (the owner, 21 Dec 2026: "all it carries"): a weapon ability a rule or a piece of wargear
 gives its weapons is an entry too, the rule named as why (builder.js markRules: the Skitarii Rangers' Omnispex [IGNORES COVER], Ignores
-Cover; result-admech admech-1221|rangers-rules-line). The unit's sheet shows the whole line on its Rules row (the weapons keep their keyword chips too).
+Cover; result-admech admech-1221|rangers-rules-line), and on every DATASHEETS row one a datasheet ability always gives (`verify/tables.js`
+`abilityWeaponKw`: a line of the ability that is all of it, "This unit’s attacks have **[SUSTAINED HITS 1]**.", or a plain bullet under "This
+unit’s melee attacks have:"; none from an ability with a condition or a tag; 21 Dec 2026, result-ultramarines ultramarines-1221|data-js). The unit's sheet shows the whole line on its Rules row (the weapons keep their keyword chips too).
 
 **GW's words.** A datasheet ability's text (its wargear abilities, Damaged bands and boxes too) is its Wahapedia datasheet page's, read
 by the one page reader every script shares (`verify/gw-order.js`: `wahaSectionsOf` on the datasheet cut out of its page, `pageAbility`),

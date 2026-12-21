@@ -174,7 +174,7 @@ into the hand file (its fingerprint and its approval are the words', so both car
 Angels' boxes are the Ultramarines' too), and the Dark Angels' base, composition and keyword declarations are repeated for the same rows; the
 Ultramarines' own summaries are the removed Nerf when list's where GW's words are the same, else written for it (verify/review/todo-ultramarines.json).
 A stratagem id the Dark Angels' detachment of the same name already has takes the faction after it (`armour-of-contempt-gladius-task-force-ultramarines`;
-verify/from-waha.js, verify/tables.js stratIds). Blade of Ultramar's Restrictions are an `exclude` entry, as Wrath of the Rock's; Deathwatch Support and
+verify/from-waha.js, verify/tables.js stratIds). Blade of Ultramar's Restrictions are an `exclude` entry, as Wrath of the Rock's, Deathwatch Support's units excepted (below); Deathwatch Support and
 Space Marine Chapters as the Dark Angels'. The Victrix Honour Guard's page has no WARGEAR OPTIONS of its own: the "WARGEAR OPTIONS / per Banner of
 Macragge / 15" lines of its costs are a cost, not an option (verify/waha-catalog.js). New Recruit's names (the owner's rule) where GW's datasheet
 names a weapon or profile otherwise with the same values: learned from the Nerf when fixture export ("The Emperor's Sword", "Force weapon [Psychic]",
@@ -365,8 +365,11 @@ stands on) and naming the offending units:
 
 - **Space Marine Chapters** (Dark Angels, Ultramarines): "You cannot include units from more than one Chapter in your army." (`chapters`:
   a unit's Chapter is the Faction keyword its datasheet has besides ADEPTUS ASTARTES, GW's own definition in the rule). Deathwatch Support
-  ("This an exception to the Space Marine Chapters Army Rules.") lets its DEATHWATCH units in; Wrath of the Rock's own Restrictions still
-  refuse them there (the owner's decision, "Refuse (strict)").
+  ("This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.", GW's
+  Deathwatch faction updates v1.7, 9 Dec 2026, "Change to:") lets its DEATHWATCH units in, and through the Chapter detachments' own Restrictions
+  too (Wrath of the Rock, Darkflight Pursuit, Inner Circle Task Force, Blade of Ultramar: an `except` on their `exclude` entries, read by
+  builder.js and held by verify/build-index.js as an army rule's). The 8 Dec 2026 ruling "Refuse (strict)" read the older words ("This an
+  exception to the Space Marine Chapters Army Rules."); the newest GW text, followed literally, supersedes it (21 Dec 2026).
 - **Anathema Psykana** (Adeptus Custodes): "You cannot select ANATHEMA PSYKANA as your army faction." (`armyFaction`) and "You cannot
   select an ANATHEMA PSYKANA model to be your WARLORD." (`warlord`), "unless otherwise stated": Null Maiden Vigil ("you can select a
   friendly ANATHEMA PSYKANA CHARACTER model to be your WARLORD") is the exception, only in a list that has it.

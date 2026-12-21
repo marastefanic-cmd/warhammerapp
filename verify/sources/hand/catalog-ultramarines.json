@@ -503,23 +503,23 @@
    },
    "ultramarines/marneus-calgar": {
     "Thunderhawk Insertion": {
-     "sumOv": "At Declare Battle Formations: one GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike",
+     "sumOv": "At Declare Battle Formations: one friendly GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike",
      "sumOvOf": "8ccb73ba"
     }
    },
    "ultramarines/roboute-guilliman": {
     "Primarch of the XIII": {
-     "sumAtk": "Within 6\" of Roboute Guilliman: ADEPTUS ASTARTES re-roll Hit rolls of 1 and Wound rolls of 1",
+     "sumAtk": "Friendly ADEPTUS ASTARTES within 6\" of Roboute Guilliman: re-roll Hit rolls of 1 and Wound rolls of 1",
      "sumAtkOf": "83d4b7b8"
     },
     "Leader of Astartes": {
-     "sumDef": "Within 3\" of an ADEPTUS ASTARTES INFANTRY unit: Lone Operative",
+     "sumDef": "Within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative",
      "sumDefOf": "21019393"
     }
    },
    "ultramarines/wardens-of-ultramar": {
     "Strategium Command": {
-     "sumOv": "After deployment: redeploy up to 3 ADEPTUS ASTARTES units, Strategic Reserves allowed",
+     "sumOv": "After deployment: redeploy up to 3 friendly ADEPTUS ASTARTES units, Strategic Reserves allowed",
      "sumOvOf": "c305f966"
     }
    },
@@ -1044,7 +1044,7 @@
       "gistOf": "e30ea25c"
      },
      "Practical Tactics": {
-      "gist": "an enemy unit ends a move within 8\": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3\"",
+      "gist": "an enemy unit ends a move within 8\": a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3\"",
       "gistOf": "ecf012f6"
      },
      "Tactical Foresight": {
@@ -1281,6 +1281,15 @@
     }
    ],
    "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/scout-squad, from The Risen’s export): GW’s values"
+  },
+  "ultramarines/wardens-of-ultramar": {
+   "profiles": [
+    {
+     "gw": "Dainal Komelius",
+     "nr": "Dainal Kornelius"
+    }
+   ],
+   "why": "New Recruit’s profile “Dainal Kornelius” (the Nerf when fixture export: M6\" T3 Sv4+ W3 Ld6+ OC1), GW’s Dainal Komelius profile with the same values; GW’s own Wardens of Ultramar page prints “Dainal Kornelius” in its UNIT COMPOSITION (“1 Dainal Kornelius model”) and wargear line (“Dainal Kornelius is equipped with: 1 Astropathic Blast; 1 Force Stave.”), Komelius only on the profile header, the base line and “Dainal Komelius: PSYKER”; GW’s base size guide says Kornelius too"
   }
  }
 }

@@ -130,6 +130,14 @@
   "evidence": "verify/.cache/waha/ds/ultramarines_Bladeguard-Veteran-Squad.html (row \"Master-crafted Power Sword\"); verify/sources/fixtures/nr-json/nerf-when.json (Bladeguard Veteran Squad, “Master-crafted power weapon”)."
  },
  {
+  "ds": "ultramarines/wardens-of-ultramar",
+  "kind": "stats",
+  "row": "Dainal Kornelius",
+  "wahaName": "Dainal Komelius",
+  "reason": "New Recruit’s name of the profile (the Nerf when fixture export), which GW’s own Wardens of Ultramar page prints in its UNIT COMPOSITION (“1 Dainal Kornelius model”) and wargear line (“Dainal Kornelius is equipped with: 1 Astropathic Blast; 1 Force Stave.”); the page heads the profile “Dainal Komelius”, with the same values. The numbers are checked against that profile.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Wardens-of-Ultramar-1.html; verify/sources/fixtures/nr-json/nerf-when.json (Wardens of Ultramar, “Dainal Kornelius”)."
+ },
+ {
   "ds": "dark-angels/lion-eljonson",
   "kind": "stats",
   "row": "Lion El’Jonson",

@@ -720,7 +720,7 @@
     {
      "name": "Thunderhawk Insertion",
      "text": "In the Declare Battle Formations step, you can select one friendly **GRAVIS/PHOBOS/TACTICUS** unit. That unit has **Deep Strike**.",
-     "sumOv": "At Declare Battle Formations: one GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike",
+     "sumOv": "At Declare Battle Formations: one friendly GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike",
      "sumOvOf": "8ccb73ba"
     },
     {
@@ -1063,17 +1063,6 @@
      "base": "28.5mm"
     },
     {
-     "name": "Dainal Komelius",
-     "M": "6\"",
-     "T": "3",
-     "Sv": "4+",
-     "W": "3",
-     "Ld": "6+",
-     "OC": "1",
-     "InSv": "–",
-     "base": "28.5mm"
-    },
-    {
      "name": "Ancient Gadriel",
      "M": "6\"",
      "T": "5",
@@ -1083,6 +1072,17 @@
      "OC": "2",
      "InSv": "–",
      "base": "40mm"
+    },
+    {
+     "name": "Dainal Kornelius",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "4+",
+     "W": "3",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "–",
+     "base": "28.5mm"
     },
     {
      "name": "Gaius Silva",
@@ -1249,7 +1249,7 @@
     {
      "name": "Strategium Command",
      "text": "When both players have deployed their armies, you can redeploy up to three friendly **ADEPTUS ASTARTES** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in **strategic reserves**.",
-     "sumOv": "After deployment: redeploy up to 3 ADEPTUS ASTARTES units, Strategic Reserves allowed",
+     "sumOv": "After deployment: redeploy up to 3 friendly ADEPTUS ASTARTES units, Strategic Reserves allowed",
      "sumOvOf": "c305f966"
     },
     {
@@ -1280,7 +1280,7 @@
     "Wardens of Ultramar"
    ],
    "kwOnly": {
-    "Psyker": "Dainal Komelius"
+    "Psyker": "Dainal Kornelius"
    },
    "points": {
     "costs": [
@@ -1675,7 +1675,7 @@
      "name": "Primarch of the XIII",
      "tag": "Aura",
      "text": "While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit’s attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.",
-     "sumAtk": "Within 6\" of Roboute Guilliman: ADEPTUS ASTARTES re-roll Hit rolls of 1 and Wound rolls of 1",
+     "sumAtk": "Friendly ADEPTUS ASTARTES within 6\" of Roboute Guilliman: re-roll Hit rolls of 1 and Wound rolls of 1",
      "sumAtkOf": "83d4b7b8"
     },
     {
@@ -1685,7 +1685,7 @@
     {
      "name": "Leader of Astartes",
      "text": "While this unit is within 3\" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.",
-     "sumDef": "Within 3\" of an ADEPTUS ASTARTES INFANTRY unit: Lone Operative",
+     "sumDef": "Within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative",
      "sumDefOf": "21019393"
     }
    ],
@@ -9160,7 +9160,7 @@
      "max": 1
     },
     {
-     "model": "Assault Intercessor with Jump Pack",
+     "model": "Assault Intercessors with Jump Packs",
      "min": 4,
      "max": 9
     }
@@ -9190,7 +9190,7 @@
      ]
     },
     {
-     "on": "Assault Intercessor with Jump Pack",
+     "on": "Assault Intercessors with Jump Packs",
      "choices": [
       {
        "name": "Chainsword"
@@ -9217,9 +9217,9 @@
       ]
      },
      {
-      "model": "Assault Intercessor with Jump Pack",
+      "model": "Assault Intercessors with Jump Packs",
       "names": [
-       "Assault Intercessor with Jump Pack"
+       "Assault Intercessors with Jump Packs"
       ],
       "default": [
        "Chainsword",
@@ -9272,7 +9272,7 @@
      },
      {
       "lines": [
-       "Assault Intercessor with Jump Pack"
+       "Assault Intercessors with Jump Packs"
       ],
       "from": [
        "Heavy Bolt Pistol"
@@ -11026,7 +11026,7 @@
    "role": "Infantry",
    "stats": [
     {
-     "name": "Eradicator Squad",
+     "name": "Eradicator Sergeant",
      "M": "5\"",
      "T": "6",
      "Sv": "3+",
@@ -11037,7 +11037,7 @@
      "base": "40mm"
     },
     {
-     "name": "Eradicator Sergeant",
+     "name": "Eradicator Squad",
      "M": "5\"",
      "T": "6",
      "Sv": "3+",
@@ -16507,7 +16507,7 @@
    "role": "Infantry",
    "stats": [
     {
-     "name": "Scout Squad",
+     "name": "Scout Sergeant",
      "M": "6\"",
      "T": "4",
      "Sv": "4+",
@@ -16518,7 +16518,7 @@
      "base": "28.5mm"
     },
     {
-     "name": "Scout Sergeant",
+     "name": "Scout Squad",
      "M": "6\"",
      "T": "4",
      "Sv": "4+",
@@ -22734,7 +22734,7 @@
      "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly **unengaged ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.",
      "target": "That **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.",
      "effect": "Your unit can make a **normal move** of up to D3+3\".",
-     "gist": "an enemy unit ends a move within 8\": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3\"",
+     "gist": "an enemy unit ends a move within 8\": a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3\"",
      "gistOf": "ecf012f6"
     },
     {
@@ -22983,6 +22983,48 @@
   }
  ],
  "weaponNames": [
+  {
+   "unit": "marneus-calgar",
+   "kind": "melee",
+   "app": "Gauntlets of Ultramar - Gauntlets of Ultramar (Overhead Smash)",
+   "gw": "Gauntlets of Ultramar - Overhead Smash",
+   "file": "verify/.cache/waha/ds/ultramarines_Marneus-Calgar.html"
+  },
+  {
+   "unit": "assault-intercessors-with-jump-packs",
+   "kind": "ranged",
+   "app": "Plasma pistol - Plasma pistol (Standard)",
+   "gw": "Plasma Pistol - Standard",
+   "file": "verify/.cache/waha/ds/ultramarines_Assault-Intercessors-With-Jump-Packs.html"
+  },
+  {
+   "unit": "assault-intercessors-with-jump-packs",
+   "kind": "ranged",
+   "app": "Plasma pistol - Plasma pistol (Supercharge)",
+   "gw": "Plasma Pistol - Supercharge",
+   "file": "verify/.cache/waha/ds/ultramarines_Assault-Intercessors-With-Jump-Packs.html"
+  },
+  {
+   "unit": "eradicator-squad-with-melta-rifles",
+   "kind": "ranged",
+   "app": "Melta rifle - Melta Rifle HUNTER:Monster/Vehicle",
+   "gw": "Melta Rifle - Hunter",
+   "file": "verify/.cache/waha/ds/ultramarines_Eradicator-Squad-with-Melta-Rifles.html"
+  },
+  {
+   "unit": "eradicator-squad-with-melta-rifles",
+   "kind": "ranged",
+   "app": "Multi-melta - Multi-melta HUNTER:Monster/Vehicle",
+   "gw": "Multi-melta - Hunter",
+   "file": "verify/.cache/waha/ds/ultramarines_Eradicator-Squad-with-Melta-Rifles.html"
+  },
+  {
+   "unit": "deathwatch-terminator-squad",
+   "kind": "melee",
+   "app": "Chainfist - Hunter: Monster/Vehicle",
+   "gw": "Chainfist - Hunter",
+   "file": "verify/.cache/waha/ds/ultramarines_Deathwatch-Terminator-Squad.html"
+  },
   {
    "unit": "roboute-guilliman",
    "kind": "melee",
@@ -23272,6 +23314,13 @@
    "app": "Scout Squad",
    "was": "Scout",
    "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/scout-squad, from The Risen’s export): GW’s values"
+  },
+  {
+   "id": "ultramarines/wardens-of-ultramar",
+   "field": "stats[Dainal Komelius].name",
+   "app": "Dainal Kornelius",
+   "was": "Dainal Komelius",
+   "why": "New Recruit’s profile “Dainal Kornelius” (the Nerf when fixture export: M6\" T3 Sv4+ W3 Ld6+ OC1), GW’s Dainal Komelius profile with the same values; GW’s own Wardens of Ultramar page prints “Dainal Kornelius” in its UNIT COMPOSITION (“1 Dainal Kornelius model”) and wargear line (“Dainal Kornelius is equipped with: 1 Astropathic Blast; 1 Force Stave.”), Komelius only on the profile header, the base line and “Dainal Komelius: PSYKER”; GW’s base size guide says Kornelius too"
   },
   {
    "id": "ultramarines/chaplain-on-bike",
