@@ -1,6 +1,6 @@
 {
- "hash": "47516e41abf0635d95e3bf39811f3479bdbc6ed7fa8bf2f0b67d584faf111e01",
- "at": "2026-12-21T17:19:56.469Z",
+ "hash": "9ad8210fd38791d061d122b8476b552534bcbd7dd88bf75d73382d4bdfa02add",
+ "at": "2026-12-21T23:33:19.208Z",
  "ok": true,
  "steps": {
   "data": {
@@ -69,7 +69,7 @@
   },
   "catalog": {
    "ok": true,
-   "summary": "catalog: adeptus-custodes 29 datasheets, 13 detachments, 93 left out; adeptus-mechanicus 34 datasheets, 10 detachments, 6 left out; chaos-daemons 56 datasheets, 9 detachments, 73 left out; chaos-knights 20 datasheets, 8 detachments, 17 left out; chaos-space-marines 54 datasheets, 17 detachments, 35 left out; dark-angels 96 datasheets, 19 detachments, 29 left out; emperors-children 23 datasheets, 10 detachments, 209 left out; imperial-knights 22 datasheets, 8 detachments, 8 left out; necrons 52 datasheets, 12 detachments, 12 left out; orks 55 datasheets, 15 detachments, 12 left out; thousand-sons 34 datasheets, 9 detachments, 4 left out; tyranids 52 datasheets, 10 detachments, 42 left out; world-eaters 30 datasheets, 8 detachments, 54 left out; checked {\"filter\":557,\"complete\":702,\"tables\":557,\"nr\":263,\"composition\":690,\"options\":3671,\"texts\":1928,\"reach\":481}; 34 declared differences used; dark-angels: 259 keywords named by 131 rules, enhancements and stratagems each reach a datasheet (3 listed as no datasheet’s: verify/reach.js); orks: 222 keywords named by 98 rules, enhancements and stratagems each reach a datasheet (2 listed as no datasheet’s: verify/reach.js)"
+   "summary": "catalog: adeptus-custodes 29 datasheets, 13 detachments, 93 left out; adeptus-mechanicus 34 datasheets, 10 detachments, 6 left out; chaos-daemons 56 datasheets, 9 detachments, 73 left out; chaos-knights 20 datasheets, 8 detachments, 17 left out; chaos-space-marines 54 datasheets, 17 detachments, 35 left out; dark-angels 96 datasheets, 19 detachments, 29 left out; emperors-children 23 datasheets, 10 detachments, 209 left out; imperial-knights 22 datasheets, 8 detachments, 8 left out; necrons 52 datasheets, 12 detachments, 12 left out; orks 55 datasheets, 15 detachments, 12 left out; thousand-sons 34 datasheets, 9 detachments, 4 left out; tyranids 52 datasheets, 10 detachments, 42 left out; world-eaters 30 datasheets, 8 detachments, 54 left out; checked {\"filter\":557,\"complete\":702,\"tables\":557,\"nr\":263,\"composition\":690,\"options\":3676,\"texts\":1928,\"reach\":481}; 37 declared differences used; dark-angels: 259 keywords named by 131 rules, enhancements and stratagems each reach a datasheet (3 listed as no datasheet’s: verify/reach.js); orks: 222 keywords named by 98 rules, enhancements and stratagems each reach a datasheet (2 listed as no datasheet’s: verify/reach.js)"
   },
   "nr": {
    "ok": true,
@@ -97,7 +97,7 @@
   },
   "import": {
    "ok": true,
-   "summary": "import: 17 of 17 exported lists import identically (0 exports differ from the app’s list), 0 without a list refused, 46 changed exports refused; 486 checks, 0 failures"
+   "summary": "import: 17 of 17 exported lists import identically (0 exports differ from the app’s list), 0 without a list refused, 46 changed exports refused; 498 checks, 0 failures"
   },
   "reimport": {
    "ok": true,
@@ -105,7 +105,7 @@
   },
   "derived": {
    "ok": true,
-   "summary": "derived: 143 of 169 derived columns held by the script they name: a change of one value fails its step (reimport 1, fingerprints 28, derive 43, texts 4, lines 7, tables 6, marks 3, import › import-ids.js 1, evidence 27, defence 12, readings 2, build-parity › build-index.js 7, agree 2; 1 kept from a run of the same code); 26 with no value stored in data.js; verify/out/derived-proof.json"
+   "summary": "derived: 143 of 169 derived columns held by the script they name: a change of one value fails its step (reimport 1, fingerprints 28, derive 43, texts 4, lines 7, tables 6, marks 3, import › import-ids.js 1, evidence 37, defence 2, readings 2, build-parity › build-index.js 7, agree 2; 1 kept from a run of the same code); 26 with no value stored in data.js; verify/out/derived-proof.json"
   },
   "screens": {
    "ok": true,
