@@ -1,0 +1,1354 @@
+[
+ {
+  "key": "51cda64e027bd201",
+  "where": "ability-sumAtk · catalog · orks/nazdreg · Nazdreg’s Know-wotz",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Nazdreg’s Know-wotz; Wahapedia, verify/.cache/waha, word for word after markup): “- This unit has Deep Strike. - This unit’s ranged attacks have [IGNORES COVER].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Only the attack half (the Deep Strike bullet is no attack effect).",
+  "text": {
+   "sumAtk": "This unit’s ranged attacks have [IGNORES COVER]"
+  }
+ },
+ {
+  "key": "fd9f95102e9449ee",
+  "where": "ability-sumAtk · catalog · orks/zodgrod-wortsnagga · Super Runts",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Super Runts; Wahapedia, verify/.cache/waha, word for word after markup): “- This unit is riled up. - This unit’s Scavenged Shivs weapons have +1 A, WS and S.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. “(the Gretchin Zodgrod Wortsnagga leads)” names whose Scavenged Shivs they are: Wahapedia’s Zodgrod page “This model can be attached to the following unit: GRETCHIN”, so it adds nothing; “+1 A, WS and S” kept as GW prints it. The box is listed not counted (nc), so the import of Simple but effective refuses the Shivs’ A, WS and S, never guessed.",
+  "text": {
+   "sumAtk": "This unit is riled up; its Scavenged Shivs weapons (the Gretchin Zodgrod Wortsnagga leads) have +1 A, WS and S"
+  }
+ },
+ {
+  "key": "fe590a2fc541d9d8",
+  "where": "ability-sumAtk · catalog · orks/beastboss · Dodge Dis!",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Dodge Dis!; Wahapedia, verify/.cache/waha, word for word after markup): “This unit’s attacks have +1 to hit rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "This unit’s attacks: +1 to Hit rolls"
+  }
+ },
+ {
+  "key": "8ec3869f5778c04a",
+  "where": "ability-sumOv · catalog · orks/painboss · Push Dat Bit Back In",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Push Dat Bit Back In; Wahapedia, verify/.cache/waha, word for word after markup): “In your Command phase, select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit heals 3 wounds. *Place a Grot Orderly token next to the unit, removing it when this ability is used.*” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumOv": "In your Command phase: one friendly BEAST SNAGGA unit within 6\" of this unit heals 3 wounds"
+  }
+ },
+ {
+  "key": "15de00e66608339a",
+  "where": "ability-sumDef · catalog · orks/painboss · Hardy Bioniks",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Hardy Bioniks; Wahapedia, verify/.cache/waha, word for word after markup): “Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumDef": "Attacks against this unit with S greater than its T: −1 to Wound rolls"
+  }
+ },
+ {
+  "key": "7e49a46259f06fa6",
+  "where": "ability-sumSt · catalog · orks/painboss · Runnin’ wiv da Herd",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Runnin’ wiv da Herd; Wahapedia, verify/.cache/waha, word for word after markup): “While this model is attached to a MOUNTED unit, this model: - Does not have INFANTRY. - Has MOBILE and MOUNTED. - Has +4\" M.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumSt": "While this model is attached to a MOUNTED unit: it has +4\" Move, MOBILE and MOUNTED, and does not have INFANTRY"
+  }
+ },
+ {
+  "key": "dfb7d04008e62e71",
+  "where": "ability-sumDef · catalog · orks/big-mek-in-mega-armour · Kustom Force Field",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Kustom Force Field; Wahapedia, verify/.cache/waha, word for word after markup): “This unit has 4+ InSv against ranged attacks.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumDef": "4+ invulnerable save against ranged attacks"
+  }
+ },
+ {
+  "key": "e30afcbf768843d9",
+  "where": "ability-sumDef · catalog · orks/big-mek-with-shokk-attack-gun · Support Shokka",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "GW (Support Shokka, Wahapedia orks_Big-Mek-With-Shokk-Attack-Gun.html): “While this model is within 3\" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has Lone Operative.” The summary “While this model is within 3\" of an ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative” drops “friendly”, a deciding condition (in a mirror match an enemy ORKS INFANTRY unit within 3\" would read as giving Lone Operative). The box itself is right (nearFriendly). Speednob Support’s summary keeps “a friendly SPEED FREEKS unit”; this one must too.",
+  "fix": {
+   "sumDef": "While this model is within 3\" of a friendly ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative"
+  },
+  "text": {
+   "sumDef": "While this model is within 3\" of an ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative"
+  }
+ },
+ {
+  "key": "d864cbcd407bd790",
+  "where": "ability-sumSt · catalog · orks/bannernob · Waaagh! Banner",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Waaagh! Banner; Wahapedia, verify/.cache/waha, word for word after markup): “This unit has +1 to charge rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumSt": "This unit has +1 to Charge rolls"
+  }
+ },
+ {
+  "key": "11c46dcfab7f057d",
+  "where": "ability-sumAtk · catalog · orks/bigboss · Sumfin’ to Prove",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Sumfin’ to Prove; Wahapedia, verify/.cache/waha, word for word after markup): “This unit’s melee attacks have +1 to hit rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "Melee attacks: +1 to Hit rolls"
+  }
+ },
+ {
+  "key": "c6b1f6450fdcb5c2",
+  "where": "ability-sumAtk · catalog · orks/mek · Kustom Dakka",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Kustom Dakka; Wahapedia, verify/.cache/waha, word for word after markup): “This unit’s ranged attacks have [IGNORES COVER].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "This unit’s ranged attacks have [IGNORES COVER]"
+  }
+ },
+ {
+  "key": "94708f0dd9156a59",
+  "where": "ability-sumAtk · catalog · orks/mek · Clever Know-wotz",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Clever Know-wotz; Wahapedia, verify/.cache/waha, word for word after markup): “In your Movement phase, at the start or end of this unit’s move, you can select one friendly ORKS VEHICLE model (excluding AIRCRAFT/TITANIC models) within 3\" of this model: - That VEHICLE model heals D3 wounds. - That VEHICLE model’s attacks have +1 to hit rolls until the start of your next Movement phase.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. The heal (not an attack) and the duration (until the start of your next Movement phase) left out as the rules allow; the picked VEHICLE’s keywords and exclusions kept.",
+  "text": {
+   "sumAtk": "If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3\", not AIRCRAFT/TITANIC): +1 to Hit rolls"
+  }
+ },
+ {
+  "key": "5bed7bef57d32f00",
+  "where": "ability-sumOv · catalog · orks/painboy · Catch Dat Red Bit",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Catch Dat Red Bit; Wahapedia, verify/.cache/waha, word for word after markup): “When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed. *Place a Grot Orderly token next to the unit, removing it when this ability is used.*” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumOv": "When this model uses its Crude Surgery ability, if used: add D3 to the number of wounds healed"
+  }
+ },
+ {
+  "key": "d2343d30d5695586",
+  "where": "ability-sumAtk · catalog · orks/warboss · Boss’ Ammo Runt",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Boss’ Ammo Runt; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this model’s ranged attacks have +1 to hit rolls. *Place a Boss’ Ammo Runt token next to the unit, removing it when this ability is used.*” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. “once per battle” is GW’s own: Wahapedia’s Warboss page prints “Boss’ Ammo Runt (Once per battle, per unit):”.",
+  "text": {
+   "sumAtk": "once per battle, if used: +1 to Hit rolls with this model’s ranged attacks"
+  }
+ },
+ {
+  "key": "3d6f5d6f93bbb84e",
+  "where": "ability-sumOv · catalog · orks/warboss · Boss’ Ammo Runt",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Boss’ Ammo Runt; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this model’s ranged attacks have +1 to hit rolls. *Place a Boss’ Ammo Runt token next to the unit, removing it when this ability is used.*” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumOv": "In your Shooting phase, when this unit is selected to shoot, if used: +1 to Hit rolls with this model’s ranged attacks"
+  }
+ },
+ {
+  "key": "76567e1f0fa63838",
+  "where": "ability-sumAtk · catalog · orks/warboss · Might Is Right",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Might Is Right; Wahapedia, verify/.cache/waha, word for word after markup): “If this unit made a charge move this turn, this model’s melee attacks have: - +3 A. - +2 S.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "If this unit made a charge move this turn: this model’s melee attacks +3 A and +2 S"
+  }
+ },
+ {
+  "key": "989866680a0365a1",
+  "where": "ability-sumAtk · catalog · orks/weirdboy · Warpath",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Warpath; Wahapedia, verify/.cache/waha, word for word after markup): “In the Fight phase, when this unit is selected to fight, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is battle-shocked. - This unit’s melee attacks can re-roll wound rolls of 1. - This unit’s melee attacks have [PSYCHIC].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "Fight phase, when selected to fight, if not battle-shocked and you make a psychic roll: melee attacks re-roll Wound rolls of 1 and have [PSYCHIC] (on a 1, this unit is battle-shocked)"
+  }
+ },
+ {
+  "key": "14071bfeecf401b3",
+  "where": "ability-sumSt · catalog · orks/deffkilla-wartrike · Fuel-mixa Grot",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Fuel-mixa Grot; Wahapedia, verify/.cache/waha, word for word after markup): “This unit has +1 to advance rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumSt": "This unit has +1 to Advance rolls"
+  }
+ },
+ {
+  "key": "3b2a7c1f0145c312",
+  "where": "ability-sumAtk · catalog · orks/nobz · Ammo Runts",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Ammo Runts; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls. *Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.*” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. “once per battle” is GW’s own: Wahapedia’s Nobz page prints “Ammo Runts (Once per battle, per unit):”.",
+  "text": {
+   "sumAtk": "once per battle, if used: +1 to Hit rolls with this unit’s ranged attacks"
+  }
+ },
+ {
+  "key": "5c80f8c6a09f3343",
+  "where": "ability-sumOv · catalog · orks/nobz · Ammo Runts",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Ammo Runts; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls. *Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.*” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumOv": "In your Shooting phase, when this unit is selected to shoot, if used: +1 to Hit rolls with this unit’s ranged attacks"
+  }
+ },
+ {
+  "key": "fd62db7f60aaf759",
+  "where": "ability-sumAtk · catalog · orks/boyz · Tide of Muscle",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Tide of Muscle; Wahapedia, verify/.cache/waha, word for word after markup): “In the Fight phase, if this unit made a charge move this turn, this unit’s melee attacks have [LETHAL HITS].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "Fight phase, if this unit made a charge move this turn: melee attacks gain [LETHAL HITS]"
+  }
+ },
+ {
+  "key": "1af21ce3dd2372ab",
+  "where": "ability-sumSt · catalog · orks/breaka-boyz · Trophy Hunters",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Trophy Hunters; Wahapedia, verify/.cache/waha, word for word after markup): “This unit has +1 to charge rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumSt": "This unit has +1 to Charge rolls"
+  }
+ },
+ {
+  "key": "5f952e98a9506aef",
+  "where": "ability-sumOv · catalog · orks/kommandos · Taktikal Know-wotz",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Taktikal Know-wotz; Wahapedia, verify/.cache/waha, word for word after markup): “In the Declare Battle Formations step, you can split this unit into two units, each with a starting strength of 5. If you do, select which one of those units will have the Bomb Squig ability and which one of those units will have the Found ’Em! ability.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumOv": "In the Declare Battle Formations step, if used: split this unit into two units, each of starting strength 5; one has Bomb Squig, the other Found ’Em!"
+  }
+ },
+ {
+  "key": "3fa1e25f48253003",
+  "where": "ability-sumAtk · catalog · orks/kommandos · Nowhere to Hide",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Nowhere to Hide; Wahapedia, verify/.cache/waha, word for word after markup): “This unit’s attacks that target a hidden unit have +1 to hit rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "Attacks vs a hidden unit: +1 to Hit rolls"
+  }
+ },
+ {
+  "key": "e0561aeaa73f3095",
+  "where": "ability-sumOv · catalog · orks/squighog-boyz · Bomb Squig",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Bomb Squig; Wahapedia, verify/.cache/waha, word for word after markup): “In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6: - On a 3+, that enemy unit suffers D3 mortal wounds. *Place one Bomb Squig token next to the unit, removing it after this ability is used.*” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumOv": "In your Movement phase, after a normal move, if used: roll one D6 for one visible enemy unit within 12\" of this unit: on a 3+, that unit suffers D3 mortal wounds"
+  }
+ },
+ {
+  "key": "8b4ad9fc31d5b975",
+  "where": "ability-sumAtk · catalog · orks/nobz · Paired Krumpas",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Paired Krumpas; Wahapedia, verify/.cache/waha, word for word after markup): “Attacks made with this model’s Kustom Krumpa weapon can re-roll hit rolls and wound rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "This model’s Kustom Krumpa: re-roll Hit rolls and Wound rolls"
+  }
+ },
+ {
+  "key": "bc626560b6af6be9",
+  "where": "ability-sumAtk · catalog · orks/stormboyz · Rokkit Charge",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Rokkit Charge; Wahapedia, verify/.cache/waha, word for word after markup): “When this unit is selected to fight, if this unit made a charge move this turn, you can use this ability. If you do, this unit’s melee attacks have: - +1 A and S. - [HAZARDOUS].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "If used when this unit is selected to fight after a charge move this turn: melee attacks +1 A and +1 S, and [HAZARDOUS]"
+  }
+ },
+ {
+  "key": "5e905848e5d85327",
+  "where": "ability-sumAtk · catalog · orks/tankbustas · Pulsa Rokkit",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Pulsa Rokkit; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when this unit is selected to shoot, you can select one enemy MONSTER/VEHICLE unit within 24\" of this unit. If you do. this unit’s attacks that target that unit have: - +1 AP - [LETHAL HITS]” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. “Once per battle” is GW’s own: Wahapedia’s Tankbustas page prints “Pulsa Rokkit (Once per battle, per unit):”; the box’s AGREE is 0, so it is drawn as GW’s words.",
+  "text": {
+   "sumAtk": "Once per battle, if used when this unit is selected to shoot: its attacks that target the one enemy MONSTER/VEHICLE unit within 24\" it selects have +1 AP and [LETHAL HITS]"
+  }
+ },
+ {
+  "key": "702aa2f796de0ea2",
+  "where": "ability-sumOv · catalog · orks/tankbustas · Pulsa Rokkit",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Pulsa Rokkit; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when this unit is selected to shoot, you can select one enemy MONSTER/VEHICLE unit within 24\" of this unit. If you do. this unit’s attacks that target that unit have: - +1 AP - [LETHAL HITS]” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumOv": "In your Shooting phase, when this unit is selected to shoot, if used: select one enemy MONSTER/VEHICLE unit within 24\"; this unit’s attacks that target it have +1 AP and [LETHAL HITS]"
+  }
+ },
+ {
+  "key": "6d8c2cf5e936dae3",
+  "where": "ability-sumAtk · catalog · orks/squighog-boyz · Brutal Impact",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Brutal Impact; Wahapedia, verify/.cache/waha, word for word after markup): “If this unit made a charge move this turn, this unit’s attacks have +1 D.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "If this unit made a charge move this turn: this unit’s attacks +1 D"
+  }
+ },
+ {
+  "key": "acb25d71d9552c93",
+  "where": "ability-sumAtk · catalog · orks/warbikers · High-speed Carnage",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (High-speed Carnage; Wahapedia, verify/.cache/waha, word for word after markup): “If this unit made a charge move this turn, this unit’s melee attacks have: - +1 S and D.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "If this unit made a charge move this turn: melee attacks +1 S and +1 D"
+  }
+ },
+ {
+  "key": "17855865600b22be",
+  "where": "ability-sumDef · catalog · orks/wartrakks · Speednob Support",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Speednob Support; Wahapedia, verify/.cache/waha, word for word after markup): “While each model in this unit is within 3\" of a friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has Lone Operative.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumDef": "While each model in this unit is within 3\" of a friendly SPEED FREEKS unit (not WARTRAKK units): Lone Operative"
+  }
+ },
+ {
+  "key": "4e170adcea35c951",
+  "where": "ability-sumAtk · catalog · orks/wartrakks · Bust ’Em",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Bust ’Em; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn: - Friendly SPEED FREEKS units’ attacks that target a busted unit have [LETHAL HITS].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "After the Wartrakks shoot in your Shooting phase, one enemy unit they hit is busted until the end of the turn: friendly SPEED FREEKS units’ attacks vs it gain [LETHAL HITS]"
+  }
+ },
+ {
+  "key": "545685bb6c2b3862",
+  "where": "ability-sumAtk · catalog · orks/burna-bommer · Burna Bomb",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Burna Bomb; Wahapedia, verify/.cache/waha, word for word after markup): “At the end of your opponent’s Fight phase, select one visible enemy unit (excluding Lone Operative and MONSTER/VEHICLE units) within 36\" of this unit, and roll one D6 for that unit. On a 2+: - That enemy unit suffers D3 mortal wounds. - That enemy unit cannot be hidden until the end of your next turn. - Ranged attacks that target that enemy unit have [IGNORES COVER] until the end of your next turn.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Only the attack half; the mortal wounds and “cannot be hidden” are no attack effect. “Ranged attacks” of any friendly unit, as GW.",
+  "text": {
+   "sumAtk": "At the end of your opponent’s Fight phase, one visible enemy unit (not Lone Operative or MONSTER/VEHICLE) within 36\" of the Burna-bommer is selected; on a 2+ (one D6), ranged attacks vs it gain [IGNORES COVER] until the end of your next turn"
+  }
+ },
+ {
+  "key": "76f097b1d58e2a45",
+  "where": "ability-sumAtk · catalog · orks/dakkajet · Strafing Run",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Strafing Run; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, this unit’s ranged attacks that target a unit (excluding FLY units) have +1 to hit rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "In your Shooting phase, ranged attacks vs units that are not FLY units: +1 to Hit rolls"
+  }
+ },
+ {
+  "key": "b54def7c22804f93",
+  "where": "ability-sumAtk · catalog · orks/wazbom-blastajet · Go fer da Weak Spot",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Go fer da Weak Spot; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, this unit’s ranged attacks that target a MONSTER/VEHICLE unit have +1 to wound rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "In your Shooting phase, ranged attacks vs MONSTER/VEHICLE units: +1 to Wound rolls"
+  }
+ },
+ {
+  "key": "5b07ad8421b55d71",
+  "where": "ability-sumDef · catalog · orks/wazbom-blastajet · Blastajet Force Field",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Blastajet Force Field; Wahapedia, verify/.cache/waha, word for word after markup): “Models in this unit: - Have 5+ InSv. - Do not have SMOKE.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumDef": "Models in this unit have a 5+ invulnerable save and do not have SMOKE"
+  }
+ },
+ {
+  "key": "f9392bf6156a84f0",
+  "where": "ability-sumDef · catalog · orks/rukkatrukk-squigbuggies · Squig Barrage",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Squig Barrage; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when this unit has shot, select one enemy unit (excluding MONSTER/VEHICLE units) hit by this unit’s Squig Launchas weapons. That enemy unit is covered in Squigs until the start of your next turn: - While a unit is covered in Squigs, that unit’s attacks have -1 to hit rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Right side: an enemy unit’s attacks made worse is a defence-side foe box (BOXES a|1q2s8hg d, foe:true), not a sumAtk.",
+  "text": {
+   "sumDef": "After the Rukkatrukk Squigbuggies shoot in your Shooting phase, one enemy unit (not MONSTER/VEHICLE) hit by their Squig Launchas is covered in Squigs until the start of your next turn: that unit’s attacks have −1 to Hit rolls"
+  }
+ },
+ {
+  "key": "de7216b2f94e7f90",
+  "where": "ability-sumDef · catalog · orks/battlewagon · Mobile Fortress",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Mobile Fortress; Wahapedia, verify/.cache/waha, word for word after markup): “Ranged attacks that target this unit have -1 D.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumDef": "Ranged attacks against this unit: −1 D"
+  }
+ },
+ {
+  "key": "fe1280cf9b60bed1",
+  "where": "ability-sumAtk · catalog · orks/gunwagon · Mobile Arsenal",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Mobile Arsenal; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, this unit’s ranged attacks can re-roll hit rolls of 1.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "In your Shooting phase: re-roll Hit rolls of 1 with ranged attacks"
+  }
+ },
+ {
+  "key": "37c8dde7b4ff642e",
+  "where": "ability-sumDef · catalog · orks/mek-gunz · Madcap Artillery",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Madcap Artillery; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon’s name until the start of your next turn: - Bubblechukka: This unit is wobbled. While a wobbled unit is attacking, its targets have the benefit of cover against those attacks. - Ku…” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Right side: the wobbled unit’s attacks made worse is a defence-side foe box (a|18js69f d, foe:true, option Bubblechukka).",
+  "text": {
+   "sumDef": "After the Mek Gunz shoot in your Shooting phase, if all ranged weapons of each Mek Gunz model are Bubblechukkas: one enemy unit they hit is wobbled until the start of your next turn; its targets have the benefit of cover against its attacks"
+  }
+ },
+ {
+  "key": "2a842d69b1bd48c6",
+  "where": "ability-sumFoe · catalog · orks/mek-gunz · Madcap Artillery",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Madcap Artillery; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon’s name until the start of your next turn: - Bubblechukka: This unit is wobbled. While a wobbled unit is attacking, its targets have the benefit of cover against those attacks. - Ku…” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. The Ld and M lines are its snc foe lines; the Traktor Kannon’s “cannot take to the skies” is no characteristic and the summary does not claim to list every option.",
+  "text": {
+   "sumFoe": "After the Mek Gunz shoot in your Shooting phase, if all ranged weapons of each Mek Gunz model are the same: one enemy unit they hit has, until the start of your next turn, −1 Ld (Kustom Mega-kannons) or −2\" Move (Smasha Guns)"
+  }
+ },
+ {
+  "key": "6f0bc134026128ac",
+  "where": "ability-sumAtk · catalog · orks/gorkanaut · Big an’ Stompy",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Big an’ Stompy; Wahapedia, verify/.cache/waha, word for word after markup): “This unit’s melee attacks can re-roll hit rolls of 1.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "Melee attacks: re-roll Hit rolls of 1"
+  }
+ },
+ {
+  "key": "f01726367248296f",
+  "where": "ability-sumAtk · catalog · orks/morkanaut · Big an’ Shooty",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Big an’ Shooty; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, this unit’s ranged attacks can re-roll hit rolls of 1.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "In your Shooting phase: re-roll Hit rolls of 1 with ranged attacks"
+  }
+ },
+ {
+  "key": "ce96ddee0a3dc9a0",
+  "where": "ability-sumDef · catalog · orks/deff-dread · Dread ’Ard",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Dread ’Ard; Wahapedia, verify/.cache/waha, word for word after markup): “Attacks that target this unit have -1 D.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumDef": "Attacks against this unit: −1 D"
+  }
+ },
+ {
+  "key": "e8e0aa59103acf1c",
+  "where": "ability-sumAtk · catalog · orks/hunta-rig · Fully Loaded Butchery",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Fully Loaded Butchery; Wahapedia, verify/.cache/waha, word for word after markup): “This unit’s Butcha Boyz weapon has +2 A for each model embarked within this unit (to a maximum of +22 A).” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Not counted (a value that grows with a number of models); the summary reads right as one plain line.",
+  "text": {
+   "sumAtk": "This unit’s Butcha Boyz weapon has +2 A for each model embarked within this unit (to a maximum of +22 A)"
+  }
+ },
+ {
+  "key": "d2d2439f3f3bbb85",
+  "where": "ability-sumAtk · catalog · orks/kill-rig · Beastscent",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Beastscent; Wahapedia, verify/.cache/waha, word for word after markup): “In your Movement phase, when a unit embarked within this unit is selected to make a disembark move, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is battle-shocked. - That disembarking unit’s attacks that target a MONSTER/VEHICLE unit have +1 to wound rolls until the end of the turn.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Not counted (the disembarking unit’s attacks, nc atk); reads right as one plain line, its psychic roll’s 1 kept.",
+  "text": {
+   "sumAtk": "When a unit disembarks from this unit in your Movement phase, if this unit is not battle-shocked and you make a psychic roll: that disembarking unit’s attacks vs MONSTER/VEHICLE units +1 to Wound rolls until the end of the turn (on a 1, this unit is battle-shocked)"
+  }
+ },
+ {
+  "key": "ee8e801c5d9245e0",
+  "where": "ability-sumAtk · catalog · orks/kill-rig · Warpath",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Warpath; Wahapedia, verify/.cache/waha, word for word after markup): “In the Fight phase, when this unit is selected to fight, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is battle-shocked. - This unit’s melee attacks have [LETHAL HITS] and [PSYCHIC].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "Fight phase, when selected to fight, if not battle-shocked and you make a psychic roll: melee attacks have [LETHAL HITS] and [PSYCHIC] (on a 1, this unit is battle-shocked)"
+  }
+ },
+ {
+  "key": "d6625cf348e3beda",
+  "where": "ability-sumDef · catalog · orks/biged-bossbunka · Fortification",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Fortification; Wahapedia, verify/.cache/waha, word for word after markup): “While an enemy unit is engaged with only FORTIFICATION units: - That enemy unit can be selected as a target of ranged attacks. - When shooting that enemy unit, those ranged attacks have -1 to hit rolls (excluding [CLOSE-QUARTERS] attacks). - When that enemy unit is selected to make a fall-back move, if that enemy unit is only engaged with FORTIFICATION units, and that enemy unit is not battle-shocked, hazard rolls…” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Same form as the approved Necrons Fortification sumDef; listed not counted (dnc).",
+  "text": {
+   "sumDef": "An enemy unit engaged only with FORTIFICATION units can be targeted by ranged attacks, at −1 to Hit rolls (not [CLOSE-QUARTERS] attacks); when it is selected to fall back, if not battle-shocked, its hazard rolls are passed"
+  }
+ },
+ {
+  "key": "64a14d9b1a9ddc5d",
+  "where": "ability-sumDef · catalog · orks/biged-bossbunka · Ramshackle Cover",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Ramshackle Cover; Wahapedia, verify/.cache/waha, word for word after markup): “When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumDef": "An attack against a unit not fully visible to the attacking model because of this unit: that unit has the benefit of cover"
+  }
+ },
+ {
+  "key": "ec9370d1fb5b32a5",
+  "where": "enhancement-sumDef · Brute Bosses · Surly as a Squiggoth",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Surly as a Squiggoth; Wahapedia, verify/.cache/waha, word for word after markup): “INFANTRY WARBOSS model only. (Once per battle, per army) At the end of a phase in which this model is destroyed, roll one D6: - On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumDef": "Once per battle, at the end of a phase in which the bearer was destroyed: on a 2+, set it back up as close as possible to where it was destroyed, unengaged, with 3 wounds remaining"
+  }
+ },
+ {
+  "key": "0fe7f1052445a0db",
+  "where": "enhancement-sumOv · Brute Bosses · Surly as a Squiggoth",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Surly as a Squiggoth; Wahapedia, verify/.cache/waha, word for word after markup): “INFANTRY WARBOSS model only. (Once per battle, per army) At the end of a phase in which this model is destroyed, roll one D6: - On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumOv": "Once per battle, at the end of a phase in which the bearer was destroyed: on a 2+, set it back up as close as possible to where it was destroyed, unengaged, with 3 wounds remaining"
+  }
+ },
+ {
+  "key": "c90fab8c75842e15",
+  "where": "enhancement-sumAtk · Brute Bosses · Brutal But Kunnin’",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Brutal But Kunnin’; Wahapedia, verify/.cache/waha, word for word after markup): “WARBOSS model only. This model’s melee attacks have +1 D.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "The bearer’s melee attacks: +1 D"
+  }
+ },
+ {
+  "key": "59684150c00445c6",
+  "where": "enhancement-sumDef · Brute Bosses · Blitzboss",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Blitzboss; Wahapedia, verify/.cache/waha, word for word after markup): “WARBOSS model only. A TRANSPORT unit (excluding WALKER units) this unit is embarked within has: - +2\" M. - 5+ InSv.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Says whose the save and Move are (the TRANSPORT’s), so it reads right as the not-counted line on the bearer (BOXES a|k9ljly: nc +2\" M, dnc 5+ InSv).",
+  "text": {
+   "sumDef": "A TRANSPORT unit (not WALKER) the bearer’s unit is embarked within has +2\" M and 5+ InSv"
+  }
+ },
+ {
+  "key": "ac6cb128d44e094b",
+  "where": "enhancement-sumAtk · Brute Bosses · Proper Killy",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Proper Killy; Wahapedia, verify/.cache/waha, word for word after markup): “WARBOSS model only. This model can re-roll hit rolls of 1.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. The bearer’s own re-roll (“This model”), as GW.",
+  "text": {
+   "sumAtk": "The bearer can re-roll Hit rolls of 1"
+  }
+ },
+ {
+  "key": "de55058ff7909674",
+  "where": "enhancement-sumOv · Brute Bosses · Morgog’s Finkin’ Cap",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Morgog’s Finkin’ Cap; Wahapedia, verify/.cache/waha, word for word after markup): “WARBOSS model only. (Once per battle, per army) At the end of your opponent’s Movement phase, if this unit is unengaged, this unit can make a normal move of: - Up to D6\". - If this unit is riled up, you can re-roll that D6.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumOv": "Once per battle, at the end of your opponent’s Movement phase, if the bearer’s unit is unengaged: it can make a normal move of up to D6\" (re-roll the D6 if it is riled up)"
+  }
+ },
+ {
+  "key": "737c7a7bf7efe00c",
+  "where": "rule-sumAtk · Orks · Bully Boyz rule · Displays of Savagery",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Displays of Savagery; Wahapedia, verify/.cache/waha, word for word after markup): “Friendly MEGANOBZ/NOBZ units’ melee attacks have [SUSTAINED HITS 1].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "MEGANOBZ/NOBZ units’ melee attacks gain [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "898a86126f67e4eb",
+  "where": "enhancement-sumSt · Dread Mob · Cybork Boosta",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Cybork Boosta; Wahapedia, verify/.cache/waha, word for word after markup): “BIG MEK/MEK model only. This model has +2\" M.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumSt": "The bearer has +2\" Move"
+  }
+ },
+ {
+  "key": "c0d16d026c7024f0",
+  "where": "strat-gist · Orks · Runt Swarm · Grot Shields",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Grot Shields; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly ORKS INFANTRY unit (excluding GRETCHIN units). TARGET: One friendly GRETCHIN unit within 3\" of that ORKS INFANTRY unit. EFFECT: When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following: - Select one hit. - End the attack sequence for that hit. …” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. GW’s v1.7 erratum text (verify/.cache/gw-site/orks-updates.txt) is the EFFECT the gist was written from; Wahapedia’s errata box the same.",
+  "text": {
+   "gist": "each hit on ORKS INFANTRY within 3\" becomes 1 mortal wound on the Gretchin, until the Gretchin unit is destroyed"
+  }
+ },
+ {
+  "key": "e6504c329d1adaa1",
+  "where": "enhancement-sumAtk · Shoota Boyz · Targetin’ Squigs",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Targetin’ Squigs; Wahapedia, verify/.cache/waha, word for word after markup): “BIG MEK/BIGBOSS/WARBOSS model only. This unit’s ranged attacks (excluding [TORRENT] attacks) have +3\" R.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. “+3\" range” as its counted label (LN); the [TORRENT] exclusion kept.",
+  "text": {
+   "sumAtk": "The bearer’s unit: ranged attacks (not [TORRENT] attacks) +3\" range"
+  }
+ },
+ {
+  "key": "5039cf41b14bdc2d",
+  "where": "strat-gist · Orks · Wreckas · Grab It",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Grab It; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Shooting phase, when a friendly unengaged BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit has shot. TARGET: That BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit. EFFECT: - Your unit can make a normal move of up to 6\", and must end that move within range of an objective. - Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. GW’s v1.7 “Change to:” EFFECT (orks-updates.txt) followed literally; the gist keeps the objective, no charge and no embarking.",
+  "text": {
+   "gist": "after BREAKA BOYZ/FLASH GITZ/TANKBUSTAS shoot: Normal move of up to 6\" ending within range of an objective; no charge and no embarking within a TRANSPORT this turn"
+  }
+ },
+ {
+  "key": "1334f9c9d7857c7b",
+  "where": "enhancement-sumOv · Wreckas · Kaptin’s Hat",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Kaptin’s Hat; Wahapedia, verify/.cache/waha, word for word after markup): “LEADER: FLASH GITZ BIG MEK/WARBOSS INFANTRY model only. When both players have deployed their armies, you can redeploy up to three friendly ORKS INFANTRY units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. The “LEADER: FLASH GITZ” line is the builder’s (decision orks-1221|leader-lines).",
+  "text": {
+   "sumOv": "When both players have deployed: redeploy up to three friendly ORKS INFANTRY units, which can be set up in strategic reserves however many units are already there"
+  }
+ },
+ {
+  "key": "949aa097ef7f553a",
+  "where": "rule-sumAtk · Orks · War Horde rule · Get Stuck In",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Get Stuck In; Wahapedia, verify/.cache/waha, word for word after markup): “Friendly ORKS units’ melee attacks have [Sustained Hits 1].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "ORKS units’ melee attacks gain [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "8d5b3cf6852ee97a",
+  "where": "strat-gist · Orks · War Horde · Breakin’ Heads",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Breakin’ Heads; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Any phase, when a friendly attached ORKS INFANTRY unit becomes battle-shocked. TARGET: That ORKS INFANTRY unit. You can target that unit with this stratagem even though it is battle-shocked. EFFECT: Roll one D3: - Your unit suffers a number of mortal wounds equal to the result. - Your unit is no longer battle-shocked.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "an attached ORKS INFANTRY unit that became battle-shocked suffers D3 mortal wounds and is no longer battle-shocked"
+  }
+ },
+ {
+  "key": "d19d66dccc51faaa",
+  "where": "strat-gist · Orks · War Horde · Hit ’Em Harder",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Hit ’Em Harder; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Fight phase, when a friendly ORKS unit is selected to fight. TARGET: That ORKS unit. EFFECT: Your unit’s melee attacks have [Lethal Hits].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "ORKS unit: melee attacks gain [LETHAL HITS]"
+  }
+ },
+ {
+  "key": "5f2ef9d990ba4ea8",
+  "where": "strat-gist · Orks · War Horde · Orks Is Never Beaten",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Orks Is Never Beaten; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Fight phase, when an enemy unit targets a friendly ORKS unit (excluding TITANIC units). TARGET: That ORKS unit. EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is riled up: - On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first)…” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+1 if this unit is riled up) until this unit has fought or the phase ends"
+  }
+ },
+ {
+  "key": "2ca98a93cd455d63",
+  "where": "strat-gist · Orks · War Horde · Mow ’Em Down",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Mow ’Em Down; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Fight phase, when a friendly ORKS VEHICLE unit (excluding WALKER units) that made a charge move this turn is selected to fight. TARGET: That ORKS VEHICLE unit. EFFECT: Your unit’s melee attacks have: - [Cleave 1]. - Or: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2]).” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. The gist keeps GW’s “or”; but see decision orks-1221|dice-rules on its counted box.",
+  "text": {
+   "gist": "an ORKS VEHICLE unit (not WALKER) that made a charge move: melee attacks gain [CLEAVE 1], or +1 to the value of a [CLEAVE] they already have"
+  }
+ },
+ {
+  "key": "93680e2a48fb7fa9",
+  "where": "strat-gist · Orks · War Horde · Fungus-Fuel Injection",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Fungus-Fuel Injection; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Movement phase, when a friendly ORKS MOUNTED/VEHICLE unit is selected to move. TARGET: That ORKS MOUNTED/VEHICLE unit. EFFECT: Your unit has +2\" M.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "an ORKS MOUNTED/VEHICLE unit selected to move: +2\" Move"
+  }
+ },
+ {
+  "key": "2ccbb5ef81a136fe",
+  "where": "strat-gist · Orks · War Horde · Close-Range Dakka",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Close-Range Dakka; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Shooting phase, when a friendly ORKS unit is selected to shoot. TARGET: That ORKS unit. EFFECT: Your unit’s ranged attacks have: - [Rapid Fire 1]. - Or: If that attack already has [RAPID FIRE], +1 to the value of that [RAPID FIRE] (e.g. [RAPID FIRE 1] becomes [RAPID FIRE 2]).” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "ORKS unit: ranged attacks gain [RAPID FIRE 1], or +1 to the value of a [RAPID FIRE] they already have"
+  }
+ },
+ {
+  "key": "0eb4388f330c0bee",
+  "where": "enhancement-sumAtk · War Horde · Headwoppa’s Killchoppa",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Headwoppa’s Killchoppa; Wahapedia, verify/.cache/waha, word for word after markup): “ORKS model only. If this unit made a charge move this turn, this model’s melee attacks have +1 AP.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "If the bearer’s unit made a charge move this turn: the bearer’s melee attacks +1 AP"
+  }
+ },
+ {
+  "key": "84b3f18f9b164659",
+  "where": "enhancement-sumOv · War Horde · Da Boss is Watchin’",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Da Boss is Watchin’; Wahapedia, verify/.cache/waha, word for word after markup): “ORKS model only. (Once per battle, per army) In your Movement phase, you can use this ability. If you do, this unit is riled up until the start of your next turn.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumOv": "Once per battle, in your Movement phase, if used: the bearer’s unit is riled up until the start of your next turn"
+  }
+ },
+ {
+  "key": "f872d67db6f4beab",
+  "where": "enhancement-sumSt · War Horde · Follow Me Ladz",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Follow Me Ladz; Wahapedia, verify/.cache/waha, word for word after markup): “ORKS model only. This unit has +2\" M.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumSt": "The bearer’s unit has +2\" Move"
+  }
+ },
+ {
+  "key": "caf39a3913a247da",
+  "where": "rule-sumAtk · Orks · Green Tide rule · Mob-handed Brutality",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Mob-handed Brutality; Wahapedia, verify/.cache/waha, word for word after markup): “- Friendly BOYZ units’ melee attacks have [Sustained Hits 1]. - If a friendly ORKS INFANTRY unit made a charge move this turn, that unit’s melee attacks have [Lethal Hits: non-Monster/Vehicle].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "BOYZ units’ melee attacks gain [SUSTAINED HITS 1]; an ORKS INFANTRY unit that made a charge move this turn: melee attacks gain [LETHAL HITS] vs non-MONSTER/VEHICLE units"
+  }
+ },
+ {
+  "key": "88facc1fa16c59ec",
+  "where": "strat-gist · Orks · Green Tide · Unbridled Carnage",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Unbridled Carnage; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Fight phase, when a friendly BOYZ unit that made a charge move this turn is selected to fight. TARGET: That BOYZ unit. EFFECT: Your unit’s melee attacks have +1 A.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "a BOYZ unit that made a charge move this turn: melee attacks +1 A"
+  }
+ },
+ {
+  "key": "447adaa81f05898e",
+  "where": "strat-gist · Orks · Green Tide · Mob Mentality",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Mob Mentality; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Start of the Battle-shock step of your Command phase. TARGET: One friendly ORKS INFANTRY unit of 13+ models. EFFECT: Select one visible friendly ORKS unit within 12\" of your unit. That unit’s battle-shock rolls are automatically successful.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "an ORKS INFANTRY unit of 13+ models: one visible friendly ORKS unit within 12\" of it automatically passes its battle-shock rolls"
+  }
+ },
+ {
+  "key": "a4c0651639733cb8",
+  "where": "strat-gist · Orks · Green Tide · ’Ere We Go",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (’Ere We Go; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Movement phase, when a friendly BEAST SNAGGA BOYZ/BOYZ unit is selected to move. TARGET: That BEAST SNAGGA BOYZ/BOYZ unit. EFFECT: Your unit has +2 to advance rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "a BEAST SNAGGA BOYZ/BOYZ unit selected to move: +2 to Advance rolls"
+  }
+ },
+ {
+  "key": "3a39ea1a10a2ac31",
+  "where": "enhancement-sumAtk · Green Tide · Ferocious Show Off",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Ferocious Show Off; Wahapedia, verify/.cache/waha, word for word after markup): “ORKS INFANTRY model only. This model’s melee attacks have: - +1 A. - Or: If this unit has 11+ models, +2 A.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. The name is GW’s rules site points page’s, “Ferocious Show Off” (decision orks-1221|ferocious-show-off).",
+  "text": {
+   "sumAtk": "The bearer’s melee attacks: +1 A, or +2 A if its unit has 11+ models"
+  }
+ },
+ {
+  "key": "de5bf70770b51ad4",
+  "where": "strat-gist · Orks · Taktikal Brigade · Dubious Restraint",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Dubious Restraint; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Start/end of your Movement phase. TARGET: One friendly BOYZ/KOMMANDOS/STORMBOYZ unit. EFFECT: Select one objective your unit is controlling. That objective is secured.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "a BOYZ/KOMMANDOS/STORMBOYZ unit: one objective it is controlling is secured"
+  }
+ },
+ {
+  "key": "a4212e421ae6a071",
+  "where": "strat-gist · Orks · Taktikal Brigade · Mind Mostly on the Mission",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Mind Mostly on the Mission; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Movement phase, when a friendly BOYZ/KOMMANDOS/STORMBOYZ unit is selected to make an advance/fall-back move. TARGET: That BOYZ/KOMMANDOS/STORMBOYZ unit. EFFECT: That move does not prevent your unit from being eligible to start an action.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "a BOYZ/KOMMANDOS/STORMBOYZ unit’s advance/fall-back move does not stop it being eligible to start an action"
+  }
+ },
+ {
+  "key": "90f14ca2f5c1793e",
+  "where": "strat-gist · Orks · Taktikal Brigade · While Their Backs Are Turned",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (While Their Backs Are Turned; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: End of your opponent’s Movement phase. TARGET: One friendly unengaged BOYZ/KOMMANDOS/STORMBOYZ unit that was engaged at the start of the phase. EFFECT: Your unit can make a normal move of up to 6\".” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "an unengaged BOYZ/KOMMANDOS/STORMBOYZ unit that was engaged at the start of the phase: normal move of up to 6\""
+  }
+ },
+ {
+  "key": "66e07d8e0cf80485",
+  "where": "enhancement-sumOv · Taktikal Brigade · Kill Kommanda",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Kill Kommanda; Wahapedia, verify/.cache/waha, word for word after markup): “LEADER: KOMMANDOS BIG MEK/WARBOSS INFANTRY model only. While this model is part of an attached unit, this model has: - Infiltrators. - Stealth.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. The “LEADER: KOMMANDOS” line is the builder’s (decision orks-1221|leader-lines), not this summary’s.",
+  "text": {
+   "sumOv": "While the bearer is part of an attached unit: the bearer has Infiltrators and Stealth"
+  }
+ },
+ {
+  "key": "89b6147fd52ca9e0",
+  "where": "enhancement-sumAtk · Taktikal Brigade · Throat-slittas",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Throat-slittas; Wahapedia, verify/.cache/waha, word for word after markup): “KOMMANDOS/STORMBOYZ unit only. This unit’s melee attacks have [Lethal Hits: non-Monster/Vehicle].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "This unit’s melee attacks gain [LETHAL HITS] vs non-MONSTER/VEHICLE units"
+  }
+ },
+ {
+  "key": "d87bcf48c11b15b8",
+  "where": "rule-sumAtk · Orks · Da Big Hunt rule · Da Hunt is On",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Da Hunt is On; Wahapedia, verify/.cache/waha, word for word after markup): “Friendly BEAST SNAGGA units’ attacks that target a MONSTER/VEHICLE unit have +1 AP.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "BEAST SNAGGA units’ attacks vs MONSTER/VEHICLE units: +1 AP"
+  }
+ },
+ {
+  "key": "2b6fe0e37d80f6d9",
+  "where": "strat-gist · Orks · Da Big Hunt · Where D’Ya Fink You’Re Going?",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Where D’Ya Fink You’Re Going?; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Movement phase, when an enemy unit is selected to make a fall-back move, if that enemy unit is engaged with a friendly BEAST SNAGGA unit. TARGET: That BEAST SNAGGA unit. EFFECT: When an enemy unit engaged with your unit is selected to make a fall-back move, that enemy unit must use the desperate escape mode. If that enemy unit is a MONSTER/VEHICLE unit, that enemy unit makes three additional …” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "an enemy unit engaged with this BEAST SNAGGA unit that falls back must use desperate escape; a MONSTER/VEHICLE one makes three extra hazard rolls for each BEAST SNAGGA unit it is engaged with (−1 to them if it is battle-shocked)"
+  }
+ },
+ {
+  "key": "87fdf692b0b2c9e9",
+  "where": "strat-gist · Orks · Da Big Hunt · Goaded into Action",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Goaded into Action; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Shooting phase, when an enemy unit has shot. TARGET: One friendly unengaged BEAST SNAGGA unit that lost a wound as a result of those attacks. EFFECT: Your unit can make a surge move of up to D6\". If your unit is riled up, it can re-roll that D6.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "an unengaged BEAST SNAGGA unit that lost a wound to those attacks: surge move of up to D6\" (re-roll the D6 if riled up)"
+  }
+ },
+ {
+  "key": "85556ec8e44100bc",
+  "where": "strat-gist · Orks · Da Big Hunt · Instinctive Hunters",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Instinctive Hunters; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: End of your opponent’s Fight phase. TARGET: One friendly unengaged BEAST SNAGGA unit within 6\" of a battlefield edge. EFFECT: Place your unit in strategic reserves.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "an unengaged BEAST SNAGGA unit within 6\" of a battlefield edge: placed in strategic reserves"
+  }
+ },
+ {
+  "key": "c78e8be9e9fd3342",
+  "where": "enhancement-sumSt · Da Big Hunt · It Came from da Drops",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (It Came from da Drops; Wahapedia, verify/.cache/waha, word for word after markup): “BEASTBOSS ON SQUIGOSAUR model only. This model has +1 T.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumSt": "The bearer has +1 T"
+  }
+ },
+ {
+  "key": "d4c23afe8ddd26f2",
+  "where": "rule-sumAtk · Orks · Madcap Meks rule · Unpredictable Genius",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Unpredictable Genius; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when all of a friendly BIG MEK/MEK GUNZ/MORKANAUT/WAZBOM BLASTAJET unit’s ranged attacks target a single enemy unit, roll one D6: 1: Dat’s Weird: The target unit has 4+ InSv until your unit has shot. 2–3: Hop Splat: Select one other enemy unit within 3\" of the target. That unit suffers D3 mortal wounds. 4: Seekerz: Those attacks have +1 to hit rolls. 5: Lifted: The target unit has FLY, and …” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Ranged only, as GW (“ranged attacks target a single enemy unit”); result 1 is the target’s save, said, the others “see the rule”; the 4 line is the Seekerz option. Its box (r|jl1sdv b) is AGREE 0, so drawn as GW’s words today.",
+  "text": {
+   "sumAtk": "In your Shooting phase, when all of this unit’s ranged attacks target one enemy unit: roll one D6, each result with its own rule (1: the target unit has 4+ InSv until your unit has shot; the others: see the rule)\n4 ⇒ In your Shooting phase, when all of this unit’s ranged attacks target one enemy unit and its D6 is a 4 (Seekerz): those attacks have +1 to Hit rolls"
+  }
+ },
+ {
+  "key": "696c52fddd243f28",
+  "where": "rule-sumFoe · Orks · Madcap Meks rule · Unpredictable Genius",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Unpredictable Genius; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, when all of a friendly BIG MEK/MEK GUNZ/MORKANAUT/WAZBOM BLASTAJET unit’s ranged attacks target a single enemy unit, roll one D6: 1: Dat’s Weird: The target unit has 4+ InSv until your unit has shot. 2–3: Hop Splat: Select one other enemy unit within 3\" of the target. That unit suffers D3 mortal wounds. 4: Seekerz: Those attacks have +1 to hit rolls. 5: Lifted: The target unit has FLY, and …” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. A foe line (snc foe:true): the target’s T, said with its roll result and duration.",
+  "text": {
+   "sumFoe": "On a 6 (Runtified) of the shooting unit’s Unpredictable Genius D6: the target unit has −1 T until that unit has shot"
+  }
+ },
+ {
+  "key": "8c566a51b168c975",
+  "where": "strat-gist · Orks · Madcap Meks · Vindictive Artillerists",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Vindictive Artillerists; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Shooting phase, when a friendly MEK GUNZ unit is selected to shoot. TARGET: That MEK GUNZ unit. EFFECT: Your unit’s ranged attacks have: - [Lethal Hits]. - Or: [Sustained Hits 1]. - Or: [Hazardous], [Lethal Hits], [Sustained Hits 1].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "MEK GUNZ: ranged attacks gain [LETHAL HITS], or [SUSTAINED HITS 1], or [HAZARDOUS], [LETHAL HITS] and [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "91291c8db58ecbf4",
+  "where": "enhancement-sumAtk · Madcap Meks · Temperamental Shokka",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Temperamental Shokka; Wahapedia, verify/.cache/waha, word for word after markup): “BIG MEK WITH SHOKK ATTACK GUN model only. In your Shooting phase, when this unit is selected to shoot, you can roll one D6: - On a 1, this model’s Shokk Attack Gun weapon has [Torrent], and when this unit has shot, this model is destroyed. - On a 2-5, this model’s Shokk Attack Gun weapon has +1 A. - On a 6, this model’s Shokk Attack Gun weapon has [Sustained Hits 2].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Each result with its own roll (a|1sx1jmn: two boxes, q “On a 2-5” / “On a 6”), the 1 (Torrent, destroyed) left to the rule; both boxes AGREE 0 today.",
+  "text": {
+   "sumAtk": "If you roll one D6 when this unit is selected to shoot: on a 2-5, this model’s Shokk Attack Gun +1 A; on a 6, it gains [SUSTAINED HITS 2]; on a 1, see the rule"
+  }
+ },
+ {
+  "key": "e41c633135bbdcc6",
+  "where": "strat-gist · Orks · Blitz Brigade · Keep It Runnin’",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Keep It Runnin’; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: End of the Fight phase. TARGET: One friendly unengaged ORKS INFANTRY unit that was eligible to fight this phase and is wholly within 6\" of a friendly TRANSPORT unit that INFANTRY unit is able to embark within. EFFECT: Your INFANTRY unit embarks within that TRANSPORT unit.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "an unengaged ORKS INFANTRY unit that was eligible to fight, wholly within 6\" of a TRANSPORT it can embark within, embarks within it"
+  }
+ },
+ {
+  "key": "2a9506850a5987b7",
+  "where": "strat-gist · Orks · Blitz Brigade · Readied Brawlers",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Readied Brawlers; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Movement phase, when a friendly WAGON unit ends a normal move. TARGET: That WAGON unit. EFFECT: Units embarked within your unit can make an assault disembark move.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "a WAGON unit that ends a normal move: units embarked within it can make an assault disembark move"
+  }
+ },
+ {
+  "key": "f4f50a3606056d82",
+  "where": "strat-gist · Orks · Blitz Brigade · Impending Krunch",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Impending Krunch; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Charge phase, when a friendly WAGON unit ends a charge move. TARGET: That WAGON unit. EFFECT: Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "a WAGON unit that ends a charge move: each enemy unit engaged with it makes a battle-shock roll at −1"
+  }
+ },
+ {
+  "key": "089826fd1dbec1d1",
+  "where": "enhancement-sumAtk · Blitz Brigade · Targetin’ Gizmos",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Targetin’ Gizmos; Wahapedia, verify/.cache/waha, word for word after markup): “WAGON unit only. While a BIG MEK model is embarked within this unit: - This unit’s ranged attacks have [Ignores Cover]. - If this unit is riled up, this unit’s ranged attacks have [Sustained Hits 1].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "While a BIG MEK model is embarked within this unit: ranged attacks gain [IGNORES COVER], and [SUSTAINED HITS 1] if this unit is riled up"
+  }
+ },
+ {
+  "key": "ad5828f462275d13",
+  "where": "rule-sumAtk · Orks · Kult of Speed rule · Adrenaline Junkies",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Adrenaline Junkies; Wahapedia, verify/.cache/waha, word for word after markup): “- Friendly WARBIKERS units have BATTLELINE. - When a friendly SPEED FREEKS unit is selected to make an advance/fall-back move: - That unit’s ranged attacks have [Assault] until the end of the turn. - That move does not prevent that unit from being eligible to declare a charge.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "When a SPEED FREEKS unit is selected to make an advance/fall-back move: its ranged attacks gain [ASSAULT] until the end of the turn"
+  }
+ },
+ {
+  "key": "53e7497c6000a64b",
+  "where": "strat-gist · Orks · Kult of Speed · Delicious Eating Squigs",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Delicious Eating Squigs; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Movement phase. TARGET: One friendly RUKKATRUKK SQUIGBUGGIES unit. EFFECT: Select any number of friendly ORKS INFANTRY units within 3\" of your unit. Each selected unit heals 3 wounds.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "any number of friendly ORKS INFANTRY units within 3\" of this RUKKATRUKK SQUIGBUGGIES unit each heal 3 wounds"
+  }
+ },
+ {
+  "key": "813eaace7eb1cb1d",
+  "where": "strat-gist · Orks · Kult of Speed · Dakkastorm",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Dakkastorm; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Shooting phase, when a friendly SPEED FREEKS unit is selected to shoot. TARGET: That SPEED FREEKS unit. EFFECT: Your unit’s ranged attacks have [Sustained Hits 1].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "SPEED FREEKS: ranged attacks gain [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "e155aee27ccedde8",
+  "where": "strat-gist · Orks · Kult of Speed · Speediest Freeks",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Speediest Freeks; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly SPEED FREEKS unit. TARGET: That SPEED FREEKS unit. EFFECT: Ranged attacks that target your unit fail on an unmodified hit roll of 1-3.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "when targeted: ranged attacks against this SPEED FREEKS unit fail on an unmodified Hit roll of 1-3"
+  }
+ },
+ {
+  "key": "a2328c6e4ec4e4ab",
+  "where": "enhancement-sumDef · Kult of Speed · Smoky Gubbinz",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Smoky Gubbinz; Wahapedia, verify/.cache/waha, word for word after markup): “SPEED FREEKS unit only (excluding AIRCRAFT units). When an attack targets a unit that is not fully visible to the attacking model because of a model in this unit, the target has the benefit of cover against that attack.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumDef": "An attack against a unit not fully visible to the attacking model because of a model in this unit: that unit has the benefit of cover"
+  }
+ },
+ {
+  "key": "a39977365ce7bff7",
+  "where": "rule-sumAtk · Orks · Flyboyz rule · Skyborne Loons",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Skyborne Loons; Wahapedia, verify/.cache/waha, word for word after markup): “- Friendly ORKS AIRCRAFT units do not count towards the combined points value of your strategic reserves units. - While a friendly ORKS AIRCRAFT/DEFFKOPTAS unit is riled up, this unit’s ranged attacks have +1 to hit rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "sumAtk": "While an ORKS AIRCRAFT/DEFFKOPTAS unit is riled up: its ranged attacks +1 to Hit rolls"
+  }
+ },
+ {
+  "key": "353e8226c6e9731c",
+  "where": "strat-gist · Orks · Flyboyz · Flyin’ Headbutt",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Flyin’ Headbutt; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Any phase, when a friendly ORKS AIRCRAFT unit is destroyed, before rolling for any Deadly Demise. TARGET: That ORKS unit. EFFECT: Your unit does not have the Deadly Demise ability. Select one enemy unit within 12\" of your unit and roll eight D6: - For each 4+, that enemy unit suffers 1 mortal wound. Then remove your unit from the battlefield.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "a destroyed ORKS AIRCRAFT unit loses Deadly Demise; roll eight D6 for one enemy unit within 12\": 1 mortal wound for each 4+; then the unit is removed"
+  }
+ },
+ {
+  "key": "68c81cc942970c24",
+  "where": "strat-gist · Orks · Flyboyz · Long, Uncontrolled Bursts",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Long, Uncontrolled Bursts; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Shooting phase, when a friendly ORKS AIRCRAFT/DEFFKOPTAS unit is selected to shoot. TARGET: That ORKS AIRCRAFT/DEFFKOPTAS unit. EFFECT: When your unit’s ranged attacks target a FLY unit, those attacks can re-roll hit rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "ORKS AIRCRAFT/DEFFKOPTAS: ranged attacks vs FLY units can re-roll Hit rolls"
+  }
+ },
+ {
+  "key": "bcf17dcec2606d28",
+  "where": "strat-gist · Orks · Flyboyz · Whirligig Evasion",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Whirligig Evasion; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Movement phase, when an enemy unit ends a move. TARGET: One friendly unengaged DEFFKOPTAS unit within 8\" of that enemy unit. EFFECT: Your unit can make a normal move of: - Up to D6\". - Or: If your unit is riled up, up to 6\".” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns.",
+  "text": {
+   "gist": "an unengaged DEFFKOPTAS unit within 8\" of the enemy unit that ended a move: normal move of up to D6\" (up to 6\" if riled up)"
+  }
+ },
+ {
+  "key": "d64b6cb17d456b68",
+  "where": "rule-sumAtk · Orks · Wurrband rule · Powers of da Waaagh!",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Powers of da Waaagh!; Wahapedia, verify/.cache/waha, word for word after markup): “Friendly ORKS PSYKER models’ [Psychic] attacks have: - +1 S. - +1 S for every 5 models in this unit (or embarked within this model). Friendly ORKS PSYKER models have the following psychic abilities: Roar of Mork (psychic level 1): In your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: - On a 1, this unit is battle-shocked. - Select one en…” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Both +1 S kept with their scope; the second is listed not counted (nc). The psychic abilities are its other parts.",
+  "text": {
+   "sumAtk": "ORKS PSYKER models’ [PSYCHIC] attacks: +1 S, and +1 S for every 5 models in this unit (or embarked within this model)"
+  }
+ },
+ {
+  "key": "f7f7199395ce11b7",
+  "where": "rule-sumOv · Orks army rule · Da Boss",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Da Boss; Wahapedia, verify/.cache/waha, word for word after markup): “At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP. *GW rules site FAQ (CP Generated by a Warlord): you do not gain the 1CP while your WARLORD is destroyed.*” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. GW’s FAQ (no CP while the WARLORD is destroyed) is the row’s own note under the text.",
+  "text": {
+   "sumOv": "Start of each round, if a model with this ability is your WARLORD: +1CP"
+  }
+ },
+ {
+  "key": "1f3aa48186613293",
+  "where": "rule-sumAtk · Orks army rule · Waaagh!",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Waaagh!; Wahapedia, verify/.cache/waha, word for word after markup): “Friendly ORKS units with this ability can: - Re-roll advance rolls. - Become riled up, as stated in other rules. While a unit is riled up: - That unit has 5+ InSv. - That unit’s ranged attacks have [ASSAULT]. - When that unit is selected to make an advance move, that advance move does not prevent that unit from being eligible to declare a charge.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Only the attack part of “While a unit is riled up”.",
+  "text": {
+   "sumAtk": "If this unit is riled up: ranged attacks gain [ASSAULT]"
+  }
+ },
+ {
+  "key": "d6d8ae63bf8a2a95",
+  "where": "rule-sumDef · Orks army rule · Waaagh!",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Waaagh!; Wahapedia, verify/.cache/waha, word for word after markup): “Friendly ORKS units with this ability can: - Re-roll advance rolls. - Become riled up, as stated in other rules. While a unit is riled up: - That unit has 5+ InSv. - That unit’s ranged attacks have [ASSAULT]. - When that unit is selected to make an advance move, that advance move does not prevent that unit from being eligible to declare a charge.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. Only the defence part of “While a unit is riled up”.",
+  "text": {
+   "sumDef": "If this unit is riled up: 5+ invulnerable save"
+  }
+ },
+ {
+  "key": "cb13a4bdd2fcb47b",
+  "where": "rule-sumOv · Orks army rule · War Cry",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (War Cry; Wahapedia, verify/.cache/waha, word for word after markup): “At the start of the Command phase, you can use this ability. If you do, friendly ORKS units with the Waaagh! ability are riled up until the end of the next turn.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns. “Once per battle, per army” is the row’s tag (Wahapedia: “War Cry (Once per battle, per army):”), shown beside it.",
+  "text": {
+   "sumOv": "At the start of the Command phase, if used: friendly ORKS units with Waaagh! are riled up until the end of the next turn"
+  }
+ },
+ {
+  "key": "orks-1221|newest-gw-text",
+  "where": "GW's newest Orks text (verify/sources/factions.json orks note)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Checked: verify/.cache/gw-site/orks-updates.txt is “ORKS v1.7 FACTION UPDATES … v1.7 - December 9, 2026 Codex: Orks” with two errata (Grot Shields; “Wreckas Detachment, Grab It Stratagem, Effect Section Change to: ‘Your unit can make a normal move of up to 6\", and must end that move within range of an objective. Your unit is not eligible to declare a charge or embark within a Transport until the end of the turn.’”) and FAQs; the update log (gw-site/update-log.txt line 1287-) has the same Codex: Orks errata and nothing newer; verify/.cache/gw has no Orks pack. The builder’s claim holds: Wahapedia’s errata boxes (waha/orks.txt lines 235-242, 344-351) print both errata word for word, and the app’s Grot Shields EFFECT and Grab It EFFECT are those words (helpers c0d16d026c7024f0, 5039cf41b14bdc2d). The gw-site step’s sha256 of both pages passes; GW’s points page enhancement names all match the app’s (checked one by one). Nothing fetched from GW’s rules site."
+ },
+ {
+  "key": "orks-1221|no-built-in-list",
+  "where": "Built-in list (none)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Both fixtures are over their Strike Force limit at GW’s points: import report “shooty: … points total 2070 not recognized: over the Strike Force limit of 2000 pts”, Simple but effective 2030; as Purge goes the Foe, no built-in list. Built-in lists never add or remove anything from a row, so none is built from an illegal list. Held in 7b'''''''' (shooty 6 refusals, simple-but-effective 3, all “is changed by a rule the app cannot name”)."
+ },
+ {
+  "key": "orks-1221|no-waiting-rule",
+  "where": "Other factions' rules that wait on the Orks catalogue (none)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "grep of every other faction’s Wahapedia page and GW rules-site page: no ORKS / Faction: Orks rule (only gw-site/update-log.txt’s own Orks section and one line of the Event Companion). data.js has ORKS only in Orks rows and FACTIONS orks. Section 7’s IN_APP now lists Orks; nerf-when (Ultramarines) still refused."
+ },
+ {
+  "key": "orks-1221|army-rules",
+  "where": "Army rules: Unstable Energies and Special Move Types added; Pulse Jet Move and [SUPA-HAZARDOUS] glossary restored",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Wahapedia (waha/orks.txt lines 15-41) prints Unstable Energies and Special Move Types (PULSE JET MOVE; ASSAULT DISEMBARK MOVE 18.06) under Army Rules; both are rules the catalogue’s rows name (Weirdboy, Wazdakka Gutsmek, Wurrband, Readied Brawlers). Texts equal Wahapedia’s (texts step PASS; the missing space “psychic level 1**abilities” declared). Supa-hazardous’ glossary text is Supa-glowy Fing’s own “[SUPA-HAZARDOUS]: Each time a unit is selected to shoot, after that unit has resolved all of its attacks, make two hazard rolls …” (orks.txt line 253). Only rules/ruleSrc/ruleAliases entries Pulse Jet Move and Supa-hazardous were added; no other key changed."
+ },
+ {
+  "key": "orks-1221|ferocious-show-off",
+  "where": "Green Tide · Ferocious Show Off (hand detachmentTexts; deviations-texts)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Wahapedia “Ferocious Show-off 15 pts” (orks.txt line 112); GW’s rules-site points page (9 Dec, the newest GW text) “Ferocious Show Off / 15 pts” under GREEN TIDE (gw-site/orks.txt lines 517-518). Ability names follow GW and the newest GW text wins, as Panoply of the Cursed Knights and Stave Abominus; the words of the enhancement are Wahapedia’s unchanged. Every other Orks enhancement name in data.js is on GW’s points page exactly."
+ },
+ {
+  "key": "orks-1221|madcap-meks",
+  "where": "Madcap Meks · one stratagem, Vindictive Artillerists; Unpredictable Genius's table",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The cached page (13 Dec) and a fresh fetch of wahapedia.ru/wh40k11ed/factions/orks/ (21 Dec 2026) both have exactly one “Madcap Meks Stratagem” (VINDICTIVE ARTILLERISTS, 1CP) and no Stratagems heading; Brute Bosses and Wurrband print none. The table rows (1 Dat’s Weird … 6 Runtified) are the rule’s, every word Wahapedia’s (orks.txt lines 393-401). Reading the stratagem heading as a stratagem is the literal reading; no other detachment changes (texts PASS)."
+ },
+ {
+  "key": "orks-1221|rule-needs",
+  "where": "Green Tide · Mob-handed Brutality and Flyboyz · Skyborne Loons: needs (hand detachmentTexts)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW: “- Friendly BOYZ units’ melee attacks have [Sustained Hits 1]. - If a friendly ORKS INFANTRY unit made a charge move this turn, that unit’s melee attacks have [Lethal Hits: non-Monster/Vehicle].” and “- Friendly ORKS AIRCRAFT units do not count … - While a friendly ORKS AIRCRAFT/DEFFKOPTAS unit is riled up, this unit’s ranged attacks have +1 to hit rolls.” The needs are both bullets’ units, as GW names them; the boxes’ reach unchanged. Nothing guessed."
+ },
+ {
+  "key": "orks-1221|name-keywords",
+  "where": "Name keywords (nameKeywordsFromLinks; deviations-keywords; keywordsNotReached DEFF DREAD)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Wahapedia’s Orks pages print no name keyword (Deff Dread: “KEYWORDS: VEHICLE; WALKER”; Big Mek: “INFANTRY; CHARACTER; EXPLOSIVES”), so keywords from GW’s bold links (the Dark Angels’ method) and none where no link names a row: no guess. DEFF DREAD is declared not reached; Crazed Rampage’s “+3 to the result if your unit has DEFF DREAD” stays GW’s words, not counted (keywords and catalog steps PASS: “orks: 222 keywords … 2 listed as no datasheet’s”). The four fixture categories not used is consistent with the catalogue taking name keywords only from the app’s lists."
+ },
+ {
+  "key": "orks-1221|leader-lines",
+  "where": "Kill Kommanda and Kaptin's Hat · “LEADER: …” (builder.js)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Wahapedia’s faction page prints, inside each enhancement, “Kill Kommanda 20 pts LEADER: KOMMANDOS … BIG MEK/WARBOSS INFANTRY model only.” and “LEADER: FLASH GITZ” (orks.txt lines 288-289, 324-325; the HTML the same); GW’s points page “Kill Kommanda 20 pts LEADER:KOMMANDOS”, “Kaptin's Hat ▲ (+10) 35 pts LEADER:FLASH GITZ”. Core Rules 19.01: “Leader and support units can only lead specific bodyguard units, as listed in the Warhammer 40,000 app.” The literal reading (the bearer can lead those units too) is GW’s; builder.js adds them only from the bearer’s own enhancement and only for a Leader part (every eligible bearer, Big Mek, Big Mek in Mega Armour, Big Mek with Shokk Attack Gun, Warboss, Warboss in Mega Armour, has LEADER on Wahapedia). import-test: with Kill Kommanda built; without it refused “Warboss can be attached to BOYZ, BREAKA BOYZ and NOBZ (Core Rules 19.01)”, the Warboss page’s list exactly. No other faction’s enhancement opens “**LEADER:”."
+ },
+ {
+  "key": "orks-1221|dice-rules",
+  "where": "Orks dice-and-roll rules: what is counted, what is GW's words only",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "Most of it is right: Temperamental Shokka split per roll (a|1sx1jmn: q “On a 2-5” +1 A, q “On a 6” [Sustained Hits 2], the 1 not counted), Unpredictable Genius only Seekerz (option “4 · Seekerz”), result 1 nc atk, 6 an snc foe line, Lifted nc; Powers’ “+1 S for every 5 models” nc; Fully Loaded Butchery nc; Close-Range Dakka fully nc; mortal-wound rules GW’s words. Note that after reader 2 all of Shokka, Seekerz, Powers’ +1 S and Mow ’Em Down are AGREE 0, so today they are drawn as GW’s words; the decision’s “counted” is reader 1’s. What is wrong is Mow ’Em Down’s counted box, BOXES s|3fs83o b[0] {quote “[Cleave 1].”, fx [[\"cleave\",1]], kind melee, no scope}. GW (War Horde, orks.txt): “Your unit’s melee attacks have: - [Cleave 1]. - Or: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2]).” An attack that already has [CLEAVE] gets +1 to its value, not [CLEAVE 1]; and almost every ORKS VEHICLE (non-WALKER) melee weapon already has it (DATASHEETS: Trukk Spiked Ram/Buzzsaw CLEAVE 1, Battlewagon Crushin’ Bulk CLEAVE 1 and Wreckin’ Ball CLEAVE 2, Gunwagon Crushin’ Bulk/Wreckin’ Ball CLEAVE 2, Warbuggies Spiked Ram and Rukkatrukk Saw Blades CLEAVE 1). Once confirmed, the box would draw “[CLEAVE 1]” under a CLEAVE 2 weapon that GW makes CLEAVE 3: silently wrong. Better decision: the [Cleave 1] box gets scope wkwNot “CLEAVE” (only attacks without [CLEAVE]), the Or-bullet stays not counted (its “see the rule”) — or the whole stratagem is not counted, as Close-Range Dakka is. Also its nc quotes are cut at “(e.g.”: “Or: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g.” / “[CLEAVE 1] becomes [CLEAVE 2]).” (s|3fs83o, and Close-Range Dakka s|1fwej4g the same): the sentence splitter breaks at “e.g.”; the bullet should be one not-counted quote ending “…becomes [CLEAVE 2]).” so it reads as one plain line wherever drawn."
+ },
+ {
+  "key": "orks-1221|blitzboss",
+  "where": "Brute Bosses · Blitzboss (restored text; its box)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW: “WARBOSS model only. A TRANSPORT unit (excluding WALKER units) this unit is embarked within has: - +2\" M. - 5+ InSv.” Both are the TRANSPORT’s, which no catalogue effect reaches (the app does not know which TRANSPORT the unit is in), so not counting them on the bearer is right and not guessing; BOXES a|k9ljly nc “+2\" M.” and dnc “5+ InSv.”, the sumDef saying whose (helper 59684150c00445c6), readings-gaps records it. Not counted is better than putting 5+ InSv on the Warboss (reader 1’s error)."
+ },
+ {
+  "key": "orks-1221|fixture-names",
+  "where": "New Recruit's names from the fixture exports",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Unit and weapon names follow New Recruit: “Deffkopta”, “Killa Kan” (GW’s UNIT COMPOSITION’s own model names), “Twin Killsaw” (New Recruit’s profile less the rule it names in brackets), “Flash Gitz” (declared in deviations-catalog.json). GW prints Kaptin and Flash Git with identical characteristics (DATASHEETS orks/flash-gitz stats: both M 6\" T 5 Sv 4+ W 3 Ld 7+ OC 1), so mapping New Recruit’s one unit profile to each model’s row by its loadout line changes no number; builder.js does it only where every profile is identical."
+ },
+ {
+  "key": "orks-1221|cybork-boosta-markup",
+  "where": "Dread Mob · Cybork Boosta's markup",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Wahapedia line 437: “**BIG MEK**/**MEK** model only. This model has +2\" **M**.” The app’s markup now equals it, the words unchanged. Its +2\" M is listed not counted (a|glpu0s snc M), so the Dakkarig’s M is refused, never guessed."
+ },
+ {
+  "key": "orks-1221|datasheet-pages",
+  "where": "Wahapedia's datasheet pages: 24 cached (13 Dec 2026), 31 fetched (21 Dec 2026)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "verify/.cache/waha/ds has exactly the 55 orks_*.html pages, none of the 12 Wahapedia marks “clFl sLegendary” (Boss Zagstruk, Kaptin Badrukk, Mad Dok Grotsnik, Warboss on Warbike, Mekboy Workshop, Big Trakk, Kill Tank, Grot Mega-tank, Grot Tanks, Lifta Wagon, Burna Boyz, Lootas: catalog excluded, kind legends). The Gargantuan Squiggoth’s index entry is “clFl sForgeWorld” with title “App. Orks (Forge World) (11th edition, version 1.2)” — Forge World, not Legends — and GW’s points page prices it (“GARGANTUAN SQUIGGOTH / YOUR 1ST UNIT COSTS / 1 model / 500 pts”). The Boarding Actions section is left out (15 detachments, none Boarding Actions or Crusade)."
+ },
+ {
+  "key": "orks-1221|brutal-but-kunnin-dice",
+  "where": "Round 2 · Brutal But Kunnin’ on a random Damage (builder.js; import-test 7b'''''''')",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Core Rules (verify/.cache/gw/eng_01-06_…core_rules….txt lines 204-205): “D6+1, 2D6+3, and so on: Roll the stated number of dice and add the stated value to the result.”; [MELTA] (lines 3855-3864): “… add X to that weapon’s D characteristic. Example: … a [MELTA 2] weapon with a D characteristic of D6. While resolving those attacks, that weapon has a D characteristic of D6+2.” So +1 D on “D6” is “D6+1”, GW’s own arithmetic; the fixture prints “➤ Beastchoppa - Hunter … (Brutal But Kunnin') D ‘D6+1’”. Beastboss on Squigosaur has WARBOSS (Wahapedia KEYWORDS: MONSTER; BEAST SNAGGA; CHARACTER; WARBOSS). The code adds only (op.add > 0), only A and D, only nD3/nD6 with an optional +N, and the box is AGREE “A”. A subtraction or another characteristic still refuses."
+ },
+ {
+  "key": "orks-1221|grants",
+  "where": "Round 2 · GRANTS rows: Unpredictable Genius's Lifted and Powers of da Waaagh!'s Fights First (verify/derive.js)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Compared data.js GRANTS with 2558983: the only non-Orks change is Malefic Surge’s row, now option “Unnatural Fortitude”, while “Unnatural Fortitude active”. GW (Wahapedia chaos-knights.txt lines 157-159 and its errata “Change Unnatural Fortitude to: ‘When this unit is selected as the target of an attack, select one of the following to apply until the end of the phase: - Models in this unit have a 5+ invulnerable save. - Models in this unit have the Feel No Pain 6+ ability.’”): the Feel No Pain 6+ is a bullet of Unnatural Fortitude, so the new row is right and the old unconditional one was wrong. (It is still one of two picks; no consumer reads ability grants with a while, so nothing is shown from it.) Orks: Lifted’s FLY (the enemy target’s) is gone; Fights First is Visions of Violence’s, “- This unit has Fights First.” after “If you do:”, as GW. BOXES, AGREE and DATASHEETS of every non-Orks source are identical to 2558983 (compared key by key)."
+ },
+ {
+  "key": "orks-1221|from-waha",
+  "where": "verify/from-waha.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Narrow: a line keeps its GW model name only where an export shows that name; a trailing “(Capitalised …)” dropped from a New Recruit profile name. The catalog step passes for all 13 factions (every catalogue complete against Wahapedia and agreeing with every list), and DATASHEETS of every non-Orks source is identical to 2558983."
+ },
+ {
+  "key": "orks-1221|waha-loadout",
+  "where": "verify/waha-loadout.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The three forms are Wahapedia’s words (Kommandos: “1 Kommando model can be equipped with 1 Burna.”, “1 Kommando model can be equipped with 1 Rokkit Launcha.”, “Up to 2 Kommando models can each be equipped with 1 Kustom Shoota.”; Tankbustas: “1 Tankbusta model can be equipped with one of the following: 1 Busta Rokkit Launcha 1 Pulsa Rokkit”). Each needs a line of that name; import-test refuses two Burnas and two Pulsa Rokkits quoting those sentences and builds the legal units."
+ },
+ {
+  "key": "orks-1221|madcap-reader",
+  "where": "verify/from-json.js, verify/texts.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Fires only in the rule part, on a capitals heading followed by “1CP” and “… Stratagem” (from-json) / wahaHeader (texts); only Madcap Meks has a stratagem without a Stratagems heading (live Wahapedia the same). texts step PASS, 0 failures."
+ },
+ {
+  "key": "orks-1221|effects-extract",
+  "where": "verify/effects-extract.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "BOXES and AGREE of every non-Orks source identical to 2558983 (0 changed, 0 removed; 207 added, all Orks). The new readings are GW’s words: foe-defence boxes for Squig Barrage and Madcap Artillery (enemy attacks made worse on the defence side), the target unit’s lines not counted as this unit’s, Blitzboss on the TRANSPORT not counted, Proper Killy the bearer’s, per-result conditions for Temperamental Shokka, Pulsa Rokkit’s target keywords, Bust ’Em any attack, [PSYCHIC] scope, the counts “for every 5 models”/“for each model embarked” not counted. One reading is wrong: Mow ’Em Down’s [Cleave 1] box with no scope (see orks-1221|dice-rules)."
+ },
+ {
+  "key": "orks-1221|coverage",
+  "where": "verify/coverage.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "The regex widens only “enemy <kw> unit” to “enemy <kw>/<kw> unit” before “ within”, under targetSelected; nothing looser; gate PASS."
+ },
+ {
+  "key": "orks-1221|defence",
+  "where": "verify/defence.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Skips D4 only for a sentence opening (optionally after a “Name:”) “the target unit has”, and only when the same words are listed not counted with atk; a sentence of this unit’s defence still fails D4."
+ },
+ {
+  "key": "orks-1221|derive",
+  "where": "verify/derive.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "ruleSrcOf finds a glossary term an enhancement defines (“\\n**[SUPA-HAZARDOUS]:** …”) only after every weapon and ability lookup failed; only Supa-hazardous was added to ruleSrc."
+ },
+ {
+  "key": "orks-1221|builder",
+  "where": "builder.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "(1) “LEADER: …” only from the bearer’s own enhancement and only for a Leader part (see orks-1221|leader-lines). (2) The Flash Gitz profile mapping only where every profile of the row has identical characteristics and every model maps to one line. build-parity and the reimport of the four built-in lists pass byte for byte."
+ },
+ {
+  "key": "orks-1221|import-test",
+  "where": "verify/import-test.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Each refusal quotes GW: “Supreme Commander: If this model is in your army, it must be your WARLORD.” (Wahapedia Ghazghkull page: “SUPREME COMMANDER If this model is in your army, it must be your WARLORD.”); “each support unit in your roster must be attached to a bodyguard unit (Core Rules 25.04)” (Wahapedia core.txt 25.04: “Each support unit in your roster must be attached to a bodyguard unit.”; the Mek is SUPPORT); the Kommandos and Tankbustas option sentences (Wahapedia pages, word for word); “Warboss can be attached to BOYZ, BREAKA BOYZ and NOBZ (Core Rules 19.01)” (Warboss page). The two fixtures’ refusals are exactly the values a not-counted rule changes (gate report: shooty 6 — Big Mek Dakkarig M (Cybork Boosta), Kustom Mega-blasta and Tellyport Blasta [SUPA-HAZARDOUS] (Supa-glowy Fing), the Snazzgun’s three profiles [RAPID FIRE 1] (Supa-snazz Dakka); simple-but-effective 3 — Scavenged Shivs A, WS, S (Super Runts)). Each is a rule that does bind (an unconditional value change GW states) and that the app does not count, so refusing is right and never a guess; those messages name no rule (“changed by a rule the app cannot name”), the form every faction’s fixtures already use."
+ },
+ {
+  "key": "orks-1221|faction-data",
+  "where": "data.js FACTIONS orks",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "15 detachments, Wahapedia’s order and words (texts PASS); the six restored ones and the army rules as approved; the new summaries are helpers above (one fix: Support Shokka is a datasheet one, not here). Phases for Waaagh!, Sneaky Little Gitz and Special Move Types are derive.js’s. Cybork Boosta’s markup Wahapedia’s."
+ },
+ {
+  "key": "orks-1221|restrictions",
+  "where": "verify/sources/restrictions.json",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Da Boss’s CP line and its FAQ, and Skyborne Loons’ strategic-reserves points line, are rules of play, not what the army includes; the same form as Strategic Commander’s entries."
+ },
+ {
+  "key": "orks-1221|deviations",
+  "where": "verify/deviations-*.json, verify/columns.json",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Each deviation is GW’s word against a Wahapedia spelling or layout (Ferocious Show Off; Unstable Energies’ missing space), a base the guide lacks (Nazdreg, Warbuggies, Gunwagon) or names otherwise (the Boyz’ “Boss Nob (Armageddon)”, “Rukkatrukk Squigbuggy”), 19 rows with no name keyword, and the Flash Gitz’ New Recruit model name. columns.json’s sumFoe/sumFoeOf for detachment rules mirror the existing ones."
+ },
+ {
+  "key": "orks-1221|columns-unstored",
+  "where": "verify/columns.json (unstored)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "cpNote, riled and d.term have Orks values again (Hulking Brutes’ “+1CP Or:”, Super Runts’ “This unit is riled up.”, Pulse Jet’s term), so dropping “unstored” is required; the derived step holds them to their scripts."
+ },
+ {
+  "key": "orks-1221|bases",
+  "where": "verify/bases.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Only Wahapedia’s “Use model” with a declared “Hull”, the guide’s word for Orks vehicles without a base (Event Companion: “Battlewagon Hull”, “Trukk Hull”). bases step PASS."
+ },
+ {
+  "key": "orks-1221|readings-gaps",
+  "where": "verify/readings-gaps.json",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Blitzboss’s 5+ InSv is the TRANSPORT’s (see orks-1221|blitzboss): a known gap, recorded, not a box on the bearer."
+ },
+ {
+  "key": "orks-1221|builder-r2",
+  "where": "builder.js (round 2)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "See orks-1221|brutal-but-kunnin-dice: Core Rules’ own arithmetic, only adding, only A and D; build-parity and import unchanged for every other list."
+ },
+ {
+  "key": "orks-1221|derive-r2",
+  "where": "verify/derive.js (round 2)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "See orks-1221|grants: Lifted removed, Fights First and Malefic Surge FNP 6+ each their option’s, both as GW’s words; no other GRANTS row changed."
+ },
+ {
+  "key": "orks-1221|data-r2",
+  "where": "data.js (round 2)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "GW: “This unit’s ranged attacks (excluding [TORRENT] attacks) have +3\" R.” The sumAtk “The bearer’s unit: ranged attacks (not [TORRENT] attacks) +3\" range” is faithful and has its counted number (LN); box a|x6ss7d AGREE A."
+ },
+ {
+  "key": "orks-1221|mow-em-down-cleave",
+  "where": "War Horde · Mow ’Em Down (BOXES s|3fs83o b[0]; verify/effects-extract.js)",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "GW (Wahapedia orks.txt, War Horde): “EFFECT: Your unit’s melee attacks have: - [Cleave 1]. - Or: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2]).” BOXES s|3fs83o b[0] gives fx [[\"cleave\",1]] to every melee attack of the unit (kind melee, no scope), so an attack that already has [CLEAVE] is read as having [CLEAVE 1]. The units it is for are ORKS VEHICLE (excluding WALKER) and their melee weapons mostly have [CLEAVE] already (DATASHEETS: Trukk Spiked Ram and Buzzsaw CLEAVE 1; Battlewagon Crushin’ Bulk CLEAVE 1, Wreckin’ Ball CLEAVE 2; Gunwagon Crushin’ Bulk and Wreckin’ Ball CLEAVE 2; Warbuggies Spiked Ram, Rukkatrukk Saw Blades CLEAVE 1): GW makes those CLEAVE 2/3, the box says [CLEAVE 1]. It is AGREE 0 today (drawn as GW’s words), but a later agreement would draw a wrong value. Fix: scope the box to attacks without [CLEAVE] (scope wkwNot “CLEAVE”, the form “(excluding … weapons)” already uses), the Or-bullet staying not counted; or list the whole EFFECT not counted, as Close-Range Dakka (s|1fwej4g) is."
+ },
+ {
+  "key": "orks-1221|eg-split",
+  "where": "Mow ’Em Down and Close-Range Dakka not-counted quotes (BOXES s|3fs83o nc, s|1fwej4g nc; verify/effects-extract.js sentence split)",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "GW’s bullet is one sentence: “Or: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2]).” (and the same for [RAPID FIRE]). Reader 1 splits it at “e.g.”, so BOXES holds two not-counted quotes: “Or: If that attack already has **[CLEAVE]**, +1 to the value of that **[CLEAVE]** (e.g.” and “**[CLEAVE 1]** becomes **[CLEAVE 2]**).” (s|3fs83o), and “… **[RAPID FIRE]** (e.g.” / “**[RAPID FIRE 1]** becomes **[RAPID FIRE 2]**).” (s|1fwej4g). Drawn as not-counted lines, the second reads as a bare claim and neither reads right as one plain line. Fix: do not end a sentence at “e.g.” (or “i.e.”); one nc quote per bullet, ending “… becomes **[CLEAVE 2]**).” The same split exists outside Orks in Flickering Reality’s dnc (s|1cqytd6, “… no Critical Hit effects (e.g.”), not changed by this range; fixing the splitter would re-key it, so it needs its own check."
+ },
+ {
+  "key": "orks-1221|gate",
+  "where": "Gate",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "node verify/run.js at da5ec0c (no --accept): every step PASS (data, tables, fingerprints 1707/1707, readings, evidence, lines, defence, agree 1103 compared / 398 fall back / 7 V / 16 core, invariants, derive, choice, marks, dispositions, gw-site, points, bases, catalog (orks 55 datasheets, 15 detachments, 12 left out), nr, texts, numbers, keywords, words, calc 166, import 486 checks 0 failures, reimport, derived, screens 390px and 320px 558 screens, build-parity 15 byte for byte) but snapshots (healybois.txt changed: only the database page’s counts and the catalogued-factions line gaining Orks, e.g. “FACTIONS 12 rows”→“13 rows”, “DATASHEETS 503 rows”→“558”, “1026 boxes”→“1119”, the RULE_ALIASES sample row now Supa-hazardous, the CHECKLIST legend’s new “f a rule it puts in force”; the other three snapshots identical) and helpers (106 to check: this review). Non-Orks BOXES, AGREE, DATASHEETS and FACTIONS identical to 2558983; GRANTS differ only in Malefic Surge’s row. Generated files restored."
+ }
+]
