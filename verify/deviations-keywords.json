@@ -341,5 +341,138 @@
   "from": "page",
   "reason": "A head match (the name’s ELECTRO-PRIESTS, after “Fulgurite”), accepted: the page prints ELECTRO-PRIESTS, the keyword of both Electro-Priests datasheets, which GW’s rules name them by (Luminen Auto-choir’s “friendly ELECTRO-PRIESTS unit”, Litany of the Electromancer’s “ELECTRO-PRIEST”), and FULGURITE of its own; no keyword of its whole name.",
   "evidence": "verify/.cache/waha/ds/adeptus-mechanicus_Fulgurite-Electro-priests.html: KEYWORDS \"INFANTRY; IMPERIUM; CULT MECHANICUS; ELECTRO-PRIESTS; FULGURITE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/mozrog-skragbad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). A test-only fixture export (verify/sources/fixtures/nr-json, the owner's lists of 11 Dec 2026, no list of the app) shows New Recruit's category “Mozrog Skragbad”; the catalogue takes name keywords from the app's lists only, as for every faction. The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Mozrog-Skragbad.html: KEYWORDS \"MONSTER; BEAST SNAGGA; CHARACTER; EPIC HERO\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/wazdakka-gutsmek",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). A test-only fixture export (verify/sources/fixtures/nr-json, the owner's lists of 11 Dec 2026, no list of the app) shows New Recruit's category “Wazdakka Gutsmek”; the catalogue takes name keywords from the app's lists only, as for every faction. The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Wazdakka-Gutsmek.html: KEYWORDS \"MOUNTED; VEHICLE; CHARACTER; EPIC HERO; SMOKE; SPEED FREEKS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/big-mek-dakkarig",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out (its BIG MEK is the keyword of every Big Mek datasheet, a head match, not its name), no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). A test-only fixture export (verify/sources/fixtures/nr-json, the owner's lists of 11 Dec 2026, no list of the app) shows New Recruit's category “Big Mek Dakkarig”; the catalogue takes name keywords from the app's lists only, as for every faction. The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Big-Mek-Dakkarig.html: KEYWORDS \"VEHICLE; BIG MEK; CHARACTER; WALKER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/trukk",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Trukk.html: KEYWORDS \"VEHICLE; DEDICATED TRANSPORT; FRAME; SPEED FREEKS; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/wartrakks",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Wartrakks.html: KEYWORDS \"MOUNTED; SPEED FREEKS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/blitza-bommer",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Blitza-bommer.html: KEYWORDS \"VEHICLE; AIRCRAFT; FLY; SPEED FREEKS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/burna-bommer",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Burna-bommer.html: KEYWORDS \"VEHICLE; AIRCRAFT; FLY; SPEED FREEKS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/dakkajet",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Dakkajet.html: KEYWORDS \"VEHICLE; AIRCRAFT; FLY; SPEED FREEKS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/warbuggies",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Warbuggies.html: KEYWORDS \"VEHICLE; EXPLOSIVES; SPEED FREEKS\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/stompa",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Stompa.html: KEYWORDS \"VEHICLE; FRAME; TITANIC; TOWERING; TRANSPORT; WALKER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/battlewagon",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out (its WAGON is a keyword other datasheets share, not its name), no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Battlewagon.html: KEYWORDS \"VEHICLE; FRAME; TRANSPORT; WAGON\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/gunwagon",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out (its WAGON is a keyword other datasheets share, not its name), no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Gunwagon.html: KEYWORDS \"VEHICLE; FRAME; TRANSPORT; WAGON\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/killa-kans",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). A test-only fixture export (verify/sources/fixtures/nr-json, the owner's lists of 11 Dec 2026, no list of the app) shows New Recruit's category “Killa Kans”; the catalogue takes name keywords from the app's lists only, as for every faction. The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Killa-Kans.html: KEYWORDS \"VEHICLE; GROTS; WALKER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/gorkanaut",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Gorkanaut.html: KEYWORDS \"VEHICLE; TITANIC; TOWERING; TRANSPORT; WALKER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/deff-dread",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). Dread Mob's Crazed Rampage names DEFF DREAD (“with +3 to the result if your unit has DEFF DREAD”), Wahapedia not linking it to this page: listed in verify/sources/factions.json keywordsNotReached. The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Deff-Dread.html: KEYWORDS \"VEHICLE; WALKER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/hunta-rig",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Hunta-Rig.html: KEYWORDS \"MONSTER; BEAST SNAGGA; TRANSPORT; WAGON\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/kill-rig",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Kill-Rig.html: KEYWORDS \"MONSTER; BEAST SNAGGA; PSYKER; TRANSPORT; WAGON\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/gargantuan-squiggoth",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Gargantuan-Squiggoth.html: KEYWORDS \"FRAME; MONSTER; TITANIC; TOWERING; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "orks/biged-bossbunka",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
+  "evidence": "verify/.cache/waha/ds/orks_Big-ed-Bossbunka.html: KEYWORDS \"VEHICLE; FORTIFICATION; FRAME; TRANSPORT\"."
  }
 ]

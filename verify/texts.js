@@ -720,6 +720,9 @@ function wahaDetachment(faction, name) {
     if (NOTEHEAD.test(t)) { inNote = true; continue; }
     // (the codex's preamble, "If your Army Faction is …, you can use this … Detachment rule.": no rule's name or words)
     if (seg === 'rule' && /^If your Army Faction is .+, you can use this .+ Detachment rules?\.$/.test(t.replace(/\*\*/g, ''))) continue;
+    // (a stratagem's heading in the rule's part, no "Stratagems" heading before it: Madcap Meks' Vindictive Artillerists (Orks), between its
+    // rule's table and its Enhancements; parseStrats reads it as a stratagem, and it is no line of the rule)
+    if (seg === 'rule' && res.rule.name && wahaHeader(L, i)) seg = 'strat';
     if (seg === 'rule') { if (inNote) continue; if (!res.rule.name) { res.rule.name = t; res.rule.at = L[i]; } else res.rule.body.push(L[i]); }
     else if (seg === 'enh') {
       const m = /^- (.+?)\s*(UPGRADE)?\s*(\d+) pts$/.exec(t);

@@ -21,5 +21,16 @@
    "catalog:necrons:hand-of-the-dynasty/doom-scythe",
    "catalog:necrons:skyshroud-spearhead/doom-scythe"
   ]
+ },
+ "defence|Blitzboss|3f2ec5d1|b1f12d1a": {
+  "check": "defence",
+  "ability": "Blitzboss",
+  "sentence": "WARBOSS model only. A TRANSPORT unit (excluding WALKER units) this unit is embarked within has: 5+ InSv.",
+  "bonus": [
+   "invuln"
+  ],
+  "units": [
+   "catalog:orks:brute-bosses/beastboss-blitzboss"
+  ]
  }
 }

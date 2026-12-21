@@ -136,6 +136,32 @@ and DOMINUS); the cap counts units of any one name (restrictions.json `anyOf`, e
 can include **DAMNED** units") stays refused as before. The detachment's two ADEPTUS MECHANICUS stratagems' needs and its two auras' reach are
 `Faction: Adeptus Mechanicus` (verify/derive.js, effects-migrate), the keyword the catalogue's rows carry.
 
+**Orks** (21 Dec 2026), from `verify/from-waha.js` at the 9 Dec 2026 text: 55 datasheets (the Gargantuan Squiggoth, Forge World's, which GW
+prices on its Orks page, included; the twelve the faction page marks Warhammer Legends left out) and 15 detachments, all read (`aiRead`): Brute
+Bosses, Bully Boyz, Dread Mob, Runt Swarm, Shoota Boyz and Wreckas, approved before ee70581, restored with the army rules (Waaagh!, War Cry, Da
+Boss; Unstable Energies and Special Move Types added from Wahapedia's army rules, as the Dark Angels' Librarius and Special Move Types; the Pulse
+Jet Move and [SUPA-HAZARDOUS] glossary entries restored); the other nine's gists and summaries, and the rows', in the hand file's `ai` (the
+summaries approved before the wipe reused word for word where GW's words are the same). GW publishes no Orks Faction Pack: its rules site's Orks
+Faction Updates v1.7 (9 Dec 2026) is GW's newest Orks text, its two errata (Grot Shields, Grab It) already in Wahapedia's words. No built-in
+list: Me shooty yer' booty and Simple but effective (2070 and 2030 pts at GW's points, the owner's clean wipe) stay fixtures, recognised in full
+(import-test 7b''). Name keywords from GW's bold words Wahapedia links to a page (`nameKeywordsFromLinks`, as the Dark Angels): BOYZ, NOBZ,
+MEK GUNZ and the like; the nineteen rows none names have none, declared (verify/deviations-keywords.json; DEFF DREAD, which Crazed Rampage names,
+in `keywordsNotReached`). Wahapedia's Madcap Meks prints its one stratagem, Vindictive Artillerists, between its rule's D6 table and its
+Enhancements with no Stratagems heading: read as a stratagem (verify/from-json.js, verify/texts.js); the table is the rule's `table` (hand file,
+as Dread Mob's). Green Tide's Ferocious Show Off takes GW's points-page name; Mob-handed Brutality's and Skyborne Loons' needs are both their
+bullets' units (hand file). Three WARGEAR OPTIONS forms are read (verify/waha-loadout.js: "1 Kommando model can be equipped with 1 Burna.", "Up
+to 2 Kommando models can each be equipped with 1 Kustom Shoota.", "1 Tankbusta model can be equipped with one of the following:"); the other
+catalogues' rows are unchanged. An enhancement whose words open "LEADER: <units>" (Kill Kommanda, Kaptin's Hat, as GW's points page prints
+them) lets its bearer lead those units too (builder.js). New Recruit's names from the fixture exports: Deffkopta and Killa Kan (GW's UNIT
+COMPOSITION's own model names, not the profile's), Twin Killsaw (New Recruit's profile name less its "(Displays of Savagery)"), and the Flash Gitz'
+one unit profile for GW's Kaptin and Flash Git profiles of the same characteristics (builder.js). Reader 1 (verify/effects-extract.js, Orks
+boxes only): Squig Barrage's and Madcap Artillery's enemy states a defence (foe); Unpredictable Genius's "The target unit has …" the enemy's, not
+this unit's; Blitzboss's 5+ InSv its TRANSPORT's, not counted on the bearer; Temperamental Shokka's roll results each a box of its own ("On a
+2-5", "On a 6"); Proper Killy the bearer's own; Pulsa Rokkit's MONSTER/VEHICLE target and Burna Bomb's exclusion; Bust 'Em's busted unit
+every attack that turn; Adrenaline Junkies' advance/fall-back move; Powers of da Waaagh!'s [PSYCHIC] attacks; "for every 5 models",
+"for each model embarked", Beastscent's disembarking unit and Super Runts' Scavenged Shivs (the unit Zodgrod leads) not counted; Mow 'Em Down's
+"(e.g. [CLEAVE 1] becomes [CLEAVE 2])" no effect.
+
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's
 `origin` says so, they are not rebuilt, and the gate step `catalog` holds every row to GW's pages (below).

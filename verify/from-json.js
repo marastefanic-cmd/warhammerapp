@@ -224,6 +224,9 @@ function wahaDetachment(name) {
     // (the codex's preamble, "If your Army Faction is LEGIONES DAEMONICA, you can use this Daemonic Incursion Detachment rule.",
     // before the first rule or, on Wahapedia's Shadow Legion, after the mustering rule: no rule's name or words)
     if (seg === 'rule' && /^If your Army Faction is .+, you can use this .+ Detachment rules?\.$/.test(b.replace(/\*\*/g, ''))) continue;
+    // (a stratagem's heading in the rule's part, with no "Stratagems" heading before it: Wahapedia's Madcap Meks (Orks) prints Vindictive
+    // Artillerists between its rule's table and its Enhancements: a stratagem, as under a "Stratagems" heading)
+    if (seg === 'rule' && res.rule.name && L[i + 1] && /^\dCP$/.test(bare(L[i + 1])) && L[i + 2] && /Stratagem$/.test(bare(L[i + 2])) && !/[a-z]/.test(b)) seg = 'strat';
     if (seg === 'rule') { if (note) continue; if (!res.rule.name) res.rule.name = b; else res.rule.lines.push(t); }
     else if (seg === 'enh') {
       const m = /^- (.+?)\s*(UPGRADE)?\s*(\d+) pts$/.exec(b);

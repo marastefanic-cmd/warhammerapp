@@ -976,7 +976,7 @@ if(L('6-bigs')){
   // boxes, so a value of an export it could change is refused, builder.js couldTouch "no readings", never guessed)
   // (Imperial Knights, catalogued since 13 Dec 2026, is held on this data.js, below: the fixture has its lists' rows of 11 Dec, not its catalogue)
   // (Chaos Knights, catalogued since 13 Dec 2026, the same: every enhancement of its read detachments placed on this data.js)
-  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons', 'chaos-space-marines', 'emperors-children', 'necrons', 'adeptus-mechanicus'].includes(x.faction));
+  { const CA = require('./catalog-armies'), ck = require('./derive').ckHash, un = CA.unplaced(D).filter(x => !['imperial-knights', 'chaos-knights', 'thousand-sons', 'chaos-space-marines', 'emperors-children', 'necrons', 'adeptus-mechanicus', 'orks'].includes(x.faction));
     // (Chaos Space Marines, catalogued since 14 Dec 2026: every enhancement placed. Pactbound Zealots' three marked ones, "HERETIC ASTARTES
     // TZEENTCH model only." and the like, on a datasheet with no mark of its own, that mark its Marks of Chaos keyword; Murdertalon Raiders'
     // two, "CHAOS LORD WITH JUMP PACK model only.", by the owner's ruling of 14 Dec 2026 (nameMeans), held in 7b'''')
@@ -995,6 +995,10 @@ if(L('6-bigs')){
     // only." on a Tech-priest Dominus)
     { const amU = CA.unplaced(DL).filter(x => x.faction === 'adeptus-mechanicus').map(x => x.detachment + '/' + x.enhancement);
       ok(!amU.length, 'the unread enhancements of the Adeptus Mechanicus’ read detachments: none, got ' + JSON.stringify(amU)); }
+    // (Orks, catalogued since 21 Dec 2026: every enhancement of its fifteen read detachments placed, the six restored as approved among them,
+    // Kill Kommanda's and Kaptin's Hat's "LEADER: …" lines on a Big Mek)
+    { const okU = CA.unplaced(DL).filter(x => x.faction === 'orks').map(x => x.detachment + '/' + x.enhancement);
+      ok(!okU.length, 'the unread enhancements of the Orks’ read detachments: none, got ' + JSON.stringify(okU)); }
     { const ckU = CA.unplaced(DL).filter(x => x.faction === 'chaos-knights');
       ok(!ckU.length, 'the unread enhancements of the Chaos Knights’ read detachments: none, got ' + JSON.stringify(ckU.map(x => x.detachment + '/' + x.enhancement))); }
     // (Thousand Sons, catalogued since 13 Dec 2026: every enhancement placed; Servants of Change's Thicket of Bladed Bone, "SPAWN unit only.",
@@ -1327,13 +1331,13 @@ if(L('6-bigs')){
 /* 7. the factions whose lists left the app (11 Dec 2026, the owner's "ship lists first") and have no catalogue yet: a phone import of any of them (WH_IMPORT.make on
    this data.js, the app's own path) refused with one message that names the faction and says it is not in the app yet; no crash, nothing
    built. Their exports are the test-only fixtures (verify/sources/fixtures/nr-json) */
-{ const IN_APP = 'Adeptus Custodes, Adeptus Mechanicus, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Necrons, Thousand Sons, Tyranids and World Eaters';
+{ const IN_APP = 'Adeptus Custodes, Adeptus Mechanicus, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Necrons, Orks, Thousand Sons, Tyranids and World Eaters';
   ok(and(Object.values(DL.factions).map(f => f.name).sort()) === IN_APP, 'the factions the app imports are ' + IN_APP + ': got ' + and(Object.values(DL.factions).map(f => f.name).sort()));
   // (Emperor's Children back with its catalogue since 20 Dec 2026: its fixture export, defilers-and-friends, is held in 7b''''')
   // (Necrons back with its catalogue since 20 Dec 2026: its fixture export, u-w0t-m8, is held in 7b'''''' and is the built-in list again)
   // (Adeptus Mechanicus back with its catalogue since 20 Dec 2026: its fixture export, purge-goes-the-foe, is held in 7b''''''')
-  for(const [id, fac] of [['shooty', 'Orks'],
-    ['nerf-when', 'Ultramarines']]){
+  // (Orks back with its catalogue since 21 Dec 2026: its fixture exports, shooty and simple-but-effective, are held in 7b'''''''')
+  for(const [id, fac] of [['nerf-when', 'Ultramarines']]){
     const want = ['faction ' + fac + ' is not in the app yet: the app imports ' + IN_APP + ' lists'];
     let r; try { r = I.make(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8')), DL, { id:'local-test', date:DATE }); } catch(e){ r = { ok:false, errors:['crashed: ' + e.message] }; }
     ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'not in the app yet: ' + id + ' (' + fac + '): want ' + JSON.stringify(want) + ', got ' + JSON.stringify(r.ok ? 'imported' : r.errors));
@@ -1785,6 +1789,62 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   ok(!r6.ok && r6.errors.includes('unit Skitarii Rangers not imported: Skitarii Ranger w/ omnispex with Arc rifle, Omnispex and Close combat weapon is not what GW’s datasheet Skitarii Rangers allows (its UNIT COMPOSITION and WARGEAR OPTIONS: no mix of its WARGEAR OPTIONS gives all of it at once)'),
     'Adeptus Mechanicus: an omnispex on a Skitarii Ranger with an arc rifle refused (“* That model’s galvanic rifle cannot be replaced.”): ' + JSON.stringify(r6.ok ? 'imported' : r6.errors.filter(other)));
   report.push('Adeptus Mechanicus by hand: ' + [r1, r2, r3, r4, r5, r6].map(r => r.ok ? 'IMPORTED' : (r.errors.find(other) || 'only values a rule changes')).join(' | '));
+}
+
+/* 7b''''''''. Orks back with their 9 Dec 2026 catalogue (21 Dec 2026): their two fixture exports (the owner's Me shooty yer' booty and Simple but
+   effective of 11 Dec, 2070 and 2030 pts at GW's points, so no built-in list) recognised unit by unit and model by model (New Recruit's names:
+   "Deffkopta", "Killa Kan", "Twin Killsaw", the Flash Gitz' unit profile), each refused only for values a rule changes that the app cannot name
+   yet (the two-reader rule: reader 2 and agree to be re-run); and lists built by hand from GW's datasheets on that export: Ghazghkull Thraka not
+   the Warlord (Supreme Commander); a Mek attached to nothing (a Support unit must be, Core Rules 25.04); Kommandos with two Burnas refused,
+   with one Burna, one Rokkit Launcha and two Kustom Shootas built ("1 Kommando model can be equipped with 1 Burna.", "Up to 2 Kommando models
+   can each be equipped with 1 Kustom Shoota."); Tankbustas with two Pulsa Rokkits refused, with one built, with its Pulsa Rokkit ability
+   ("1 Tankbusta model can be equipped with one of the following:"); a Warboss leading Kommandos with Kill Kommanda built ("LEADER: KOMMANDOS",
+   GW's points page the same), without it refused (Core Rules 19.01) */
+{ for(const id of ['shooty', 'simple-but-effective']){ const r = impOn(DL, FXEXP(id));
+    ok(!r.ok && r.errors.length && r.errors.every(e => / is changed by a rule the app cannot name: not imported$/.test(e)), 'catalogue import: ' + id + ' recognised in full, refused only at values a rule changes: ' + JSON.stringify(r.ok ? 'imported' : r.errors.filter(e => !/ is changed by a rule the app cannot name: not imported$/.test(e))));
+    report.push('catalogue import (Orks, 9 Dec): ' + id + ' → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.length + ' refusals: ' + r.errors.slice(0, 3).join('; '))); }
+  let n = 0; const nid = () => 'ok' + (++n), sl = x => String(x).toLowerCase().replace(/\W+/g, '-');
+  const wpn = (name, k) => ({ id:nid(), name, type:'upgrade', number:k || 1, entryId:'test::' + sl(name) });
+  const model = (name, k, ws) => ({ id:nid(), name, type:'model', number:k, entryId:'test::m-' + sl(name), selections:ws.map(w => Array.isArray(w) ? wpn(w[0], w[1]) : wpn(w, k)) });
+  const unit = (name, pts, models) => ({ id:nid(), name, type:'unit', number:1, entryId:'test::u-' + sl(name), costs:[{ name:'pts', value:pts }], categories:[], selections:models });
+  const solo = (name, pts, ws) => ({ id:nid(), name, type:'model', number:1, entryId:'test::u-' + sl(name), costs:[{ name:'pts', value:pts }], categories:[], selections:ws.map(w => wpn(w)) });
+  const warlord = s => { s.selections.push({ id:nid(), name:'Warlord', type:'upgrade', number:1, entryId:'test::warlord', categories:[{ name:'Warlord', primary:false }] }); return s; };
+  const enh = (s, name, pts) => { s.selections.push({ id:nid(), name, type:'upgrade', number:1, group:'Enhancements', entryId:'test::' + sl(name), costs:[{ name:'pts', value:pts }] }); return s; };
+  const lead = (c, b) => { const a = 'test-' + nid(); c.associations = [{ type:'outgoing', to:b.id, associationId:a, name:'Leading', action:'group' }]; b.incomingAssociations = [{ type:'incoming', from:c.id, amount:1, associationId:a, name:'Leading', action:'group' }]; };
+  // (the Simple but effective export in other detachments and disposition, with only its plain Gretchin unit (no mark of a rule) and these units)
+  const ork = (dets, disp, sels) => { const j = FXEXP('simple-but-effective'), F0 = j.roster.forces[0];
+    for(const t of F0.selections.filter(x => x.type === 'upgrade')){ if(t.name === 'Detachment') t.selections = dets.map((d, i) => Object.assign({}, t.selections[0], { id:'det' + i, name:d, entryId:'test::det-' + sl(d) }));
+      if(t.name === 'Force Disposition') t.selections = [Object.assign({}, t.selections[0], { name:disp, entryId:'test::disp-' + sl(disp) })]; }
+    const gr = F0.selections.filter(x => x.name === 'Gretchin' && !JSON.stringify(x).includes('Extra Sneaky'))[0];
+    F0.selections = F0.selections.filter(x => x.type === 'upgrade').concat([gr], sels); return impOn(DL, j); };
+  const boss = () => solo('Warboss', 100, ['Kustom Shoota', 'Kustom Choppa']), other = e => !/changed by a rule/.test(e);
+  const kom = ms => unit('Kommandos', 115, [model('Nob', 1, ['Choppa', 'Slugga'])].concat(ms || [model('Kommando', 9, ['Choppa', 'Slugga'])]));
+  const tb = ms => unit('Tankbustas', 170, [model('Nob', 1, ['Choppa', ['Rokkit Pistol', 2]])].concat(ms));
+  const r1 = ork(['War Horde'], 'Purge the Foe', [solo('Ghazghkull Thraka', 235, ['Gork’s Klaw', 'Mork’s Roar', 'Adamantine ’Eadbutt']), warlord(boss())]);
+  ok(!r1.ok && r1.errors.includes('unit Ghazghkull Thraka not imported: GW’s datasheet Ghazghkull Thraka says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Warboss'),
+    'Orks: Ghazghkull Thraka not the Warlord refused, quoting Supreme Commander: ' + JSON.stringify(r1.ok ? 'imported' : r1.errors.filter(other)));
+  const r2 = ork(['War Horde'], 'Purge the Foe', [warlord(boss()), solo('Mek', 45, ['Kustom Mega-slugga', 'Mek’s Toolz'])]);
+  ok(!r2.ok && r2.errors.includes('unit Mek not imported: each support unit in your roster must be attached to a bodyguard unit (Core Rules 25.04)'),
+    'Orks: a Mek attached to no unit refused (Support, Core Rules 25.04): ' + JSON.stringify(r2.ok ? 'imported' : r2.errors.filter(other)));
+  const r3 = ork(['Taktikal Brigade'], 'Take and Hold', [warlord(boss()), kom([model('Kommando', 7, ['Choppa', 'Slugga']), model('Kommando', 2, ['Choppa', 'Slugga', 'Burna'])])]);
+  ok(!r3.ok && r3.errors.some(e => /^unit Kommandos not imported: its wargear \(.*2× Kommando with Choppa, Slugga and Burna\) is more than GW’s datasheet Kommandos allows a unit of 10 models \(.*“1 Kommando model can be equipped with 1 Burna\.”/.test(e)),
+    'Orks: Kommandos with two Burnas refused, quoting the option: ' + JSON.stringify(r3.ok ? 'imported' : r3.errors.filter(other)));
+  const r4 = ork(['Taktikal Brigade'], 'Take and Hold', [warlord(boss()), kom([model('Kommando', 5, ['Choppa', 'Slugga']), model('Kommando', 1, ['Choppa', 'Slugga', 'Burna']), model('Kommando', 1, ['Choppa', 'Slugga', 'Rokkit Launcha']), model('Kommando', 2, ['Choppa', 'Slugga', 'Kustom Shoota'])])]);
+  ok(r4.ok && r4.army.units.some(u => u.id === 'kommandos'), 'Orks: Kommandos with one Burna, one Rokkit Launcha and two Kustom Shootas built: ' + JSON.stringify(r4.ok ? r4.army.units.map(u => u.id) : r4.errors));
+  const r5 = ork(['War Horde'], 'Purge the Foe', [warlord(boss()), tb([model('Tankbusta', 3, ['Busta Rokkit Launcha', 'Gitstikka']), model('Tankbusta', 2, ['Busta Rokkit Launcha', 'Gitstikka', 'Pulsa Rokkit'])])]);
+  ok(!r5.ok && r5.errors.some(e => /^unit Tankbustas not imported: its wargear \(.*2× Tankbusta with Busta Rokkit Launcha, Gitstikka and Pulsa Rokkit\) is more than GW’s datasheet Tankbustas allows a unit of 6 models \(.*“1 Tankbusta model can be equipped with one of the following:”\)$/.test(e)),
+    'Orks: Tankbustas with two Pulsa Rokkits refused, quoting the option: ' + JSON.stringify(r5.ok ? 'imported' : r5.errors.filter(other)));
+  const r6 = ork(['War Horde'], 'Purge the Foe', [warlord(boss()), tb([model('Tankbusta', 4, ['Busta Rokkit Launcha', 'Gitstikka']), model('Tankbusta', 1, ['Busta Rokkit Launcha', 'Gitstikka', 'Pulsa Rokkit'])])]);
+  const tk = r6.ok && r6.army.units.find(u => u.id === 'tankbustas');
+  ok(r6.ok && tk && (tk.abilities || []).some(a => a.name === 'Pulsa Rokkit'), 'Orks: Tankbustas with one Pulsa Rokkit built, with Pulsa Rokkit: ' + JSON.stringify(r6.ok ? [r6.army.pointsUsed, tk && (tk.abilities || []).map(a => a.name)] : r6.errors));
+  const w7 = warlord(enh(boss(), 'Kill Kommanda', 20)), k7 = kom(); lead(w7, k7);
+  const r7 = ork(['Taktikal Brigade'], 'Take and Hold', [w7, k7]);
+  ok(r7.ok && r7.army.units.some(u => u.id === 'warboss-kommandos'), 'Orks: a Warboss with Kill Kommanda leading Kommandos built (“LEADER: KOMMANDOS”): ' + JSON.stringify(r7.ok ? r7.army.units.map(u => u.id) : r7.errors));
+  const w8 = warlord(boss()), k8 = kom(); lead(w8, k8);
+  const r8 = ork(['Taktikal Brigade'], 'Take and Hold', [w8, k8]);
+  ok(!r8.ok && r8.errors.includes('leader attachment Warboss + Kommandos not imported: Warboss can be attached to BOYZ, BREAKA BOYZ and NOBZ (Core Rules 19.01)'),
+    'Orks: a Warboss without Kill Kommanda leading Kommandos refused: ' + JSON.stringify(r8.ok ? 'imported' : r8.errors.filter(other)));
+  report.push('Orks by hand: ' + [r1, r2, r3, r4, r5, r6, r7, r8].map(r => r.ok ? 'IMPORTED' : (r.errors.find(other) || 'only values a rule changes')).join(' | '));
 }
 
 /* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of

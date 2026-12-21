@@ -71,7 +71,8 @@ function shown(D, WW) {
       // (and a profile of another type with a weapon's characteristics, as verify/from-json.js reads it: BSData's "C'tan Powers" profiles of
       // the Tesseract Vault, "Cosmic fire" for GW's "Cosmic Fire")
       const isW = p => /^(?:Ranged|Melee) Weapons$/.test(p.typeName || '') || ((p.characteristics || []).some(c => c.name === 'Range') && (p.characteristics || []).some(c => c.name === 'A') && (p.characteristics || []).some(c => c.name === 'AP'));
-      const wk = x => { for (const p of x.profiles || []) if (isW(p)) { const n = String(p.name).replace(/^➤\s*/, '').split(/\s+[–-]\s+/)[0].trim(); if (n && !o.weapons.includes(n)) o.weapons.push(n); } for (const c of x.selections || []) wk(c); };
+      // (without the rule New Recruit's profile name adds in brackets, "Twin Killsaw (Displays of Savagery)" (an Orks fixture export): "Twin Killsaw")
+      const wk = x => { for (const p of x.profiles || []) if (isW(p)) { const n = String(p.name).replace(/^➤\s*/, '').split(/\s+[–-]\s+/)[0].replace(/\s*\([A-Z][^()]*\)$/, '').trim(); if (n && !o.weapons.includes(n)) o.weapons.push(n); } for (const c of x.selections || []) wk(c); };
       wk(s);
       const walk = (x, holder) => { for (const c of x.selections || []) { if (c.type === 'model') { if (!o.models.some(m => m.name === c.name)) o.models.push({ name: c.name, group: String(c.group || '').split('::')[0], holder }); } else walk(c, c.name); } };
       if (s.type === 'model') { if (!o.models.some(m => m.name === s.name)) o.models.push({ name: s.name, group: '', self: true }); } else walk(s, null);
@@ -310,7 +311,8 @@ function rowOf(u, m, E, D) {
   const seenOne = oneModel && m.seen && m.seen.models.length === 1 ? m.seen.models[0].name : null;
   if (seenOne && sing(seenOne) !== sing(L0.loadout.lines[0].model)) rename[L0.loadout.lines[0].model] = typo(seenOne);
   // (the row's profile of the line's name in the singular: New Recruit's model name, "Genestealer" for GW's "Genestealers")
-  for (const l of L0.loadout.lines) { const st = (row.stats || []).find(r => sing(r.name) === sing(l.model)); if (st && st.name !== l.model && !rename[l.model] && !oneModel) rename[l.model] = st.name; }
+  // (not where New Recruit's export shows GW's own name of the line: "Deffkopta" of GW's "3-6 Deffkopta models", the profile "Deffkoptas")
+  for (const l of L0.loadout.lines) { const st = (row.stats || []).find(r => sing(r.name) === sing(l.model)); if (st && st.name !== l.model && !rename[l.model] && !oneModel && !(m.seen && m.seen.models.some(sm => lc(sm.name) === lc(l.model)))) rename[l.model] = st.name; }
   // (else one model of a line of several is named in the singular, as GW names one: "Bloodletter" of GW's "9 Bloodletters")
   for (const l of L0.loadout.lines) { const c = L0.composition.find(x => x.model === l.model) || {}; if (!rename[l.model] && c.max > 1 && one1(l.model) !== l.model) rename[l.model] = one1(l.model); }
   for (const sm of (m.seen ? m.seen.models : [])) { const l = lineOfShown(sm, L0.loadout.lines.map(x => Object.assign({}, x, L0.composition.find(c => c.model === x.model) || {}))); if (l && !(oneModel && rename[l.model]) && lc(l.model) !== lc(sm.name) && lc(rename[l.model] || '') !== lc(sm.name)) (nrModels[l.model] = nrModels[l.model] || []).push(typo(sm.name)); }

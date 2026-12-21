@@ -1,957 +1,1687 @@
 [
  {
-  "army": "simple-but-effective",
-  "kind": "ability-note",
-  "where": "simple-but-effective · Ghazghkull Thraka · Supreme Commander",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/nazdreg · Nazdreg’s Know-wotz",
   "judgement": {
-   "note": "Wahapedia core rules, 25.04 Fill Your Army Roster: “Some units have a rule on their datasheet stating that they must be your WARLORD. If you want to include one or more of these units in your army, you must select one of them to be your WARLORD.”"
-  },
-  "source": {
-   "ability": "Supreme Commander",
-   "text": "If this model is in your army, it must be your **WARLORD**.",
-   "others": [
-    "Makari, Hoist Dat Banner!: In your Movement phase, you can select a number of friendly **ORKS** units equal to or less than the current battle round number. Those units are **riled up** until the start of your next turn.\n*Place one Makari token next to the unit, removing it after this ability is used.*",
-    "Da Grand Warlord’s Ladz: While this unit is within 3\" of another friendly **ORKS INFANTRY** unit, this unit has **Lone Operative**.",
-    "Prophet of Da Great Waaagh!: While a friendly **ORKS** unit is within 6\" of this unit, that unit’s melee attacks have:\n- +1 to **hit rolls**.\n- +1 to **wound rolls**."
-   ],
-   "listRules": [
-    "Waaagh!",
-    "War Cry",
-    "Da Boss",
-    "’Ard as Nails",
-    "Displays of Savagery",
-    "Sneaky Little Gitz"
-   ]
-  },
-  "key": "1231fadb13f1d2b2"
- },
- {
-  "army": "simple-but-effective",
-  "kind": "ability-who",
-  "where": "simple-but-effective · Nazdreg · Nazdreg’s Know-wotz",
-  "judgement": {
-   "who": "Nazdreg",
-   "models": [
-    "1× Nazdreg",
-    "5× Meganob w/ Kombi-weapon and Power Klaw"
-   ]
+   "sumAtk": "This unit’s ranged attacks have [IGNORES COVER]"
   },
   "source": {
    "ability": "Nazdreg’s Know-wotz",
    "text": "- This unit has **Deep Strike**.\n- This unit’s ranged attacks have **[IGNORES COVER]**."
   },
-  "key": "8928525c2d65a6ed"
+  "key": "51cda64e027bd201"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-who",
-  "where": "simple-but-effective · Nazdreg · Supreme Kunnin’",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/zodgrod-wortsnagga · Super Runts",
   "judgement": {
-   "who": "Nazdreg",
-   "models": [
-    "1× Nazdreg",
-    "5× Meganob w/ Kombi-weapon and Power Klaw"
-   ]
+   "sumAtk": "This unit is riled up; its Scavenged Shivs weapons (the Gretchin Zodgrod Wortsnagga leads) have +1 A, WS and S"
   },
   "source": {
-   "ability": "Supreme Kunnin’",
-   "text": "In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is **unengaged**, this unit can:\n- Make a **normal move** of up to D6\".\n- Or: If this unit is **riled up**, make a **normal move** of up to 5\"."
+   "ability": "Super Runts",
+   "text": "- This unit is **riled up**.\n- This unit’s Scavenged Shivs weapons have +1 **A**, **WS** and **S**."
   },
-  "key": "0a072c0ffb39754b"
+  "key": "fd9f95102e9449ee"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-who",
-  "where": "simple-but-effective · Nazdreg · Intimidating Motivation",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/beastboss · Dodge Dis!",
   "judgement": {
-   "who": "Nazdreg",
-   "models": [
-    "1× Nazdreg",
-    "5× Meganob w/ Kombi-weapon and Power Klaw"
-   ]
+   "sumAtk": "This unit’s attacks: +1 to Hit rolls"
   },
   "source": {
-   "ability": "Intimidating Motivation",
-   "text": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ORKS** unit within 6\" of this unit. That unit:\n- Is no longer **battle-shocked**.\n- Is **riled up** until the start of your next turn."
+   "ability": "Dodge Dis!",
+   "text": "This unit’s attacks have +1 to **hit rolls**."
   },
-  "key": "5d252859381fcf8e"
+  "key": "fe590a2fc541d9d8"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-who",
-  "where": "simple-but-effective · Nazdreg · Krumpin’ Time",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · orks/painboss · Push Dat Bit Back In",
   "judgement": {
-   "who": "Meganobz",
-   "models": [
-    "1× Nazdreg",
-    "5× Meganob w/ Kombi-weapon and Power Klaw"
-   ]
+   "sumOv": "In your Command phase: one friendly BEAST SNAGGA unit within 6\" of this unit heals 3 wounds"
   },
   "source": {
-   "ability": "Krumpin’ Time",
-   "text": "In the Fight phase, if this unit is **riled up**, this unit has +1 to **hit rolls**."
+   "ability": "Push Dat Bit Back In",
+   "text": "In your Command phase, select one friendly **BEAST SNAGGA** unit within 6\" of this unit. That unit **heals** 3 wounds.\n*Place a Grot Orderly token next to the unit, removing it when this ability is used.*"
   },
-  "key": "8e81ceef3ecec3f2"
+  "key": "8ec3869f5778c04a"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-who",
-  "where": "simple-but-effective · Nazdreg · Arrogant Invulnerability",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · orks/painboss · Hardy Bioniks",
   "judgement": {
-   "who": "Meganobz",
-   "models": [
-    "1× Nazdreg",
-    "5× Meganob w/ Kombi-weapon and Power Klaw"
-   ]
+   "sumDef": "Attacks against this unit with S greater than its T: −1 to Wound rolls"
   },
   "source": {
-   "ability": "Arrogant Invulnerability",
-   "text": "Attacks that target this unit have -1 **AP**."
+   "ability": "Hardy Bioniks",
+   "text": "Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**."
   },
-  "key": "ee3048e6d8bc3d4e"
+  "key": "15de00e66608339a"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-kwNote",
-  "where": "simple-but-effective · Nazdreg",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · orks/painboss · Runnin’ wiv da Herd",
   "judgement": {
-   "kwNote": "Explosives, Meganobz come from the led Meganobz."
+   "sumSt": "While this model is attached to a MOUNTED unit: it has +4\" Move, MOBILE and MOUNTED, and does not have INFANTRY"
   },
   "source": {
-   "models": [
-    "1× Nazdreg",
-    "5× Meganob w/ Kombi-weapon and Power Klaw"
-   ],
-   "stats": [
-    "Nazdreg W8 OC1",
-    "Meganob ×5 W3 OC1"
-   ],
-   "weapons": [
-    "Kustom Blasta X Skorcha 3 -1 1 BLAST 1, TORRENT, IGNORES COVER",
-    "Kustom Blasta X Gatler 6 -2 3 HAZARDOUS, IGNORES COVER",
-    "Kustom Blasta X Shoota 4 -1 1 LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 2, IGNORES COVER",
-    "Kombi-weapon Point Blank 3 0 1 BLAST 1, TORRENT, IGNORES COVER",
-    "Kombi-weapon Kill Shot 1 -2 3 IGNORES COVER",
-    "Kombi-weapon Shoota 2 0 1 LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 1, IGNORES COVER",
-    "Kustom Blasta X 6 -1 1 CLEAVE 1, EXTRA ATTACKS, SUSTAINED HITS 1",
-    "Moonchewa 5 -2 3 CLEAVE 1, TWIN-LINKED, SUSTAINED HITS 1",
-    "Power Klaw 3 -2 2 SUSTAINED HITS 1"
-   ]
+   "ability": "Runnin’ wiv da Herd",
+   "text": "While this model is **attached** to a **MOUNTED** unit, this model:\n- Does not have **INFANTRY**.\n- Has **MOBILE** and **MOUNTED**.\n- Has +4\" **M**."
   },
-  "key": "e071a7c006c846ed"
+  "key": "7e49a46259f06fa6"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-ptsNote",
-  "where": "simple-but-effective · Nazdreg",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · orks/big-mek-in-mega-armour · Kustom Force Field",
   "judgement": {
-   "ptsNote": "165 + Meganobz 175"
+   "sumDef": "4+ invulnerable save against ranged attacks"
   },
   "source": {
-   "models": [
-    "1× Nazdreg",
-    "5× Meganob w/ Kombi-weapon and Power Klaw"
-   ],
-   "stats": [
-    "Nazdreg W8 OC1",
-    "Meganob ×5 W3 OC1"
-   ],
-   "weapons": [
-    "Kustom Blasta X Skorcha 3 -1 1 BLAST 1, TORRENT, IGNORES COVER",
-    "Kustom Blasta X Gatler 6 -2 3 HAZARDOUS, IGNORES COVER",
-    "Kustom Blasta X Shoota 4 -1 1 LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 2, IGNORES COVER",
-    "Kombi-weapon Point Blank 3 0 1 BLAST 1, TORRENT, IGNORES COVER",
-    "Kombi-weapon Kill Shot 1 -2 3 IGNORES COVER",
-    "Kombi-weapon Shoota 2 0 1 LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 1, IGNORES COVER",
-    "Kustom Blasta X 6 -1 1 CLEAVE 1, EXTRA ATTACKS, SUSTAINED HITS 1",
-    "Moonchewa 5 -2 3 CLEAVE 1, TWIN-LINKED, SUSTAINED HITS 1",
-    "Power Klaw 3 -2 2 SUSTAINED HITS 1"
-   ]
+   "ability": "Kustom Force Field",
+   "text": "This unit has 4+ **InSv** against ranged attacks."
   },
-  "key": "40571c5ee8273154"
+  "key": "dfb7d04008e62e71"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-weapons",
-  "where": "simple-but-effective · Nazdreg",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · orks/big-mek-with-shokk-attack-gun · Support Shokka",
   "judgement": {
-   "gear": [
-    [
-     "Kustom Blasta X",
-     "Moonchewa"
-    ],
-    [
-     "Kombi-weapon",
-     "Power Klaw"
-    ]
-   ],
-   "weapons": [
-    "Nazdreg · Kustom Blasta X · Skorcha",
-    "Nazdreg · Kustom Blasta X · Gatler",
-    "Nazdreg · Kustom Blasta X · Shoota",
-    "Meganobz · ×5 · Kombi-weapon · Point Blank",
-    "Meganobz · ×5 · Kombi-weapon · Kill Shot",
-    "Meganobz · ×5 · Kombi-weapon · Shoota",
-    "Nazdreg · Kustom Blasta X",
-    "Nazdreg · Moonchewa",
-    "Meganobz · ×5 · Power Klaw"
-   ]
+   "sumDef": "While this model is within 3\" of an ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative"
   },
   "source": {
-   "models": [
-    "1× Nazdreg",
-    "5× Meganob w/ Kombi-weapon and Power Klaw"
-   ],
-   "leads": "Meganobz"
+   "ability": "Support Shokka",
+   "text": "While this model is within 3\" of a friendly **ORKS INFANTRY** unit (excluding **BIG MEK WITH SHOKK ATTACK GUN** units), this model has **Lone Operative**."
   },
-  "key": "69b9d2085c12011d"
+  "key": "e30afcbf768843d9"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-tag",
-  "where": "simple-but-effective · Zodgrod Wortsnagga · That’ll Learn Ya",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · orks/bannernob · Waaagh! Banner",
   "judgement": {
-   "tag": "Once per battle round, per unit"
+   "sumSt": "This unit has +1 to Charge rolls"
   },
   "source": {
-   "ability": "That’ll Learn Ya",
-   "text": "When this unit becomes **battle-shocked**, if this unit contains 4+ Gretchin models, you can roll one D3:\n- That number of Gretchin models in this unit are **destroyed**.\n- This unit is no longer **battle-shocked**."
+   "ability": "Waaagh! Banner",
+   "text": "This unit has +1 to **charge rolls**."
   },
-  "key": "d77f81abe6356794"
+  "key": "d864cbcd407bd790"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-who",
-  "where": "simple-but-effective · Zodgrod Wortsnagga · That’ll Learn Ya",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/bigboss · Sumfin’ to Prove",
   "judgement": {
-   "who": "Runtherd",
-   "models": [
-    "1× Zodgrod Wortsnagga",
-    "1× Runtherd",
-    "20× Gretchin"
-   ]
+   "sumAtk": "Melee attacks: +1 to Hit rolls"
   },
   "source": {
-   "ability": "That’ll Learn Ya",
-   "text": "When this unit becomes **battle-shocked**, if this unit contains 4+ Gretchin models, you can roll one D3:\n- That number of Gretchin models in this unit are **destroyed**.\n- This unit is no longer **battle-shocked**."
+   "ability": "Sumfin’ to Prove",
+   "text": "This unit’s melee attacks have +1 to **hit rolls**."
   },
-  "key": "10c1d6f02b919de5"
+  "key": "11c46dcfab7f057d"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-kwNote",
-  "where": "simple-but-effective · Zodgrod Wortsnagga",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/mek · Kustom Dakka",
   "judgement": {
-   "kwNote": "Battleline, Gretchin, Grots come from the combined unit."
+   "sumAtk": "This unit’s ranged attacks have [IGNORES COVER]"
   },
   "source": {
-   "models": [
-    "1× Zodgrod Wortsnagga",
-    "1× Runtherd",
-    "20× Gretchin"
-   ],
-   "stats": [
-    "Zodgrod Wortsnagga W5 OC1",
-    "Runtherd W3 OC1",
-    "Gretchin ×20 W1 OC1"
-   ],
-   "weapons": [
-    "Squigstoppa 1 -1 1 ANTI-MONSTER/VEHICLE 4+, CLOSE-QUARTERS, DEVASTATING WOUNDS: MONSTER/VEHICLE",
-    "Slugga 1 0 1 CLOSE-QUARTERS, LETHAL HITS: non-MONSTER/VEHICLE",
-    "Grot Blasta 1 0 1 CLOSE-QUARTERS",
-    "Da Grabzappa 5 -2 2",
-    "Runtherd’s Toolz 3 0 1",
-    "Scavenged Shivs 2 0 1"
-   ]
+   "ability": "Kustom Dakka",
+   "text": "This unit’s ranged attacks have **[IGNORES COVER]**."
   },
-  "key": "d525781aec977e97"
+  "key": "c6b1f6450fdcb5c2"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-ptsNote",
-  "where": "simple-but-effective · Zodgrod Wortsnagga",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/mek · Clever Know-wotz",
   "judgement": {
-   "ptsNote": "50 + Runtherd 10 + Gretchin 90"
+   "sumAtk": "If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3\", not AIRCRAFT/TITANIC): +1 to Hit rolls"
   },
   "source": {
-   "models": [
-    "1× Zodgrod Wortsnagga",
-    "1× Runtherd",
-    "20× Gretchin"
-   ],
-   "stats": [
-    "Zodgrod Wortsnagga W5 OC1",
-    "Runtherd W3 OC1",
-    "Gretchin ×20 W1 OC1"
-   ],
-   "weapons": [
-    "Squigstoppa 1 -1 1 ANTI-MONSTER/VEHICLE 4+, CLOSE-QUARTERS, DEVASTATING WOUNDS: MONSTER/VEHICLE",
-    "Slugga 1 0 1 CLOSE-QUARTERS, LETHAL HITS: non-MONSTER/VEHICLE",
-    "Grot Blasta 1 0 1 CLOSE-QUARTERS",
-    "Da Grabzappa 5 -2 2",
-    "Runtherd’s Toolz 3 0 1",
-    "Scavenged Shivs 2 0 1"
-   ]
+   "ability": "Clever Know-wotz",
+   "text": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ORKS VEHICLE** model (excluding **AIRCRAFT/TITANIC** models) within 3\" of this model:\n- That **VEHICLE** model **heals** D3 wounds.\n- That **VEHICLE** model’s attacks have +1 to **hit rolls** until the start of your next Movement phase."
   },
-  "key": "054ca8ca7c67047f"
+  "key": "94708f0dd9156a59"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-timing",
-  "where": "simple-but-effective · Beastboss on Squigosaur · Brutal But Kunnin’",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · orks/painboy · Catch Dat Red Bit",
   "judgement": {
-   "ph": [
-    "fight"
-   ],
-   "turn": "either"
+   "sumOv": "When this model uses its Crude Surgery ability, if used: add D3 to the number of wounds healed"
   },
   "source": {
-   "ability": "Brutal But Kunnin’",
+   "ability": "Catch Dat Red Bit",
+   "text": "When this model uses its **Crude Surgery** ability, you can add D3 to the number of wounds **healed**.\n*Place a Grot Orderly token next to the unit, removing it when this ability is used.*"
+  },
+  "key": "5bed7bef57d32f00"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/warboss · Boss’ Ammo Runt",
+  "judgement": {
+   "sumAtk": "once per battle, if used: +1 to Hit rolls with this model’s ranged attacks"
+  },
+  "source": {
+   "ability": "Boss’ Ammo Runt",
+   "text": "In your Shooting phase, when this unit is **selected to shoot**, you can use this ability. If you do, this model’s ranged attacks have +1 to **hit rolls**.\n*Place a Boss’ Ammo Runt token next to the unit, removing it when this ability is used.*"
+  },
+  "key": "d2343d30d5695586"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · orks/warboss · Boss’ Ammo Runt",
+  "judgement": {
+   "sumOv": "In your Shooting phase, when this unit is selected to shoot, if used: +1 to Hit rolls with this model’s ranged attacks"
+  },
+  "source": {
+   "ability": "Boss’ Ammo Runt",
+   "text": "In your Shooting phase, when this unit is **selected to shoot**, you can use this ability. If you do, this model’s ranged attacks have +1 to **hit rolls**.\n*Place a Boss’ Ammo Runt token next to the unit, removing it when this ability is used.*"
+  },
+  "key": "3d6f5d6f93bbb84e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/warboss · Might Is Right",
+  "judgement": {
+   "sumAtk": "If this unit made a charge move this turn: this model’s melee attacks +3 A and +2 S"
+  },
+  "source": {
+   "ability": "Might Is Right",
+   "text": "If this unit made a **charge move** this turn, this model’s melee attacks have:\n- +3 **A**.\n- +2 **S**."
+  },
+  "key": "76567e1f0fa63838"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/weirdboy · Warpath",
+  "judgement": {
+   "sumAtk": "Fight phase, when selected to fight, if not battle-shocked and you make a psychic roll: melee attacks re-roll Wound rolls of 1 and have [PSYCHIC] (on a 1, this unit is battle-shocked)"
+  },
+  "source": {
+   "ability": "Warpath",
+   "text": "In the Fight phase, when this unit is **selected to fight**, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit’s melee attacks can re-roll **wound rolls** of 1.\n- This unit’s melee attacks have **[PSYCHIC]**."
+  },
+  "key": "989866680a0365a1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · orks/deffkilla-wartrike · Fuel-mixa Grot",
+  "judgement": {
+   "sumSt": "This unit has +1 to Advance rolls"
+  },
+  "source": {
+   "ability": "Fuel-mixa Grot",
+   "text": "This unit has +1 to **advance rolls**."
+  },
+  "key": "14071bfeecf401b3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/nobz · Ammo Runts",
+  "judgement": {
+   "sumAtk": "once per battle, if used: +1 to Hit rolls with this unit’s ranged attacks"
+  },
+  "source": {
+   "ability": "Ammo Runts",
+   "text": "In your Shooting phase, when this unit is **selected to shoot**, you can use this ability. If you do, this unit’s ranged attacks have +1 to **hit rolls**.\n*Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.*"
+  },
+  "key": "3b2a7c1f0145c312"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · orks/nobz · Ammo Runts",
+  "judgement": {
+   "sumOv": "In your Shooting phase, when this unit is selected to shoot, if used: +1 to Hit rolls with this unit’s ranged attacks"
+  },
+  "source": {
+   "ability": "Ammo Runts",
+   "text": "In your Shooting phase, when this unit is **selected to shoot**, you can use this ability. If you do, this unit’s ranged attacks have +1 to **hit rolls**.\n*Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.*"
+  },
+  "key": "5c80f8c6a09f3343"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/boyz · Tide of Muscle",
+  "judgement": {
+   "sumAtk": "Fight phase, if this unit made a charge move this turn: melee attacks gain [LETHAL HITS]"
+  },
+  "source": {
+   "ability": "Tide of Muscle",
+   "text": "In the Fight phase, if this unit made a **charge move** this turn, this unit’s melee attacks have **[LETHAL HITS]**."
+  },
+  "key": "fd62db7f60aaf759"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · orks/breaka-boyz · Trophy Hunters",
+  "judgement": {
+   "sumSt": "This unit has +1 to Charge rolls"
+  },
+  "source": {
+   "ability": "Trophy Hunters",
+   "text": "This unit has +1 to **charge rolls**."
+  },
+  "key": "1af21ce3dd2372ab"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · orks/kommandos · Taktikal Know-wotz",
+  "judgement": {
+   "sumOv": "In the Declare Battle Formations step, if used: split this unit into two units, each of starting strength 5; one has Bomb Squig, the other Found ’Em!"
+  },
+  "source": {
+   "ability": "Taktikal Know-wotz",
+   "text": "In the Declare Battle Formations step, you can split this unit into two units, each with a **starting strength** of 5. If you do, select which one of those units will have the **Bomb Squig** ability and which one of those units will have the **Found ’Em!** ability."
+  },
+  "key": "5f952e98a9506aef"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/kommandos · Nowhere to Hide",
+  "judgement": {
+   "sumAtk": "Attacks vs a hidden unit: +1 to Hit rolls"
+  },
+  "source": {
+   "ability": "Nowhere to Hide",
+   "text": "This unit’s attacks that target a **hidden** unit have +1 to **hit rolls**."
+  },
+  "key": "3fa1e25f48253003"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · orks/squighog-boyz · Bomb Squig",
+  "judgement": {
+   "sumOv": "In your Movement phase, after a normal move, if used: roll one D6 for one visible enemy unit within 12\" of this unit: on a 3+, that unit suffers D3 mortal wounds"
+  },
+  "source": {
+   "ability": "Bomb Squig",
+   "text": "In your Movement phase, when this unit ends a **normal move**, you can select one **visible** enemy unit within 12\" of this unit and roll one D6:\n- On a 3+, that enemy unit suffers D3 **mortal wounds**.\n*Place one Bomb Squig token next to the unit, removing it after this ability is used.*"
+  },
+  "key": "e0561aeaa73f3095"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/nobz · Paired Krumpas",
+  "judgement": {
+   "sumAtk": "This model’s Kustom Krumpa: re-roll Hit rolls and Wound rolls"
+  },
+  "source": {
+   "ability": "Paired Krumpas",
+   "text": "Attacks made with this model’s Kustom Krumpa weapon can re-roll **hit rolls** and **wound rolls**."
+  },
+  "key": "8b4ad9fc31d5b975"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/stormboyz · Rokkit Charge",
+  "judgement": {
+   "sumAtk": "If used when this unit is selected to fight after a charge move this turn: melee attacks +1 A and +1 S, and [HAZARDOUS]"
+  },
+  "source": {
+   "ability": "Rokkit Charge",
+   "text": "When this unit is **selected to fight**, if this unit made a **charge move** this turn, you can use this ability. If you do, this unit’s melee attacks have:\n- +1 **A** and **S**.\n- **[HAZARDOUS]**."
+  },
+  "key": "bc626560b6af6be9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/tankbustas · Pulsa Rokkit",
+  "judgement": {
+   "sumAtk": "Once per battle, if used when this unit is selected to shoot: its attacks that target the one enemy MONSTER/VEHICLE unit within 24\" it selects have +1 AP and [LETHAL HITS]"
+  },
+  "source": {
+   "ability": "Pulsa Rokkit",
+   "text": "In your Shooting phase, when this unit is **selected to shoot**, you can select one enemy **MONSTER/VEHICLE** unit within 24\" of this unit. If you do. this unit’s attacks that target that unit have:\n- +1 **AP**\n- **[LETHAL HITS]**"
+  },
+  "key": "5e905848e5d85327"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · orks/tankbustas · Pulsa Rokkit",
+  "judgement": {
+   "sumOv": "In your Shooting phase, when this unit is selected to shoot, if used: select one enemy MONSTER/VEHICLE unit within 24\"; this unit’s attacks that target it have +1 AP and [LETHAL HITS]"
+  },
+  "source": {
+   "ability": "Pulsa Rokkit",
+   "text": "In your Shooting phase, when this unit is **selected to shoot**, you can select one enemy **MONSTER/VEHICLE** unit within 24\" of this unit. If you do. this unit’s attacks that target that unit have:\n- +1 **AP**\n- **[LETHAL HITS]**"
+  },
+  "key": "702aa2f796de0ea2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/squighog-boyz · Brutal Impact",
+  "judgement": {
+   "sumAtk": "If this unit made a charge move this turn: this unit’s attacks +1 D"
+  },
+  "source": {
+   "ability": "Brutal Impact",
+   "text": "If this unit made a **charge move** this turn, this unit’s attacks have +1 **D**."
+  },
+  "key": "6d8c2cf5e936dae3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/warbikers · High-speed Carnage",
+  "judgement": {
+   "sumAtk": "If this unit made a charge move this turn: melee attacks +1 S and +1 D"
+  },
+  "source": {
+   "ability": "High-speed Carnage",
+   "text": "If this unit made a **charge move** this turn, this unit’s melee attacks have:\n- +1 **S** and **D**."
+  },
+  "key": "acb25d71d9552c93"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · orks/wartrakks · Speednob Support",
+  "judgement": {
+   "sumDef": "While each model in this unit is within 3\" of a friendly SPEED FREEKS unit (not WARTRAKK units): Lone Operative"
+  },
+  "source": {
+   "ability": "Speednob Support",
+   "text": "While each model in this unit is within 3\" of a friendly **SPEED FREEKS** unit (excluding **WARTRAKK** units), this unit has **Lone Operative**."
+  },
+  "key": "17855865600b22be"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/wartrakks · Bust ’Em",
+  "judgement": {
+   "sumAtk": "After the Wartrakks shoot in your Shooting phase, one enemy unit they hit is busted until the end of the turn: friendly SPEED FREEKS units’ attacks vs it gain [LETHAL HITS]"
+  },
+  "source": {
+   "ability": "Bust ’Em",
+   "text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit is **busted** until the end of the turn:\n- Friendly **SPEED FREEKS** units’ attacks that target a **busted** unit have **[LETHAL HITS]**."
+  },
+  "key": "4e170adcea35c951"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/burna-bommer · Burna Bomb",
+  "judgement": {
+   "sumAtk": "At the end of your opponent’s Fight phase, one visible enemy unit (not Lone Operative or MONSTER/VEHICLE) within 36\" of the Burna-bommer is selected; on a 2+ (one D6), ranged attacks vs it gain [IGNORES COVER] until the end of your next turn"
+  },
+  "source": {
+   "ability": "Burna Bomb",
+   "text": "At the end of your opponent’s Fight phase, select one **visible** enemy unit (excluding **Lone Operative** and **MONSTER/VEHICLE** units) within 36\" of this unit, and roll one D6 for that unit. On a 2+:\n- That enemy unit suffers D3 **mortal wounds**.\n- That enemy unit cannot be **hidden** until the end of your next turn.\n- Ranged attacks that target that enemy unit have **[IGNORES COVER]** until the end of your next turn."
+  },
+  "key": "545685bb6c2b3862"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/dakkajet · Strafing Run",
+  "judgement": {
+   "sumAtk": "In your Shooting phase, ranged attacks vs units that are not FLY units: +1 to Hit rolls"
+  },
+  "source": {
+   "ability": "Strafing Run",
+   "text": "In your Shooting phase, this unit’s ranged attacks that target a unit (excluding **FLY** units) have +1 to **hit rolls**."
+  },
+  "key": "76f097b1d58e2a45"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/wazbom-blastajet · Go fer da Weak Spot",
+  "judgement": {
+   "sumAtk": "In your Shooting phase, ranged attacks vs MONSTER/VEHICLE units: +1 to Wound rolls"
+  },
+  "source": {
+   "ability": "Go fer da Weak Spot",
+   "text": "In your Shooting phase, this unit’s ranged attacks that target a **MONSTER/VEHICLE** unit have +1 to **wound rolls**."
+  },
+  "key": "b54def7c22804f93"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · orks/wazbom-blastajet · Blastajet Force Field",
+  "judgement": {
+   "sumDef": "Models in this unit have a 5+ invulnerable save and do not have SMOKE"
+  },
+  "source": {
+   "ability": "Blastajet Force Field",
+   "text": "Models in this unit:\n- Have 5+ **InSv**.\n- Do not have **SMOKE**."
+  },
+  "key": "5b07ad8421b55d71"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · orks/rukkatrukk-squigbuggies · Squig Barrage",
+  "judgement": {
+   "sumDef": "After the Rukkatrukk Squigbuggies shoot in your Shooting phase, one enemy unit (not MONSTER/VEHICLE) hit by their Squig Launchas is covered in Squigs until the start of your next turn: that unit’s attacks have −1 to Hit rolls"
+  },
+  "source": {
+   "ability": "Squig Barrage",
+   "text": "In your Shooting phase, when this unit has shot, select one enemy unit (excluding **MONSTER/VEHICLE** units) hit by this unit’s Squig Launchas weapons. That enemy unit is **covered in Squigs** until the start of your next turn:\n- While a unit is **covered in Squigs**, that unit’s attacks have -1 to **hit rolls**."
+  },
+  "key": "f9392bf6156a84f0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · orks/battlewagon · Mobile Fortress",
+  "judgement": {
+   "sumDef": "Ranged attacks against this unit: −1 D"
+  },
+  "source": {
+   "ability": "Mobile Fortress",
+   "text": "Ranged attacks that target this unit have -1 **D**."
+  },
+  "key": "de7216b2f94e7f90"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/gunwagon · Mobile Arsenal",
+  "judgement": {
+   "sumAtk": "In your Shooting phase: re-roll Hit rolls of 1 with ranged attacks"
+  },
+  "source": {
+   "ability": "Mobile Arsenal",
+   "text": "In your Shooting phase, this unit’s ranged attacks can re-roll **hit rolls** of 1."
+  },
+  "key": "fe1280cf9b60bed1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · orks/mek-gunz · Madcap Artillery",
+  "judgement": {
+   "sumDef": "After the Mek Gunz shoot in your Shooting phase, if all ranged weapons of each Mek Gunz model are Bubblechukkas: one enemy unit they hit is wobbled until the start of your next turn; its targets have the benefit of cover against its attacks"
+  },
+  "source": {
+   "ability": "Madcap Artillery",
+   "text": "In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon’s name until the start of your next turn:\n- **Bubblechukka:** This unit is wobbled. While a wobbled unit is attacking, its targets have the **benefit of cover** against those attacks.\n- **Kustom Mega-kannon:** This unit is zapped. While a unit is zapped, that unit has -1 **Ld**.\n- **Smasha Gun:** This unit is smashed. While a unit is smashed, that unit has -2\" **M**.\n- **Traktor Kannon:** This unit is **grounded**. While a unit is **grounded**, it cannot **take to the skies**.\n*Place five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound).*"
+  },
+  "key": "37c8dde7b4ff642e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumFoe",
+  "where": "catalog · orks/mek-gunz · Madcap Artillery",
+  "judgement": {
+   "sumFoe": "After the Mek Gunz shoot in your Shooting phase, if all ranged weapons of each Mek Gunz model are the same: one enemy unit they hit has, until the start of your next turn, −1 Ld (Kustom Mega-kannons) or −2\" Move (Smasha Guns)"
+  },
+  "source": {
+   "ability": "Madcap Artillery",
+   "text": "In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon’s name until the start of your next turn:\n- **Bubblechukka:** This unit is wobbled. While a wobbled unit is attacking, its targets have the **benefit of cover** against those attacks.\n- **Kustom Mega-kannon:** This unit is zapped. While a unit is zapped, that unit has -1 **Ld**.\n- **Smasha Gun:** This unit is smashed. While a unit is smashed, that unit has -2\" **M**.\n- **Traktor Kannon:** This unit is **grounded**. While a unit is **grounded**, it cannot **take to the skies**.\n*Place five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound).*"
+  },
+  "key": "2a842d69b1bd48c6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/gorkanaut · Big an’ Stompy",
+  "judgement": {
+   "sumAtk": "Melee attacks: re-roll Hit rolls of 1"
+  },
+  "source": {
+   "ability": "Big an’ Stompy",
+   "text": "This unit’s melee attacks can re-roll **hit rolls** of 1."
+  },
+  "key": "6f0bc134026128ac"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/morkanaut · Big an’ Shooty",
+  "judgement": {
+   "sumAtk": "In your Shooting phase: re-roll Hit rolls of 1 with ranged attacks"
+  },
+  "source": {
+   "ability": "Big an’ Shooty",
+   "text": "In your Shooting phase, this unit’s ranged attacks can re-roll **hit rolls** of 1."
+  },
+  "key": "f01726367248296f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · orks/deff-dread · Dread ’Ard",
+  "judgement": {
+   "sumDef": "Attacks against this unit: −1 D"
+  },
+  "source": {
+   "ability": "Dread ’Ard",
+   "text": "Attacks that target this unit have -1 **D**."
+  },
+  "key": "ce96ddee0a3dc9a0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/hunta-rig · Fully Loaded Butchery",
+  "judgement": {
+   "sumAtk": "This unit’s Butcha Boyz weapon has +2 A for each model embarked within this unit (to a maximum of +22 A)"
+  },
+  "source": {
+   "ability": "Fully Loaded Butchery",
+   "text": "This unit’s Butcha Boyz weapon has +2 **A** for each model embarked within this unit (to a maximum of +22 **A**)."
+  },
+  "key": "e8e0aa59103acf1c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/kill-rig · Beastscent",
+  "judgement": {
+   "sumAtk": "When a unit disembarks from this unit in your Movement phase, if this unit is not battle-shocked and you make a psychic roll: that disembarking unit’s attacks vs MONSTER/VEHICLE units +1 to Wound rolls until the end of the turn (on a 1, this unit is battle-shocked)"
+  },
+  "source": {
+   "ability": "Beastscent",
+   "text": "In your Movement phase, when a unit embarked within this unit is selected to make a **disembark move**, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- That disembarking unit’s attacks that target a **MONSTER/VEHICLE** unit have +1 to **wound rolls** until the end of the turn."
+  },
+  "key": "d2d2439f3f3bbb85"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · orks/kill-rig · Warpath",
+  "judgement": {
+   "sumAtk": "Fight phase, when selected to fight, if not battle-shocked and you make a psychic roll: melee attacks have [LETHAL HITS] and [PSYCHIC] (on a 1, this unit is battle-shocked)"
+  },
+  "source": {
+   "ability": "Warpath",
+   "text": "In the Fight phase, when this unit is **selected to fight**, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit’s melee attacks have **[LETHAL HITS]** and **[PSYCHIC]**."
+  },
+  "key": "ee8e801c5d9245e0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · orks/biged-bossbunka · Fortification",
+  "judgement": {
+   "sumDef": "An enemy unit engaged only with FORTIFICATION units can be targeted by ranged attacks, at −1 to Hit rolls (not [CLOSE-QUARTERS] attacks); when it is selected to fall back, if not battle-shocked, its hazard rolls are passed"
+  },
+  "source": {
+   "ability": "Fortification",
+   "text": "While an enemy unit is **engaged** with only **FORTIFICATION** units:\n- That enemy unit can be selected as a target of ranged attacks.\n- When shooting that enemy unit, those ranged attacks have -1 to **hit rolls** (excluding **[CLOSE-QUARTERS]** attacks).\n- When that enemy unit is selected to make a **fall-back move**, if that enemy unit is only engaged with **FORTIFICATION** units, and that enemy unit is not **battle-shocked**, **hazard rolls** made for that enemy unit are automatically passed."
+  },
+  "key": "d6625cf348e3beda"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · orks/biged-bossbunka · Ramshackle Cover",
+  "judgement": {
+   "sumDef": "An attack against a unit not fully visible to the attacking model because of this unit: that unit has the benefit of cover"
+  },
+  "source": {
+   "ability": "Ramshackle Cover",
+   "text": "When an attack targets a unit that is not **fully visible** to the attacking model because of this unit, the target has the **benefit of cover** against that attack."
+  },
+  "key": "64a14d9b1a9ddc5d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Brute Bosses · Surly as a Squiggoth",
+  "judgement": {
+   "sumDef": "Once per battle, at the end of a phase in which the bearer was destroyed: on a 2+, set it back up as close as possible to where it was destroyed, unengaged, with 3 wounds remaining"
+  },
+  "source": {
+   "enhancement": "Surly as a Squiggoth",
+   "text": "**INFANTRY WARBOSS** model only. (Once per battle, per army) At the end of a phase in which this model is **destroyed**, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining."
+  },
+  "key": "ec9370d1fb5b32a5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Brute Bosses · Surly as a Squiggoth",
+  "judgement": {
+   "sumOv": "Once per battle, at the end of a phase in which the bearer was destroyed: on a 2+, set it back up as close as possible to where it was destroyed, unengaged, with 3 wounds remaining"
+  },
+  "source": {
+   "enhancement": "Surly as a Squiggoth",
+   "text": "**INFANTRY WARBOSS** model only. (Once per battle, per army) At the end of a phase in which this model is **destroyed**, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining."
+  },
+  "key": "0fe7f1052445a0db"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Brute Bosses · Brutal But Kunnin’",
+  "judgement": {
+   "sumAtk": "The bearer’s melee attacks: +1 D"
+  },
+  "source": {
+   "enhancement": "Brutal But Kunnin’",
    "text": "**WARBOSS** model only. This model’s melee attacks have +1 **D**."
   },
-  "key": "93197bac2c3325d4"
+  "key": "c90fab8c75842e15"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-timing",
-  "where": "simple-but-effective · Warboss in Mega Armour · Krushin’ Impetus",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Brute Bosses · Blitzboss",
   "judgement": {
-   "ph": [
-    "charge"
-   ],
-   "turn": "either"
+   "sumDef": "A TRANSPORT unit (not WALKER) the bearer’s unit is embarked within has +2\" M and 5+ InSv"
   },
   "source": {
-   "ability": "Krushin’ Impetus",
-   "text": "When this unit ends a **charge move**, you can select one enemy unit **engaged** with this unit. If you do, roll one D6 for each model in this unit **engaged** with that enemy unit:\n- For each 3+, that enemy unit suffers 1 **mortal wound**."
+   "enhancement": "Blitzboss",
+   "text": "**WARBOSS** model only. A **TRANSPORT** unit (excluding **WALKER** units) this unit is embarked within has:\n- +2\" **M**.\n- 5+ **InSv**."
   },
-  "key": "378576006c62377e"
+  "key": "59684150c00445c6"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-who",
-  "where": "simple-but-effective · Warboss in Mega Armour · Krushin’ Impetus",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Brute Bosses · Proper Killy",
   "judgement": {
-   "who": "Warboss in Mega Armour",
-   "models": [
-    "1× Warboss in Mega Armour",
-    "6× Meganob w/ Twin Killsaw"
-   ]
+   "sumAtk": "The bearer can re-roll Hit rolls of 1"
   },
   "source": {
-   "ability": "Krushin’ Impetus",
-   "text": "When this unit ends a **charge move**, you can select one enemy unit **engaged** with this unit. If you do, roll one D6 for each model in this unit **engaged** with that enemy unit:\n- For each 3+, that enemy unit suffers 1 **mortal wound**."
+   "enhancement": "Proper Killy",
+   "text": "**WARBOSS** model only. This model can re-roll **hit rolls** of 1."
   },
-  "key": "6c7c574a796b879b"
+  "key": "ac6cb128d44e094b"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-who",
-  "where": "simple-but-effective · Warboss in Mega Armour · Intimidating Motivation",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Brute Bosses · Morgog’s Finkin’ Cap",
   "judgement": {
-   "who": "Warboss in Mega Armour",
-   "models": [
-    "1× Warboss in Mega Armour",
-    "6× Meganob w/ Twin Killsaw"
-   ]
+   "sumOv": "Once per battle, at the end of your opponent’s Movement phase, if the bearer’s unit is unengaged: it can make a normal move of up to D6\" (re-roll the D6 if it is riled up)"
   },
   "source": {
-   "ability": "Intimidating Motivation",
-   "text": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ORKS** unit within 6\" of this unit. That unit:\n- Is no longer **battle-shocked**.\n- Is **riled up** until the start of your next turn."
+   "enhancement": "Morgog’s Finkin’ Cap",
+   "text": "**WARBOSS** model only. (Once per battle, per army) At the end of your opponent’s Movement phase, if this unit is **unengaged**, this unit can make a **normal move** of:\n- Up to D6\".\n- If this unit is **riled up**, you can re-roll that D6."
   },
-  "key": "769304b1ab610471"
+  "key": "de55058ff7909674"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-tag",
-  "where": "simple-but-effective · Warboss in Mega Armour · Da Gobshot Thunderbuss",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Orks · Bully Boyz rule · Displays of Savagery",
   "judgement": {
-   "tag": "Enhancement"
+   "sumAtk": "MEGANOBZ/NOBZ units’ melee attacks gain [SUSTAINED HITS 1]"
   },
   "source": {
-   "ability": "Da Gobshot Thunderbuss",
-   "text": "**WARBOSS** model only. This model has the following weapon:\nDa Gobshot Thunderbuss: 24\" A6 BS4+ S7 AP-2 D2 [LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 6]"
+   "rule": "Displays of Savagery",
+   "text": "Friendly **MEGANOBZ**/**NOBZ** units’ melee attacks have **[SUSTAINED HITS 1]**."
   },
-  "key": "195478eaec494c2b"
+  "key": "737c7a7bf7efe00c"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-who",
-  "where": "simple-but-effective · Warboss in Mega Armour · Da Gobshot Thunderbuss",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Dread Mob · Cybork Boosta",
   "judgement": {
-   "who": "Warboss in Mega Armour",
-   "models": [
-    "1× Warboss in Mega Armour",
-    "6× Meganob w/ Twin Killsaw"
-   ]
+   "sumSt": "The bearer has +2\" Move"
   },
   "source": {
-   "ability": "Da Gobshot Thunderbuss",
-   "text": "**WARBOSS** model only. This model has the following weapon:\nDa Gobshot Thunderbuss: 24\" A6 BS4+ S7 AP-2 D2 [LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 6]"
+   "enhancement": "Cybork Boosta",
+   "text": "**BIG MEK**/**MEK** model only. This model has +2\" **M**."
   },
-  "key": "051597da8c842978"
+  "key": "898a86126f67e4eb"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-who",
-  "where": "simple-but-effective · Warboss in Mega Armour · Krumpin’ Time",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Runt Swarm · Grot Shields",
   "judgement": {
-   "who": "Meganobz",
-   "models": [
-    "1× Warboss in Mega Armour",
-    "6× Meganob w/ Twin Killsaw"
-   ]
+   "gist": "each hit on ORKS INFANTRY within 3\" becomes 1 mortal wound on the Gretchin, until the Gretchin unit is destroyed"
   },
   "source": {
-   "ability": "Krumpin’ Time",
-   "text": "In the Fight phase, if this unit is **riled up**, this unit has +1 to **hit rolls**."
+   "stratagem": "Grot Shields",
+   "text": "WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly **ORKS INFANTRY** unit (excluding **GRETCHIN** units).\nTARGET: One friendly **GRETCHIN** unit within 3\" of that **ORKS INFANTRY** unit.\nEFFECT: When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that **ORKS INFANTRY** unit, your opponent does the following:\n- Select one hit.\n- End the attack sequence for that hit.\n- Your **GRETCHIN** unit suffers one **mortal wound**.\nYour opponent repeats these steps until there are no hits to resolve, or until your **GRETCHIN** unit is **destroyed** (whichever happens first). When your **GRETCHIN** unit is **destroyed**, the attack sequence continues for any remaining hits."
   },
-  "key": "df273dd1df765a77"
+  "key": "c0d16d026c7024f0"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "ability-who",
-  "where": "simple-but-effective · Warboss in Mega Armour · Arrogant Invulnerability",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Shoota Boyz · Targetin’ Squigs",
   "judgement": {
-   "who": "Meganobz",
-   "models": [
-    "1× Warboss in Mega Armour",
-    "6× Meganob w/ Twin Killsaw"
-   ]
+   "sumAtk": "The bearer’s unit: ranged attacks (not [TORRENT] attacks) +3\" Range"
   },
   "source": {
-   "ability": "Arrogant Invulnerability",
-   "text": "Attacks that target this unit have -1 **AP**."
+   "enhancement": "Targetin’ Squigs",
+   "text": "**BIG MEK**/**BIGBOSS**/**WARBOSS** model only. This unit’s ranged attacks (excluding **[TORRENT]** attacks) have +3\" **R**."
   },
-  "key": "6b14d6f4886af7ee"
+  "key": "27185574efc74875"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-kwNote",
-  "where": "simple-but-effective · Warboss in Mega Armour",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Wreckas · Grab It",
   "judgement": {
-   "kwNote": "Explosives, Meganobz come from the led Meganobz."
+   "gist": "after BREAKA BOYZ/FLASH GITZ/TANKBUSTAS shoot: Normal move of up to 6\" ending within range of an objective; no charge and no embarking within a TRANSPORT this turn"
   },
   "source": {
-   "models": [
-    "1× Warboss in Mega Armour",
-    "6× Meganob w/ Twin Killsaw"
-   ],
-   "stats": [
-    "Warboss in Mega Armour W7 OC1",
-    "Meganob ×6 W3 OC1"
-   ],
-   "weapons": [
-    "Da Gobshot Thunderbuss 6 -2 2 LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 6",
-    "Big Shoota 3 0 1 LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 2",
-    "’Uge Choppa 5 -2 3 CLEAVE 2, SUSTAINED HITS 1",
-    "Twin Killsaw 3 -2 3 TWIN-LINKED, SUSTAINED HITS 1"
-   ]
+   "stratagem": "Grab It",
+   "text": "WHEN: Your Shooting phase, when a friendly **unengaged BREAKA BOYZ**/**FLASH GITZ**/**TANKBUSTAS** unit has shot.\nTARGET: That **BREAKA BOYZ**/**FLASH GITZ**/**TANKBUSTAS** unit.\nEFFECT: - Your unit can make a **normal move** of up to 6\", and must end that move within range of an **objective**.\n- Your unit is not **eligible to declare a charge** or embark within a **TRANSPORT** until the end of the turn."
   },
-  "key": "75514117213ff390"
+  "key": "5039cf41b14bdc2d"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-ptsNote",
-  "where": "simple-but-effective · Warboss in Mega Armour",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Wreckas · Kaptin’s Hat",
   "judgement": {
-   "ptsNote": "135 + Meganobz 240"
+   "sumOv": "When both players have deployed: redeploy up to three friendly ORKS INFANTRY units, which can be set up in strategic reserves however many units are already there"
   },
   "source": {
-   "models": [
-    "1× Warboss in Mega Armour",
-    "6× Meganob w/ Twin Killsaw"
-   ],
-   "stats": [
-    "Warboss in Mega Armour W7 OC1",
-    "Meganob ×6 W3 OC1"
-   ],
-   "weapons": [
-    "Da Gobshot Thunderbuss 6 -2 2 LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 6",
-    "Big Shoota 3 0 1 LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 2",
-    "’Uge Choppa 5 -2 3 CLEAVE 2, SUSTAINED HITS 1",
-    "Twin Killsaw 3 -2 3 TWIN-LINKED, SUSTAINED HITS 1"
-   ]
+   "enhancement": "Kaptin’s Hat",
+   "text": "**LEADER: FLASH GITZ**\n**BIG MEK**/**WARBOSS INFANTRY** model only. When both players have deployed their armies, you can redeploy up to three friendly **ORKS INFANTRY** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in strategic reserves."
   },
-  "key": "0a463ce793318a37"
+  "key": "1334f9c9d7857c7b"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-weapons",
-  "where": "simple-but-effective · Warboss in Mega Armour",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Orks · War Horde rule · Get Stuck In",
   "judgement": {
-   "gear": [
-    [
-     "Da Gobshot Thunderbuss",
-     "’Uge Choppa",
-     "Big Shoota"
-    ],
-    [
-     "Twin Killsaw"
-    ]
-   ],
-   "weapons": [
-    "Warboss in Mega Armour · Da Gobshot Thunderbuss",
-    "Warboss in Mega Armour · Big Shoota",
-    "Warboss in Mega Armour · ’Uge Choppa",
-    "Meganobz · ×6 · Twin Killsaw"
-   ]
+   "sumAtk": "ORKS units’ melee attacks gain [SUSTAINED HITS 1]"
   },
   "source": {
-   "models": [
-    "1× Warboss in Mega Armour",
-    "6× Meganob w/ Twin Killsaw"
-   ],
-   "leads": "Meganobz"
+   "rule": "Get Stuck In",
+   "text": "Friendly **ORKS** units’ melee attacks have **[Sustained Hits 1]**."
   },
-  "key": "67b08b1ddd0ff3f8"
+  "key": "949aa097ef7f553a"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "deviation",
-  "where": "deviations-bsdata.json · mozrog-skragbad · ability.text",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · War Horde · Breakin’ Heads",
   "judgement": {
-   "app": "Da Bigger Dey Iz…: This unit’s melee attacks that target a **MONSTER/VEHICLE** unit can re-roll **wound rolls**.",
-   "source": "This unit's melee attacks that target a **MONSTER/VEHICLE** unit can re-roll **wounds rolls**."
+   "gist": "an attached ORKS INFANTRY unit that became battle-shocked suffers D3 mortal wounds and is no longer battle-shocked"
   },
   "source": {
-   "reason": "The app has GW’s words: Wahapedia’s datasheet (the codex) words it otherwise than BSData (BSData at the pin (Xenos - Orks catalogue revision 8) has its own wording; New Recruit’s export (catalogue revision 8) has \"This unit's melee attacks that target a MONSTER/VEHICLE unit can re-roll wounds rolls.\"). GW wins.",
-   "evidence": "verify/.cache/waha/ds/orks_Mozrog-Skragbad.html: \"This unit's melee attacks that target a MONSTER/VEHICLE unit can re-roll wound rolls.\"."
+   "stratagem": "Breakin’ Heads",
+   "text": "WHEN: Any phase, when a friendly **attached ORKS INFANTRY** unit becomes **battle-shocked**.\nTARGET: That **ORKS INFANTRY** unit. You can target that unit with this **stratagem** even though it is **battle-shocked**.\nEFFECT: Roll one D3:\n- Your unit suffers a number of **mortal wounds** equal to the result.\n- Your unit is no longer **battle-shocked**."
   },
-  "key": "feac60f63eb01eee"
+  "key": "8d5b3cf6852ee97a"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "deviation",
-  "where": "deviations-bsdata.json · nazdreg-meganobz · ability.text",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · War Horde · Hit ’Em Harder",
   "judgement": {
-   "app": "Nazdreg’s Know-wotz: - This unit has **Deep Strike**.\n- This unit’s ranged attacks have **[IGNORES COVER]**.",
-   "source": "- This unit has **Deep Strike**\n- This unit's ranged attacks have **[IGNORES COVER]**."
+   "gist": "ORKS unit: melee attacks gain [LETHAL HITS]"
   },
   "source": {
-   "reason": "The app has GW’s words: Wahapedia’s datasheet (the codex) words it otherwise than BSData (BSData at the pin (Xenos - Orks catalogue revision 8) has its own wording; New Recruit’s export (catalogue revision 8) has \"- This unit has Deep Strike - This unit's ranged attacks have [IGNORES COVER].\"). GW wins.",
-   "evidence": "verify/.cache/waha/ds/orks_Nazdreg.html: \"- This unit has Deep Strike. - This unit's ranged attacks have [IGNORES COVER].\"."
+   "stratagem": "Hit ’Em Harder",
+   "text": "WHEN: Fight phase, when a friendly **ORKS** unit is **selected to fight**.\nTARGET: That **ORKS** unit.\nEFFECT: Your unit’s melee attacks have **[Lethal Hits]**."
   },
-  "key": "5f2dc239636f3620"
+  "key": "d19d66dccc51faaa"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "deviation",
-  "where": "deviations-bsdata.json · zodgrod-wortsnagga-runtherd-gretchin · ability.text",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · War Horde · Orks Is Never Beaten",
   "judgement": {
-   "app": "That’ll Learn Ya: When this unit becomes **battle-shocked**, if this unit contains 4+ Gretchin models, you can roll one D3:\n- That number of Gretchin models in this unit are **destroyed**.\n- This unit is no longer **battle-shocked**.",
-   "source": "When this unit becomes **battle-shocked**, if this unit contains 4+ Gretchin models, you can roll one D3:\n- That number of Gretchin models in this unit are **destroyed**.\n- That unit is no longer **battle-shocked**."
+   "gist": "when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+1 if this unit is riled up) until this unit has fought or the phase ends"
   },
   "source": {
-   "reason": "The app has GW’s words: Wahapedia’s datasheet (the codex) words it otherwise than BSData (BSData at the pin (Xenos - Orks catalogue revision 8) has its own wording; New Recruit’s export (catalogue revision 8) has \"When this unit becomes battle-shocked, if this unit contains 4+ Gretchin models, you can roll one D3: - That number of G…\"). GW wins.",
-   "evidence": "verify/.cache/waha/ds/orks_Runtherd.html: \"When this unit becomes battle-shocked, if this unit contains 4+ Gretchin models, you can roll one D3: - That number of Gretchin models in this unit are destroyed. - This unit is no longer battle-shocked.\"."
+   "stratagem": "Orks Is Never Beaten",
+   "text": "WHEN: Fight phase, when an enemy unit targets a friendly **ORKS** unit (excluding **TITANIC** units).\nTARGET: That **ORKS** unit.\nEFFECT: When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6, with +1 to that roll if your unit is **riled up**:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
   },
-  "key": "c42dad7e093c8e34"
+  "key": "5f2ef9d990ba4ea8"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "deviation",
-  "where": "deviations-bsdata.json · deffkoptas · stats.base",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · War Horde · Mow ’Em Down",
   "judgement": {
-   "app": "Deffkoptas ×3: 75×42mm Oval",
-   "source": "Deffkoptas: 75x42mm"
+   "gist": "an ORKS VEHICLE unit (not WALKER) that made a charge move: melee attacks gain [CLEAVE 1], or +1 to the value of a [CLEAVE] they already have"
   },
   "source": {
-   "reason": "BSData at the pin (Xenos - Orks catalogue revision 8) has Deffkoptas: 75x42mm; GW’s base size guide (Event Companion) has 75×42mm Oval; New Recruit’s export (catalogue revision 8) has 75×42mm. GW wins.",
-   "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3498: \"Deffkoptas  75x42mm Oval Base\"; verify/sources/nr-json/simple-but-effective.json: 75×42mm."
+   "stratagem": "Mow ’Em Down",
+   "text": "WHEN: Fight phase, when a friendly **ORKS VEHICLE** unit (excluding **WALKER** units) that made a **charge move** this turn is **selected to fight**.\nTARGET: That **ORKS VEHICLE** unit.\nEFFECT: Your unit’s melee attacks have:\n- **[Cleave 1]**.\n- Or: If that attack already has **[CLEAVE]**, +1 to the value of that **[CLEAVE]** (e.g. **[CLEAVE 1]** becomes **[CLEAVE 2]**)."
   },
-  "key": "0a63f1d399e3bb3d"
+  "key": "2ca98a93cd455d63"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "deviation",
-  "where": "deviations-nr.json · deffkoptas · stats[Deffkoptas].base",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · War Horde · Fungus-Fuel Injection",
   "judgement": {
-   "app": "75×42mm Oval",
-   "source": "75x42mm"
+   "gist": "an ORKS MOUNTED/VEHICLE unit selected to move: +2\" Move"
   },
   "source": {
-   "reason": "New Recruit’s export (catalogue revision 8) gives the base as 75x42mm; GW’s base size guide (Event Companion) has 75×42mm Oval. GW wins (base sizes too).",
-   "evidence": "verify/.cache/gw/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.txt line 3498: \"Deffkoptas  75x42mm Oval Base\"; verify/sources/nr-json/simple-but-effective.json: Base 75x42mm."
+   "stratagem": "Fungus-Fuel Injection",
+   "text": "WHEN: Your Movement phase, when a friendly **ORKS MOUNTED**/**VEHICLE** unit is **selected to move**.\nTARGET: That **ORKS MOUNTED**/**VEHICLE** unit.\nEFFECT: Your unit has +2\" **M**."
   },
-  "key": "afae88864fb7355b"
+  "key": "93680e2a48fb7fa9"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-why",
-  "where": "zodgrod-wortsnagga-runtherd-gretchin",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · War Horde · Close-Range Dakka",
   "judgement": {
-   "why": "Zodgrod Wortsnagga leads the 20 Gretchin, the Runtherd supports them (the export’s associations; GW’s LEADER: GRETCHIN, the Runtherd’s SUPPORT: GRETCHIN). Super Runts (“This unit is riled up”, “This unit’s Scavenged Shivs weapons have +1 A, WS and S”): the attached unit, Core Rules 19.04. Extra Sneaky (Runt Swarm, UPGRADE: GRETCHIN unit only) is the Gretchin’s. That’ll Learn Ya in GW’s words (“This unit is no longer battle-shocked”; BSData: “That unit”)."
+   "gist": "ORKS unit: ranged attacks gain [RAPID FIRE 1], or +1 to the value of a [RAPID FIRE] they already have"
   },
   "source": {
-   "file": "verify/sources/hand/simple-but-effective.json units.zodgrod-wortsnagga-runtherd-gretchin.why (not shown in the app)"
+   "stratagem": "Close-Range Dakka",
+   "text": "WHEN: Your Shooting phase, when a friendly **ORKS** unit is **selected to shoot**.\nTARGET: That **ORKS** unit.\nEFFECT: Your unit’s ranged attacks have:\n- **[Rapid Fire 1]**.\n- Or: If that attack already has **[RAPID FIRE]**, +1 to the value of that **[RAPID FIRE]** (e.g. **[RAPID FIRE 1]** becomes **[RAPID FIRE 2]**)."
   },
-  "key": "75e2cd7138f125a3"
+  "key": "2ccbb5ef81a136fe"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-why",
-  "where": "gretchin",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "War Horde · Headwoppa’s Killchoppa",
   "judgement": {
-   "why": "Ten Gretchin with the Extra Sneaky upgrade (Runt Swarm, UPGRADE, “GRETCHIN unit only”; the export gives it to two Gretchin units, this one and Zodgrod’s): 45 + 10 pts. The other ten Gretchin (gretchin-2) have none."
+   "sumAtk": "If the bearer’s unit made a charge move this turn: the bearer’s melee attacks +1 AP"
   },
   "source": {
-   "file": "verify/sources/hand/simple-but-effective.json units.gretchin.why (not shown in the app)"
+   "enhancement": "Headwoppa’s Killchoppa",
+   "text": "**ORKS** model only. If this unit made a **charge move** this turn, this model’s melee attacks have +1 AP."
   },
-  "key": "b0e115b73574bb09"
+  "key": "0eb4388f330c0bee"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-why",
-  "where": "nazdreg-meganobz",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "War Horde · Da Boss is Watchin’",
   "judgement": {
-   "why": "Nazdreg leads five Meganobz with Kombi-weapons and Power Klaws (the export’s association; GW’s LEADER: MEGANOBZ). Nazdreg’s Know-wotz (“This unit has Deep Strike”, “This unit’s ranged attacks have [IGNORES COVER]”) is for the attached unit (Core Rules 19.04): every model has Deep Strike (no partialRules), the Meganobz’ Kombi-weapon profiles carry [IGNORES COVER] as BSData applies it. Displays of Savagery (Bully Boyz: MEGANOBZ/NOBZ units’ melee attacks have [SUSTAINED HITS 1]) on every melee weapon of the attached unit (it has MEGANOBZ). 175 pts: GW’s price of five Meganobz (1st to 2nd units)."
+   "sumOv": "Once per battle, in your Movement phase, if used: the bearer’s unit is riled up until the start of your next turn"
   },
   "source": {
-   "file": "verify/sources/hand/simple-but-effective.json units.nazdreg-meganobz.why (not shown in the app)"
+   "enhancement": "Da Boss is Watchin’",
+   "text": "**ORKS** model only. (Once per battle, per army) In your Movement phase, you can use this ability. If you do, this unit is **riled up** until the start of your next turn."
   },
-  "key": "1a152bd0e8954ea2"
+  "key": "84b3f18f9b164659"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-why",
-  "where": "warboss-in-mega-armour-meganobz",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "War Horde · Follow Me Ladz",
   "judgement": {
-   "why": "The Warboss in Mega Armour leads six Meganobz with Twin Killsaws (the export’s association; GW’s LEADER: MEGANOBZ). Da Gobshot Thunderbuss (Brute Bosses, WARBOSS model only): “This model has the following weapon”: a ranged weapon of the Warboss (enh), checked against the enhancement’s profile. Twin Killsaw: New Recruit’s name for GW’s Twin Killsaws (“replaced with 1 Twin Killsaws”), one on each Meganob. Krushin’ Impetus: one D6 for each model of the attached unit engaged with that enemy unit (“each model in this unit”, Core Rules 19.04). Displays of Savagery on every melee weapon (MEGANOBZ). 115 pts (1st to 2nd units) + 20; Meganobz 210 (six, 1st to 2nd units) + 30 (Twin Killsaws, 5 each)."
+   "sumSt": "The bearer’s unit has +2\" Move"
   },
   "source": {
-   "file": "verify/sources/hand/simple-but-effective.json units.warboss-in-mega-armour-meganobz.why (not shown in the app)"
+   "enhancement": "Follow Me Ladz",
+   "text": "**ORKS** model only. This unit has +2\" **M**."
   },
-  "key": "dc1a2a51e420c5cd"
+  "key": "f872d67db6f4beab"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "unit-why",
-  "where": "beastboss-on-squigosaur",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Orks · Green Tide rule · Mob-handed Brutality",
   "judgement": {
-   "why": "Brutal But Kunnin’ (Brute Bosses, WARBOSS model only: the Beastboss on Squigosaur is WARBOSS): “This model’s melee attacks have +1 D”: every melee weapon of the one model, the Squigosaur’s jaws too (the datasheet’s values kept as its own). Thump Gun: GW’s wargear option (“This model can be equipped with 1 Thump Gun”), taken. Thundering Stampede is GW’s (Aura). 140 pts (1st to 2nd units) + 30."
+   "sumAtk": "BOYZ units’ melee attacks gain [SUSTAINED HITS 1]; an ORKS INFANTRY unit that made a charge move this turn: melee attacks gain [LETHAL HITS] vs non-MONSTER/VEHICLE units"
   },
   "source": {
-   "file": "verify/sources/hand/simple-but-effective.json units.beastboss-on-squigosaur.why (not shown in the app)"
+   "rule": "Mob-handed Brutality",
+   "text": "- Friendly **BOYZ** units’ melee attacks have **[Sustained Hits 1]**.\n- If a friendly **ORKS INFANTRY** unit made a **charge move** this turn, that unit’s melee attacks have **[Lethal Hits: non-Monster/Vehicle]**."
   },
-  "key": "3370e1ecdc597584"
+  "key": "caf39a3913a247da"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "rule-ph",
-  "where": "orks · Brute Bosses rule · ’Ard as Nails",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Green Tide · Unbridled Carnage",
   "judgement": {
-   "label": {
-    "ph": [
-     "command",
-     "movement",
-     "shooting",
-     "charge",
-     "fight"
-    ],
-    "turn": "either"
-   }
+   "gist": "a BOYZ unit that made a charge move this turn: melee attacks +1 A"
   },
   "source": {
-   "text": "When a friendly **WARBOSS** model is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6, with +1 to the roll if your unit is **riled up**: …",
-   "reason": "’Ard as Nails: “When a friendly WARBOSS model is destroyed, if this unit has not been selected to fight this phase …”: a WARBOSS model can be destroyed in any phase of either turn (shooting, the Fight phase, mortal wounds) and the rule names none; derive.js reads only “selected to fight” (the Fight phase). As Fates in Flux (Tzeeeeentch).",
-   "derived": {
-    "ph": [
-     "fight"
-    ],
-    "turn": "either"
-   },
-   "file": "verify/sources/hand/simple-but-effective.json rules.brute-bosses"
+   "stratagem": "Unbridled Carnage",
+   "text": "WHEN: Fight phase, when a friendly **BOYZ** unit that made a **charge move** this turn is **selected to fight**.\nTARGET: That **BOYZ** unit.\nEFFECT: Your unit’s melee attacks have +1 **A**."
   },
-  "key": "55270d50a1e85920"
+  "key": "88facc1fa16c59ec"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "kept-row",
-  "where": "keptRows",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Green Tide · Mob Mentality",
   "judgement": {
-   "keptRows": [
-    "orks/ghazghkull-thraka",
-    "orks/mozrog-skragbad",
-    "orks/nazdreg",
-    "orks/meganobz",
-    "orks/zodgrod-wortsnagga",
-    "orks/runtherd",
-    "orks/beastboss-on-squigosaur"
-   ]
+   "gist": "an ORKS INFANTRY unit of 13+ models: one visible friendly ORKS unit within 12\" of it automatically passes its battle-shock rolls"
   },
   "source": {
-   "reason": "The owner retired the lists Melee and Ooga booga for this one (“remove Melee Orks list and Ooga Booga lists, this is the new ultimate melee orks list”): these datasheet rows were theirs and are now this list’s alone; their signed-off facts (words, labels, When targeted lines, notes) stay the app’s, as for a row another list has (from-json.js keptRows).",
-   "file": "verify/sources/hand/simple-but-effective.json keptRows; verify/from-json.js (code item)"
+   "stratagem": "Mob Mentality",
+   "text": "WHEN: Start of the Battle-shock step of your Command phase.\nTARGET: One friendly **ORKS INFANTRY** unit of 13+ models.\nEFFECT: Select one **visible** friendly **ORKS** unit within 12\" of your unit. That unit’s **battle-shock rolls** are automatically successful."
   },
-  "key": "9b257408614449af"
+  "key": "447adaa81f05898e"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "gw-words",
-  "where": "orks/runtherd · That’ll Learn Ya",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Green Tide · ’Ere We Go",
   "judgement": {
-   "from": "- That unit is no longer **battle-shocked**.",
-   "to": "- This unit is no longer **battle-shocked**."
+   "gist": "a BEAST SNAGGA BOYZ/BOYZ unit selected to move: +2 to Advance rolls"
   },
   "source": {
-   "reason": "GW’s datasheet (Wahapedia, the codex; Orks have no Faction Pack) prints “This unit is no longer battle-shocked”; BSData and the row (Ooga booga’s, signed off with BSData’s word) “That unit”. The row now has GW’s words (its only list is Simple but effective); BSData’s declared in deviations-bsdata.json (simple-but-effective · zodgrod-wortsnagga-runtherd-gretchin · ability.text).",
-   "evidence": "verify/.cache/waha/ds/orks_Runtherd.html"
+   "stratagem": "’Ere We Go",
+   "text": "WHEN: Your Movement phase, when a friendly **BEAST SNAGGA BOYZ**/**BOYZ** unit is **selected to move**.\nTARGET: That **BEAST SNAGGA BOYZ**/**BOYZ** unit.\nEFFECT: Your unit has +2 to **advance rolls**."
   },
-  "key": "e4622f871fe1d11e"
+  "key": "a4c0651639733cb8"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "points",
-  "where": "points (Simple_but_effective_2.json)",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Green Tide · Ferocious Show Off",
   "judgement": {
-   "app": {
-    "Ghazghkull Thraka": 290,
-    "Mozrog Skragbad": 170,
-    "Nazdreg + Meganobz": "165 + 175",
-    "Zodgrod Wortsnagga + Runtherd + Gretchin": "50 + 10 + 80 + Extra Sneaky 10",
-    "Beastboss on Squigosaur": "140 + Brutal But Kunnin’ 30",
-    "Big Mek Dakkarig": "160 ×2",
-    "Warboss in Mega Armour + Meganobz": "115 + Da Gobshot Thunderbuss 20 + 210 + Twin Killsaws 30",
-    "Gretchin (Extra Sneaky)": "45 + 10",
-    "Gretchin": 45,
-    "Deffkoptas": 85,
-    "total": 2000
-   }
+   "sumAtk": "The bearer’s melee attacks: +1 A, or +2 A if its unit has 11+ models"
   },
   "source": {
-   "reason": "GW’s YOUR UNIT COSTS: Ghazghkull 290, Mozrog 170, Nazdreg 165, Zodgrod 50, Runtherd 10 (single cost); Beastboss on Squigosaur 140 and Warboss in Mega Armour 115 (1st to 2nd units); Big Mek Dakkarig 160 (1st to 2nd units; this list has two); Meganobz 5 models 175, 6 models 210 (1st to 2nd units; two units); wargear Twin Killsaws 5 per model (6 × 5 = 30); Gretchin 10 models 45, 20 models 80; Deffkoptas 3 models 85 (1st to 2nd units). Enhancements (Wahapedia faction page): Brutal But Kunnin’ 30, Da Gobshot Thunderbuss 20 (Brute Bosses), Extra Sneaky 10 (Runt Swarm, UPGRADE, on two Gretchin units). Every value is the export’s; 2000 of 2000.",
-   "evidence": "verify/sources/nr-json/simple-but-effective.json; verify/.cache/waha/ds/orks_*.html (UNIT COMPOSITION); verify/.cache/waha/orks.txt (Brute Bosses, Runt Swarm)"
+   "enhancement": "Ferocious Show Off",
+   "text": "**ORKS INFANTRY** model only. This model’s melee attacks have:\n- +1 **A**.\n- Or: If this unit has 11+ models, +2 **A**."
   },
-  "key": "efd9e46c0e031b1e"
+  "key": "3a39ea1a10a2ac31"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "detachment",
-  "where": "orks/brute-bosses (new)",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Taktikal Brigade · Dubious Restraint",
   "judgement": {
-   "dp": 1,
-   "dispositions": [
-    "Purge the Foe"
-   ],
-   "rule": "’Ard as Nails",
-   "enhancements": [
-    "Surly as a Squiggoth 25",
-    "Brutal But Kunnin’ 30",
-    "Blitzboss 20",
-    "Proper Killy 15",
-    "Morgog’s Finkin’ Cap 50",
-    "Da Gobshot Thunderbuss 20"
-   ],
-   "stratagems": []
+   "gist": "a BOYZ/KOMMANDOS/STORMBOYZ unit: one objective it is controlling is secured"
   },
   "source": {
-   "reason": "Wahapedia orks.txt “######## Brute Bosses 1DP”: the rule and six enhancements, no stratagems printed; Force Dispositions from BSData (verify/dispositions.js). Da Gobshot Thunderbuss’s weapon table written as one line “Da Gobshot Thunderbuss: 24\" A6 BS4+ S7 AP-2 D2 [LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 6]” (code item enhText). Orks have no GW Faction Pack.",
-   "evidence": "verify/.cache/waha/orks.txt lines 535-580"
+   "stratagem": "Dubious Restraint",
+   "text": "WHEN: Start/end of your Movement phase.\nTARGET: One friendly **BOYZ**/**KOMMANDOS**/**STORMBOYZ** unit.\nEFFECT: Select one **objective** your unit is controlling. That **objective** is **secured**."
   },
-  "key": "20d97a725ae0a83e"
+  "key": "de5bf70770b51ad4"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "removal",
-  "where": "lists melee and ooga-booga (the owner: “remove Melee Orks list and Ooga Booga lists, this is the new ultimate melee orks list”)",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Taktikal Brigade · Mind Mostly on the Mission",
   "judgement": {
-   "removed": {
-    "armies": [
-     "melee (Melee, War Horde)",
-     "ooga-booga (Ooga booga)"
-    ],
-    "sources": [
-     "verify/sources/nr/melee.txt",
-     "verify/sources/nr/ooga-booga.txt",
-     "verify/sources/nr-json/melee.json",
-     "verify/sources/nr-json/ooga-booga.json",
-     "verify/sources/README.md rows nr/melee.txt, nr/ooga-booga.txt"
-    ],
-    "snapshots": [
-     "verify/snapshots/melee.txt",
-     "verify/snapshots/ooga-booga.txt"
-    ],
-    "faction": [
-     "orks detachment war-horde (Get Stuck In; Headwoppa’s Killchoppa, Da Boss is Watchin’, Kunnin’ But Brutal, Follow Me Ladz; six stratagems) and its BS_IDS row"
-    ],
-    "datasheets": [
-     "orks/big-mek",
-     "orks/painboy",
-     "orks/nobz",
-     "orks/squighog-boyz",
-     "orks/big-mek-in-mega-armour ability Kustom Force Field (Melee’s Big Mek only)",
-     "unused weapon rows tables.js dropped (Deffkoptas row’s Kustom Mega-blasta)"
-    ],
-    "bsIds": "every melee/… and ooga-booga/… row; ids only they used (verify/from-json.js rewrites the table)",
-    "deviations": "9 in deviations-bsdata.json and 11 in deviations-nr.json (army melee or ooga-booga); deviations-bases.json: two reasons/evidence rewritten to cite Simple but effective (the Runtherd and Makari rows are still needed)",
-    "deriveAgreed": "60 items of melee / ooga-booga in verify/derive-agreed.json",
-    "approvals": "106 approvals no judgement uses any more (stale only after the removal; 442 stale before it are left as they were)",
-    "calcTest": "five cases on army melee now on simple-but-effective (Kustom Blasta X, Prophet of Da Great Waaagh!, the turn, Fight charge, [TORRENT] snap shooting)",
-    "docs": "README.md, docs/tables.md, verify/add-army.js comment",
-    "kept": "verify/review files of the two lists (history, as for Cooking, Hurrdurr, oioioi); verify/sources/donors.txt gains 3cb8c3f (the last revision with them) for verify/add-army.js"
-   }
+   "gist": "a BOYZ/KOMMANDOS/STORMBOYZ unit’s advance/fall-back move does not stop it being eligible to start an action"
   },
   "source": {
-   "reason": "Rows still used by another list kept (orks/warboss, orks/big-mek-in-mega-armour, orks/gretchin, orks/deffkoptas, orks/big-mek-dakkarig: Me shooty yer’ booty); rows only this list now uses kept with their signed-off facts (keptRows)"
+   "stratagem": "Mind Mostly on the Mission",
+   "text": "WHEN: Your Movement phase, when a friendly **BOYZ**/**KOMMANDOS**/**STORMBOYZ** unit is selected to make an **advance**/**fall-back move**.\nTARGET: That **BOYZ**/**KOMMANDOS**/**STORMBOYZ** unit.\nEFFECT: That move does not prevent your unit from being **eligible to start an action**."
   },
-  "key": "6859e44f0fa3080b"
+  "key": "a4212e421ae6a071"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "snapshot-change",
-  "where": "verify/snapshots",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Taktikal Brigade · While Their Backs Are Turned",
   "judgement": {
-   "new": "simple-but-effective.txt",
-   "deleted": [
-    "melee.txt",
-    "ooga-booga.txt"
-   ],
-   "changed": {
-    "shooty.txt": "home screen only: ORKS 3 → 2, Melee and Ooga booga out, Simple but effective in",
-    "princes.txt": "its back label (the list before it): MELEE → ME SHOOTY YER’ BOOTY",
-    "super-terminators.txt": "its back label: OOGA BOOGA → 4 MEGAS AND A DESTRIER"
-   }
+   "gist": "an unengaged BOYZ/KOMMANDOS/STORMBOYZ unit that was engaged at the start of the phase: normal move of up to 6\""
   },
   "source": {
-   "file": "scratchpad/orks-work/*-vs-wt-two.diff (against wt-two’s render)"
+   "stratagem": "While Their Backs Are Turned",
+   "text": "WHEN: End of your opponent’s Movement phase.\nTARGET: One friendly **unengaged BOYZ**/**KOMMANDOS**/**STORMBOYZ** unit that was **engaged** at the start of the phase.\nEFFECT: Your unit can make a **normal move** of up to 6\"."
   },
-  "key": "69ac4fbc1b5a3f4e"
+  "key": "90f14ca2f5c1793e"
  },
  {
-  "army": "code",
-  "kind": "code",
-  "where": "verify/from-json.js · partialRules",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Taktikal Brigade · Kill Kommanda",
   "judgement": {
-   "code": "no partialRules when the part that has the rule gives it to the whole unit (“This unit has Deep Strike”: Nazdreg’s Know-wotz; a leader’s “this unit” is the attached unit, 19.04)"
+   "sumOv": "While the bearer is part of an attached unit: the bearer has Infiltrators and Stealth"
   },
   "source": {
-   "file": "verify/from-json.js · partialRules"
+   "enhancement": "Kill Kommanda",
+   "text": "**LEADER: KOMMANDOS**\n**BIG MEK**/**WARBOSS INFANTRY** model only. While this model is part of an **attached** unit, this model has:\n- **Infiltrators**.\n- **Stealth**."
   },
-  "key": "8ff087e5583d481e"
+  "key": "66e07d8e0cf80485"
  },
  {
-  "army": "code",
-  "kind": "code",
-  "where": "verify/from-json.js · enhText",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Taktikal Brigade · Throat-slittas",
   "judgement": {
-   "code": "an enhancement’s weapon line: Wahapedia’s “name KEYWORDS” line split at the first weapon ability the app’s weapons have (“Da Gobshot Thunderbuss: … [LETHAL HITS: non-MONSTER/VEHICLE, RAPID FIRE 6]”; was “Da Gobshot Thunderbuss LETHAL HITS: … RAPID FIRE 6: … []”)"
+   "sumAtk": "This unit’s melee attacks gain [LETHAL HITS] vs non-MONSTER/VEHICLE units"
   },
   "source": {
-   "file": "verify/from-json.js · enhText"
+   "enhancement": "Throat-slittas",
+   "text": "**KOMMANDOS**/**STORMBOYZ** unit only. This unit’s melee attacks have **[Lethal Hits: non-Monster/Vehicle]**."
   },
-  "key": "448f51574907fa85"
+  "key": "89b6147fd52ca9e0"
  },
  {
-  "army": "code",
-  "kind": "code",
-  "where": "verify/from-json.js · enhancement weapons",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Orks · Da Big Hunt rule · Da Hunt is On",
   "judgement": {
-   "code": "isEnh(c) (was isEnh(s), the parent: never true), enh kept on the weapon row (data.js field enh, verify/bsdata.js checks it), the weapon on its model’s gear line, GW check against the enhancement’s weapon line, and the enhancement’s ability where BSData gives it no ability profile (no BSData text deviation then)"
+   "sumAtk": "BEAST SNAGGA units’ attacks vs MONSTER/VEHICLE units: +1 AP"
   },
   "source": {
-   "file": "verify/from-json.js · enhancement weapons"
+   "rule": "Da Hunt is On",
+   "text": "Friendly **BEAST SNAGGA** units’ attacks that target a **MONSTER**/**VEHICLE** unit have +1 **AP**."
   },
-  "key": "a1900170decfafa5"
+  "key": "d87bcf48c11b15b8"
  },
  {
-  "army": "code",
-  "kind": "code",
-  "where": "verify/from-json.js · GW’s plural weapon name",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Da Big Hunt · Where D’Ya Fink You’Re Going?",
   "judgement": {
-   "code": "“Twin Killsaws” (GW, “replaced with 1 Twin Killsaws”) matched for New Recruit’s Twin Killsaw, one on each model: values checked, New Recruit’s name kept, listed as named otherwise"
+   "gist": "an enemy unit engaged with this BEAST SNAGGA unit that falls back must use desperate escape; a MONSTER/VEHICLE one makes three extra hazard rolls for each BEAST SNAGGA unit it is engaged with (−1 to them if it is battle-shocked)"
   },
   "source": {
-   "file": "verify/from-json.js · GW’s plural weapon name"
+   "stratagem": "Where D’Ya Fink You’Re Going?",
+   "text": "WHEN: Your opponent’s Movement phase, when an enemy unit is selected to make a **fall-back move**, if that enemy unit is **engaged** with a friendly **BEAST SNAGGA** unit.\nTARGET: That **BEAST SNAGGA** unit.\nEFFECT: When an enemy unit **engaged** with your unit is selected to make a **fall-back move**, that enemy unit must use the **desperate escape** mode. If that enemy unit is a **MONSTER**/**VEHICLE** unit, that enemy unit makes three additional **hazard rolls** for each **BEAST SNAGGA** unit it is **engaged** with, with -1 from those **hazard rolls** if that enemy unit is **battle-shocked**."
   },
-  "key": "f9d995e297dd8f60"
+  "key": "2b6fe0e37d80f6d9"
  },
  {
-  "army": "code",
-  "kind": "code",
-  "where": "verify/from-json.js · keptRows",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Da Big Hunt · Goaded into Action",
   "judgement": {
-   "code": "a datasheet row named in the hand file’s keptRows is reused as when another list has it (a row taken over from a retired list keeps its signed-off facts)"
+   "gist": "an unengaged BEAST SNAGGA unit that lost a wound to those attacks: surge move of up to D6\" (re-roll the D6 if riled up)"
   },
   "source": {
-   "file": "verify/from-json.js · keptRows"
+   "stratagem": "Goaded into Action",
+   "text": "WHEN: Your opponent’s Shooting phase, when an enemy unit has shot.\nTARGET: One friendly **unengaged BEAST SNAGGA** unit that lost a wound as a result of those attacks.\nEFFECT: Your unit can make a **surge move** of up to D6\". If your unit is **riled up**, it can re-roll that D6."
   },
-  "key": "a4d70468029d72ae"
+  "key": "87fdf692b0b2c9e9"
  },
  {
-  "army": "code",
-  "kind": "code",
-  "where": "verify/bsdata.js · compareUnit",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Da Big Hunt · Instinctive Hunters",
   "judgement": {
-   "code": "an Enhancement-tagged ability BSData has only as the weapon it gives (no ability profile) is not a failure"
+   "gist": "an unengaged BEAST SNAGGA unit within 6\" of a battlefield edge: placed in strategic reserves"
   },
   "source": {
-   "file": "verify/bsdata.js · compareUnit"
+   "stratagem": "Instinctive Hunters",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: One friendly **unengaged BEAST SNAGGA** unit within 6\" of a battlefield edge.\nEFFECT: Place your unit in **strategic reserves**."
   },
-  "key": "cd70a8ee4287701f"
+  "key": "85556ec8e44100bc"
  },
  {
-  "army": "code",
-  "kind": "code",
-  "where": "verify/invariants.js · strat-needs",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Da Big Hunt · It Came from da Drops",
   "judgement": {
-   "code": "a TARGET’s “that **X** unit” naming the unit WHEN names is not the target’s keyword (Grot Shields: needs GRETCHIN, not ORKS INFANTRY); before, Ooga booga passed only because every unit of it was INFANTRY"
+   "sumSt": "The bearer has +1 T"
   },
   "source": {
-   "file": "verify/invariants.js · strat-needs"
+   "enhancement": "It Came from da Drops",
+   "text": "**BEASTBOSS ON SQUIGOSAUR** model only. This model has +1 **T**."
   },
-  "key": "38e4a3f5b879ee4b"
+  "key": "c78e8be9e9fd3342"
  },
  {
-  "army": "code",
-  "kind": "code",
-  "where": "verify/calc-test.js · own aura: Prophet of Da Great Waaagh!",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Orks · Madcap Meks rule · Unpredictable Genius",
   "judgement": {
-   "code": "repointed from melee to simple-but-effective; expected 7.84 (independent 400,000-battle simulation: Gork’s Klaw 7 + ’Eadbutt 1 attacks, hit 2+, wound 2+ (S14 vs T9 3+, +1), [DEVASTATING WOUNDS] on 6, InSv 4+, Feel No Pain 5+, W10 cap); the engine gives 7.78 (margin 0.235)"
+   "sumAtk": "In your Shooting phase, when all of this unit’s ranged attacks target one enemy unit: roll one D6, each result with its own rule (1: the target unit has 4+ InSv until your unit has shot; the others: see the rule)\n4 ⇒ In your Shooting phase, when all of this unit’s ranged attacks target one enemy unit and its D6 is a 4 (Seekerz): those attacks have +1 to Hit rolls"
   },
   "source": {
-   "file": "verify/calc-test.js · own aura: Prophet of Da Great Waaagh!"
+   "rule": "Unpredictable Genius",
+   "text": "In your Shooting phase, when all of a friendly **BIG MEK**/**MEK GUNZ**/**MORKANAUT**/**WAZBOM BLASTAJET** unit’s ranged attacks target a single enemy unit, roll one D6:\n1: **Dat’s Weird:** The target unit has 4+ **InSv** until your unit has shot.\n2–3: **Hop Splat:** Select one other enemy unit within 3\" of the target. That unit suffers D3 **mortal wounds**.\n4: **Seekerz:** Those attacks have +1 to **hit rolls**.\n5: **Lifted:** The target unit has **FLY**, and cannot have the **benefit of cover**, until your unit has shot.\n6: **Runtified:** The target unit has -1 **T** until your unit has shot."
   },
-  "key": "39d1ac7cf920d351"
+  "key": "d4c23afe8ddd26f2"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "question",
-  "where": "’Ard as Nails label",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumFoe",
+  "where": "Orks · Madcap Meks rule · Unpredictable Genius",
   "judgement": {
-   "question": "Any phase, either turn (hand label, as Fates in Flux), or no label (“names no phase”, as Sneaky Little Gitz)? derive.js gives the Fight phase only."
+   "sumFoe": "On a 6 (Runtified) of the shooting unit’s Unpredictable Genius D6: the target unit has −1 T until that unit has shot"
   },
-  "source": {},
-  "key": "549df19307be497e"
+  "source": {
+   "rule": "Unpredictable Genius",
+   "text": "In your Shooting phase, when all of a friendly **BIG MEK**/**MEK GUNZ**/**MORKANAUT**/**WAZBOM BLASTAJET** unit’s ranged attacks target a single enemy unit, roll one D6:\n1: **Dat’s Weird:** The target unit has 4+ **InSv** until your unit has shot.\n2–3: **Hop Splat:** Select one other enemy unit within 3\" of the target. That unit suffers D3 **mortal wounds**.\n4: **Seekerz:** Those attacks have +1 to **hit rolls**.\n5: **Lifted:** The target unit has **FLY**, and cannot have the **benefit of cover**, until your unit has shot.\n6: **Runtified:** The target unit has -1 **T** until your unit has shot."
+  },
+  "key": "696c52fddd243f28"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "question",
-  "where": "Brutal But Kunnin’ label",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Madcap Meks · Vindictive Artillerists",
   "judgement": {
-   "question": "derive.js labels it Fight · Either turn (“melee attacks”); left as derived. Fine, or no label (an always-on bonus)?"
+   "gist": "MEK GUNZ: ranged attacks gain [LETHAL HITS], or [SUSTAINED HITS 1], or [HAZARDOUS], [LETHAL HITS] and [SUSTAINED HITS 1]"
   },
-  "source": {},
-  "key": "5a526cf74ea51fca"
+  "source": {
+   "stratagem": "Vindictive Artillerists",
+   "text": "WHEN: Your Shooting phase, when a friendly **MEK GUNZ** unit is **selected to shoot**.\nTARGET: That **MEK GUNZ** unit.\nEFFECT: Your unit’s ranged attacks have:\n- **[Lethal Hits]**.\n- Or: **[Sustained Hits 1]**.\n- Or: **[Hazardous]**, **[Lethal Hits]**, **[Sustained Hits 1]**."
+  },
+  "key": "8c566a51b168c975"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "question",
-  "where": "Extra Sneaky on two units",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Madcap Meks · Temperamental Shokka",
   "judgement": {
-   "question": "New Recruit takes the UPGRADE on two Gretchin units (0.5 Enhancements each); shown on both, as the export has it. GW’s limit on UPGRADE enhancements is not checked by the app."
+   "sumAtk": "If you roll one D6 when this unit is selected to shoot: on a 2-5, this model’s Shokk Attack Gun +1 A; on a 6, it gains [SUSTAINED HITS 2]; on a 1, see the rule"
   },
-  "source": {},
-  "key": "881c0df905266a16"
+  "source": {
+   "enhancement": "Temperamental Shokka",
+   "text": "**BIG MEK WITH SHOKK ATTACK GUN** model only. In your Shooting phase, when this unit is **selected to shoot**, you can roll one D6:\n- On a 1, this model’s Shokk Attack Gun weapon has **[Torrent]**, and when this unit has shot, this model is **destroyed**.\n- On a 2-5, this model’s Shokk Attack Gun weapon has +1 **A**.\n- On a 6, this model’s Shokk Attack Gun weapon has **[Sustained Hits 2]**."
+  },
+  "key": "91291c8db58ecbf4"
  },
  {
-  "army": "simple-but-effective",
-  "kind": "question",
-  "where": "Da Gobshot Thunderbuss on the Warboss in Mega Armour datasheet row",
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Blitz Brigade · Keep It Runnin’",
   "judgement": {
-   "question": "tables.js keeps the enhancement weapon’s profile on the row (the entry marks it enh:true); a later list’s Warboss in Mega Armour without the enhancement would not show it (entries list their weapons). Acceptable?"
+   "gist": "an unengaged ORKS INFANTRY unit that was eligible to fight, wholly within 6\" of a TRANSPORT it can embark within, embarks within it"
   },
-  "source": {},
-  "key": "8107cd783dcc5a90"
+  "source": {
+   "stratagem": "Keep It Runnin’",
+   "text": "WHEN: End of the Fight phase.\nTARGET: One friendly **unengaged ORKS INFANTRY** unit that was **eligible to fight** this phase and is wholly within 6\" of a friendly **TRANSPORT** unit that **INFANTRY** unit is able to embark within.\nEFFECT: Your **INFANTRY** unit embarks within that **TRANSPORT** unit."
+  },
+  "key": "e41c633135bbdcc6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Blitz Brigade · Readied Brawlers",
+  "judgement": {
+   "gist": "a WAGON unit that ends a normal move: units embarked within it can make an assault disembark move"
+  },
+  "source": {
+   "stratagem": "Readied Brawlers",
+   "text": "WHEN: Your Movement phase, when a friendly **WAGON** unit ends a **normal move**.\nTARGET: That **WAGON** unit.\nEFFECT: Units embarked within your unit can make an **assault disembark move**."
+  },
+  "key": "2a9506850a5987b7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Blitz Brigade · Impending Krunch",
+  "judgement": {
+   "gist": "a WAGON unit that ends a charge move: each enemy unit engaged with it makes a battle-shock roll at −1"
+  },
+  "source": {
+   "stratagem": "Impending Krunch",
+   "text": "WHEN: Your Charge phase, when a friendly **WAGON** unit ends a **charge move**.\nTARGET: That **WAGON** unit.\nEFFECT: Each enemy unit **engaged** with your unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**."
+  },
+  "key": "f4f50a3606056d82"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Blitz Brigade · Targetin’ Gizmos",
+  "judgement": {
+   "sumAtk": "While a BIG MEK model is embarked within this unit: ranged attacks gain [IGNORES COVER], and [SUSTAINED HITS 1] if this unit is riled up"
+  },
+  "source": {
+   "enhancement": "Targetin’ Gizmos",
+   "text": "**WAGON** unit only. While a **BIG MEK** model is embarked within this unit:\n- This unit’s ranged attacks have **[Ignores Cover]**.\n- If this unit is **riled up**, this unit’s ranged attacks have **[Sustained Hits 1]**."
+  },
+  "key": "089826fd1dbec1d1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Orks · Kult of Speed rule · Adrenaline Junkies",
+  "judgement": {
+   "sumAtk": "When a SPEED FREEKS unit is selected to make an advance/fall-back move: its ranged attacks gain [ASSAULT] until the end of the turn"
+  },
+  "source": {
+   "rule": "Adrenaline Junkies",
+   "text": "- Friendly **WARBIKERS** units have **BATTLELINE**.\n- When a friendly **SPEED FREEKS** unit is selected to make an **advance**/**fall-back move**:\n- That unit’s ranged attacks have **[Assault]** until the end of the turn.\n- That move does not prevent that unit from being **eligible to declare a charge**."
+  },
+  "key": "ad5828f462275d13"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Kult of Speed · Delicious Eating Squigs",
+  "judgement": {
+   "gist": "any number of friendly ORKS INFANTRY units within 3\" of this RUKKATRUKK SQUIGBUGGIES unit each heal 3 wounds"
+  },
+  "source": {
+   "stratagem": "Delicious Eating Squigs",
+   "text": "WHEN: Your Movement phase.\nTARGET: One friendly **RUKKATRUKK SQUIGBUGGIES** unit.\nEFFECT: Select any number of friendly **ORKS INFANTRY** units within 3\" of your unit. Each selected unit **heals** 3 wounds."
+  },
+  "key": "53e7497c6000a64b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Kult of Speed · Dakkastorm",
+  "judgement": {
+   "gist": "SPEED FREEKS: ranged attacks gain [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "stratagem": "Dakkastorm",
+   "text": "WHEN: Your Shooting phase, when a friendly **SPEED FREEKS** unit is **selected to shoot**.\nTARGET: That **SPEED FREEKS** unit.\nEFFECT: Your unit’s ranged attacks have **[Sustained Hits 1]**."
+  },
+  "key": "813eaace7eb1cb1d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Kult of Speed · Speediest Freeks",
+  "judgement": {
+   "gist": "when targeted: ranged attacks against this SPEED FREEKS unit fail on an unmodified Hit roll of 1-3"
+  },
+  "source": {
+   "stratagem": "Speediest Freeks",
+   "text": "WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly **SPEED FREEKS** unit.\nTARGET: That **SPEED FREEKS** unit.\nEFFECT: Ranged attacks that target your unit fail on an unmodified **hit roll** of 1-3."
+  },
+  "key": "e155aee27ccedde8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Kult of Speed · Smoky Gubbinz",
+  "judgement": {
+   "sumDef": "An attack against a unit not fully visible to the attacking model because of a model in this unit: that unit has the benefit of cover"
+  },
+  "source": {
+   "enhancement": "Smoky Gubbinz",
+   "text": "**SPEED FREEKS** unit only (excluding **AIRCRAFT** units). When an attack targets a unit that is not **fully visible** to the attacking model because of a model in this unit, the target has the **benefit of cover** against that attack."
+  },
+  "key": "a2328c6e4ec4e4ab"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Orks · Flyboyz rule · Skyborne Loons",
+  "judgement": {
+   "sumAtk": "While an ORKS AIRCRAFT/DEFFKOPTAS unit is riled up: its ranged attacks +1 to Hit rolls"
+  },
+  "source": {
+   "rule": "Skyborne Loons",
+   "text": "- Friendly **ORKS AIRCRAFT** units do not count towards the combined points value of your **strategic reserves** units.\n- While a friendly **ORKS AIRCRAFT**/**DEFFKOPTAS** unit is **riled up**, this unit’s ranged attacks have +1 to **hit rolls**."
+  },
+  "key": "a39977365ce7bff7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Flyboyz · Flyin’ Headbutt",
+  "judgement": {
+   "gist": "a destroyed ORKS AIRCRAFT unit loses Deadly Demise; roll eight D6 for one enemy unit within 12\": 1 mortal wound for each 4+; then the unit is removed"
+  },
+  "source": {
+   "stratagem": "Flyin’ Headbutt",
+   "text": "WHEN: Any phase, when a friendly **ORKS AIRCRAFT** unit is **destroyed**, before rolling for any **Deadly Demise**.\nTARGET: That **ORKS** unit.\nEFFECT: Your unit does not have the **Deadly Demise** ability. Select one enemy unit within 12\" of your unit and roll eight D6:\n- For each 4+, that enemy unit suffers 1 **mortal wound**.\nThen remove your unit from the battlefield."
+  },
+  "key": "353e8226c6e9731c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Flyboyz · Long, Uncontrolled Bursts",
+  "judgement": {
+   "gist": "ORKS AIRCRAFT/DEFFKOPTAS: ranged attacks vs FLY units can re-roll Hit rolls"
+  },
+  "source": {
+   "stratagem": "Long, Uncontrolled Bursts",
+   "text": "WHEN: Your Shooting phase, when a friendly **ORKS AIRCRAFT**/**DEFFKOPTAS** unit is **selected to shoot**.\nTARGET: That **ORKS AIRCRAFT**/**DEFFKOPTAS** unit.\nEFFECT: When your unit’s ranged attacks target a **FLY** unit, those attacks can re-roll **hit rolls**."
+  },
+  "key": "68c81cc942970c24"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Orks · Flyboyz · Whirligig Evasion",
+  "judgement": {
+   "gist": "an unengaged DEFFKOPTAS unit within 8\" of the enemy unit that ended a move: normal move of up to D6\" (up to 6\" if riled up)"
+  },
+  "source": {
+   "stratagem": "Whirligig Evasion",
+   "text": "WHEN: Your opponent’s Movement phase, when an enemy unit ends a move.\nTARGET: One friendly **unengaged DEFFKOPTAS** unit within 8\" of that enemy unit.\nEFFECT: Your unit can make a **normal move** of:\n- Up to D6\".\n- Or: If your unit is **riled up**, up to 6\"."
+  },
+  "key": "bcf17dcec2606d28"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Orks · Wurrband rule · Powers of da Waaagh!",
+  "judgement": {
+   "sumAtk": "ORKS PSYKER models’ [PSYCHIC] attacks: +1 S, and +1 S for every 5 models in this unit (or embarked within this model)"
+  },
+  "source": {
+   "rule": "Powers of da Waaagh!",
+   "text": "Friendly **ORKS PSYKER** models’ **[Psychic]** attacks have:\n- +1 **S**.\n- +1 **S** for every 5 models in this unit (or embarked within this model).\nFriendly **ORKS PSYKER** models have the following **psychic abilities**:\n**Roar of Mork (psychic level 1):** In your Movement phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- Select one enemy unit (excluding **MONSTER**/**VEHICLE** units) within 12\" of this unit. That enemy unit makes a **battle-shock roll**, with -1 from that **battle-shock roll** for every 10 models in this unit.\n**Visions of Violence (psychic level 1):** At the start of the Fight phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit has **Fights First**."
+  },
+  "key": "d64b6cb17d456b68"
+ },
+ {
+  "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Orks army rule · Da Boss",
+  "judgement": {
+   "sumOv": "Start of each round, if a model with this ability is your WARLORD: +1CP"
+  },
+  "source": {
+   "rule": "Da Boss",
+   "text": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.\n*GW rules site FAQ (CP Generated by a Warlord): you do not gain the 1CP while your **WARLORD** is destroyed.*"
+  },
+  "key": "f7f7199395ce11b7"
+ },
+ {
+  "next": "helper: an army rule summary of a faction with no list, approved before ee70581 with the same text and listed for the review (as result-admech admech-1221|helpers-army-rules)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Orks army rule · Waaagh!",
+  "judgement": {
+   "sumAtk": "If this unit is riled up: ranged attacks gain [ASSAULT]"
+  },
+  "source": {
+   "rule": "Waaagh!",
+   "text": "Friendly **ORKS** units with this ability can:\n- Re-roll **advance rolls**.\n- Become **riled up**, as stated in other rules.\nWhile a unit is **riled up**:\n- That unit has 5+ **InSv**.\n- That unit’s ranged attacks have **[ASSAULT]**.\n- When that unit is selected to make an **advance move**, that **advance move** does not prevent that unit from being **eligible to declare a charge**."
+  },
+  "key": "1f3aa48186613293"
+ },
+ {
+  "next": "helper: an army rule summary of a faction with no list, approved before ee70581 with the same text and listed for the review (as result-admech admech-1221|helpers-army-rules)",
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Orks army rule · Waaagh!",
+  "judgement": {
+   "sumDef": "If this unit is riled up: 5+ invulnerable save"
+  },
+  "source": {
+   "rule": "Waaagh!",
+   "text": "Friendly **ORKS** units with this ability can:\n- Re-roll **advance rolls**.\n- Become **riled up**, as stated in other rules.\nWhile a unit is **riled up**:\n- That unit has 5+ **InSv**.\n- That unit’s ranged attacks have **[ASSAULT]**.\n- When that unit is selected to make an **advance move**, that **advance move** does not prevent that unit from being **eligible to declare a charge**."
+  },
+  "key": "d6d8ae63bf8a2a95"
+ },
+ {
+  "next": "helper: an army rule summary of a faction with no list, approved before ee70581 with the same text and listed for the review (as result-admech admech-1221|helpers-army-rules)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Orks army rule · War Cry",
+  "judgement": {
+   "sumOv": "At the start of the Command phase, if used: friendly ORKS units with Waaagh! are riled up until the end of the next turn"
+  },
+  "source": {
+   "rule": "War Cry",
+   "text": "At the start of the Command phase, you can use this ability. If you do, friendly **ORKS** units with the **Waaagh!** ability are **riled up** until the end of the next turn."
+  },
+  "key": "cb13a4bdd2fcb47b"
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|newest-gw-text",
+  "where": "GW's newest Orks text (verify/sources/factions.json orks note)",
+  "decision": "GW publishes no Orks Faction Pack or update PDF: GW's downloads list (www.warhammer-community.com/api/search/downloads, Warhammer 40,000, English), read on 21 Dec 2026, has 36 documents and none for Orks (a search for “orks” and for “ork” returns none; verify/sources/gw-downloads.json, the baseline, has none either). GW's newest Orks text is its rules site's ORKS v1.7 FACTION UPDATES, “v1.7 - December 9, 2026, Codex: Orks” (verify/.cache/gw-site/orks-updates.txt, saved 13 Dec 2026), with its points page (verify/.cache/gw-site/orks.txt). Its two errata, Grot Shields (“When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following: Select one hit. End the attack sequence for that hit. Your GRETCHIN unit suffers one mortal wound. …”) and the Wreckas' Grab It EFFECT (“Change to: ‘Your unit can make a normal move of up to 6\", and must end that move within range of an objective. Your unit is not eligible to declare a charge or embark within a Transport until the end of the turn.’”), are already in Wahapedia's words (Wahapedia's errata boxes, verify/.cache/waha/orks.txt lines 235-242 and 344-351, the main text the same) and in the app's (restored as approved). So the datasheets and detachments are Wahapedia's Codex: Orks (counts as GW), the rules site's update over them; nothing on GW's rules site was fetched (its pages are saved by hand)."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|no-built-in-list",
+  "where": "Built-in list (none)",
+  "decision": "Two Orks lists exist, both test-only fixtures since the owner's clean wipe of 11 Dec 2026 (9dd06f7: “remove invalid lists in general actually”): Me shooty yer' booty (2070 pts at GW's 9 Dec points) and Simple but effective (2030), both over their Strike Force's 2000. As Purge goes the Foe (Adeptus Mechanicus, 2145 pts), neither becomes a built-in list; U w0t m8? became one only because it is within its limit (1995). No Orks export is in verify/sources/nr-json and git log has no other Orks list. The two are held in import-test 7b'''''''': recognised in full, refused only at values a rule changes (reader 2 and agree pending)."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|no-waiting-rule",
+  "where": "Other factions' rules that wait on the Orks catalogue (none)",
+  "decision": "No rule of another faction in the app names Orks: data.js has no **ORKS** or Faction: Orks outside the Orks rows and FACTIONS orks; Wahapedia's cached faction pages of the twelve other factions, GW's rules site pages and the 9 Dec Faction Packs have no ORKS rule (grep of verify/.cache/waha/*.txt, gw-site/*.txt and gw/eng_09-12_*.txt: only the Event Companion's base-size table and a line of Astra Militarum lore). So no allies allowance or detachment waits on it; the only change outside Orks for it is the in-app refusal list (“faction … is not in the app yet: the app imports … Necrons, Orks, Thousand Sons …”)."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|army-rules",
+  "where": "Army rules: Unstable Energies and Special Move Types added; Pulse Jet Move and [SUPA-HAZARDOUS] glossary restored",
+  "decision": "Before 11 Dec 2026 the app left Unstable Energies and Special Move Types out (no list used a PSYKER or an assault disembark move). The catalogue's Weirdboy and Wazdakka Gutsmek name Unstable Energies on their Rules line (Wahapedia's ARMY RULES), Wurrband's psychic abilities use psyker levels, and Blitz Brigade's Readied Brawlers uses an assault disembark move: both are added as army rules in Wahapedia's words (verify/.cache/waha/orks.txt lines 15-41), as the Dark Angels' Librarius and Special Move Types. Special Move Types' phases are verify/derive.js's reading (movement, charge; your turn). The glossary entries Pulse Jet Move (Wazdakka's Pulse Jet) and Supa-hazardous (Supa-glowy Fing's own definition, “[SUPA-HAZARDOUS]: Each time a unit is selected to shoot, …”) are restored as before 11 Dec 2026; verify/derive.js ruleSrcOf now finds the second by the enhancement that defines it, no list carrying it."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|ferocious-show-off",
+  "where": "Green Tide · Ferocious Show Off (hand detachmentTexts; deviations-texts)",
+  "decision": "Wahapedia prints “Ferocious Show-off 15 pts” (verify/.cache/waha/orks.txt line 112); GW's rules site points page (9 Dec 2026, GW's newest Orks text) prints “Ferocious Show Off” under GREEN TIDE's ENHANCEMENTS (verify/.cache/gw-site/orks.txt lines 517-518). The literal newest GW text: “Ferocious Show Off”, as Panoply of the Cursed Knights and Stave Abominus. No New Recruit export of the owner's shows its spelling."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|madcap-meks",
+  "where": "Madcap Meks · one stratagem, Vindictive Artillerists; Unpredictable Genius's table",
+  "decision": "Wahapedia's Madcap Meks prints its rule, its D6 table (UNPREDICTABLE GENIUS: 1 Dat’s Weird … 6 Runtified), then the stratagem VINDICTIVE ARTILLERISTS (1CP, “Madcap Meks Stratagem”) with no Stratagems heading, then Enhancements, and no other stratagem (verify/.cache/waha/orks.txt lines 390-422; the page's HTML the same). The literal reading: the detachment has one stratagem, Vindictive Artillerists, and its rule ends at the table (verify/from-json.js and verify/texts.js read a stratagem heading in the rule's part as a stratagem). The table is the rule's table, one row to a result, as Dread Mob's Try Dat Button! (hand file); every word Wahapedia's."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|rule-needs",
+  "where": "Green Tide · Mob-handed Brutality and Flyboyz · Skyborne Loons: needs (hand detachmentTexts)",
+  "decision": "Each rule's two bullets name two kinds of unit: “Friendly BOYZ units’ melee attacks have [Sustained Hits 1]. If a friendly ORKS INFANTRY unit made a charge move this turn, that unit’s melee attacks have [Lethal Hits: non-Monster/Vehicle].” and “Friendly ORKS AIRCRAFT units do not count towards … strategic reserves … While a friendly ORKS AIRCRAFT/DEFFKOPTAS unit is riled up, this unit’s ranged attacks have +1 to hit rolls.” verify/derive.js reads the first bullet's alone (BOYZ; ORKS AIRCRAFT). The rule's needs (whom its Applies to lists, its lines and “does nothing here” chip) is both bullets' units: ORKS INFANTRY (every BOYZ unit is one) and ORKS AIRCRAFT or DEFFKOPTAS. The boxes' own reach is unchanged (BOYZ; the Deffkoptas reached already)."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|name-keywords",
+  "where": "Name keywords (nameKeywordsFromLinks; deviations-keywords; keywordsNotReached DEFF DREAD)",
+  "decision": "Wahapedia's Codex: Orks pages print no name keyword (Boyz: “INFANTRY ; BATTLELINE ; EXPLOSIVES ; MOB”), while GW's rules name units by them (“friendly BOYZ units”, “SUPPORT: BOYZ, NOBZ” on GW's points page). As for the Dark Angels, each row gets the bold keywords Wahapedia links to its page (BOYZ, NOBZ, MEGANOBZ, KOMMANDOS, MEK GUNZ, …). Nineteen rows no linked word names have none, declared (verify/deviations-keywords.json, the Dark Angels' form); four of them have a New Recruit category in a test-only fixture (Big Mek Dakkarig, Killa Kans, Mozrog Skragbad, Wazdakka Gutsmek), not used (the catalogue takes name keywords from the app's lists only). DEFF DREAD, which Crazed Rampage names (“+3 to the result if your unit has DEFF DREAD”), reaches no row: keywordsNotReached, with why; the +3 is the stratagem's words, not counted."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|leader-lines",
+  "where": "Kill Kommanda and Kaptin's Hat · “LEADER: …” (builder.js)",
+  "decision": "Both enhancements' words open “**LEADER: KOMMANDOS**” / “**LEADER: FLASH GITZ**” (Wahapedia, verify/.cache/waha/orks.txt lines 288-289 and 324-325), and GW's rules site points page prints the same under each (“Kill Kommanda 20 pts LEADER:KOMMANDOS”, “Kaptin's Hat 35 pts LEADER:FLASH GITZ”, verify/.cache/gw-site/orks.txt). The literal reading: a bearer can be attached as a Leader to those units too. builder.js adds them to the bearer's Leader list (only an enhancement of the bearer's own selections, only for a Leader); no other faction's enhancement opens so. import-test: a Warboss with Kill Kommanda leading Kommandos built, without it refused (Core Rules 19.01)."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|dice-rules",
+  "where": "Orks dice-and-roll rules: what is counted, what is GW's words only",
+  "decision": "Waaagh! / War Cry / Da Boss (restored as approved). Try Dat Button! (restored as approved: one D6 or two D6, a pick of its table's results). Unpredictable Genius (Madcap Meks): only its result 4, Seekerz (“Those attacks have +1 to hit rolls”), is counted on this unit; result 1 (“The target unit has 4+ InSv until your unit has shot”) and 6 (“The target unit has -1 T …”) are the enemy target's, so not this unit's defence or profile (not counted; the 6 an enemy line), 2-3 (mortal wounds) and 5 (FLY, no cover) not counted. Temperamental Shokka: “On a 2-5, … +1 A” and “On a 6, … [Sustained Hits 2]” each its own box with its roll in GW's words, “On a 1, … [Torrent] … destroyed” not counted (before, reader 1 merged them into one box giving both). Powers of da Waaagh!: +1 S of [PSYCHIC] attacks counted, “+1 S for every 5 models in this unit (or embarked within this model)” not counted (a number of models no catalogue effect reads); the psychic abilities' psychic rolls (On a 1, battle-shocked) as GW's words. Fully Loaded Butchery (+2 A for each model embarked) likewise not counted. Mow ’Em Down: [CLEAVE 1] counted, the “Or: … +1 to the value of that [CLEAVE]” not counted; Close-Range Dakka not counted. Bomb Squig(s), Burna Bomb's mortal wounds, Flyin’ Headbutt's eight D6: GW's words (mortal wounds)."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|blitzboss",
+  "where": "Brute Bosses · Blitzboss (restored text; its box)",
+  "decision": "“WARBOSS model only. A TRANSPORT unit (excluding WALKER units) this unit is embarked within has: +2\" M. 5+ InSv.” Reader 1 read the 5+ InSv as the bearer's own When targeted line; it is the TRANSPORT's. Now listed not counted on the bearer (its words, “see the rule”), its sumDef saying whose it is."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|fixture-names",
+  "where": "New Recruit's names from the fixture exports",
+  "decision": "Unit and weapon names follow New Recruit. From the two fixture exports: “Deffkopta” and “Killa Kan” (GW's UNIT COMPOSITION's own model names, “3-6 Deffkopta models”, where the profile row is named “Deffkoptas”: verify/from-waha.js no longer renames a line to its profile's name when an export shows the line's own), “Twin Killsaw” (New Recruit's profile “Twin Killsaw (Displays of Savagery)” less the rule it names in brackets), and the Flash Gitz' model “Flash Gitz” (declared, verify/deviations-catalog.json). New Recruit holds the Flash Gitz' stats as one unit profile, “Flash Gitz”, where GW prints a Kaptin and a Flash Git profile of the same characteristics: builder.js counts it as each model's own profile by its line (only where every profile of the datasheet has the same characteristics)."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|cybork-boosta-markup",
+  "where": "Dread Mob · Cybork Boosta's markup",
+  "decision": "The text restored from before 11 Dec 2026 bolded “**BIG MEK/MEK** model only.” as one run; Wahapedia prints “**BIG MEK**/**MEK** model only.” (verify/.cache/waha/orks.txt line 437), two keywords. The app's markup follows Wahapedia's (the words unchanged), so builder.js reads either keyword: a Big Mek Dakkarig (BIG MEK) with Cybork Boosta in Me shooty yer' booty is recognised."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|datasheet-pages",
+  "where": "Wahapedia's datasheet pages: 24 cached (13 Dec 2026), 31 fetched (21 Dec 2026)",
+  "decision": "verify/.cache/waha/orks.html (the faction page) is of 13 Dec 2026, with 24 Orks datasheet pages; the other 31 the catalogue needs were fetched on 21 Dec 2026 as verify/fetch.sh does (wahapedia.ru, listed in verify/sources/waha-datasheets.txt). Wahapedia's index marks 12 Warhammer Legends (left out) and the Gargantuan Squiggoth “App. Orks (Forge World)”, which GW's rules site prices (“GARGANTUAN SQUIGGOTH”): kept, as the Necrons' Seraptek Heavy Construct."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/from-waha.js",
+  "change": "New Recruit's names from a fixture export: a line's own GW model name is kept where an export shows it (no rename to its profile's name: Deffkopta, Killa Kan), and a weapon's profile name without a trailing rule in brackets (“Twin Killsaw (Displays of Savagery)”). The other twelve catalogues' rows: identical with and without the change (from-waha.js run for each, outputs compared byte for byte)."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/waha-loadout.js",
+  "change": "WARGEAR OPTIONS forms read: “1 Kommando model can be equipped with 1 Burna.” (the models of a line by its name and “model”, up to that many), “Up to 2 Kommando models can each be equipped with 1 Kustom Shoota.”, “1 Tankbusta model can be equipped with one of the following:” with its alternatives. The other twelve catalogues' rows: identical with and without the change."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/from-json.js, verify/texts.js",
+  "change": "A stratagem heading in a detachment rule's part with no Stratagems heading before it (Wahapedia's Madcap Meks: Vindictive Artillerists) ends the rule and is a stratagem, in both readers of Wahapedia's faction page. The other twelve catalogues' outputs: identical (from-waha.js), texts.js: no other detachment changes (0 failures)."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/effects-extract.js",
+  "change": "Reader 1, Orks boxes only (BOXES and AGREE of every other source identical to 2558983, compared key by key): a state of more words (“While a unit is covered in Squigs, that unit's attacks have -1 to hit rolls”: foe defence); “While a wobbled unit is attacking, its targets have the benefit of cover …” after “That enemy unit has the ability below”: foe defence, any attack; “The target unit has …” (Unpredictable Genius): not this unit's defence or profile; a TRANSPORT the unit is embarked within (Blitzboss): not counted on the bearer; “This model can re-roll hit rolls” the bearer's own (Proper Killy); a roll result's “On a 2-5,” / “On a 6,” its own condition (Temperamental Shokka); a lead “When a friendly … unit is selected to make an advance/fall-back move:” its condition (only a lead naming two moves; Chaos Daemons' Shudderblink, “an advance move:”, unchanged, a finding left as it is); “select one enemy MONSTER/VEHICLE unit within 24\"” its target keywords (only with a distance; Dark Angels' Shattered Defences unchanged); a selected enemy unit's “(excluding …)” quoted; attacks on a busted unit that turn any attack; “[Psychic] attacks” the [PSYCHIC] weapons; not counted: “for every 5 models”, “for each model embarked”, a disembarking unit's attacks, weapons of a name the unit has none of (Super Runts); an example's end in brackets no effect (Mow ’Em Down)."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/coverage.js",
+  "change": "LC: the selected enemy unit's distance “select one enemy MONSTER/VEHICLE unit within 24\" of this unit” is its targetSelected condition's, as “select one visible enemy unit within 18\"” already was (one keyword pair with a slash, nothing looser)."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/defence.js",
+  "change": "D4: “The target unit has …” (the enemy unit this unit's attacks target, Unpredictable Genius) may be listed not counted on the attack side (its own quote, atk) instead of the defence side; no other sentence."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/derive.js",
+  "change": "ruleSrcOf: a glossary entry an enhancement's own words define (“**[SUPA-HAZARDOUS]:** Each time a unit is selected to shoot …”, Supa-glowy Fing) is that enhancement's, where no list's weapon carries it (texts.js ruleSrc)."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "builder.js",
+  "change": "(1) an enhancement whose words open “**LEADER: <units>**” (Kill Kommanda, Kaptin's Hat) adds those units to its bearer's Leader list; (2) a unit profile named for the datasheet (“Flash Gitz”) where the datasheet's profiles all have the same characteristics is each model's own profile by its loadout line. Neither applies to any other faction's data (no other enhancement opens “LEADER:”; the Flash Gitz' the only such profile met); build-parity reports."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/import-test.js",
+  "change": "Section 7: Orks no longer “not in the app yet” (IN_APP with Orks); the unread-enhancement check holds Orks to none; 7b'''''''': shooty and simple-but-effective recognised in full, refused only at values a rule changes; by hand: Ghazghkull Thraka not the Warlord (Supreme Commander), an unattached Mek (25.04), Kommandos with two Burnas refused and with one of each option built, Tankbustas with two Pulsa Rokkits refused and one built with its Pulsa Rokkit ability, a Warboss with and without Kill Kommanda leading Kommandos."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "data.js FACTIONS orks",
+  "change": "Restored from before ee70581 (army rules; Brute Bosses, Bully Boyz, Dread Mob, Runt Swarm, Shoota Boyz, Wreckas as approved) with the nine detachments the catalogue adds; new in data.js: Displays of Savagery's sumAtk, Proper Killy's, Brutal But Kunnin’'s and Targetin’ Squigs' sumAtk, Blitzboss's and Surly as a Squiggoth's sumDef, Surly's, Morgog’s Finkin’ Cap's and Kaptin’s Hat's sumOv, Cybork Boosta's sumSt (their boxes are placed now that the catalogue's rows are); the phases verify/derive.js reads for Waaagh!, Sneaky Little Gitz and Special Move Types; Cybork Boosta's markup (Wahapedia's)."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/sources/restrictions.json",
+  "change": "notRestrictions: Da Boss's two lines (a rule of play, its FAQ) and Skyborne Loons' “do not count towards the combined points value of your strategic reserves units” (a rule of play, not what the army includes)."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/deviations-*.json, verify/columns.json",
+  "change": "deviations-texts: Ferocious Show Off (2) and Unstable Energies' missing space (Wahapedia's typo); deviations-bases: Nazdreg, the Boyz' Nob, Warbuggies, Gunwagon (no guide row), Rukkatrukk Squigbuggies (the guide's singular); deviations-keywords: 19 rows with no name keyword; deviations-catalog: the Flash Gitz' New Recruit model name; columns.json: FACTIONS.detachments.rule sumFoe (Unpredictable Genius's enemy line)."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/columns.json (unstored)",
+  "change": "FACTIONS.detachments.stratagems.cpNote (Bully Boyz' Hulking Brutes, “+1CP Or: …”), BOXES riled (Zodgrod Wortsnagga's Super Runts, “This unit is riled up.”) and BOXES d.term (Wazdakka Gutsmek's Pulse Jet, “pulse jet move”) have values again with the Orks rows: their “unstored” entries (written when the lists left the app on 11 Dec 2026) are removed, so verify/derived-proof.js holds them to the script that derives them, as Adeptus Mechanicus did for its columns."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/bases.js",
+  "change": "A base declared where GW's guide has none (deviations-bases.json) may be written “Hull” where Wahapedia's datasheet prints “Use model” (no base): the Orks' Gunwagon, the form GW's guide prints for every Orks vehicle without a base. No other row is “Use model”."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/readings-gaps.json",
+  "change": "Blitzboss's “A TRANSPORT unit (excluding WALKER units) this unit is embarked within has: 5+ InSv.” recorded as a known gap (verify/readings.js --record): the defence is the TRANSPORT's, which no box of the bearer's counts (listed not counted)."
  }
 ]

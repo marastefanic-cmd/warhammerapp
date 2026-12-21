@@ -221,5 +221,11 @@
   "what": "composition Ironstrider Ballistarius (Twin cognis autocannon)",
   "reason": "The same: New Recruit’s entry for an Ironstrider Ballistarius with GW’s default twin cognis autocannon.",
   "evidence": "verify/.cache/waha/ds/adeptus-mechanicus_Ironstrider-Ballistarii.html: UNIT COMPOSITION “1-3 Ironstrider Ballistarii”; verify/sources/fixtures/nr-json/purge-goes-the-foe.json."
+ },
+ {
+  "datasheet": "orks/flash-gitz",
+  "what": "composition Flash Gitz",
+  "reason": "New Recruit names the Flash Git models “Flash Gitz” (its export's model entries and the unit's one profile, “Flash Gitz”); GW’s UNIT COMPOSITION names them Flash Git (the same 4-9 models). Model names follow New Recruit: the line's New Recruit name, beside GW's (the catalogue row's composition and loadout names).",
+  "evidence": "verify/.cache/waha/ds/orks_Flash-Gitz.html: UNIT COMPOSITION \"1 Kaptin model\", \"4-9 Flash Git models\"; verify/sources/fixtures/nr-json/shooty.json: Flash Gitz unit, \"model 9 Flash Gitz\", profile \"Flash Gitz\" (Unit)."
  }
 ]

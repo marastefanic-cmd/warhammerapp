@@ -1980,6 +1980,9 @@ function ruleSrcOf(D, key){
   for(const u of units){ const ws = [...new Set([].concat(u.ranged || [], u.melee || []).filter(w => (w.kw || []).some(x => al(x) === key)).map(w => w.name))];
     if(ws.length) return 'weapon ability of the ' + ws.join(', ') + ' (' + u.name + ')'; }
   for(const u of units) for(const ab of u.abilities || []) if([...String(ab.text || '').matchAll(/\*\*([^*]+)\*\*/g)].some(m => al(m[1]) === key)) return 'term in ' + ab.name + ' (' + u.name + ')';
+  // (a weapon ability an enhancement's own words define, "**[SUPA-HAZARDOUS]:** Each time a unit is selected to shoot, …" (Supa-glowy Fing,
+  // Shoota Boyz), where no list's weapon carries it from the enhancement: that enhancement)
+  for(const f of Object.values(D.factions || {})) for(const d of Object.values(f.detachments || {})) for(const e of d.enhancements || []) if([...String(e.text || '').matchAll(/\n\*\*\[([^\]*]+)\](?::\*\*|\*\*:)\s/g)].some(m => al(m[1]) === key)) return d.name + ' enhancement ' + e.name;
   return undefined;
 }
 module.exports = { plainHeads, ruleSrcOf, naOf, derive, ruleTables, readingsOf, vocab, tidyNeeds, READING_RULES, ckHash, timing, explicitTiming, stratNeeds, ruleNeeds, canonNeeds, OWNER_RULES, NOT_TIMING, MOMENT_RULES, ACTIVITY_RULES, USED_MODIFIERS, NEEDS_RULES, TAG_RULES, BONUS_RULES, DEF_RULES };

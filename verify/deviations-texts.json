@@ -994,5 +994,32 @@
   "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Archaeopter Fusilave, Archaeopter Stratoraptor – Core Abilities section",
   "reason": "GW's Faction Pack Adeptus Mechanicus 1.5 Rules Update “Archaeopter Fusilave, Archaeopter Stratoraptor – Core Abilities section / Remove 'Hover'.” is applied: Wahapedia's datasheets print no Hover (the update applied) and neither row has it, so no app text is left for the update to match.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 690-693; verify/.cache/waha/ds/adeptus-mechanicus_Archaeopter-Fusilave.html and adeptus-mechanicus_Archaeopter-Stratoraptor.html (CORE ABILITIES: Deadly Demise D3)."
+ },
+ {
+  "army": "orks",
+  "unit": "detachment:green-tide/enhancement:Ferocious Show-off",
+  "field": "missing",
+  "app": "",
+  "source": "Ferocious Show-off is in Wahapedia orks § Green Tide 1DP but not in the app",
+  "reason": "The enhancement’s name as GW prints it: GW’s rules site prices “Ferocious Show Off” (verify/.cache/gw-site/orks.txt lines 517-518, GREEN TIDE, ENHANCEMENTS, 9 Dec 2026, GW’s newest Orks text); Wahapedia prints “Ferocious Show-off”. GW wins (hand detachmentTexts), as Panoply of the Cursed Knights and Stave Abominus.",
+  "evidence": "verify/.cache/gw-site/orks.txt lines 517-518; verify/.cache/waha/orks.txt line 112."
+ },
+ {
+  "army": "orks",
+  "unit": "detachment:green-tide/enhancement:Ferocious Show Off",
+  "field": "name",
+  "app": "Ferocious Show Off",
+  "source": "not an enhancement of Green Tide in Wahapedia orks § Green Tide 1DP",
+  "reason": "The enhancement’s name as GW prints it: GW’s rules site prices “Ferocious Show Off” (verify/.cache/gw-site/orks.txt lines 517-518, GREEN TIDE, ENHANCEMENTS, 9 Dec 2026, GW’s newest Orks text); Wahapedia prints “Ferocious Show-off”. GW wins (hand detachmentTexts), as Panoply of the Cursed Knights and Stave Abominus.",
+  "evidence": "verify/.cache/gw-site/orks.txt lines 517-518; verify/.cache/waha/orks.txt line 112."
+ },
+ {
+  "army": "orks",
+  "unit": "armyRule:Unstable Energies",
+  "field": "text",
+  "app": "**ORKS PSYKER** units with this ability have a **psyker level** of 1 or higher, specified in that unit’s abilities. Each **psychic ability** has a **psychic level** of 1 or higher, specified in that ability’s name.\nIn a battle round, a friendly **ORKS PSYKER** unit can use a number of psychic abilities whose total **psychic level** does not exceed that **PSYKER** unit’s **psyker level**.\n**Example:** In a battle round, a **psyker level 3 PSYKER** unit could use three **psychic level 1** abilities, or one **psychic level 1** ability and one **psychic level 2** ability, or one **psychic level 3** ability.",
+  "source": "orks psyker units with this ability have a psyker level of 1 or higher, specified in that unit's abilities. each psychic ability has a psychic level of 1 or higher, specified in that ability's name. in a battle round, a friendly orks psyker unit can use a number of psychic abilities whose total psychic level does not exceed that psyker unit's psyker level. example: in a battle round, a psyker level 3 psyker unit could use three psychic level 1abilities, or one psychic level 1 ability and one psychic level 2 ability, or one psychic level 3 ability. | differs at \"…ould use three psychic level 1[ abilities, or one psychic level 1 abili…]\" vs source \"…ould use three psychic level 1[abilities, or one psychic level 1 abilit…]\"",
+  "reason": "Typo fixed: Wahapedia’s Orks army rules print “three **psychic level 1**abilities” with no space before “abilities” (verify/.cache/waha/orks.txt line 17); the app writes the space. The same rule’s sentence on Wahapedia’s Dark Angels page (Librarius) prints it with the space (verify/.cache/waha/dark-angels.txt line 25). No other word differs; no GW document in the cache prints the Orks rule.",
+  "evidence": "verify/.cache/waha/orks.txt line 17; verify/.cache/waha/dark-angels.txt line 25."
  }
 ]

@@ -1,0 +1,696 @@
+{
+ "_about": "What verify/from-waha.js orks cannot take from Wahapedia's pages as they are, each with its reason (docs/catalog.md). GW publishes no Orks Faction Pack; GW's newest Orks text is its rules site's Faction Updates v1.7 (9 Dec 2026, verify/.cache/gw-site/orks-updates.txt), whose two errata Wahapedia already prints. aiRead: the catalogue’s AI layers are written (ai: its rows’ summaries, its new detachments’ gists and summaries; AI text, each a review item).",
+ "detachmentTexts": {
+  "madcap-meks": [
+   {
+    "item": "rule:Unpredictable Genius",
+    "field": "table",
+    "to": [
+     [
+      "1",
+      "**Dat’s Weird:** The target unit has 4+ **InSv** until your unit has shot."
+     ],
+     [
+      "2–3",
+      "**Hop Splat:** Select one other enemy unit within 3\" of the target. That unit suffers D3 **mortal wounds**."
+     ],
+     [
+      "4",
+      "**Seekerz:** Those attacks have +1 to **hit rolls**."
+     ],
+     [
+      "5",
+      "**Lifted:** The target unit has **FLY**, and cannot have the **benefit of cover**, until your unit has shot."
+     ],
+     [
+      "6",
+      "**Runtified:** The target unit has -1 **T** until your unit has shot."
+     ]
+    ],
+    "why": "Layout: Wahapedia's Madcap Meks prints the rule's D6 table (UNPREDICTABLE GENIUS, D6 / RESULT, verify/.cache/waha/orks.txt lines 395-400) as a table, which its text runs together (“**1Dat’s Weird:**”); written as the rule's table, one row to a result, as Dread Mob's Try Dat Button! table (approved before 11 Dec 2026), the result in the first column, its words in the second. Every word Wahapedia's, nothing added."
+   },
+   {
+    "item": "rule:Unpredictable Genius",
+    "field": "text",
+    "from": "\nUNPREDICTABLE GENIUS\n**D6RESULT**\n**1Dat’s Weird:** The target unit has 4+ **InSv** until your unit has shot.\n**2-3Hop Splat:** Select one other enemy unit within 3\" of the target. That unit suffers D3 **mortal wounds**.\n**4Seekerz:** Those attacks have +1 to **hit rolls**.\n**5Lifted:** The target unit has **FLY**, and cannot have the **benefit of cover**, until your unit has shot.\n**6Runtified:** The target unit has -1 **T** until your unit has shot.",
+    "to": "",
+    "why": "The same table taken out of the rule's text (it is the rule's table, above)."
+   }
+  ],
+  "green-tide": [
+   {
+    "item": "enhancement:Ferocious Show-off",
+    "field": "name",
+    "from": "Ferocious Show-off",
+    "to": "Ferocious Show Off",
+    "why": "The enhancement's name as GW prints it on its rules site's points page (9 Dec 2026), the newest GW text: “Ferocious Show Off 15 pts” under GREEN TIDE's ENHANCEMENTS (verify/.cache/gw-site/orks.txt lines 517-518); Wahapedia prints “Ferocious Show-off” (verify/.cache/waha/orks.txt line 112). GW wins, as Panoply of the Cursed Knights (Chaos Knights) and Stave Abominus (Thousand Sons)."
+   },
+   {
+    "item": "rule:Mob-handed Brutality",
+    "field": "needs",
+    "to": {
+     "all": [
+      "Faction: Orks",
+      "Infantry"
+     ]
+    },
+    "why": "Who the rule reaches, by its words: “- Friendly BOYZ units’ melee attacks have [Sustained Hits 1]. - If a friendly ORKS INFANTRY unit made a charge move this turn, that unit’s melee attacks have [Lethal Hits: non-Monster/Vehicle].” (verify/.cache/waha/orks.txt lines 109-110): its two bullets' units, BOYZ and ORKS INFANTRY; every BOYZ unit is an ORKS INFANTRY unit (Boyz: INFANTRY, Faction ORKS), so ORKS INFANTRY. verify/derive.js reads the first bullet's alone (BOYZ)."
+   }
+  ],
+  "flyboyz": [
+   {
+    "item": "rule:Skyborne Loons",
+    "field": "needs",
+    "to": {
+     "all": [
+      "Faction: Orks"
+     ],
+     "any": [
+      "Aircraft",
+      "Deffkoptas"
+     ]
+    },
+    "why": "Who the rule reaches, by its words: “- Friendly ORKS AIRCRAFT units do not count towards the combined points value of your strategic reserves units. - While a friendly ORKS AIRCRAFT/DEFFKOPTAS unit is riled up, this unit’s ranged attacks have +1 to hit rolls.” (verify/.cache/waha/orks.txt lines 536-537): its two bullets' units, ORKS AIRCRAFT and ORKS AIRCRAFT/DEFFKOPTAS, so ORKS AIRCRAFT or DEFFKOPTAS units (the Deffkoptas are ORKS). verify/derive.js reads the first bullet's alone (ORKS AIRCRAFT)."
+   }
+  ]
+ },
+ "aiRead": true,
+ "ai": {
+  "datasheets": {
+   "orks/bannernob": {
+    "Waaagh! Banner": {
+     "sumSt": "This unit has +1 to Charge rolls",
+     "sumStOf": "148aff9f"
+    }
+   },
+   "orks/battlewagon": {
+    "Mobile Fortress": {
+     "sumDef": "Ranged attacks against this unit: −1 D",
+     "sumDefOf": "f7500cb9"
+    }
+   },
+   "orks/beastboss": {
+    "Dodge Dis!": {
+     "sumAtk": "This unit’s attacks: +1 to Hit rolls",
+     "sumAtkOf": "9d7c57be"
+    }
+   },
+   "orks/beastboss-on-squigosaur": {
+    "Boss of da Hunt": {
+     "sumDef": "Within 3\" of a BEAST SNAGGA unit (not MONSTER CHARACTER): Lone Operative",
+     "sumDefOf": "951ba989"
+    },
+    "Thundering Stampede": {
+     "sumSt": "BEAST SNAGGA units within 6\" of the Beastboss on Squigosaur: +1 to Charge rolls",
+     "sumStOf": "b74b4ba8"
+    }
+   },
+   "orks/big-mek": {
+    "More Dakka": {
+     "sumAtk": "Ranged attacks gain [IGNORES COVER]; if this unit is riled up, [SUSTAINED HITS 1] too",
+     "sumAtkOf": "37fca761"
+    }
+   },
+   "orks/big-mek-dakkarig": {
+    "Blitz Dem Gitz!": {
+     "sumAtk": "In your Shooting phase, vs non-MONSTER/VEHICLE: +6 A",
+     "sumAtkOf": "74cc90dd"
+    },
+    "Even More Dakka": {
+     "sumAtk": "If this unit is riled up: ranged attacks gain [SUSTAINED HITS 1]",
+     "sumAtkOf": "7fb021cc"
+    }
+   },
+   "orks/big-mek-in-mega-armour": {
+    "Fix Dat Armour Up": {
+     "sumOv": "In your Command phase, if used: this unit heals 3 wounds",
+     "sumOvOf": "fc4b4683"
+    },
+    "Kustom Force Field": {
+     "sumDef": "4+ invulnerable save against ranged attacks",
+     "sumDefOf": "e9dead84"
+    },
+    "More Dakka": {
+     "sumAtk": "Ranged attacks gain [IGNORES COVER]; if this unit is riled up, [SUSTAINED HITS 1] too",
+     "sumAtkOf": "37fca761"
+    }
+   },
+   "orks/big-mek-with-shokk-attack-gun": {
+    "Support Shokka": {
+     "sumDef": "While this model is within 3\" of an ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative",
+     "sumDefOf": "bd31f0b0"
+    },
+    "More Dakka": {
+     "sumAtk": "Ranged attacks gain [IGNORES COVER]; if this unit is riled up, [SUSTAINED HITS 1] too",
+     "sumAtkOf": "37fca761"
+    }
+   },
+   "orks/bigboss": {
+    "Sumfin’ to Prove": {
+     "sumAtk": "Melee attacks: +1 to Hit rolls",
+     "sumAtkOf": "233615bb"
+    }
+   },
+   "orks/biged-bossbunka": {
+    "Ramshackle Cover": {
+     "sumDef": "An attack against a unit not fully visible to the attacking model because of this unit: that unit has the benefit of cover",
+     "sumDefOf": "98abca7b"
+    },
+    "Fortification": {
+     "sumDef": "An enemy unit engaged only with FORTIFICATION units can be targeted by ranged attacks, at −1 to Hit rolls (not [CLOSE-QUARTERS] attacks); when it is selected to fall back, if not battle-shocked, its hazard rolls are passed",
+     "sumDefOf": "406c68e9"
+    }
+   },
+   "orks/boyz": {
+    "Ammo Runts": {
+     "sumOv": "In your Shooting phase, when this unit is selected to shoot, if used: +1 to Hit rolls with this unit’s ranged attacks",
+     "sumOvOf": "4967f30b",
+     "sumAtk": "once per battle, if used: +1 to Hit rolls with this unit’s ranged attacks",
+     "sumAtkOf": "4967f30b"
+    },
+    "Tide of Muscle": {
+     "sumAtk": "Fight phase, if this unit made a charge move this turn: melee attacks gain [LETHAL HITS]",
+     "sumAtkOf": "27b0743f"
+    }
+   },
+   "orks/breaka-boyz": {
+    "Bomb Squigs": {
+     "sumOv": "In your Movement phase, after a normal move, if used: roll one D6 for one visible enemy unit within 12\" of this unit: on a 3+, that unit suffers D3 mortal wounds",
+     "sumOvOf": "8c1d0c3b"
+    },
+    "Trophy Hunters": {
+     "sumSt": "This unit has +1 to Charge rolls",
+     "sumStOf": "148aff9f"
+    }
+   },
+   "orks/burna-bommer": {
+    "Burna Bomb": {
+     "sumAtk": "At the end of your opponent’s Fight phase, one visible enemy unit (not Lone Operative or MONSTER/VEHICLE) within 36\" of the Burna-bommer is selected; on a 2+ (one D6), ranged attacks vs it gain [IGNORES COVER] until the end of your next turn",
+     "sumAtkOf": "f33404f1"
+    }
+   },
+   "orks/dakkajet": {
+    "Strafing Run": {
+     "sumAtk": "In your Shooting phase, ranged attacks vs units that are not FLY units: +1 to Hit rolls",
+     "sumAtkOf": "21900b8b"
+    }
+   },
+   "orks/deff-dread": {
+    "Dread ’Ard": {
+     "sumDef": "Attacks against this unit: −1 D",
+     "sumDefOf": "fc545aa9"
+    }
+   },
+   "orks/deffkilla-wartrike": {
+    "Fuel-mixa Grot": {
+     "sumSt": "This unit has +1 to Advance rolls",
+     "sumStOf": "2043f15f"
+    }
+   },
+   "orks/deffkoptas": {
+    "Deff from Above": {
+     "sumAtk": "If this unit made an ingress move this turn: +1 to Hit rolls with ranged attacks",
+     "sumAtkOf": "50bb03d5"
+    }
+   },
+   "orks/flash-gitz": {
+    "Finderz Keeperz": {
+     "sumAtk": "Ranged attacks, if this unit or the target is on an objective: +1 AP",
+     "sumAtkOf": "e7a1a197"
+    }
+   },
+   "orks/ghazghkull-thraka": {
+    "Makari, Hoist Dat Banner!": {
+     "sumOv": "In your Movement phase, if used: up to as many friendly ORKS units as the battle round number are riled up until the start of your next turn",
+     "sumOvOf": "bccdde03"
+    },
+    "Da Grand Warlord’s Ladz": {
+     "sumDef": "Within 3\" of another ORKS INFANTRY unit: Lone Operative",
+     "sumDefOf": "b7669049"
+    },
+    "Prophet of da Great Waaagh!": {
+     "sumAtk": "Within 6\" of Ghazghkull Thraka: +1 to Hit rolls and +1 to Wound rolls in melee",
+     "sumAtkOf": "86a5e4c3"
+    }
+   },
+   "orks/gorkanaut": {
+    "Big an’ Stompy": {
+     "sumAtk": "Melee attacks: re-roll Hit rolls of 1",
+     "sumAtkOf": "ab8c57c9"
+    }
+   },
+   "orks/gunwagon": {
+    "Mobile Arsenal": {
+     "sumAtk": "In your Shooting phase: re-roll Hit rolls of 1 with ranged attacks",
+     "sumAtkOf": "7b80486b"
+    }
+   },
+   "orks/hunta-rig": {
+    "Fully Loaded Butchery": {
+     "sumAtk": "This unit’s Butcha Boyz weapon has +2 A for each model embarked within this unit (to a maximum of +22 A)",
+     "sumAtkOf": "8343e8b0"
+    }
+   },
+   "orks/kill-rig": {
+    "Warpath": {
+     "sumAtk": "Fight phase, when selected to fight, if not battle-shocked and you make a psychic roll: melee attacks have [LETHAL HITS] and [PSYCHIC] (on a 1, this unit is battle-shocked)",
+     "sumAtkOf": "f7a660a8"
+    },
+    "Beastscent": {
+     "sumAtk": "When a unit disembarks from this unit in your Movement phase, if this unit is not battle-shocked and you make a psychic roll: that disembarking unit’s attacks vs MONSTER/VEHICLE units +1 to Wound rolls until the end of the turn (on a 1, this unit is battle-shocked)",
+     "sumAtkOf": "3750915a"
+    }
+   },
+   "orks/killa-kans": {
+    "Spiteful Power Trip": {
+     "sumAtk": "vs units with no models of T 7+: +1 to Hit rolls",
+     "sumAtkOf": "b841a494"
+    }
+   },
+   "orks/kommandos": {
+    "Bomb Squig": {
+     "sumOv": "In your Movement phase, after a normal move, if used: roll one D6 for one visible enemy unit within 12\" of this unit: on a 3+, that unit suffers D3 mortal wounds",
+     "sumOvOf": "8c03f9f2"
+    },
+    "Taktikal Know-wotz": {
+     "sumOv": "In the Declare Battle Formations step, if used: split this unit into two units, each of starting strength 5; one has Bomb Squig, the other Found ’Em!",
+     "sumOvOf": "27545706"
+    },
+    "Nowhere to Hide": {
+     "sumAtk": "Attacks vs a hidden unit: +1 to Hit rolls",
+     "sumAtkOf": "f0e48fce"
+    }
+   },
+   "orks/meganobz": {
+    "Arrogant Invulnerability": {
+     "sumDef": "attacks against this unit get −1 AP",
+     "sumDefOf": "07cfa46d"
+    },
+    "Krumpin’ Time": {
+     "sumAtk": "Fight phase, if this unit is riled up: +1 to Hit rolls",
+     "sumAtkOf": "0ad3bcc2"
+    }
+   },
+   "orks/mek": {
+    "Kustom Dakka": {
+     "sumAtk": "This unit’s ranged attacks have [IGNORES COVER]",
+     "sumAtkOf": "7de02f42"
+    },
+    "Clever Know-wotz": {
+     "sumAtk": "If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3\", not AIRCRAFT/TITANIC): +1 to Hit rolls",
+     "sumAtkOf": "e560cd58"
+    }
+   },
+   "orks/mek-gunz": {
+    "Madcap Artillery": {
+     "sumFoe": "After the Mek Gunz shoot in your Shooting phase, if all ranged weapons of each Mek Gunz model are the same: one enemy unit they hit has, until the start of your next turn, −1 Ld (Kustom Mega-kannons) or −2\" Move (Smasha Guns)",
+     "sumFoeOf": "9e2ab4fc",
+     "sumDef": "After the Mek Gunz shoot in your Shooting phase, if all ranged weapons of each Mek Gunz model are Bubblechukkas: one enemy unit they hit is wobbled until the start of your next turn; its targets have the benefit of cover against its attacks",
+     "sumDefOf": "9e2ab4fc"
+    }
+   },
+   "orks/morkanaut": {
+    "Big an’ Shooty": {
+     "sumAtk": "In your Shooting phase: re-roll Hit rolls of 1 with ranged attacks",
+     "sumAtkOf": "7b80486b"
+    }
+   },
+   "orks/mozrog-skragbad": {
+    "Beast Snagga Following": {
+     "sumDef": "Within 3\" of a BEAST SNAGGA unit (not MONSTER CHARACTER): Lone Operative",
+     "sumDefOf": "951ba989"
+    },
+    "One Last Kill": {
+     "sumDef": "Fight phase, if this model is destroyed and this unit has not been selected to fight: on a 2+ it stays until this unit has fought or the phase ends",
+     "sumDefOf": "0bf404d3"
+    },
+    "Da Bigger Dey Iz…": {
+     "sumAtk": "vs MONSTER/VEHICLE: re-roll Wound rolls in melee",
+     "sumAtkOf": "0a95c35b"
+    }
+   },
+   "orks/nazdreg": {
+    "Nazdreg’s Know-wotz": {
+     "sumAtk": "This unit’s ranged attacks have [IGNORES COVER]",
+     "sumAtkOf": "15e00f13"
+    }
+   },
+   "orks/nobz": {
+    "Ammo Runts": {
+     "sumOv": "In your Shooting phase, when this unit is selected to shoot, if used: +1 to Hit rolls with this unit’s ranged attacks",
+     "sumOvOf": "4967f30b",
+     "sumAtk": "once per battle, if used: +1 to Hit rolls with this unit’s ranged attacks",
+     "sumAtkOf": "4967f30b"
+    },
+    "Paired Krumpas": {
+     "sumAtk": "This model’s Kustom Krumpa: re-roll Hit rolls and Wound rolls",
+     "sumAtkOf": "2ed08b87"
+    }
+   },
+   "orks/painboss": {
+    "Push Dat Bit Back In": {
+     "sumOv": "In your Command phase: one friendly BEAST SNAGGA unit within 6\" of this unit heals 3 wounds",
+     "sumOvOf": "c0e69a21"
+    },
+    "Runnin’ wiv da Herd": {
+     "sumSt": "While this model is attached to a MOUNTED unit: it has +4\" Move, MOBILE and MOUNTED, and does not have INFANTRY",
+     "sumStOf": "169643de"
+    },
+    "Hardy Bioniks": {
+     "sumDef": "Attacks against this unit with S greater than its T: −1 to Wound rolls",
+     "sumDefOf": "15a3c4f8"
+    }
+   },
+   "orks/painboy": {
+    "Catch Dat Red Bit": {
+     "sumOv": "When this model uses its Crude Surgery ability, if used: add D3 to the number of wounds healed",
+     "sumOvOf": "d349061e"
+    }
+   },
+   "orks/rukkatrukk-squigbuggies": {
+    "Squig Barrage": {
+     "sumDef": "After the Rukkatrukk Squigbuggies shoot in your Shooting phase, one enemy unit (not MONSTER/VEHICLE) hit by their Squig Launchas is covered in Squigs until the start of your next turn: that unit’s attacks have −1 to Hit rolls",
+     "sumDefOf": "54db1f07"
+    }
+   },
+   "orks/squighog-boyz": {
+    "Bomb Squig": {
+     "sumOv": "In your Movement phase, after a normal move, if used: roll one D6 for one visible enemy unit within 12\" of this unit: on a 3+, that unit suffers D3 mortal wounds",
+     "sumOvOf": "8c03f9f2"
+    },
+    "Brutal Impact": {
+     "sumAtk": "If this unit made a charge move this turn: this unit’s attacks +1 D",
+     "sumAtkOf": "27a9e0f6"
+    }
+   },
+   "orks/stormboyz": {
+    "Rokkit Charge": {
+     "sumAtk": "If used when this unit is selected to fight after a charge move this turn: melee attacks +1 A and +1 S, and [HAZARDOUS]",
+     "sumAtkOf": "bee8f95e"
+    }
+   },
+   "orks/tankbustas": {
+    "Pulsa Rokkit": {
+     "sumOv": "In your Shooting phase, when this unit is selected to shoot, if used: select one enemy MONSTER/VEHICLE unit within 24\"; this unit’s attacks that target it have +1 AP and [LETHAL HITS]",
+     "sumOvOf": "4653840d",
+     "sumAtk": "Once per battle, if used when this unit is selected to shoot: its attacks that target the one enemy MONSTER/VEHICLE unit within 24\" it selects have +1 AP and [LETHAL HITS]",
+     "sumAtkOf": "4653840d"
+    },
+    "Bomb Squigs": {
+     "sumOv": "In your Movement phase, after a normal move, if used: roll one D6 for one visible enemy unit within 12\" of this unit: on a 3+, that unit suffers D3 mortal wounds",
+     "sumOvOf": "8c1d0c3b"
+    }
+   },
+   "orks/warbikers": {
+    "High-speed Carnage": {
+     "sumAtk": "If this unit made a charge move this turn: melee attacks +1 S and +1 D",
+     "sumAtkOf": "87061aba"
+    }
+   },
+   "orks/warboss": {
+    "Boss’ Ammo Runt": {
+     "sumOv": "In your Shooting phase, when this unit is selected to shoot, if used: +1 to Hit rolls with this model’s ranged attacks",
+     "sumOvOf": "f4b52a7a",
+     "sumAtk": "once per battle, if used: +1 to Hit rolls with this model’s ranged attacks",
+     "sumAtkOf": "f4b52a7a"
+    },
+    "Might Is Right": {
+     "sumAtk": "If this unit made a charge move this turn: this model’s melee attacks +3 A and +2 S",
+     "sumAtkOf": "40005e0c"
+    }
+   },
+   "orks/wartrakks": {
+    "Speednob Support": {
+     "sumDef": "While each model in this unit is within 3\" of a friendly SPEED FREEKS unit (not WARTRAKK units): Lone Operative",
+     "sumDefOf": "da87681e"
+    },
+    "Bust ’Em": {
+     "sumAtk": "After the Wartrakks shoot in your Shooting phase, one enemy unit they hit is busted until the end of the turn: friendly SPEED FREEKS units’ attacks vs it gain [LETHAL HITS]",
+     "sumAtkOf": "269dce4b"
+    }
+   },
+   "orks/wazbom-blastajet": {
+    "Blastajet Force Field": {
+     "sumDef": "Models in this unit have a 5+ invulnerable save and do not have SMOKE",
+     "sumDefOf": "5646b514"
+    },
+    "Go fer da Weak Spot": {
+     "sumAtk": "In your Shooting phase, ranged attacks vs MONSTER/VEHICLE units: +1 to Wound rolls",
+     "sumAtkOf": "793aee3e"
+    }
+   },
+   "orks/wazdakka-gutsmek": {
+    "Pulse Jet": {
+     "sumDef": "If Full Throttle picked Pulse Jet and this unit made a pulse jet move: −1 to Hit rolls vs attacks on this unit until the start of your next turn",
+     "sumDefOf": "e266e544"
+    }
+   },
+   "orks/weirdboy": {
+    "Warpath": {
+     "sumAtk": "Fight phase, when selected to fight, if not battle-shocked and you make a psychic roll: melee attacks re-roll Wound rolls of 1 and have [PSYCHIC] (on a 1, this unit is battle-shocked)",
+     "sumAtkOf": "23e1aaf9"
+    }
+   },
+   "orks/zodgrod-wortsnagga": {
+    "Super Runts": {
+     "sumAtk": "This unit is riled up; its Scavenged Shivs weapons (the Gretchin Zodgrod Wortsnagga leads) have +1 A, WS and S",
+     "sumAtkOf": "b65d65b6"
+    }
+   }
+  },
+  "detachments": {
+   "war-horde": {
+    "rules": {
+     "Get Stuck In": {
+      "sumAtk": "ORKS units’ melee attacks gain [SUSTAINED HITS 1]",
+      "sumAtkOf": "b4e73c33"
+     }
+    },
+    "enhancements": {
+     "Headwoppa’s Killchoppa": {
+      "sumAtk": "If the bearer’s unit made a charge move this turn: the bearer’s melee attacks +1 AP",
+      "sumAtkOf": "c965af8e"
+     },
+     "Da Boss is Watchin’": {
+      "sumOv": "Once per battle, in your Movement phase, if used: the bearer’s unit is riled up until the start of your next turn",
+      "sumOvOf": "df806373"
+     },
+     "Follow Me Ladz": {
+      "sumSt": "The bearer’s unit has +2\" Move",
+      "sumStOf": "f1a8fdd3"
+     }
+    },
+    "stratagems": {
+     "Breakin’ Heads": {
+      "gist": "an attached ORKS INFANTRY unit that became battle-shocked suffers D3 mortal wounds and is no longer battle-shocked",
+      "gistOf": "7a31ce90"
+     },
+     "Hit ’Em Harder": {
+      "gist": "ORKS unit: melee attacks gain [LETHAL HITS]",
+      "gistOf": "a513b0b6"
+     },
+     "Orks Is Never Beaten": {
+      "gist": "when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+1 if this unit is riled up) until this unit has fought or the phase ends",
+      "gistOf": "ff252f09"
+     },
+     "Mow ’Em Down": {
+      "gist": "an ORKS VEHICLE unit (not WALKER) that made a charge move: melee attacks gain [CLEAVE 1], or +1 to the value of a [CLEAVE] they already have",
+      "gistOf": "cb434df3"
+     },
+     "Fungus-Fuel Injection": {
+      "gist": "an ORKS MOUNTED/VEHICLE unit selected to move: +2\" Move",
+      "gistOf": "fb9e2724"
+     },
+     "Close-Range Dakka": {
+      "gist": "ORKS unit: ranged attacks gain [RAPID FIRE 1], or +1 to the value of a [RAPID FIRE] they already have",
+      "gistOf": "8fa64b2f"
+     }
+    }
+   },
+   "green-tide": {
+    "rules": {
+     "Mob-handed Brutality": {
+      "sumAtk": "BOYZ units’ melee attacks gain [SUSTAINED HITS 1]; an ORKS INFANTRY unit that made a charge move this turn: melee attacks gain [LETHAL HITS] vs non-MONSTER/VEHICLE units",
+      "sumAtkOf": "760894ec"
+     }
+    },
+    "enhancements": {
+     "Ferocious Show Off": {
+      "sumAtk": "The bearer’s melee attacks: +1 A, or +2 A if its unit has 11+ models",
+      "sumAtkOf": "47efac3c"
+     }
+    },
+    "stratagems": {
+     "Unbridled Carnage": {
+      "gist": "a BOYZ unit that made a charge move this turn: melee attacks +1 A",
+      "gistOf": "95858b68"
+     },
+     "Mob Mentality": {
+      "gist": "an ORKS INFANTRY unit of 13+ models: one visible friendly ORKS unit within 12\" of it automatically passes its battle-shock rolls",
+      "gistOf": "2c8c4219"
+     },
+     "’Ere We Go": {
+      "gist": "a BEAST SNAGGA BOYZ/BOYZ unit selected to move: +2 to Advance rolls",
+      "gistOf": "5d7ed9c2"
+     }
+    }
+   },
+   "taktikal-brigade": {
+    "enhancements": {
+     "Kill Kommanda": {
+      "sumOv": "While the bearer is part of an attached unit: the bearer has Infiltrators and Stealth",
+      "sumOvOf": "df2a4795"
+     },
+     "Throat-slittas": {
+      "sumAtk": "This unit’s melee attacks gain [LETHAL HITS] vs non-MONSTER/VEHICLE units",
+      "sumAtkOf": "20a89c88"
+     }
+    },
+    "stratagems": {
+     "Dubious Restraint": {
+      "gist": "a BOYZ/KOMMANDOS/STORMBOYZ unit: one objective it is controlling is secured",
+      "gistOf": "9c81eb9a"
+     },
+     "Mind Mostly on the Mission": {
+      "gist": "a BOYZ/KOMMANDOS/STORMBOYZ unit’s advance/fall-back move does not stop it being eligible to start an action",
+      "gistOf": "ca982afe"
+     },
+     "While Their Backs Are Turned": {
+      "gist": "an unengaged BOYZ/KOMMANDOS/STORMBOYZ unit that was engaged at the start of the phase: normal move of up to 6\"",
+      "gistOf": "eee84441"
+     }
+    }
+   },
+   "da-big-hunt": {
+    "rules": {
+     "Da Hunt is On": {
+      "sumAtk": "BEAST SNAGGA units’ attacks vs MONSTER/VEHICLE units: +1 AP",
+      "sumAtkOf": "5469e598"
+     }
+    },
+    "enhancements": {
+     "It Came from da Drops": {
+      "sumSt": "The bearer has +1 T",
+      "sumStOf": "dda7de34"
+     }
+    },
+    "stratagems": {
+     "Where D’Ya Fink You’Re Going?": {
+      "gist": "an enemy unit engaged with this BEAST SNAGGA unit that falls back must use desperate escape; a MONSTER/VEHICLE one makes three extra hazard rolls for each BEAST SNAGGA unit it is engaged with (−1 to them if it is battle-shocked)",
+      "gistOf": "70a95bad"
+     },
+     "Goaded into Action": {
+      "gist": "an unengaged BEAST SNAGGA unit that lost a wound to those attacks: surge move of up to D6\" (re-roll the D6 if riled up)",
+      "gistOf": "f024c3fc"
+     },
+     "Instinctive Hunters": {
+      "gist": "an unengaged BEAST SNAGGA unit within 6\" of a battlefield edge: placed in strategic reserves",
+      "gistOf": "e0f82191"
+     }
+    }
+   },
+   "madcap-meks": {
+    "rules": {
+     "Unpredictable Genius": {
+      "sumAtk": "In your Shooting phase, when all of this unit’s ranged attacks target one enemy unit: roll one D6, each result with its own rule (1: the target unit has 4+ InSv until your unit has shot; the others: see the rule)\n4 ⇒ In your Shooting phase, when all of this unit’s ranged attacks target one enemy unit and its D6 is a 4 (Seekerz): those attacks have +1 to Hit rolls",
+      "sumAtkOf": "7dcad1ff",
+      "sumFoe": "On a 6 (Runtified) of the shooting unit’s Unpredictable Genius D6: the target unit has −1 T until that unit has shot",
+      "sumFoeOf": "7dcad1ff"
+     }
+    },
+    "enhancements": {
+     "Temperamental Shokka": {
+      "sumAtk": "If you roll one D6 when this unit is selected to shoot: on a 2-5, this model’s Shokk Attack Gun +1 A; on a 6, it gains [SUSTAINED HITS 2]; on a 1, see the rule",
+      "sumAtkOf": "683683b7"
+     }
+    },
+    "stratagems": {
+     "Vindictive Artillerists": {
+      "gist": "MEK GUNZ: ranged attacks gain [LETHAL HITS], or [SUSTAINED HITS 1], or [HAZARDOUS], [LETHAL HITS] and [SUSTAINED HITS 1]",
+      "gistOf": "c8295186"
+     }
+    }
+   },
+   "blitz-brigade": {
+    "enhancements": {
+     "Targetin’ Gizmos": {
+      "sumAtk": "While a BIG MEK model is embarked within this unit: ranged attacks gain [IGNORES COVER], and [SUSTAINED HITS 1] if this unit is riled up",
+      "sumAtkOf": "b52cda5f"
+     }
+    },
+    "stratagems": {
+     "Keep It Runnin’": {
+      "gist": "an unengaged ORKS INFANTRY unit that was eligible to fight, wholly within 6\" of a TRANSPORT it can embark within, embarks within it",
+      "gistOf": "0c0c1cfe"
+     },
+     "Readied Brawlers": {
+      "gist": "a WAGON unit that ends a normal move: units embarked within it can make an assault disembark move",
+      "gistOf": "ead09c4d"
+     },
+     "Impending Krunch": {
+      "gist": "a WAGON unit that ends a charge move: each enemy unit engaged with it makes a battle-shock roll at −1",
+      "gistOf": "05902de3"
+     }
+    }
+   },
+   "kult-of-speed": {
+    "rules": {
+     "Adrenaline Junkies": {
+      "sumAtk": "When a SPEED FREEKS unit is selected to make an advance/fall-back move: its ranged attacks gain [ASSAULT] until the end of the turn",
+      "sumAtkOf": "2d4a3bae"
+     }
+    },
+    "enhancements": {
+     "Smoky Gubbinz": {
+      "sumDef": "An attack against a unit not fully visible to the attacking model because of a model in this unit: that unit has the benefit of cover",
+      "sumDefOf": "40e924e5"
+     }
+    },
+    "stratagems": {
+     "Delicious Eating Squigs": {
+      "gist": "any number of friendly ORKS INFANTRY units within 3\" of this RUKKATRUKK SQUIGBUGGIES unit each heal 3 wounds",
+      "gistOf": "0cd99b3e"
+     },
+     "Dakkastorm": {
+      "gist": "SPEED FREEKS: ranged attacks gain [SUSTAINED HITS 1]",
+      "gistOf": "ce736c74"
+     },
+     "Speediest Freeks": {
+      "gist": "when targeted: ranged attacks against this SPEED FREEKS unit fail on an unmodified Hit roll of 1-3",
+      "gistOf": "b6a3516f"
+     }
+    }
+   },
+   "flyboyz": {
+    "rules": {
+     "Skyborne Loons": {
+      "sumAtk": "While an ORKS AIRCRAFT/DEFFKOPTAS unit is riled up: its ranged attacks +1 to Hit rolls",
+      "sumAtkOf": "68354e51"
+     }
+    },
+    "stratagems": {
+     "Flyin’ Headbutt": {
+      "gist": "a destroyed ORKS AIRCRAFT unit loses Deadly Demise; roll eight D6 for one enemy unit within 12\": 1 mortal wound for each 4+; then the unit is removed",
+      "gistOf": "74752818"
+     },
+     "Long, Uncontrolled Bursts": {
+      "gist": "ORKS AIRCRAFT/DEFFKOPTAS: ranged attacks vs FLY units can re-roll Hit rolls",
+      "gistOf": "037a50b2"
+     },
+     "Whirligig Evasion": {
+      "gist": "an unengaged DEFFKOPTAS unit within 8\" of the enemy unit that ended a move: normal move of up to D6\" (up to 6\" if riled up)",
+      "gistOf": "40ead7ad"
+     }
+    }
+   },
+   "wurrband": {
+    "rules": {
+     "Powers of da Waaagh!": {
+      "sumAtk": "ORKS PSYKER models’ [PSYCHIC] attacks: +1 S, and +1 S for every 5 models in this unit (or embarked within this model)",
+      "sumAtkOf": "d478ad91"
+     }
+    }
+   }
+  }
+ }
+}

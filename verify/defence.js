@@ -112,6 +112,9 @@ stats.boxes = nBox; stats.notCounted = nDnc;
       const ctx = X.DEFENCE.some(re => re.test(s)) || X.DEF_CTX.some(re => re.test(s));
       const said = only.length || (ctx && X.findDf(s).df.length) || Object.values(E.DNC).some(r => r.pats.some(re => re.test(s)));
       if(!said) continue; n++;
+      // (the save of the enemy unit this unit's attacks target, "**Dat’s Weird:** The target unit has 4+ **InSv** until your unit has shot."
+      // (the Orks' Unpredictable Genius): no defence of this unit's; listed not counted on the attack side, the words themselves)
+      if(/^(?:[^:"]{1,40}:\s+)?the target unit has\b/.test(s) && (o.nc || []).some(x => x.atk && s.includes(E.norm(x.quote).replace(/\s*\.\s*$/, '')))) continue;
       if(!qs.some(q => q.includes(s.replace(/\s*\.\s*$/, ''))) && !ncs.includes(s)) fail('D4', key + ' ' + src.name, 'a defence or its words in “' + u.s.slice(0, 90) + '” is in no defence box and not listed as not counted'); } }
   stats.sentences = n; }
 

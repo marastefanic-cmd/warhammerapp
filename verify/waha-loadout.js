@@ -227,6 +227,11 @@ module.exports = function read(sheet, rows, opts) {
       // the footnote "* That model’s galvanic rifle cannot be replaced.": an addition for a model that has that item after its swaps, need, the
       // footnote what need holds; read only with that footnote below it, keptStar)
       if ((m = /^(\d+) (.+?) equipped with (?:an? |1 )(.+?) can be equipped with (.+)$/.exec(t)) && !/ or can /.test(t) && lineFor(m[2]).length) { push(adds, { who: m[2], not: [], need: [itemName(m[3])], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t, starKeeps: itemName(m[3]) }); continue; }
+      // ("1 Kommando model can be equipped with 1 Burna.", "1 Tankbusta model can be equipped with one of the following:", the Orks' Kommandos and
+      // Tankbustas: the models of that line by their name and "model"; "Up to 2 Kommando models can each be equipped with 1 Kustom Shoota.":
+      // up to that many of them, one each)
+      if ((m = /^(\d+) (.+?) model can be equipped with (.+)$/.exec(t)) && !/ or can | equipped with .+ can be equipped /.test(t) && lineFor(m[2]).length) { push(adds, { who: m[2], not: [], to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
+      if ((m = /^Up to (\d+|two|three|four|five) (.+?) models can each be equipped with (.+)$/.exec(t)) && !/ or can /.test(t) && lineFor(m[2]).length) { push(adds, { who: m[2], not: [], to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: NUM[m[1]] || +m[1] }, text: t }); continue; }
       if ((m = /^(\d+) (.+?)(?: (?:that is )?not equipped with (?:an?|1) (.+?))? can be equipped with (.+)$/.exec(t)) && !/ or can /.test(t)) { push(adds, { who: m[2] === 'model' ? 'model' : m[2], not: m[3] ? [itemName(m[3])] : [], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
       // ("1 Tzaangor not equipped with a herd banner can be equipped with 1 brayhorn.": "that is" is optional)
       // ("This model can be equipped with 1 havoc launcher or can replace 1 combi-bolter with 1 havoc launcher.": the add or the swap, one of

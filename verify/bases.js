@@ -83,7 +83,8 @@ for (const { a, u, row, n, sid: sid0 } of each) (() => {
       // (no guide row to compare with: the app's base must still be written as the guide writes its bases)
       if (!FORM.test(String(app || ''))) fail(where, 'base "' + app + '" is not in a form GW’s guide prints (e.g. "40mm", "170×109mm Oval", "Hull")');
       // (Wahapedia prints an oval base without the word: "⌀75 x 42mm" for GW's "75×42mm Oval")
-      if (!dev.waha || w !== String(dev.app).replace(/ Oval$/, '')) fail(where, DEVF + ': Wahapedia’s datasheet (' + (dev.waha || 'none named') + ') has ' + w + ', the declaration ' + dev.app);
+      // (and its "Use model", no base, the word GW's guide prints for a model without one: "Hull" (the Orks' Gunwagon))
+      if (!dev.waha || (w !== String(dev.app).replace(/ Oval$/, '') && !(w === 'Use model' && dev.app === 'Hull'))) fail(where, DEVF + ': Wahapedia’s datasheet (' + (dev.waha || 'none named') + ') has ' + w + ', the declaration ' + dev.app);
     }
     return;
   }

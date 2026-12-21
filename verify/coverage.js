@@ -235,7 +235,8 @@ function gaps(b, src, side, others, ctx){
     if(/\bselect one objective marker $/.test(words.slice(Math.max(0, m.index - 30), m.index))) continue;
     // (where the unit it selects must be, "select one visible enemy unit within 18" of this unit" (Divinator-class Auspexes): the selected target's,
     // its targetSelected condition)
-    if(S.ids.has('targetSelected') && /\bselect (?:one|up to one) (?:visible )?enemy (?:[a-z]+ )?unit $/.test(words.slice(Math.max(0, m.index - 45), m.index))) continue;
+    // (and its keywords, one of two: "select one enemy MONSTER/VEHICLE unit within 24" of this unit" (Pulsa Rokkit))
+    if(S.ids.has('targetSelected') && /\bselect (?:one|up to one) (?:visible )?enemy (?:[a-z]+(?:\/[a-z]+)? )?unit $/.test(words.slice(Math.max(0, m.index - 45), m.index))) continue;
     // (and where the enemy unit whose attacks a foe box makes worse must be, "select one enemy VEHICLE unit within 12" of and visible to the bearer"
     // (Lord of Machines): which unit, not a condition of its attacks)
     if(b.foe && /\bselect (?:one|up to one) (?:visible )?enemy (?:[a-z]+ )?unit $/.test(words.slice(Math.max(0, m.index - 45), m.index))) continue;

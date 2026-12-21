@@ -709,7 +709,10 @@ function rosterLegal(B, D, top, units, groups, err){
     const body = B.S[u._keys[u._keys.length - 1]];
     u._parts.slice(0, -1).forEach((p, i) => {
       const S = B.S[u._keys[i]], kind = u._support[i] ? 'Support' : 'Leader', ab = (S.abilities || []).find(a => a.name === kind);
-      const may = ab ? splitList(String(ab.text).replace(/^[^:]*:/, '').replace(/\*\*/g, '')) : [];
+      // (and the units an enhancement of it names, its words opening "LEADER: <units>" (the Orks' Kill Kommanda, "**LEADER: KOMMANDOS**"; Kaptin's
+      // Hat, "**LEADER: FLASH GITZ**", as GW's points page prints them): those units too)
+      const enhLead = []; if(kind === 'Leader'){ const w = s => { for(const c of kids(s)){ const e = isEnh(c) ? B.enhOf(c.name) : null, m = e && /^\*\*LEADER: ([^*\n]+)\*\*/.exec(String(e.text || '')); if(m) enhLead.push(...splitList(m[1])); w(c); } }; w(p); }
+      const may = (ab ? splitList(String(ab.text).replace(/^[^:]*:/, '').replace(/\*\*/g, '')) : []).concat(enhLead.filter(x => ab));
       // (or by the bodyguard's own ATTACHED UNIT ability, "If a CHARACTER unit from your army with the Leader ability (excluding EPIC HEROes)
       // can be attached to a LEGIONARIES unit, it can be attached to this unit instead." (Nemesis Claw, Red Corsairs Raiders): a CHARACTER
       // with a Leader ability whose list names that unit, none of the keywords it excludes)
@@ -1244,18 +1247,23 @@ function finish(B, army, u, units, out){
   parts.forEach((p, i) => {
     const got = new Map();
     const own = s => (s.profiles || []).some(x => x.typeName === 'Unit');
-    const add = (prof, n, onUnit) => {
+    const add = (prof, n, onUnit, sel) => {
       const nm = statName(prof.name).name.replace(/\s*\(ref\. only\)$/i, '');
       let hit = (P[i].stats || []).filter(r => /\(ref\. only\)/i.test(prof.name) ? lc(r.name) === lc(nm + ' (ref. only)') : lc(r.name) === lc(nm));
       // (a profile named for the model of the datasheet's composition, IRONBUILT's "Venomthrope" where the row is "Venomthropes": the
       // datasheet's one profile, where it has one)
       // (or for the datasheet itself, IRONBUILT's "Allarus Custodians" unit profile where the row is "Allarus Custodian": likewise)
       if(!hit.length && (P[i].stats || []).length === 1 && ((P[i].composition || []).some(c => lc(c.model) === lc(nm)) || lc(P[i].name) === lc(nm))) hit = P[i].stats.slice();
+      // (or a unit profile named for the datasheet, New Recruit's "Flash Gitz" where GW prints a Kaptin and a Flash Git profile of the same
+      // characteristics: each model's own profile, by the line of the datasheet's loadout its model name is)
+      if(!hit.length && onUnit && sel && lc(P[i].name) === lc(nm) && (P[i].stats || []).length > 1 && P[i].stats.every(r => Object.values(STAT).every(c => r[c] === P[i].stats[0][c]))){
+        const ls = ((P[i].loadout || {}).lines || []), ms = modelsOf(sel).filter(m => !own(m)), rowOf = m => { const l = ls.find(x => (x.names || [x.model]).some(y => lc(y) === lc(nn(m.name)))); const r = l && P[i].stats.filter(st => sing(lc(st.name)) === sing(lc(l.model))); return r && r.length === 1 ? r[0] : null; };
+        if(ms.length && ms.every(rowOf)){ for(const m of ms){ const r = rowOf(m), j = P[i].stats.indexOf(r), k = Number(m.number) || 1; if(got.has(j)){ got.get(j).n += k; got.get(j).sel++; } else got.set(j, { kind:'stats', j, row:r, n:k, part:i, sel:1, onUnit, prof }); } return; } }
       if(hit.length !== 1){ B.err('model ' + nn(prof.name) + ' on unit ' + parts.map(x => nn(x.name)).join(' + ') + ' not recognized (no profile of the datasheet ' + P[i].name + ' has this name)'); return; }
       const j = P[i].stats.indexOf(hit[0]);
       if(got.has(j)){ got.get(j).n += n; got.get(j).sel++; } else got.set(j, { kind:'stats', j, row:hit[0], n, part:i, sel:1, onUnit, prof });
     };
-    dfs(p, s => { for(const prof of s.profiles || []) if(prof.typeName === 'Unit') add(prof, s.type === 'unit' ? modelsOf(s).filter(m => !own(m)).reduce((t, m) => t + (Number(m.number) || 1), 0) || 1 : s.type === 'model' && s !== p ? Number(s.number) || 1 : 1, s.type === 'unit'); });
+    dfs(p, s => { for(const prof of s.profiles || []) if(prof.typeName === 'Unit') add(prof, s.type === 'unit' ? modelsOf(s).filter(m => !own(m)).reduce((t, m) => t + (Number(m.number) || 1), 0) || 1 : s.type === 'model' && s !== p ? Number(s.number) || 1 : 1, s.type === 'unit', s); });
     [...got.values()].forEach(x => rows.stats.push(x));
   });
   // abilities: the datasheet's (not its Leader / Support list, which is the rule of that name; a wargear ability only with its wargear),

@@ -170,6 +170,12 @@
    "sha256": "a379ff59527f59aefa3f29ed5d1372ce7052df7b7d566b8755312978c3505df2"
   },
   {
+   "id": "gwsite:orks-updates",
+   "label": "GW rules site, orks rules updates (9 Dec 2026)",
+   "file": "verify/.cache/gw-site/orks-updates.txt",
+   "sha256": "9394d8bbe4abb5687419fd2cd9c4f9aa7858a08c8de5a58e51686d9d61c63e73"
+  },
+  {
    "id": "waha:world-eaters",
    "label": "Wahapedia world-eaters (text)",
    "file": "verify/.cache/waha/world-eaters.txt",
@@ -240,6 +246,12 @@
    "label": "Wahapedia adeptus-mechanicus (text)",
    "file": "verify/.cache/waha/adeptus-mechanicus.txt",
    "sha256": "25fd3244b907f4148888997b03703eae0fbf10f7f34c61e05fbfbd55dd3011dc"
+  },
+  {
+   "id": "waha:orks",
+   "label": "Wahapedia orks (text)",
+   "file": "verify/.cache/waha/orks.txt",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
   },
   {
    "id": "wahafaq:wahahtml:world-eaters",
@@ -384,6 +396,18 @@
    "label": "Wahapedia adeptus-mechanicus",
    "file": "verify/.cache/waha/adeptus-mechanicus.html",
    "sha256": "714cf713b7f7997e7134f3ad1f9d9ef6b6e5561f617b5db4bb1c1641c3477f95"
+  },
+  {
+   "id": "wahafaq:wahahtml:orks",
+   "label": "Wahapedia orks (its FAQ and errata)",
+   "file": "verify/.cache/waha/orks.html",
+   "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
+  },
+  {
+   "id": "wahahtml:orks",
+   "label": "Wahapedia orks",
+   "file": "verify/.cache/waha/orks.html",
+   "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
   },
   {
    "id": "wahafaq:wahahtml:core",
@@ -700,6 +724,118 @@
    "doc": "pack:chaos-daemons",
    "where": "PDF p66",
    "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**MAXIMUM DISTANCE:** Pulse roll + 18\"",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**ELIGIBLE IF:** As stated in the rule allowing this move type.",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**EFFECT:** Your unit moves as described in Moving (Core Rules, 03).",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**BEFORE MOVING:**",
+   "doc": "core",
+   "where": "PDF p33",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Make a **pulse roll** by rolling one D6.",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**WHILE MOVING:**",
+   "doc": "core",
+   "where": "PDF p33",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Ignore all vertical distance for the purposes of how far your unit has moved.",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Your unit can move through all types of model.",
+   "doc": "wahahtml:adeptus-custodes",
+   "where": "Wahapedia adeptus-custodes § Martial Ka’tah",
+   "sha256": "cb8a29344889037afdf28baf070deaec7a49081909b76feff15bf3dc53b9f688"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Your unit can move horizontally and vertically through all categories of terra",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "**AFTER MOVING:**",
+   "doc": "core",
+   "where": "PDF p33",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Your unit must be unengaged.",
+   "doc": "core",
+   "where": "PDF p33",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Until the end of the turn, your unit is not eligible to declare a charge or st",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
+  },
+  {
+   "item": "core / rule:Pulse Jet Move / text",
+   "field": "text",
+   "text": "- Until the start of your next turn, attacks that target your unit have -1 to hi",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Special Move Types",
+   "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
+  },
+  {
+   "item": "core / rule:Supa-hazardous / text",
+   "field": "text",
+   "text": "Each time a unit is **selected to shoot**, after that unit has resolved all of i",
+   "doc": "wahahtml:orks",
+   "where": "Wahapedia orks § Enhancements",
+   "sha256": "bfec6c11c376a867d989a1ae2990f371a7adf69785c611834ddc632529dd44e3"
   },
   {
    "item": "core / rule:Daemonic Pact / text",
@@ -24318,6 +24454,1574 @@
    "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
+   "item": "orks / detachment:brute-bosses",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Surly as a Squiggoth",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Surly as a Squiggoth",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Brutal But Kunnin’",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Brutal But Kunnin’",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Blitzboss",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Blitzboss",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Proper Killy",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Proper Killy",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Morgog’s Finkin’ Cap",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Morgog’s Finkin’ Cap",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Da Gobshot Thunderbuss",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:brute-bosses/enhancement:Da Gobshot Thunderbuss",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Brute Bosses 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/enhancement:Wimp-kickaz",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/enhancement:Wimp-kickaz",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/enhancement:Tellyporta Boss",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/enhancement:Tellyporta Boss",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/stratagem:too-arrogant-to-die",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP (TOO ARROGANT TO DIE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/stratagem:too-arrogant-to-die",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP (TOO ARROGANT TO DIE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/stratagem:too-arrogant-to-die",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP (TOO ARROGANT TO DIE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/stratagem:armed-to-da-teef",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP (ARMED TO DA TEEF)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/stratagem:armed-to-da-teef",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP (ARMED TO DA TEEF)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/stratagem:armed-to-da-teef",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP (ARMED TO DA TEEF)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/stratagem:hulking-brutes",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP (HULKING BRUTES)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/stratagem:hulking-brutes",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP (HULKING BRUTES)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:bully-boyz/stratagem:hulking-brutes",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Bully Boyz 1DP (HULKING BRUTES)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/enhancement:Cybork Boosta",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/enhancement:Cybork Boosta",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/enhancement:Dreadherder",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/enhancement:Dreadherder",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:crazed-rampage",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP (CRAZED RAMPAGE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:crazed-rampage",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP (CRAZED RAMPAGE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:crazed-rampage",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP (CRAZED RAMPAGE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:dread-power",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP (DREAD POWER)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:dread-power",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP (DREAD POWER)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:dread-power",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP (DREAD POWER)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:stomping-juggernaut",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP (STOMPING JUGGERNAUT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:stomping-juggernaut",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP (STOMPING JUGGERNAUT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:stomping-juggernaut",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Dread Mob 1DP (STOMPING JUGGERNAUT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/enhancement:Extra Sneaky",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/enhancement:Extra Sneaky",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/enhancement:Minefield Detail",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/enhancement:Minefield Detail",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:infested-war-zone",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP (INFESTED WAR ZONE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:infested-war-zone",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP (INFESTED WAR ZONE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:infested-war-zone",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP (INFESTED WAR ZONE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:scarper",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP (SCARPER!)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:scarper",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP (SCARPER!)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:scarper",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP (SCARPER!)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:grot-shields",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP (GROT SHIELDS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:grot-shields",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP (GROT SHIELDS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:grot-shields",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP (GROT SHIELDS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/enhancement:Supa-glowy Fing",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/enhancement:Supa-glowy Fing",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/enhancement:Targetin’ Squigs",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/enhancement:Targetin’ Squigs",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/stratagem:kustom-dakka",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP (KUSTOM DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/stratagem:kustom-dakka",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP (KUSTOM DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/stratagem:kustom-dakka",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP (KUSTOM DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/stratagem:glowin-dakka",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP (GLOWIN' DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/stratagem:glowin-dakka",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP (GLOWIN' DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/stratagem:glowin-dakka",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP (GLOWIN' DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/stratagem:never-enough-dakka",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP (NEVER ENOUGH DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/stratagem:never-enough-dakka",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP (NEVER ENOUGH DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:shoota-boyz/stratagem:never-enough-dakka",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Shoota Boyz 1DP (NEVER ENOUGH DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/enhancement:Kaptin’s Hat",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/enhancement:Kaptin’s Hat",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/enhancement:Supa-snazz Dakka",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/enhancement:Supa-snazz Dakka",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/stratagem:drive-by-bustin",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP (DRIVE-BY BUSTIN')",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/stratagem:drive-by-bustin",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP (DRIVE-BY BUSTIN')",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/stratagem:drive-by-bustin",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP (DRIVE-BY BUSTIN')",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/stratagem:grab-it",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP (GRAB IT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/stratagem:grab-it",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP (GRAB IT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/stratagem:grab-it",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP (GRAB IT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/stratagem:gun-crazy-show-offs",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP (GUN-CRAZY SHOW-OFFS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/stratagem:gun-crazy-show-offs",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP (GUN-CRAZY SHOW-OFFS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wreckas/stratagem:gun-crazy-show-offs",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wreckas 1DP (GUN-CRAZY SHOW-OFFS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/enhancement:Headwoppa’s Killchoppa",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/enhancement:Headwoppa’s Killchoppa",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/enhancement:Da Boss is Watchin’",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/enhancement:Da Boss is Watchin’",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/enhancement:Kunnin’ But Brutal",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/enhancement:Kunnin’ But Brutal",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/enhancement:Follow Me Ladz",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/enhancement:Follow Me Ladz",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:breakin-heads",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (BREAKIN' HEADS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:breakin-heads",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (BREAKIN' HEADS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:breakin-heads",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (BREAKIN' HEADS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:hit-em-harder",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (HIT 'EM HARDER)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:hit-em-harder",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (HIT 'EM HARDER)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:hit-em-harder",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (HIT 'EM HARDER)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:orks-is-never-beaten",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (ORKS IS NEVER BEATEN)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:orks-is-never-beaten",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (ORKS IS NEVER BEATEN)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:orks-is-never-beaten",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (ORKS IS NEVER BEATEN)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:mow-em-down",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (MOW 'EM DOWN)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:mow-em-down",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (MOW 'EM DOWN)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:mow-em-down",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (MOW 'EM DOWN)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:fungus-fuel-injection",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (FUNGUS-FUEL INJECTION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:fungus-fuel-injection",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (FUNGUS-FUEL INJECTION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:fungus-fuel-injection",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (FUNGUS-FUEL INJECTION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:close-range-dakka",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (CLOSE-RANGE DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:close-range-dakka",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (CLOSE-RANGE DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:war-horde/stratagem:close-range-dakka",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § War Horde 3DP (CLOSE-RANGE DAKKA)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/enhancement:’Ardboyz",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/enhancement:’Ardboyz",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/stratagem:unbridled-carnage",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP (UNBRIDLED CARNAGE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/stratagem:unbridled-carnage",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP (UNBRIDLED CARNAGE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/stratagem:unbridled-carnage",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP (UNBRIDLED CARNAGE)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/stratagem:mob-mentality",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP (MOB MENTALITY)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/stratagem:mob-mentality",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP (MOB MENTALITY)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/stratagem:mob-mentality",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP (MOB MENTALITY)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/stratagem:ere-we-go",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP ('ERE WE GO)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/stratagem:ere-we-go",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP ('ERE WE GO)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:green-tide/stratagem:ere-we-go",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Green Tide 1DP ('ERE WE GO)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/enhancement:Kill Kommanda",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/enhancement:Kill Kommanda",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/enhancement:Throat-slittas",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/enhancement:Throat-slittas",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/stratagem:dubious-restraint",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP (DUBIOUS RESTRAINT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/stratagem:dubious-restraint",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP (DUBIOUS RESTRAINT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/stratagem:dubious-restraint",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP (DUBIOUS RESTRAINT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/stratagem:mind-mostly-on-the-mission",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP (MIND MOSTLY ON THE MISSION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/stratagem:mind-mostly-on-the-mission",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP (MIND MOSTLY ON THE MISSION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/stratagem:mind-mostly-on-the-mission",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP (MIND MOSTLY ON THE MISSION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/stratagem:while-their-backs-are-turned",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP (WHILE THEIR BACKS ARE TURNED)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/stratagem:while-their-backs-are-turned",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP (WHILE THEIR BACKS ARE TURNED)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:taktikal-brigade/stratagem:while-their-backs-are-turned",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Taktikal Brigade 1DP (WHILE THEIR BACKS ARE TURNED)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/enhancement:Glory Hog",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/enhancement:Glory Hog",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/enhancement:It Came from da Drops",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/enhancement:It Came from da Drops",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/stratagem:where-dya-fink-youre-going",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP (WHERE D'YA FINK YOU'RE GOING?)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/stratagem:where-dya-fink-youre-going",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP (WHERE D'YA FINK YOU'RE GOING?)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/stratagem:where-dya-fink-youre-going",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP (WHERE D'YA FINK YOU'RE GOING?)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/stratagem:goaded-into-action",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP (GOADED INTO ACTION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/stratagem:goaded-into-action",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP (GOADED INTO ACTION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/stratagem:goaded-into-action",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP (GOADED INTO ACTION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/stratagem:instinctive-hunters",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP (INSTINCTIVE HUNTERS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/stratagem:instinctive-hunters",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP (INSTINCTIVE HUNTERS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:da-big-hunt/stratagem:instinctive-hunters",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Da Big Hunt 1DP (INSTINCTIVE HUNTERS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:madcap-meks",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Madcap Meks 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:madcap-meks/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Madcap Meks 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:madcap-meks/enhancement:Mekwaaagh! Mastermind",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Madcap Meks 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:madcap-meks/enhancement:Mekwaaagh! Mastermind",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Madcap Meks 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:madcap-meks/enhancement:Temperamental Shokka",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Madcap Meks 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:madcap-meks/enhancement:Temperamental Shokka",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Madcap Meks 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:madcap-meks/enhancement:Enhanced Runt-maw",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Madcap Meks 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:madcap-meks/enhancement:Enhanced Runt-maw",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Madcap Meks 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:madcap-meks/stratagem:vindictive-artillerists",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Madcap Meks 1DP (VINDICTIVE ARTILLERISTS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:madcap-meks/stratagem:vindictive-artillerists",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Madcap Meks 1DP (VINDICTIVE ARTILLERISTS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:madcap-meks/stratagem:vindictive-artillerists",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Madcap Meks 1DP (VINDICTIVE ARTILLERISTS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/enhancement:Targetin’ Gizmos",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/enhancement:Targetin’ Gizmos",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/enhancement:Boss Boomer",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/enhancement:Boss Boomer",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/stratagem:keep-it-runnin",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP (KEEP IT RUNNIN')",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/stratagem:keep-it-runnin",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP (KEEP IT RUNNIN')",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/stratagem:keep-it-runnin",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP (KEEP IT RUNNIN')",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/stratagem:readied-brawlers",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP (READIED BRAWLERS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/stratagem:readied-brawlers",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP (READIED BRAWLERS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/stratagem:readied-brawlers",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP (READIED BRAWLERS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/stratagem:impending-krunch",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP (IMPENDING KRUNCH)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/stratagem:impending-krunch",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP (IMPENDING KRUNCH)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:blitz-brigade/stratagem:impending-krunch",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Blitz Brigade 1DP (IMPENDING KRUNCH)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/enhancement:Smoky Gubbinz",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/enhancement:Smoky Gubbinz",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/enhancement:Competitive Streak",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/enhancement:Competitive Streak",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/stratagem:delicious-eating-squigs",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP (DELICIOUS EATING SQUIGS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/stratagem:delicious-eating-squigs",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP (DELICIOUS EATING SQUIGS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/stratagem:delicious-eating-squigs",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP (DELICIOUS EATING SQUIGS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/stratagem:dakkastorm",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP (DAKKASTORM)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/stratagem:dakkastorm",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP (DAKKASTORM)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/stratagem:dakkastorm",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP (DAKKASTORM)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/stratagem:speediest-freeks",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP (SPEEDIEST FREEKS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/stratagem:speediest-freeks",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP (SPEEDIEST FREEKS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:kult-of-speed/stratagem:speediest-freeks",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Kult of Speed 1DP (SPEEDIEST FREEKS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/enhancement:Flyboss",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/enhancement:Flyboss",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/enhancement:Impulsive Recon",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/enhancement:Impulsive Recon",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/stratagem:flyin-headbutt",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP (FLYIN' HEADBUTT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/stratagem:flyin-headbutt",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP (FLYIN' HEADBUTT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/stratagem:flyin-headbutt",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP (FLYIN' HEADBUTT)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/stratagem:long-uncontrolled-bursts",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP (LONG, UNCONTROLLED BURSTS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/stratagem:long-uncontrolled-bursts",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP (LONG, UNCONTROLLED BURSTS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/stratagem:long-uncontrolled-bursts",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP (LONG, UNCONTROLLED BURSTS)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/stratagem:whirligig-evasion",
+   "field": "when",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP (WHIRLIGIG EVASION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/stratagem:whirligig-evasion",
+   "field": "target",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP (WHIRLIGIG EVASION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:flyboyz/stratagem:whirligig-evasion",
+   "field": "effect",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Flyboyz 1DP (WHIRLIGIG EVASION)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wurrband",
+   "field": "name",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wurrband 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wurrband/rule",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wurrband 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wurrband/enhancement:Da Krunch",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wurrband 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wurrband/enhancement:Da Krunch",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wurrband 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wurrband/enhancement:’Eadbanger",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wurrband 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wurrband/enhancement:’Eadbanger",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wurrband 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wurrband/enhancement:Warphead",
+   "field": "pts",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wurrband 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:wurrband/enhancement:Warphead",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Wurrband 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
    "item": "world-eaters / armyRule:Blessings of Khorne",
    "field": "text",
    "doc": "waha:world-eaters",
@@ -24974,6 +26678,49 @@
    "doc": "pack:adeptus-mechanicus",
    "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: ARMY RULES / ",
    "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "orks / armyRule:Waaagh!",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Army Rules (Waaagh!)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / armyRule:War Cry",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Army Rules (War Cry)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / armyRule:Da Boss",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Army Rules (Da Boss)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / armyRule:Da Boss / text (marked lines)",
+   "field": "text (marked lines)",
+   "text": "*GW rules site FAQ (CP Generated by a Warlord): you do not gain the 1CP while yo",
+   "doc": "gwsite:core",
+   "where": "GW rules site core-rules",
+   "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
+  },
+  {
+   "item": "orks / armyRule:Unstable Energies",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Army Rules (Unstable Energies)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / armyRule:Special Move Types",
+   "field": "text",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Army Rules (Special Move Types)",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
   },
   {
    "item": "healybois / norn-assimilator / ability:Protean Purpose",
@@ -27604,6 +29351,38 @@
    "doc": "pack:adeptus-mechanicus",
    "where": "PDF p19",
    "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:crazed-rampage",
+   "field": "note",
+   "text": "If my unit has the Deadly Demise ability and has an ability that allows it to Fi",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Charging and Fighting 23.04",
+   "sha256": "f447be50a78a093b870f229a54b39429a3f9cfd2df8756ba6facd9abce891167"
+  },
+  {
+   "item": "orks / detachment:dread-mob/stratagem:crazed-rampage",
+   "field": "note",
+   "text": "Fight on Death rules are resolved before Deadly Demise abilities, meaning that y",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Charging and Fighting 23.04",
+   "sha256": "f447be50a78a093b870f229a54b39429a3f9cfd2df8756ba6facd9abce891167"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:grot-shields",
+   "field": "note",
+   "text": "When using the Grot Shields stratagem, are hits by [TORRENT] weapons considered ",
+   "doc": "waha:orks",
+   "where": "Wahapedia orks § Runt Swarm 1DP",
+   "sha256": "2e1ece7adb6cf99a61d7813670f1558e2ed94cb9fe49a963038012bcc1802e04"
+  },
+  {
+   "item": "orks / detachment:runt-swarm/stratagem:grot-shields",
+   "field": "note",
+   "text": "No.",
+   "doc": "wahahtml:core",
+   "where": "Wahapedia core rules § Frame 17.02",
+   "sha256": "f447be50a78a093b870f229a54b39429a3f9cfd2df8756ba6facd9abce891167"
   },
   {
    "item": "catalog / tyranids/the-swarmlord / ability:Malign Presence",

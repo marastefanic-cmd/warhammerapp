@@ -214,5 +214,52 @@
   },
   "reason": "The Dark Commune's second profile, OTHER MODELS (Wahapedia ⌀28.5mm), is the Mindwitch, the Iconarch and the two Blessed Blades. GW's base size guide prints two rows for the unit: \"Dark Commune: Blessed Blade 28.5mm\" and \"Dark Commune: Cult Demagogue, Mindwitch, Iconarch 32mm\". The row is compared with the Blessed Blade row (two of its four models); the Mindwitch's and the Iconarch's 32mm cannot be shown on one row with them. To review: a per-model base for this profile.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 2159-2160; verify/.cache/waha/ds/chaos-space-marines_Dark-Commune.html: \"CULT DEMAGOGUE (⌀32mm)\", \"OTHER MODELS (⌀28.5mm)\"."
+ },
+ {
+  "datasheet": "orks/nazdreg",
+  "row": "Nazdreg",
+  "guide": null,
+  "app": "60mm",
+  "waha": "verify/.cache/waha/ds/orks_Nazdreg.html",
+  "reason": "GW's base size guide has no row for Nazdreg (ORKS section, lines 2598-2669; no \"Nazdreg\" in it); the app has Wahapedia's datasheet base, as for every unit the guide lacks.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: ORKS section lines 2598-2669, no \"Nazdreg\"; verify/.cache/waha/ds/orks_Nazdreg.html: \"Nazdreg (⌀60mm)\"."
+ },
+ {
+  "datasheet": "orks/boyz",
+  "row": "Nob",
+  "guide": {
+   "section": "ORKS",
+   "entry": "Boyz: Boss Nob (Armageddon)"
+  },
+  "reason": "GW's base size guide prints two rows for the Boyz: \"Boyz 32mm\" and \"Boyz: Boss Nob (Armageddon) 40mm\", the unit's one Nob row (the Armageddon box's Boss Nob); the Boyz datasheet's Nob is compared with it (the same 40mm as Wahapedia's \"Nob (⌀40mm)\"). verify/base-guide.js does not match the model name Nob to \"Boss Nob (Armageddon)\", so the row is named here.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt lines 2614-2615; verify/.cache/waha/ds/orks_Boyz.html: \"Boy (⌀32mm)\", \"Nob (⌀40mm)\"."
+ },
+ {
+  "datasheet": "orks/rukkatrukk-squigbuggies",
+  "row": "Rukkatrukk Squigbuggies",
+  "guide": {
+   "section": "ORKS",
+   "entry": "Rukkatrukk Squigbuggy"
+  },
+  "reason": "GW's base size guide names the unit in the singular, \"Rukkatrukk Squigbuggy 150x95mm Oval Base\"; verify/base-guide.js does not match the datasheet's plural name to it, so the row is named here. The same base as the app's (Wahapedia's \"⌀150 x 95mm\").",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt line 2650; verify/.cache/waha/ds/orks_Rukkatrukk-Squigbuggies.html: \"Rukkatrukk Squigbuggies (⌀150 x 95mm)\"."
+ },
+ {
+  "datasheet": "orks/warbuggies",
+  "row": "Warbuggies",
+  "guide": null,
+  "app": "150×95mm Oval",
+  "waha": "verify/.cache/waha/ds/orks_Warbuggies.html",
+  "reason": "GW's base size guide has no row for the Warbuggies (ORKS section, lines 2598-2669; its 150x95mm rows are other Speed Freeks kits: Boomdakka Snazzwagon, Kustom Boosta-blasta, Megatrakk Scrapjet, Shokkjump Dragsta, Rukkatrukk Squigbuggy, Deffkilla Wartrike); the app has Wahapedia's datasheet base, as for every unit the guide lacks.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: ORKS section lines 2598-2669, no \"Warbuggies\"; verify/.cache/waha/ds/orks_Warbuggies.html: \"Warbuggies (⌀150 x 95mm)\"."
+ },
+ {
+  "datasheet": "orks/gunwagon",
+  "row": "Gunwagon",
+  "guide": null,
+  "app": "Hull",
+  "waha": "verify/.cache/waha/ds/orks_Gunwagon.html",
+  "reason": "GW's base size guide has no row for the Gunwagon (ORKS section, lines 2598-2669); Wahapedia's datasheet prints its base as \"Use model\" (no base: the model's own hull), which GW's guide writes \"Hull\" for every Orks vehicle without a base (Battlewagon, Big’ed Bossbunka, Mek Gunz, Stompa, Trukk, Gargantuan Squiggoth). The app has Wahapedia's base in the guide's word, \"Hull\" (verify/bases.js reads Wahapedia's \"Use model\" as \"Hull\").",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt: ORKS section lines 2598-2669, no \"Gunwagon\" (lines 2601, 2610, 2639, 2654, 2658, 2671: \"Hull\"); verify/.cache/waha/ds/orks_Gunwagon.html: \"Gunwagon (⌀Use model)\"."
  }
 ]

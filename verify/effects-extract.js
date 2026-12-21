@@ -60,7 +60,8 @@ const enemyLeadThat = (u, n) => (!!u.bullet && /^while an enemy unit\b/.test(nor
 // attack, subtract 1 from the Hit roll.": the state the sentence before gives an enemy unit, so "that unit" is that enemy unit; "That enemy
 // unit is suppressed until the start of your next turn:" then "While a unit is suppressed, that unit's attacks have -1 to hit rolls.",
 // Suppression Fire, Domination Fire)
-const stateEnemy = (u, n) => { const m = /^while a unit is ([a-z-]+),/.exec(n); return !!m && /\b(?:a model|models) in that unit\b|\bthat unit's attacks\b/.test(n) && !/\bfriendly\b/.test(n)
+// (a state of more words, "While a unit is covered in Squigs, that unit's attacks have -1 to hit rolls.", the Orks' Squig Barrage)
+const stateEnemy = (u, n) => { const m = /^while a unit is ([a-z-]+(?: (?:in|with) [a-z-]+)?),/.exec(n); return !!m && /\b(?:a model|models) in that unit\b|\bthat unit's attacks\b/.test(n) && !/\bfriendly\b/.test(n)
   && new RegExp('\\bthat enemy unit is ' + m[1] + '\\b').test(norm((u.lead || '') + ' ' + (u.prevS || ''))); };
 // friendly attacks against an enemy unit in a state the line before gives it ("select one visible enemy unit … That unit is scanned:" then
 // "While a unit is scanned, ranged attacks that target that unit can re-roll hit rolls of 1.", Divinator-class Auspexes): the attack side,
@@ -270,9 +271,12 @@ function scopeOf(V, n0, weapons, nOrig){
   }
   // ("makes a Psychic Attack", Hexwarp Thrallband's Flow of Magic: an attack with a [PSYCHIC] weapon, as "Psychic weapons" is)
   if(!sc.weapon && !sc.wkw && /\bmakes? an? psychic attack\b/.test(n)) sc.wkw = 'PSYCHIC';
+  // ("Friendly ORKS PSYKER models' [Psychic] attacks have:" (Powers of da Waaagh!): those attacks; not "(excluding [Psychic] attacks)")
+  if(!sc.weapon && !sc.wkw && /(?<!excluding )\[psychic\] attacks\b/.test(n)) sc.wkw = 'PSYCHIC';
   // "makes an attack with a belleros energy cannon that targets": a weapon by its name, equipped or not (one not equipped: no box)
   if(!sc.weapon && (m = /\bmakes an attack with an? ([a-z][a-z' -]+?) (?:that|against|which)\b/.exec(n)) && !/^(?:ranged|melee|psychic) (?:weapon|attack)$|^(?:weapon|attack)$/.test(m[1])) sc.weapon = m[1];
-  if(/\bthis model(?:'s)? (?:makes|melee|ranged|attacks|weapons|hellforged|omnissian|watcher's)\b|\bequipped by (?:this model|the bearer)\b|\bthe bearer(?:'s)? (?:makes|melee|ranged)\b|\bthis model's\b|\bthe bearer's\b|\bbearer makes\b/.test(n) && !/\bmodels? in (?:this|that|your|the bearer's|this model's|the bearer's) unit\b/.test(n)) sc.models = 'model';
+  // ("This model can re-roll hit rolls of 1.", the Orks' Proper Killy: the bearer's own attacks, not its unit's)
+  if(/\bthis model(?:'s)? (?:makes|melee|ranged|attacks|weapons|hellforged|omnissian|watcher's)\b|\bthis model can re-roll (?:hit|wound) rolls\b|\bequipped by (?:this model|the bearer)\b|\bthe bearer(?:'s)? (?:makes|melee|ranged)\b|\bthis model's\b|\bthe bearer's\b|\bbearer makes\b/.test(n) && !/\bmodels? in (?:this|that|your|the bearer's|this model's|the bearer's) unit\b/.test(n)) sc.models = 'model';
   if(/\bselect one (?:other )?friendly [^.]*? model\b/.test(n) && /\bthat [a-z ]*model's attacks\b|\bthat [a-z]+ makes an attack\b|\beach time that [a-z ]+ makes an attack\b/.test(n)) sc.models = 'one';
   if(/\bcharacter models'? (?:melee |ranged )?attacks\b|\bequipped by character models\b/.test(n)) sc.models = 'char';
   if(/\bexcluding those made by character models\b|\bmodels in the bearer's unit \(excluding characters?\)/.test(n)) sc.models = 'nonchar';
@@ -447,15 +451,30 @@ function extract(src, ctx){
   // its words name, "each time a friendly TYRANIDS model makes an attack that targets the enemy unit that just destroyed your HARVESTER unit")
   const gone = src.type === 'strat' && /\bthat was just destroyed\b/.test(norm(src.target));
   const goneWhy = 'its target was just destroyed: its effect is for other units, which cannot be its target';
-  const us = unitsOf(src);
+  const us = unitsOf(src), exFrags = [];
   let prev = null;   // the last sentence with an effect, for a sentence that continues it
   for(let i = 0; i < us.length; i++){
     const u = us[i], n = norm(u.s);
     if(!u.bullet && u.first) prev = null;
     if(/\b\d+" a[\dd]+ (?:bs|ws)\d\+|\bmelee a[\dd]+ ws\d\+/.test(n)) continue;
     const nx = ncOf(n);
-    let { fx } = findFx(n);
+    // (an example in brackets is no effect of its own: "+1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2])", the Orks' Mow 'Em
+    // Down)
+    let { fx } = findFx(n.replace(/\(e\.g\. [^)]*\)/g, ' '));
     if(ENEMY_THAT.test(n) && !enemySelectedBefore(u)) fx = fx.filter(([id]) => id !== 'ignoresCover');
+    // (the end of an example in brackets that the sentence reader cut at its "e.g.", "[CLEAVE 1] becomes [CLEAVE 2])." (Mow 'Em Down): no rule)
+    // (listed not counted by unread below, as any sentence no box reads)
+    if(/^\[[^\]]+\] becomes \[[^\]]+\]\)\.?$/.test(n.trim())){ exFrags.push(u.s); prev = null; continue; }
+    // (the attacks of a unit that disembarks from this one, "That disembarking unit's attacks that target a MONSTER/VEHICLE unit have +1 to wound
+    // rolls until the end of the turn." (the Orks' Kill Rig, Beastscent): that unit's, which no reach reads, not this unit's: not counted)
+    if(fx.length && /^that disembarking unit's attacks\b/.test(n)){ nc.push({ quote:u.s, why:'the attacks of the unit that disembarks from it, which no reach reads', atk:true }); prev = null; continue; }
+    // (weapons of a name the unit with the ability has none of, "This unit's Scavenged Shivs weapons have +1 A, WS and S." (Zodgrod Wortsnagga's
+    // Super Runts: the Gretchin's, the unit he leads): never every weapon of his; not counted)
+    { const wm = /\bthis unit's ([a-z][a-z'-]+ [a-z][a-z'-]+) weapons have\b/.exec(n);
+      if(fx.length && wm && (ctx.weapons || []).length && !(ctx.weapons || []).some(w => String(w).toLowerCase().replace(/[’']/g, "'") === wm[1])){ nc.push({ quote:u.s, why:'weapons of a name the unit with it has none of (those of a unit it leads)', atk:true }); prev = null; continue; } }
+    // (a value that grows with the models, "+1 S for every 5 models in this unit" (Powers of da Waaagh!), "+2 A for each model embarked within
+    // this unit (to a maximum of +22 A)" (Fully Loaded Butchery): no fixed number of a catalogue effect, not counted)
+    if(fx.length && /\bfor (?:every \d+ models|each model)\b/.test(n)){ nc.push({ quote:u.s, why:'a value that grows with a number of models, which no catalogue effect reads', atk:true }); prev = null; continue; }
     // (a core weapon ability's own keyword in its words names the weapons it is for, its scope, not an effect: "Each time an attack is made
     // with a [LANCE] weapon, …")
     if(src.type === 'core' && src.wkw) fx = fx.filter(([id, p]) => !(FX[id] && FX[id].label(p) === '[' + src.wkw + ']'));
@@ -490,6 +509,14 @@ function extract(src, ctx){
     const base = cont ? prev : null;
     const leadAll = [u.lead, u.ctx].filter(Boolean).join(' ');
     let on = condsOf(V, u.s, cont ? '' : leadAll, { inherit:cont, anyOf:u.anyOf });
+    // (one outcome of a roll, "- On a 2-5, this model's Shokk Attack Gun weapon has +1 A. - On a 6, … [Sustained Hits 2]." (the Orks' Temperamental
+    // Shokka): that outcome, in GW's words, each its own box)
+    { const r = /^(On an? \d[\d+–-]*),/i.exec(plainCase(u.s).replace(/\*\*/g, '').trim()); if(r && !on.some(x => x[0] === 'q' && x[1] === r[1])) on.push(['q', r[1]]); }
+    // (a lead "When a friendly SPEED FREEKS unit is selected to make an advance/fall-back move:" (the Orks' Adrenaline Junkies): its condition,
+    // in GW's words; only a lead naming two moves, so no other faction's box changes (Chaos Daemons' Shudderblink, "… an advance move:", is not
+    // read so yet))
+    { const w = /^(When a friendly [^,.:;()]+? unit is selected to make an? [a-z-]+\/[a-z-]+ move):\s*$/.exec(plainCase(u.lead || '').replace(/\*\*/g, '').split(/(?<=[.!?])\s+/).pop() || '');
+      if(w && !on.some(x => x[0] === 'q' && x[1] === w[1])) on.push(['q', w[1]]); }
     // (a part of a split sentence takes who and what it is about from the first part, not its condition)
     const WHO = ['aura', 'leading', 'targetKw', 'selected', 'targetSelected', 'oncePerBattle', 'oncePerTurn', 'used'];
     // (a continuation whose "that unit is Below Half-strength" follows a sentence about this unit, no target, no enemy: "While the bearer's
@@ -533,7 +560,10 @@ function extract(src, ctx){
     // (one model another unit selects: "select one friendly ORKS VEHICLE model …:" then "That VEHICLE model's attacks have …")
     if(/\bselect one (?:other )?friendly [^.]*? model\b/.test(norm(u.lead + ' ' + (u.prevS || ''))) && /^that [a-z ]*model's attacks\b|\beach time that [a-z ]+ makes an attack\b/.test(n)) sc.models = 'one';
     const ruleKind = u.sec && (src.table || []).some(r => u.sec === r[0] || String(u.sec).startsWith(r[0] + ' · ')) ? kindOf(norm(String(src.text || '').split('\n')[0])) : '';
-    let kind = kindOf(n) || (/\battacks\b/.test(n) && lastsOf(n) ? 'all' : '') || (base && base.kind) || kindOf(leadN) || kindOf(norm(u.prevS || '')) || ruleKind || 'all';
+    // (attacks against an enemy unit in a state the lead gives it until the end of the turn, "That unit is busted until the end of the turn:"
+    // then "Friendly SPEED FREEKS units' attacks that target a busted unit have [LETHAL HITS]." (the Orks' Bust 'Em): any attacks that turn, not
+    // only the phase the lead names)
+    let kind = kindOf(n) || (/\battacks\b/.test(n) && lastsOf(n) ? 'all' : '') || (/\battacks that target an? ([a-z-]+) unit\b/.test(n) && new RegExp('\\bthat (?:enemy )?unit is ' + (/\battacks that target an? ([a-z-]+) unit\b/.exec(n) || [])[1] + ' until the end of the turn\\b').test(leadN) ? 'all' : '') || (base && base.kind) || kindOf(leadN) || kindOf(norm(u.prevS || '')) || ruleKind || 'all';
     let reach = reachOf(V, u.s) || (base && base.reach) || (u.lead ? reachOf(V, u.lead) : null) || (u.prevS ? reachOf(V, u.prevS) : null);
     // an ability another rule says how it is used (its tag: Bondsman, "select one friendly ARMIGER model within 12" of that model"): the
     // models that rule selects ("While a model is affected by this ability")
@@ -588,7 +618,15 @@ function extract(src, ctx){
     if(/\bonce per turn\b/i.test(src.tag || '') && !on.some(x => x[0] === 'oncePerTurn')) on.unshift(['oncePerTurn', true]);
     // (the enemy unit it selects, by its keyword: "select one visible enemy VEHICLE unit … attacks that target that unit")
     if(on.some(x => x[0] === 'targetSelected') && !on.some(x => x[0] === 'targetKw')){ const t = /\bselect one (?:\*\*visible\*\* |visible )?enemy \*\*([A-Z][A-Z ]+?)\*\* unit\b/.exec([u.prevS || '', u.lead || '', u.s].join(' '));
-      if(t){ const ks = Dv.tokens(V, t[1]); if(ks.length) on.push(['targetKw', ks.length === 1 ? { any:ks } : { all:ks }]); } }
+      if(t){ const ks = Dv.tokens(V, t[1]); if(ks.length) on.push(['targetKw', ks.length === 1 ? { any:ks } : { all:ks }]); }
+      // (one of two keywords, "select one enemy **MONSTER/VEHICLE** unit within 24\" of this unit" (the Orks' Pulsa Rokkit): either; only with
+      // its distance, so no other faction's box changes)
+      else { const t2 = /\bselect one (?:\*\*visible\*\* |visible )?enemy \*\*([A-Z][A-Z ]+(?:\/[A-Z][A-Z ]+)+)\*\* unit within \d+"/.exec([u.prevS || '', u.lead || '', u.s].join(' '));
+        if(t2){ const ks = t2[1].split('/').map(x => Dv.tokens(V, x)); if(ks.every(k => k.length === 1)) on.push(['targetKw', { any:ks.map(k => k[0]) }]); } } }
+    // (the units the enemy unit it selects cannot be, "select one **visible** enemy unit (excluding **Lone Operative** and **MONSTER/VEHICLE**
+    // units)" (the Orks' Burna Bomb): which unit, in GW's words)
+    if(on.some(x => x[0] === 'targetSelected')){ const ex = /\bselect one (?:visible )?enemy unit (\(excluding [^)]*\))/.exec(plainCase([u.prevS || '', u.lead || '', u.s].join(' ')).replace(/\*\*/g, ''));
+      if(ex && !on.some(x => x[0] === 'q' && x[1] === ex[1])) on.push(['q', ex[1]]); }
     if(TARGET_RESTR.test(n) && !hasTargetCond(on, n)){ nc.push({ quote:u.s, why:'a condition on its target the script does not read: not counted without it', atk:true }); prev = { u, n, fx, sc, kind, reach, on }; continue; }
     if(gone){ if(reach){ box.reach = reach; box.mark = 'friendly'; } else { nc.push({ quote:u.s, why:goneWhy }); prev = { u, n, fx, sc, kind, reach, on }; continue; } }
     if(!box.reach && afterAttack(src, n)){ nc.push({ quote:u.s, why:'its unit has already attacked (WHEN): the attacks it helps are other units\'', atk:true }); prev = { u, n, fx, sc, kind, reach, on }; continue; }
@@ -617,6 +655,11 @@ function extract(src, ctx){
   // (a stratagem whose TARGET was just destroyed and no box for the units its words name: its EFFECT, not counted, as one)
   if(gone && !boxes.length && !nc.some(x => x.why === goneWhy)) nc.unshift({ quote:plainCase(src.effect), why:goneWhy });
   const dfn = defenceOf(src, us, V, ctx);
+  // ("**Dat’s Weird:** The target unit has 4+ **InSv** until your unit has shot.", the Orks' Unpredictable Genius: the enemy unit this unit's
+  // attacks target, its save against them; no defence of this unit's, not counted, on the attack side)
+  { const tgtU = q => /^(?:[^:"]{1,40}:\s+)?the target unit has\b/.test(norm(String(q || '')));
+    for(const b of (dfn.d || []).filter(x => tgtU(x.quote))){ dfn.d.splice(dfn.d.indexOf(b), 1); if(!nc.some(x => x.quote === b.quote)) nc.push({ quote:b.quote, why:'its words are read by no catalogue effect', atk:true }); }
+    for(const b of (dfn.dnc || []).filter(x => tgtU(x.quote))){ dfn.dnc.splice(dfn.dnc.indexOf(b), 1); if(!nc.some(x => x.quote === b.quote)) nc.push({ quote:b.quote, why:'its words are read by no catalogue effect', atk:true }); } }
   const st = statOf(src, us, V);
   const snc = statNc(src, st, dfn.d, boxes, V);
   // (and any other sentence with words of these numbers no box, no not-counted entry reads: listed not counted, never silent; about saving
@@ -627,6 +670,7 @@ function extract(src, ctx){
       // for this model" (Altered Reality, Pledge of Unholy Fortune, Fates in Flux): its attacks' side too, not counted there either)
       if(OWN_ROLL.test(n) && !ATTACKED.test(n)) nc.push({ quote:x, why:'its words are read by no catalogue effect', atk:true }); }
     else nc.push(Object.assign({ quote:x, why:'its words are read by no catalogue effect' }, /\[[a-z]|\bweapons?\b|\bmakes? an? (?:ranged |melee )?attacks?\b/.test(n) ? { atk:true } : {})); }
+  for(const q of exFrags) if(!nc.some(x => x.quote === q)) nc.push({ quote:q, why:'its words are read by no catalogue effect', atk:true });
   return Object.assign({ boxes:shape(boxes, src), nc, reach:reachOf(V, src.type === 'strat' ? '' : src.text || ''), both }, em ? { embarked:{ until:em[1] } } : {}, riled ? { riled:true } : {},
     dfn.d.length ? { d:dfn.d } : {}, dfn.dnc.length ? { dnc:dfn.dnc } : {}, dfn.dreach ? { dreach:dfn.dreach } : {}, st.length ? { st } : {}, snc.length ? { snc } : {});
 }
@@ -691,7 +735,8 @@ function statNc(src, st, d, b, V){
     // (an enemy's characteristic: "that enemy model has -1 OC", "While a unit is wracked with agonies, subtract 2" from its Move": foe)
     // (not where the change is this unit's own: "If an enemy unit below starting strength is within 9" of this unit, this unit has +1 to
     // charge rolls", The Scent of Blood)
-    const foe = /\benemy (?:models?|units?)\b|^while a unit is\b/.test(n) && !/\b(?:this|your) unit has [+-]\d|\bmade for (?:this|your|the bearer's) unit\b/.test(n);
+    // (and the target of this unit's attacks, "**Runtified:** The target unit has -1 **T** until your unit has shot." (Unpredictable Genius))
+    const foe = (/\benemy (?:models?|units?)\b|^while a unit is\b/.test(n) || /^(?:[^:"]{1,40}:\s+)?the target unit has\b/.test(n)) && !/\b(?:this|your) unit has [+-]\d|\bmade for (?:this|your|the bearer's) unit\b/.test(n);
     // (whom it is for, as a stat box's: the friendly units its words name, in the sentence or the one before it (reach: "improve that WAR DOG
     // model's Leadership", Dread Dominion), and a keyword of the unit its words need (on: selfKw, "If this model has the SLAANESH keyword"))
     const reach = foe || !V ? null : reachOf(V, u.s) || (u.prevS ? reachOf(V, u.prevS) : null);
@@ -813,6 +858,9 @@ function defenceOf(src, us, V, ctx){
     if(own) inCtx = false;
     const { df:all } = findDf(n.replace(/\(excluding psychic attacks\)/g, ' '));
     const nx = dncOf(n);
+    // (a defence of the TRANSPORT the unit is embarked within, "A **TRANSPORT** unit (excluding **WALKER** units) this unit is embarked within
+    // has: - +2" M. - 5+ InSv." (the Orks' Blitzboss): that TRANSPORT's, not this unit's; not counted here)
+    if(u.bullet && /\ba transport unit\b[^.]*?\bthis unit is embarked within has:\s*$/.test(norm(u.lead || '')) && all.length){ dnc.push({ quote:u.s, why:E.DNC.unread.why }); prev = null; continue; }
     // (words of which units can target it, or of its destroyed models: not counted, whatever else they name: "… if your unit has the Lone
     // Operative ability")
     const df = ['targeting', 'onDeath'].includes(nx) ? [] : all.filter(([id]) => E.DF[id].only || inCtx);
@@ -875,11 +923,14 @@ function defenceOf(src, us, V, ctx){
     const ownAll = [...groups.values()].flatMap(g => g.own).map(x => JSON.stringify(x)), onBase = ownAll.length ? on.filter(x => !ownAll.includes(JSON.stringify(x))) : on;
     // (a state the lead gives an enemy unit: its words say when it is given, not which of that unit's attacks, Suppression Fire's "In your
     // Shooting phase, …")
-    const base = (stateEnemy(u, n) ? '' : kindOf(norm(u.lead || '').replace(DURATION_RE, ' '))) || 'all';
+    // (an enemy unit's state the lead gives it, "That enemy unit has the ability below …:" then "While a wobbled unit is attacking, its targets have
+    // the benefit of cover against those attacks." (the Orks' Madcap Artillery): that enemy unit's attacks, any of them (foe))
+    const atkState = /^while a [a-z-]+ unit is attacking, its targets\b/.test(n) && /\bthat enemy unit has the ability below\b/.test(norm(u.lead || ''));
+    const base = (stateEnemy(u, n) || atkState ? '' : kindOf(norm(u.lead || '').replace(DURATION_RE, ' '))) || 'all';
     let reach = reachOf(V, u.s) || (u.lead ? reachOf(V, u.lead) : null) || (u.prevS && /^(?:that|those|models in that|until)\b/.test(n) ? reachOf(V, u.prevS) : null);
     let byTag = false;
     if(!reach && src.tagText && /\ba model is affected by this ability\b|\bthat model\b/.test(n)){ reach = reachOf(V, src.tagText); byTag = !!reach; if(byTag && !on.some(x => x[0] === 'selected')) on.push(['selected', true]); }
-    const foe = (FOE.test(n) || enemyLeadThat(u, n) || enemyTest) && !/\btargets? (?:this|your|the bearer|that [a-z ]+?) (?:unit|model)\b/.test(n) && (src.type !== 'strat' || stateEnemy(u, n));
+    const foe = ((FOE.test(n) || enemyLeadThat(u, n) || enemyTest) && !/\btargets? (?:this|your|the bearer|that [a-z ]+?) (?:unit|model)\b/.test(n) && (src.type !== 'strat' || stateEnemy(u, n))) || atkState;
     const models = defModels(u.s, on);
     // (Lone Operative, or a defence while within N" of other friendly units: its own, those units are where it is, not who has it)
     if(on.some(x => x[0] === 'nearFriendly') || df.every(([id]) => id === 'loneOp')) reach = null;
