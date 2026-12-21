@@ -37,7 +37,7 @@ every keyword the faction's rules, enhancements and stratagems name reaches a da
 faction page lists under the Adeptus Mechanicus' book left out: Questor Forgepact's Mechanicus Allies; Sir Hekhtur a model of the Canis
 Rex unit, as GW prices it, the hand file's `modelsOf`) and 8 detachments, all read (`aiRead`): Freeblade Company's gists and summaries,
 approved before the 11 Dec wipe, restored; the other seven's, and the rows' summaries, in the hand file's `ai`. Questor Forgepact's
-Mechanicus Allies is refused, naming the rule, until Adeptus Mechanicus has a catalogue.
+Mechanicus Allies was refused, naming the rule, until Adeptus Mechanicus had a catalogue; since 20 Dec 2026 its units are built (below).
 
 **Chaos Knights** (13 Dec 2026), from `verify/from-waha.js` at the 9 Dec 2026 text: 20 datasheets (the cultists and traitor units the
 faction page lists under the Chaos Space Marines' book left out: Iconoclast Fiefdom's Wretched Thralls, refused naming the rule until Chaos
@@ -104,6 +104,37 @@ this unit, this unit can have 1 Plasmacyte.", "If this model is not equipped wit
 the Tesseract Vault's C’tan Powers weapons, which its Powers of the C’tan ability equips, are part of its default (`always`, New Recruit's names
 "Cosmic fire", "Time's arrow", "Antimatter meteor" learned from the export's "C'tan Powers" profiles). The Canoptek datasheets' BEASTS (GW's
 KEYWORDS line) is kept; a rule's "BEASTS" still reads as BEAST (verify/derive.js tokens).
+
+**Adeptus Mechanicus** (20 Dec 2026), from `verify/from-waha.js` at the 9 Dec 2026 text: 34 datasheets (the four the faction page marks Warhammer
+Legends left out: Terrax-pattern Termite, X-101, Secutarii Hoplites, Secutarii Peltasts; and the Imperial Knights pages' Tech-priest Dominus and
+Manipulus, the faction's own pages' kept) and 10 detachments, all read (`aiRead`): Cohort Cybernetica and Eradication Cohort, approved before
+ee70581, restored with the army rules (Doctrina Imperatives, Strategic Commander); the other eight's gists and summaries, and the rows', in the
+hand file's `ai` (the summaries approved before the wipe reused word for word where GW's words are the same: Mechanicus Bodyguard, Enginseer,
+Omnissiah’s Blessing, Vengeance for the Omnissiah, Robotic Bodyguard, Repulsor Grid, Emanatus Force Field, Blistering Salvoes, Battle Protocols).
+Purge goes the Foe, the owner's export of 11 Dec, is no built-in list: 2145 pts at GW's points of 9 Dec, over its Strike Force's 2000 (the owner's
+clean wipe of invalid lists); it is held as a fixture (import-test 7b'''''''). The Faction Pack over Wahapedia, declared in the hand file: Rad-Zone
+Corps' Unit Taking Cover, Explorator Dispensation's and Voltagheist Reliquary's full stops, Haloscreed Battle Clade's battle-size table, Sanctified
+Ordnance's "Range" and Aggressive Impulse's EFFECT (the pack's own page, "is still eligible to declare a charge this turn", over Wahapedia's text
+with GW's Core and Key Universal Rules Updates written in); Haloscreed Battle Clade's two-line title and Lords of the Forge's TL-4Ø9 profile table,
+which verify/texts.js cannot read on the pack's pages, compared by hand (verify/deviations-texts.json); Thulia Ghuld's Icon of War FAQ as a quoted
+note. The DATA-PSALM tag: Luminen Auto-choir's sentence, Data-Psalm Conclave's GW points page ("UNIQUE: DATA-PSALM"). Readers: Belisarius Cawl's
+CANTICLES OF THE OMNISSIAH box, whose parts have lines of their own, read as three abilities (verify/gw-order.js, as Angron's WRATHFUL PRESENCE);
+WARGEAR OPTIONS forms "The X model is equipped with", a one-letter misprint of a line's model ("Hastarii Fusiller"), "1 X model can have its …
+replaced", "The Sicarian Ruststalker Princeps’ …", "The X can be equipped with 1 Y" and "1 Skitarii Ranger equipped with a galvanic rifle can be
+equipped with one of the following" with its footnote "* That model’s galvanic rifle cannot be replaced." (need); effects-extract (Adeptus
+Mechanicus boxes only): Strafing Run's "(excluding units that can FLY)", Monocular Targeting Helms' "against a MONSTER or VEHICLE unit", Baleful
+Halo's "each time an attack targets one of those units from your army" (a defence), Searing Conflagration's "such an attack targets such a unit";
+lines LS holds a Toughness change as a defence box. Programmed Withdrawal's TARGET (two alternatives) is read by verify/evidence.js where every
+datasheet of the first is one of the second, its needs written in the hand file.
+
+**Questor Forgepact's Mechanicus Allies** (Imperial Knights, 20 Dec 2026): "You can include **TECH-PRIEST DOMINUS**/**TECH-PRIEST MANIPULUS**/
+**MARSHAL**/**RANGERS**/**VANGUARD** units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500
+points." Such a unit is built into the list from the Adeptus Mechanicus catalogue (builder.js: the rule's own name before "You can include", the
+datasheet a known export has shown under its id or the one of exactly its name, its keywords every keyword of one of the bold names: TECH-PRIEST
+and DOMINUS); the cap counts units of any one name (restrictions.json `anyOf`, each name one bold run of the words by itself, verify/build-index.js
+`isRun` with fixed cases). A unit the rule does not name (a Tech-Priest Enginseer) is not recognized, and Iconoclast Fiefdom's keyword form ("- You
+can include **DAMNED** units") stays refused as before. The detachment's two ADEPTUS MECHANICUS stratagems' needs and its two auras' reach are
+`Faction: Adeptus Mechanicus` (verify/derive.js, effects-migrate), the keyword the catalogue's rows carry.
 
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's

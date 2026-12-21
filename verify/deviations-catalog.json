@@ -197,5 +197,29 @@
   "reason": "GW prints “CHAOS LORD WITH JUMP PACK model only.” for Murdertalon Raiders’ Pact of Cursed Pinions; no Chaos Space Marines datasheet has a keyword CHAOS LORD WITH JUMP PACK, and the Chaos Lord with Jump Pack’s are CHAOS LORD and JUMP PACK. The owner’s ruling of 14 Dec 2026 (“doesnt it mean a unit name? not a label?”): the words name the unit, the Chaos Lord with Jump Pack datasheet. The enhancement’s words stay GW’s; its row says nameMeans { CHAOS LORD WITH JUMP PACK: Chaos Lord with Jump Pack } (hand detachmentTexts), so that datasheet can take it and no other can.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.txt line 184 (“CHAOS LORD WITH JUMP PACK model only.”); verify/.cache/waha/ds/chaos-space-marines_Chaos-Lord-with-Jump-Pack.html (KEYWORDS: INFANTRY; CHARACTER; JUMP PACK; FLY; GRENADES; CHAOS; CHAOS LORD).",
   "by": "wt-next (to review: verify/review/todo-csm-2.json)"
+ },
+ {
+  "datasheet": "adeptus-mechanicus/thulia-ghuld",
+  "what": "composition Archmagos Terminus Thulia Ghuld",
+  "reason": "New Recruit names the model Thulia Ghuld, as the datasheet; GW’s UNIT COMPOSITION names it “Archmagos Terminus Thulia Ghuld” (the same one model). Model names follow New Recruit (the owner’s Purge goes the Foe export).",
+  "evidence": "verify/.cache/waha/ds/adeptus-mechanicus_Thulia-Ghuld.html: UNIT COMPOSITION “1 Archmagos Terminus Thulia Ghuld – EPIC HERO”; GW’s Faction Pack Adeptus Mechanicus 1.5, verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt line 477 (the same); verify/sources/fixtures/nr-json/purge-goes-the-foe.json (model “Thulia Ghuld”)."
+ },
+ {
+  "datasheet": "adeptus-mechanicus/thulia-ghuld",
+  "what": "composition Thulia Ghuld",
+  "reason": "The same: New Recruit’s name of GW’s Archmagos Terminus Thulia Ghuld.",
+  "evidence": "verify/.cache/waha/ds/adeptus-mechanicus_Thulia-Ghuld.html: UNIT COMPOSITION “1 Archmagos Terminus Thulia Ghuld – EPIC HERO”; verify/sources/fixtures/nr-json/purge-goes-the-foe.json."
+ },
+ {
+  "datasheet": "adeptus-mechanicus/ironstrider-ballistarii",
+  "what": "composition Ironstrider Ballistarius (Twin cognis lascannon)",
+  "reason": "New Recruit holds GW’s one line “1-3 Ironstrider Ballistarii” as model entries named by their weapon, “Ironstrider Ballistarius (Twin cognis lascannon)” and “Ironstrider Ballistarius (Twin cognis autocannon)”, counted in GW’s group of 1-3 (its WARGEAR OPTIONS: “Any number of models can each have their twin cognis autocannon replaced with 1 twin cognis lascannon.”). Model names follow New Recruit.",
+  "evidence": "verify/.cache/waha/ds/adeptus-mechanicus_Ironstrider-Ballistarii.html: UNIT COMPOSITION “1-3 Ironstrider Ballistarii”; verify/sources/fixtures/nr-json/purge-goes-the-foe.json (3× “Ironstrider Ballistarius (Twin cognis lascannon)”, 3× “Ironstrider Ballistarius (Twin cognis autocannon)”)."
+ },
+ {
+  "datasheet": "adeptus-mechanicus/ironstrider-ballistarii",
+  "what": "composition Ironstrider Ballistarius (Twin cognis autocannon)",
+  "reason": "The same: New Recruit’s entry for an Ironstrider Ballistarius with GW’s default twin cognis autocannon.",
+  "evidence": "verify/.cache/waha/ds/adeptus-mechanicus_Ironstrider-Ballistarii.html: UNIT COMPOSITION “1-3 Ironstrider Ballistarii”; verify/sources/fixtures/nr-json/purge-goes-the-foe.json."
  }
 ]

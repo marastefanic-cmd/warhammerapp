@@ -399,6 +399,9 @@ stats.footnotes = nLines; stats.rowValues = nRows; stats.ncLines = nNc;
     for(const x of X.sentencesOf(r.text)){ const nn = E.norm(x.s); if(!CH_RE.test(nn)) continue;
       const chm = CH_RE.exec(nn); if(chm && chm[1] && /^(?:attacks|strength|armou?r penetration|damage|ballistic skill|weapon skill)$/.test(chm[1]) && /\bweapons equipped by\b/.test(nn)) continue;
       const b = st.find(y => y.quote === x.s);
+      // (a Toughness the reader holds as a defence box, df t, as every Toughness change is (Unholy Fortitude, Brazen Form, Daemonic Allegiance):
+      // "Add 1 to the Toughness characteristic of models in this unit." (the Haloscreed Battle Clade's Microactuator Bracing), no stat box)
+      if(!b && chm && chm[1] === 'toughness' && (((D.boxes || {})[M.KEY.rule(r)] || {}).d || []).some(y => y.quote === x.s && (y.df || []).some(([id]) => id === 't'))) continue;
       if(!b){ fail('LS', f.name + ' · ' + r.name, 'its words change a characteristic of models and are no stat box: “' + X.plainCase(x.s).slice(0, 90) + '”'); continue; }
       for(const m of X.plainCase(x.s).matchAll(CL_RE)){ const cn = E.norm(m[0]);
         const read = (b.on || []).some(([id, p]) => { const C = E.STCOND[id] || E.COND[id]; return (id === 'q' && E.norm(p).includes(cn.replace(/^\(|\)$/g, ''))) || (C && C.pats.some(re => re.test(cn) || re.test(E.norm(x.s)) && E.norm(x.s).match(re).index >= nn.indexOf(cn) && E.norm(x.s).match(re).index < nn.indexOf(cn) + cn.length)); });

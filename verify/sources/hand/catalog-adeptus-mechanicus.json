@@ -1,0 +1,594 @@
+{
+ "_about": "What verify/from-waha.js adeptus-mechanicus cannot take from Wahapedia's pages as they are, each with its reason (docs/catalog.md). detachmentTexts: GW's words where its Faction Pack prints a detachment otherwise than Wahapedia. rows: a Faction Pack FAQ on a datasheet's ability, quoted under its label. aiRead: the catalogue’s AI layers are written (ai: its rows’ summaries, its new detachments’ gists; AI text, each a review item).",
+ "detachmentTexts": {
+  "rad-zone-corps": [
+   {
+    "item": "rule:Rad-bombardment",
+    "field": "text",
+    "from": "- **Unit Taking Cover:** That unit is **battle-shocked**. On a 5+, that unit suffers D3 **mortal wounds**\n",
+    "to": "- **Unit Taking Cover:** That unit is **battle-shocked**. On a 5+, that unit suffers D3 **mortal wounds**.\n",
+    "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026), Rules Updates: “Rad-bombardment Detachment Rule, Battle Round 1 Section, Unit Taking Cover Section / Change to: ‘• That unit is battle-shocked. • On a 5+, that unit suffers D3 mortal wounds.’” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 703-708): the same words as Wahapedia's (its errata box prints the same update, verify/.cache/waha/adeptus-mechanicus.txt lines 52 and 61), with the full stop Wahapedia leaves out; kept on the section's one line as Wahapedia lays it out (the pack's two bullets are the section's two sentences; verify/deviations-texts.json)."
+   }
+  ],
+  "cohort-acquisitus": [
+   {
+    "item": "enhancement:Explorator Dispensation",
+    "field": "text",
+    "from": "This unit has Infiltrators",
+    "to": "This unit has Infiltrators.",
+    "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026) prints “SKITARII MARSHAL model only. This unit has Infiltrators.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt line 59), with its full stop; Wahapedia leaves it out (verify/.cache/waha/adeptus-mechanicus.txt line 500). The pack (texts.js holds the app to it)."
+   }
+  ],
+  "luminen-auto-choir": [
+   {
+    "item": "enhancement:Voltagheist Reliquary",
+    "field": "text",
+    "from": "snap** shooting** attacks",
+    "to": "snap** shooting** attacks.",
+    "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026) prints “TECH-PRIEST model only. Enemy units cannot target this unit with snap shooting attacks.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 165-166), with its full stop; Wahapedia leaves it out (verify/.cache/waha/adeptus-mechanicus.txt line 585). The pack (texts.js holds the app to it); Wahapedia's markup kept."
+   }
+  ],
+  "haloscreed-battle-clade": [
+   {
+    "item": "rule:Noospheric Transference",
+    "field": "text",
+    "from": "**INCURSION:1 UNIT**\n**STRIKE FORCE2 UNITS**\n**ONSLAUGHT3 UNITS**",
+    "to": "- **INCURSION:** 1 UNIT\n- **STRIKE FORCE:** 2 UNITS\n- **ONSLAUGHT:** 3 UNITS",
+    "why": "Layout: the battle-size table as GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026) prints it, “INCURSION: 1 UNIT / STRIKE FORCE: 2 UNITS / ONSLAUGHT: 3 UNITS” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 320-322), one row to a line with the battle size in bold, as the Necrons' Hyperphasing table (catalog-necrons.json); Wahapedia's text runs the cells together and drops two colons (“STRIKE FORCE2 UNITS”, verify/.cache/waha/adeptus-mechanicus.txt lines 416-418). Every word GW's, nothing added (verify/deviations-texts.json)."
+   },
+   {
+    "item": "enhancement:Sanctified Ordnance",
+    "field": "text",
+    "from": "Add 6\" to the range characteristic",
+    "to": "Add 6\" to the Range characteristic",
+    "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026) prints “Add 6\\\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 335-337), the characteristic's name in capitals as GW prints it; Wahapedia prints “range” (verify/.cache/waha/adeptus-mechanicus.txt line 439). The pack; the detachment's pack page is compared by hand (its two-line title, verify/deviations-texts.json)."
+   },
+   {
+    "item": "stratagem:Aggressive Impulse",
+    "field": "effect",
+    "from": "that unit makes an **assault disembark move** (Core Rules, 18.06) for that disembarkation.",
+    "to": "that unit is still eligible to declare a charge this turn.",
+    "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026), the detachment's own page: “EFFECT: Until the end of the turn, each time an Adeptus Mechanicus unit disembarks from that model after it has made a Normal move, that unit is still eligible to declare a charge this turn.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 362-366; the 14 Oct pack the same). Wahapedia prints “that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.” (verify/.cache/waha/adeptus-mechanicus.txt line 467), GW's Core and Key Universal Rules Updates (“If a rule allows a unit to be eligible to declare a charge after disembarking from a TRANSPORT model that made a normal move that turn, that unit makes an assault disembark move (18.06) for that disembarkation (instead of a disembark move).”, verify/.cache/gw/eng_wh40k_coreandkey_universal_rules_updates-lu3grocned-rphh78bl6k.txt lines 37-41) written into the stratagem. The newest GW document that prints the stratagem is the 9 Dec pack, followed literally (decision admech|aggressive-impulse, verify/review/todo-admech.json)."
+   }
+  ],
+  "skitarii-hunter-cohort": [
+   {
+    "item": "stratagem:Programmed Withdrawal",
+    "field": "needs",
+    "to": {
+     "all": [
+      "Skitarii"
+     ],
+     "any": [
+      "Infantry",
+      "Mounted"
+     ]
+    },
+    "why": "Which units the stratagem is for, written by hand: verify/derive.js does not read a TARGET of alternatives (“Up to two SICARIAN units from your army, or one SKITARII INFANTRY or SKITARII MOUNTED unit from your army.”, Wahapedia, verify/.cache/waha/adeptus-mechanicus.txt). Every SICARIAN datasheet is SKITARII INFANTRY (its KEYWORDS), so a SKITARII unit that is INFANTRY or MOUNTED is every unit the words name; the number of targets is GW's words, shown on the stratagem (an AI judgement, a review item)."
+   }
+  ]
+ },
+ "rows": {
+  "adeptus-mechanicus/thulia-ghuld": {
+   "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026), FAQS: “Q: When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the unit that ability affects? A: When you have selected the Icon of War ability you want to use.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 774-776; Wahapedia prints the same FAQ on her page, verify/.cache/waha/ds/adeptus-mechanicus_Thulia-Ghuld.html), quoted under its label on the ability that selects an Icon of War ability.",
+   "abilities": {
+    "Rod of the War Forge": {
+     "note": "FAQ (Faction Pack 1.5): “When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the unit that ability affects?” “When you have selected the Icon of War ability you want to use.”"
+    }
+   }
+  }
+ },
+ "aiRead": true,
+ "ai": {
+  "datasheets": {
+   "adeptus-mechanicus/belisarius-cawl": {
+    "Invocation of Machine Vengeance": {
+     "sumAtk": "If Invocation of Machine Vengeance is picked: pick an enemy unit at the start of your Command phase; friendly ADEPTUS MECHANICUS units re-roll Hit rolls vs that unit",
+     "sumAtkOf": "ce39ffed"
+    },
+    "Mantra of Discipline": {
+     "sumSt": "If Mantra of Discipline is picked: Belisarius Cawl has BATTLELINE; ADEPTUS MECHANICUS units within 6\" of Belisarius Cawl: +1 OC and +1 to Battle-shock and Leadership tests",
+     "sumStOf": "bb2e3ab6"
+    },
+    "Shroudpsalm": {
+     "sumDef": "If Shroudpsalm, within 6\" of Belisarius Cawl: Stealth",
+     "sumDefOf": "b02b4070"
+    },
+    "Mechanicus Bodyguard": {
+     "sumDef": "Within 3\" of another ADEPTUS MECHANICUS unit: Lone Operative",
+     "sumDefOf": "a15f3d7e"
+    }
+   },
+   "adeptus-mechanicus/thulia-ghuld": {
+    "Mechanicus Bodyguard": {
+     "sumDef": "Within 3\" of another ADEPTUS MECHANICUS unit: Lone Operative",
+     "sumDefOf": "a15f3d7e"
+    }
+   },
+   "adeptus-mechanicus/cybernetica-datasmith": {
+    "Battle Protocols": {
+     "sumDef": "If Aegis Protocol: KASTELAN ROBOTS +1 T",
+     "sumDefOf": "3aa72642",
+     "sumOv": "Leading KASTELAN ROBOTS: they start the battle in Aegis Protocol (+1 T)",
+     "sumOvOf": "3aa72642"
+    }
+   },
+   "adeptus-mechanicus/skitarii-marshal": {
+    "Control Edict": {
+     "sumAtk": "While this model leads a unit: re-roll Hit rolls",
+     "sumAtkOf": "37eac5a6"
+    },
+    "Servo-skull Uplink": {
+     "sumOv": "Once per battle, at the start of any phase: one Battle-shocked SKITARII unit within 6\" of this model is no longer Battle-shocked",
+     "sumOvOf": "76025ecd"
+    }
+   },
+   "adeptus-mechanicus/sydonian-skatros": {
+    "Achillan Eye": {
+     "sumAtk": "Radium jezzail ⇒ vs INFANTRY: re-roll Wound rolls\nSkatros transuranic arquebus ⇒ vs MONSTER or VEHICLE: re-roll Wound rolls",
+     "sumAtkOf": "438ba352"
+    }
+   },
+   "adeptus-mechanicus/tech-priest-dominus": {
+    "Lord of the Machine Cult": {
+     "sumDef": "While this model leads a unit: Feel No Pain 5+ (4+ if that unit is ELECTRO-PRIESTS)",
+     "sumDefOf": "8d9d17d6"
+    }
+   },
+   "adeptus-mechanicus/tech-priest-enginseer": {
+    "Enginseer": {
+     "sumDef": "Within 3\" of an ADEPTUS MECHANICUS VEHICLE, unless leading: Lone Operative",
+     "sumDefOf": "c1523ba6"
+    },
+    "Omnissiah’s Blessing": {
+     "sumDef": "Command phase: a VEHICLE within 3\" of the Tech-Priest Enginseer gets Feel No Pain 5+",
+     "sumDefOf": "524f48be"
+    },
+    "Vengeance for the Omnissiah": {
+     "sumAtk": "After a friendly ADEPTUS MECHANICUS VEHICLE is destroyed within 12\": Omnissian axe A 6 for the battle",
+     "sumAtkOf": "3495342d"
+    }
+   },
+   "adeptus-mechanicus/tech-priest-manipulus": {
+    "Galvanic Field": {
+     "sumAtk": "While this model leads a unit: weapons gain [LETHAL HITS]",
+     "sumAtkOf": "9132e2bb"
+    },
+    "Defend the Divine Work": {
+     "sumDef": "Once per battle, if used: models in this model’s unit have a 4+ invulnerable save",
+     "sumDefOf": "76841d22",
+     "sumOv": "Once per battle, at the start of any phase, if used: models in this model’s unit have a 4+ invulnerable save",
+     "sumOvOf": "76841d22"
+    }
+   },
+   "adeptus-mechanicus/skitarii-rangers": {
+    "Omnispex": {
+     "sumAtk": "Ranged weapons gain [IGNORES COVER]",
+     "sumAtkOf": "94f84dee"
+    }
+   },
+   "adeptus-mechanicus/skitarii-vanguard": {
+    "Omnispex": {
+     "sumAtk": "Ranged weapons gain [IGNORES COVER]",
+     "sumAtkOf": "94f84dee"
+    },
+    "Rad-saturation": {
+     "sumFoe": "Enemy units (not VEHICLE) within 3\" of this unit: −1 OC",
+     "sumFoeOf": "f599675f"
+    }
+   },
+   "adeptus-mechanicus/skorpius-dunerider": {
+    "Fire Support": {
+     "sumAtk": "After this model has shot, pick one enemy unit it hit this phase: friendly models that disembarked from this Transport this turn re-roll Wound rolls vs that unit",
+     "sumAtkOf": "537aa5eb"
+    }
+   },
+   "adeptus-mechanicus/corpuscarii-electro-priests": {
+    "Electro-shock": {
+     "sumFoe": "After this unit has shot: one enemy unit (excluding MONSTERS and VEHICLES) it hit is shocked until the end of your opponent’s next turn: −2\" Move and −2 to Advance and Charge rolls",
+     "sumFoeOf": "53dd0f78"
+    }
+   },
+   "adeptus-mechanicus/fulgurite-electro-priests": {
+    "Electro-infusion": {
+     "sumDef": "While a CHARACTER model leads this unit: attacks against this unit get −1 to Wound rolls",
+     "sumDefOf": "a78cf1e7"
+    }
+   },
+   "adeptus-mechanicus/hastarii-exterminators": {
+    "Broad-spectrum Targeting Augurs": {
+     "sumAtk": "vs non-MONSTER/VEHICLE units: [SUSTAINED HITS 1]",
+     "sumAtkOf": "24ae25ed"
+    }
+   },
+   "adeptus-mechanicus/hastarii-fusiliers": {
+    "Monocular Targeting Helms": {
+     "sumAtk": "vs MONSTER or VEHICLE units: neutron fusil gains [IGNORES COVER]",
+     "sumAtkOf": "4d95542c"
+    }
+   },
+   "adeptus-mechanicus/kataphron-breachers": {
+    "Breaching Command": {
+     "sumAtk": "Re-roll Hit rolls of 1; within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit: re-roll Hit rolls",
+     "sumAtkOf": "e798ca7d"
+    }
+   },
+   "adeptus-mechanicus/pteraxii-sterylizors": {
+    "Searing Conflagration": {
+     "sumAtk": "phosphor torch vs an enemy unit within range of an objective marker: re-roll Wound rolls of 1 (re-roll Wound rolls if this unit is also within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)",
+     "sumAtkOf": "54fe61cb"
+    }
+   },
+   "adeptus-mechanicus/sicarian-ruststalkers": {
+    "Optimised Gait": {
+     "sumSt": "+1 to Advance and Charge rolls (+2 within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)",
+     "sumStOf": "791e26b2"
+    }
+   },
+   "adeptus-mechanicus/kastelan-robots": {
+    "Robotic Bodyguard": {
+     "sumDef": "A CYBERNETICA DATASMITH leading this unit has Feel No Pain 4+",
+     "sumDefOf": "128a9dc3"
+    },
+    "Repulsor Grid": {
+     "sumDef": "When shot: each unmodified save of 6, 1 mortal wound to the shooter",
+     "sumDefOf": "a9d06bd4"
+    }
+   },
+   "adeptus-mechanicus/archaeopter-stratoraptor": {
+    "Strafing Run": {
+     "sumAtk": "Ranged attacks vs units that cannot FLY: +1 to Hit rolls",
+     "sumAtkOf": "30576497"
+    }
+   },
+   "adeptus-mechanicus/skorpius-disintegrator": {
+    "Blistering Salvoes": {
+     "sumAtk": "Belleros energy cannon ⇒ vs INFANTRY: +1 to Hit rolls\nFerrumite cannon ⇒ vs MONSTER or VEHICLE: +1 to Hit rolls",
+     "sumAtkOf": "8ddcceb7"
+    }
+   },
+   "adeptus-mechanicus/onager-dunecrawler": {
+    "Emanatus Force Field": {
+     "sumDef": "ADEPTUS MECHANICUS BATTLELINE models wholly within 6\" of the Onager Dunecrawler: 4+ invulnerable save vs ranged attacks",
+     "sumDefOf": "e4ba4568"
+    }
+   },
+   "adeptus-mechanicus/sydonian-dragoons-with-radium-jezzails": {
+    "Focused Hunters": {
+     "sumAtk": "vs the enemy unit picked at the start of the battle: re-roll Hit rolls",
+     "sumAtkOf": "7e410608",
+     "sumOv": "At the start of the battle: pick one enemy unit; this unit re-rolls Hit rolls vs that unit for the battle",
+     "sumOvOf": "7e410608"
+    }
+   }
+  },
+  "detachments": {
+   "rad-zone-corps": {
+    "rules": {
+     "Rad-bombardment": {
+      "sumOv": "Start of battle round 1: your opponent picks for each enemy unit in their deployment zone, take cover (Battle-shocked; 5+: D3 mortal wounds) or stand firm (3+: D3 mortal wounds); your Command phase in battle rounds 2–5: each enemy unit in their deployment zone, 3+: 1 mortal wound and a Battle-shock test",
+      "sumOvOf": "82f7d918"
+     }
+    },
+    "enhancements": {
+     "Malphonic Susurrus": {
+      "sumDef": "While the bearer leads a unit: Stealth",
+      "sumDefOf": "b00972d3"
+     },
+     "Peerless Eradicator": {
+      "sumAtk": "While the bearer leads a unit: ranged weapons gain [SUSTAINED HITS 1]",
+      "sumAtkOf": "9236cefd"
+     },
+     "Autoclavic Denunciation": {
+      "sumAtk": "The bearer’s ranged weapons gain [ANTI-INFANTRY 2+] and [ANTI-MONSTER 4+]",
+      "sumAtkOf": "f43a71a2"
+     }
+    },
+    "stratagems": {
+     "Baleful Halo": {
+      "gist": "an ADEPTUS MECHANICUS unit (not VEHICLE) that enemy unit targeted (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): attacks against those units get −1 to Wound rolls",
+      "gistOf": "2c89a127"
+     },
+     "Extinction Order": {
+      "gist": "one TECH-PRIEST model and an objective marker within 24\" of it: roll one D6 per enemy unit within range of that marker; 4+: 1 mortal wound and a Battle-shock test",
+      "gistOf": "cd748846"
+     },
+     "Aggressor Imperative": {
+      "gist": "a SKITARII unit not yet selected to move (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): when it Advances, no Advance roll; +6\" Move instead",
+      "gistOf": "b9472e89"
+     },
+     "Pre-Calibrated Purge Solution": {
+      "gist": "an ADEPTUS MECHANICUS unit not yet selected to shoot (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): ranged attacks vs a target within your opponent’s deployment zone re-roll Hit rolls",
+      "gistOf": "b7abe6ea"
+     },
+     "Lethal Dosage": {
+      "gist": "ADEPTUS MECHANICUS: ranged weapons gain [LETHAL HITS]",
+      "gistOf": "5a49d25d"
+     },
+     "Bulwark Imperative": {
+      "gist": "a SKITARII unit the attacking unit targeted (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): 4+ invulnerable save",
+      "gistOf": "e440152a"
+     }
+    }
+   },
+   "skitarii-hunter-cohort": {
+    "enhancements": {
+     "Cantic Thrallnet": {
+      "sumOv": "At the start of each battle round: one SKITARII unit within 12\" of the bearer has both the Protector Imperative and the Conqueror Imperative active until the next battle round",
+      "sumOvOf": "55c01b01"
+     },
+     "Clandestine Infiltrator": {
+      "sumOv": "The bearer and the unit it leads: Infiltrators and Scouts 6\"",
+      "sumOvOf": "9928baeb"
+     },
+     "Veiled Hunter": {
+      "sumOv": "Redeploy up to three SKITARII INFANTRY units after both armies have deployed, Strategic Reserves allowed",
+      "sumOvOf": "df5f67b4"
+     }
+    },
+    "stratagems": {
+     "Bionic Endurance": {
+      "gist": "a SICARIAN, PTERAXII or SYDONIAN unit the attacking unit targeted: Feel No Pain 5+",
+      "gistOf": "88dc0e16"
+     },
+     "Binharic Offence": {
+      "gist": "2 SKITARII units not yet selected to shoot or fight, and one enemy unit: +1 AP; their attacks can only target that enemy unit",
+      "gistOf": "15788785"
+     },
+     "Expedited Purge Protocol": {
+      "gist": "a SKITARII unit is eligible to declare a charge in a turn in which it Advanced",
+      "gistOf": "44c4af6f"
+     },
+     "Isolate and Destroy": {
+      "gist": "a SICARIAN, PTERAXII, SYDONIAN, IRONSTRIDER BALLISTARII or SKITARII MOUNTED unit: +1 to Wound rolls vs a target with no other enemy unit within 6\" of it",
+      "gistOf": "f947645f"
+     },
+     "Shroud Protocols": {
+      "gist": "a SKITARII INFANTRY unit the attacking unit targeted can only be targeted by ranged attacks of models within 18\"",
+      "gistOf": "89aca221"
+     },
+     "Programmed Withdrawal": {
+      "gist": "up to two SICARIAN units, or one SKITARII INFANTRY or SKITARII MOUNTED unit, each more than 3\" from all enemy units: removed and placed into Strategic Reserves",
+      "gistOf": "b9fa3102"
+     }
+    }
+   },
+   "data-psalm-conclave": {
+    "rules": {
+     "Benedictions Of The Omnissiah": {
+      "sumAtk": "Panegyric Procession ⇒ If Panegyric Procession is active: CULT MECHANICUS ranged attacks vs a unit within half range: +1 AP\nCitation in Savagery ⇒ If Citation in Savagery is active: a CULT MECHANICUS unit that made a Charge move this turn: +1 S and +1 A in melee",
+      "sumAtkOf": "4afea263",
+      "sumOv": "At the start of battle round 1, pick one for CULT MECHANICUS units for the battle: Panegyric Procession or Citation in Savagery",
+      "sumOvOf": "4afea263"
+     }
+    },
+    "enhancements": {
+     "Mechanicus Locum": {
+      "sumOv": "The bearer has Ld 6+; once per battle, at the start of any phase: one Battle-shocked CULT MECHANICUS unit within 12\" of the bearer is no longer Battle-shocked",
+      "sumOvOf": "364f021b"
+     },
+     "Mantle of the Gnosticarch": {
+      "sumDef": "Attacks allocated to the bearer: Damage becomes 1",
+      "sumDefOf": "c0353dbb"
+     },
+     "Data-blessed Autosermon": {
+      "sumOv": "Once per battle, at the start of your Command phase: the Benediction of the Omnissiah not picked at the start of battle round 1 is active for the bearer’s unit too, until your next Command phase",
+      "sumOvOf": "00619ac6"
+     }
+    },
+    "stratagems": {
+     "Incantation of the Iron Soul": {
+      "gist": "after a mortal wound is allocated to a CULT MECHANICUS model: CULT MECHANICUS models in its unit have Feel No Pain 4+ vs mortal wounds",
+      "gistOf": "23fee795"
+     },
+     "Chant of the Remorseless Fist": {
+      "gist": "CULT MECHANICUS models: +1 to Wound rolls in melee",
+      "gistOf": "33e16998"
+     },
+     "Verse of Vengeance": {
+      "gist": "a CULT MECHANICUS unit the attacking unit targeted: each time a CULT MECHANICUS model of it that has not fought this phase is destroyed, on a D6 roll of 4+ it is not removed: it can fight after the attacking unit has finished its attacks, then is removed",
+      "gistOf": "7814b59e"
+     },
+     "Tribute of Emphatic Veneration": {
+      "gist": "one enemy unit within 18\" of a CULT MECHANICUS unit takes a Battle-shock test; if failed, −1 to its Hit rolls until your next Command phase",
+      "gistOf": "1c6655e8"
+     },
+     "Litany of the Electromancer": {
+      "gist": "each enemy unit within 6\" of a CULT MECHANICUS model of this unit: one D6 (+1 if that model is an ELECTRO-PRIEST); 5+: D3 mortal wounds",
+      "gistOf": "2d4eaf64"
+     },
+     "Luminescent Blessing": {
+      "gist": "a CULT MECHANICUS unit the attacking unit targeted: its CULT MECHANICUS models have a 4+ invulnerable save",
+      "gistOf": "72043b61"
+     }
+    }
+   },
+   "explorator-maniple": {
+    "rules": {
+     "Acquisition At Any Cost": {
+      "sumAtk": "Pick an objective marker at the start of your Command phase: ADEPTUS MECHANICUS attacks re-roll Wound rolls of 1 if the attacker’s unit or the target is within range of it",
+      "sumAtkOf": "f8f94946"
+     }
+    },
+    "enhancements": {
+     "Genetor": {
+      "sumDef": "While the bearer leads a unit within range of your Acquisition objective marker: 4+ invulnerable save",
+      "sumDefOf": "44c4f56e"
+     },
+     "Logis": {
+      "sumAtk": "While the bearer leads a unit, vs a unit within range of your Acquisition objective marker: +1 to Hit rolls",
+      "sumAtkOf": "e724167e"
+     },
+     "Artisan": {
+      "sumDef": "While the bearer leads a unit within range of your Acquisition objective marker: once per phase (one use, shared with Hit and Wound rolls), one saving throw for that unit becomes an unmodified 6",
+      "sumDefOf": "8ee88364"
+     }
+    },
+    "stratagems": {
+     "Cached Acquisition": {
+      "gist": "an ADEPTUS MECHANICUS unit just destroyed within range of an objective marker you controlled: that marker stays yours until your opponent’s Level of Control over it is greater than yours at the end of a phase",
+      "gistOf": "3c79cc74"
+     },
+     "Priority Reclamation": {
+      "gist": "an ADEPTUS MECHANICUS unit not within 3\" of enemy units Consolidates up to 6\" instead of 3\", if it ends within range of your Acquisition objective marker",
+      "gistOf": "c8356e10"
+     },
+     "Infoslave Skull": {
+      "gist": "one TECH-PRIEST model and an objective marker within 24\" of it (not your Acquisition objective marker): that marker is also one of your Acquisition objective markers",
+      "gistOf": "22a44849"
+     },
+     "Auto-Oracular Retrieval": {
+      "gist": "an ADEPTUS MECHANICUS unit that disembarked from a TRANSPORT this turn: +1 to Wound rolls with ranged attacks vs an enemy unit within range of your Acquisition objective marker",
+      "gistOf": "4feb1597"
+     },
+     "Incense Exhausts": {
+      "gist": "an ADEPTUS MECHANICUS INFANTRY unit the attacking unit targeted and one ADEPTUS MECHANICUS SMOKE unit within 6\" of it: both have Stealth and the Benefit of Cover",
+      "gistOf": "81c35f8d"
+     },
+     "Reactive Safeguard": {
+      "gist": "an ADEPTUS MECHANICUS INFANTRY unit within range of your Acquisition objective marker that is a target of that charge embarks within an ADEPTUS MECHANICUS TRANSPORT (every model within 3\" of it, enough transport capacity for the whole unit)",
+      "gistOf": "eaa5e819"
+     }
+    }
+   },
+   "haloscreed-battle-clade": {
+    "rules": {
+     "Noospheric Transference": {
+      "sumDef": "If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T; if it has HALO OVERRIDE and Muted Servomotors is picked: Stealth",
+      "sumDefOf": "6ab4eb1b",
+      "sumSt": "If this unit has HALO OVERRIDE and Electromotive Energisation is picked: +2\" Move",
+      "sumStOf": "6ab4eb1b"
+     }
+    },
+    "enhancements": {
+     "Sanctified Ordnance": {
+      "sumAtk": "Ranged weapons of the bearer’s unit: +6\" range; re-roll Hazardous tests",
+      "sumAtkOf": "9526af35"
+     },
+     "Inloaded Lethality": {
+      "sumAtk": "The bearer’s melee weapons: +3 A and +1 D",
+      "sumAtkOf": "ec204f86"
+     }
+    },
+    "stratagems": {
+     "Eradication Protocols": {
+      "gist": "ADEPTUS MECHANICUS: re-roll Wound rolls of 1 (and Hit rolls of 1 if it is a HALO OVERRIDE unit)",
+      "gistOf": "2f1b777f"
+     },
+     "Targeting Override": {
+      "gist": "ADEPTUS MECHANICUS: Critical Hits on 5+",
+      "gistOf": "f2533cc3"
+     },
+     "Neural Overload": {
+      "gist": "an ADEPTUS MECHANICUS unit has one picked Override ability until your next Command phase (a HALO OVERRIDE unit suffers D3 mortal wounds)",
+      "gistOf": "a8da6749"
+     },
+     "Aggressive Impulse": {
+      "gist": "an ADEPTUS MECHANICUS unit that disembarks from this SKORPIUS DUNERIDER after its Normal move is still eligible to declare a charge this turn",
+      "gistOf": "f622fc80"
+     },
+     "Guided Retreat": {
+      "gist": "a HALO OVERRIDE unit can re-roll hazard rolls; an ADEPTUS MECHANICUS unit’s fall-back move does not stop it being eligible to shoot or declare a charge",
+      "gistOf": "8940514d"
+     },
+     "Analytical Divination": {
+      "gist": "an unengaged ADEPTUS MECHANICUS INFANTRY unit (not KATAPHRON) within 8\" of that enemy unit can make a Normal move of up to D6\" (up to 6\" if it is a HALO OVERRIDE unit)",
+      "gistOf": "5793fcc9"
+     }
+    }
+   },
+   "cohort-acquisitus": {
+    "rules": {
+     "Noospheric Recon": {
+      "sumOv": "PTERAXII/INFILTRATORS/RANGERS/SERBERYS RAIDERS/SERBERYS SULPHURHOUNDS units have RECON AUGURY; in your Shooting phase each can pick one visible enemy unit within 12\": that unit is analysed (+3\" detection range)",
+      "sumOvOf": "66e270f4"
+     }
+    },
+    "enhancements": {
+     "Explorator Dispensation": {
+      "sumOv": "This unit has Infiltrators",
+      "sumOvOf": "160aeddd"
+     },
+     "Stealth-Screened Cybercanids": {
+      "sumDef": "Lone Operative 15\"",
+      "sumDefOf": "48c817b0"
+     }
+    },
+    "stratagems": {
+     "Defect Scrutiny": {
+      "gist": "pick one visible enemy unit within 12\" of a RECON AUGURY unit: this unit’s ranged attacks vs that unit gain [IGNORES COVER]",
+      "gistOf": "6c8b06a5"
+     },
+     "Repolarised Augurs": {
+      "gist": "an unengaged RECON AUGURY unit has −3\" detection range",
+      "gistOf": "6df04424"
+     },
+     "Clandestine Reposition": {
+      "gist": "an unengaged INFILTRATORS/PTERAXII unit is placed in Strategic Reserves",
+      "gistOf": "4c8c90ec"
+     }
+    }
+   },
+   "lords-of-the-forge": {
+    "rules": {
+     "War-Form Mantles": {
+      "sumDef": "TECH-PRIEST models: 4+ invulnerable save and Feel No Pain 5+",
+      "sumDefOf": "9befe817"
+     }
+    },
+    "enhancements": {
+     "Vingh’s Wafers of Dynamism": {
+      "sumOv": "At the start of battle round 1, if this unit is an attached unit: MOBILE for the battle",
+      "sumOvOf": "7bef60c4"
+     }
+    },
+    "stratagems": {
+     "Scriptural Prognosis": {
+      "gist": "a TECH-PRIEST unit within range of an objective that an enemy unit targets: attacks against it get −1 AP",
+      "gistOf": "1ab201e5"
+     },
+     "Overloaded Safeguards": {
+      "gist": "a TECH-PRIEST unit’s fall-back move does not stop it being eligible to shoot or declare a charge",
+      "gistOf": "0a4d01f4"
+     },
+     "Holy Avarice": {
+      "gist": "a TECH-PRIEST unit that starts an action is still eligible to shoot",
+      "gistOf": "04eea283"
+     }
+    }
+   },
+   "luminen-auto-choir": {
+    "rules": {
+     "Cyber-Static Canticles": {
+      "sumAtk": "CORPUSCARII units: ranged attacks gain [LETHAL HITS]",
+      "sumAtkOf": "6fb8695f"
+     }
+    },
+    "enhancements": {
+     "Voltagheist Reliquary": {
+      "sumDef": "Enemy units cannot target this unit with snap shooting attacks",
+      "sumDefOf": "7b2fa531"
+     },
+     "Electromiasmic Brazier": {
+      "sumDef": "Stealth",
+      "sumDefOf": "dc7e581b"
+     }
+    },
+    "stratagems": {
+     "Echoes of the Conduit Wars": {
+      "gist": "ELECTRO-PRIESTS attacks vs a unit within range of an objective: re-roll Hit rolls of 1 and Wound rolls of 1",
+      "gistOf": "d4a07bcf"
+     },
+     "Chant of Electrotraction": {
+      "gist": "an ELECTRO-PRIESTS unit’s advance move does not stop it being eligible to declare a charge",
+      "gistOf": "736849ce"
+     },
+     "Momentum Feedback": {
+      "gist": "an unengaged ELECTRO-PRIESTS unit the enemy unit targeted can make a surge move of up to D6\"",
+      "gistOf": "9c2d54fa"
+     }
+    }
+   }
+  }
+ }
+}

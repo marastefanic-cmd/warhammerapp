@@ -130,6 +130,10 @@ function items(D, appSource){
       // (its enhancements' summaries, as a list's detachment's)
       for(const e of d.enhancements || []) for(const c of ['sumAtk', 'sumDef', 'sumSt', 'sumFoe', 'sumOv']) if(e[c]) add('catalog', 'enhancement-' + c, d.name + ' · ' + e.name, { [c]:e[c] }, { enhancement:e.name, text:e.text });
     }
+    // (and the army rules of a catalogued faction no list of the owner's has (Adeptus Mechanicus since 20 Dec 2026): what an import of its units
+    // shows, judged as a list's army rules are (result-admech admech-1221|helpers-army-rules); a faction with a list has them above)
+    for(const [fk, f] of Object.entries(D.factions)){ if(D.armies.some(a => a.faction === fk)) continue;
+      for(const r of f.armyRules || []) for(const k of RULE_KEYS) if(r[k] !== undefined) add('catalog', 'rule-' + k, f.name + ' army rule · ' + r.name, { [k]:r[k] }, { rule:r.name, text:r.text + (r.table ? '\n' + r.table.map(t => t.join(': ')).join('\n') : '') }); }
   }
   for(const s of D.coreStratagems) for(const k of STRAT_KEYS)
     if(s[k] !== undefined) add('core', 'strat-' + k, 'Core · ' + s.name, { [k]:s[k] }, { stratagem:s.name, text:stratText(s) });

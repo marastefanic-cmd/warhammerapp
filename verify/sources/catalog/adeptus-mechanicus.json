@@ -1,0 +1,7807 @@
+{
+ "_about": "A faction catalogue: every current datasheet (and detachment) of the faction as rows for data.js (docs/catalog.md). The rows are the committed source; verify/tables.js --write merges them into DATASHEETS and the gate step catalog (verify/catalog.js) holds every row to GW’s datasheets and faction page (Wahapedia). A new faction’s catalogue is written by verify/from-waha.js.",
+ "faction": "adeptus-mechanicus",
+ "origin": {
+  "built": "by verify/from-waha.js from Wahapedia’s faction page and datasheet pages (GW’s codex and Faction Pack as Wahapedia transcribes them), GW’s Faction Pack updates over them; New Recruit’s names where an export of the owner’s has shown them",
+  "heldTo": "GW’s datasheets and faction page (Wahapedia), by the gate step catalog (verify/catalog.js)"
+ },
+ "counts": {
+  "datasheets": 34,
+  "detachments": 10,
+  "excluded": 6
+ },
+ "datasheets": {
+  "adeptus-mechanicus/belisarius-cawl": {
+   "name": "Belisarius Cawl",
+   "faction": "adeptus-mechanicus",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Belisarius Cawl",
+     "M": "8\"",
+     "T": "8",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "105×70mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Solar atomiser",
+     "range": "18\"",
+     "A": "3",
+     "BS": "2+",
+     "S": "14",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 3"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Arc scourge",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ANTI-VEHICLE 4+",
+      "DEVASTATING WOUNDS",
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Cawl’s Omnissian axe",
+     "range": "Melee",
+     "A": "4",
+     "WS": "2+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Mechadendrite hive",
+     "range": "Melee",
+     "A": "2D6",
+     "WS": "3+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Invocation of Machine Vengeance",
+     "who": "Canticles of the Omnissiah: pick one",
+     "text": "At the start of your Command phase, select one unit from your opponent’s army. Until the start of your next Command phase, that enemy unit is your Machine Vengeance target. Each time a model in a friendly **ADEPTUS MECHANICUS** unit makes an attack that targets your Machine Vengeance target, you can re-roll the **Hit roll**.",
+     "sumAtk": "If Invocation of Machine Vengeance is picked: pick an enemy unit at the start of your Command phase; friendly ADEPTUS MECHANICUS units re-roll Hit rolls vs that unit",
+     "sumAtkOf": "ce39ffed"
+    },
+    {
+     "name": "Mantra of Discipline",
+     "who": "Canticles of the Omnissiah: pick one",
+     "text": "This model has the **BATTLELINE** keyword and has the following ability:\n- **Binharic Courage (Aura):** While a friendly **ADEPTUS MECHANICUS** unit is within 6\" of this model, add 1 to the Objective Control characteristic of models in that unit and each time you take a Battle-shock or **Leadership test** for that unit, add 1 to that test.",
+     "sumSt": "If Mantra of Discipline is picked: Belisarius Cawl has BATTLELINE; ADEPTUS MECHANICUS units within 6\" of Belisarius Cawl: +1 OC and +1 to Battle-shock and Leadership tests",
+     "sumStOf": "bb2e3ab6"
+    },
+    {
+     "name": "Shroudpsalm",
+     "who": "Canticles of the Omnissiah: pick one",
+     "tag": "Aura",
+     "text": "While a friendly **ADEPTUS MECHANICUS** unit is within 6\" of this model, that unit has the **Stealth** ability.",
+     "sumDef": "If Shroudpsalm, within 6\" of Belisarius Cawl: Stealth",
+     "sumDefOf": "b02b4070"
+    },
+    {
+     "name": "Canticles of the Omnissiah",
+     "text": "At the start of your Command phase, select one of the abilities in the Canticles of the Omnissiah section. Until the start of your next Command phase, this model has that ability."
+    },
+    {
+     "name": "Mechanicus Bodyguard",
+     "text": "While this model is within 3\" of one or more other friendly **ADEPTUS MECHANICUS** units, this model has the **Lone Operative** ability.",
+     "sumDef": "Within 3\" of another ADEPTUS MECHANICUS unit: Lone Operative",
+     "sumDefOf": "a15f3d7e"
+    },
+    {
+     "name": "Self-repair Mechanisms",
+     "text": "At the start of your Command phase, this model regains up to D3 lost wounds."
+    },
+    {
+     "name": "Supreme Commander",
+     "text": "If this model is in your army, it must be your Warlord."
+    }
+   ],
+   "rules": [
+    "Doctrina Imperatives",
+    "Strategic Commander",
+    "Melta",
+    "Anti",
+    "Devastating Wounds",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Belisarius Cawl",
+    "Character",
+    "Cult Mechanicus",
+    "Epic Hero",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Mobile",
+    "Monster",
+    "Tech-Priest"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 245
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Belisarius Cawl",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Belisarius Cawl",
+     "choices": [
+      {
+       "name": "Solar atomiser"
+      },
+      {
+       "name": "Arc scourge"
+      },
+      {
+       "name": "Cawl’s Omnissian axe"
+      },
+      {
+       "name": "Mechadendrite hive"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Belisarius Cawl",
+      "names": [
+       "Belisarius Cawl"
+      ],
+      "default": [
+       "Solar atomiser",
+       "Arc scourge",
+       "Cawl’s Omnissian axe",
+       "Mechadendrite hive"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/thulia-ghuld": {
+   "name": "Thulia Ghuld",
+   "faction": "adeptus-mechanicus",
+   "role": "Epic Hero",
+   "stats": [
+    {
+     "name": "Thulia Ghuld",
+     "M": "8\"",
+     "T": "8",
+     "Sv": "2+",
+     "W": "10",
+     "Ld": "6+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "80mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "titanic impact",
+     "group": "Jericho-class conversion resonator",
+     "range": "24\"",
+     "A": "2",
+     "BS": "2+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+2",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    },
+    {
+     "name": "shockwave",
+     "group": "Jericho-class conversion resonator",
+     "range": "24\"",
+     "A": "D6+2",
+     "BS": "2+",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "BLAST",
+      "SUSTAINED HITS 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "strike",
+     "group": "Rod of the War Forge",
+     "range": "Melee",
+     "A": "6",
+     "WS": "2+",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "sweep",
+     "group": "Rod of the War Forge",
+     "range": "Melee",
+     "A": "12",
+     "WS": "2+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Fanatical Devotion",
+     "who": "Icon of War",
+     "text": "You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6\" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Advanced."
+    },
+    {
+     "name": "Adaptive Tactics",
+     "who": "Icon of War",
+     "text": "You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6\" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
+    },
+    {
+     "name": "The Fires of Mars",
+     "who": "Icon of War",
+     "text": "You can select one friendly **SKITARII** or **THULIA GHULD** unit within 6\" of this model; until the start of your next Command phase, the Conqueror Imperative and Protector Imperative are both active for that unit."
+    },
+    {
+     "name": "Rod of the War Forge",
+     "note": "FAQ (Faction Pack 1.5): “When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the unit that ability affects?” “When you have selected the Icon of War ability you want to use.”",
+     "text": "In your Command phase, select one of the abilities in the Icon of War section (see next page). Until the start of your next Command phase, this model has that ability."
+    },
+    {
+     "name": "Mechanicus Bodyguard",
+     "text": "While this model is within 3\" of one or more other friendly **ADEPTUS MECHANICUS** units, this model has the **Lone Operative** ability.",
+     "sumDef": "Within 3\" of another ADEPTUS MECHANICUS unit: Lone Operative",
+     "sumDefOf": "a15f3d7e"
+    },
+    {
+     "name": "Secutor of Olympus",
+     "text": "At the start of your Shooting phase, select one enemy **VEHICLE** unit within 12\" of this model and roll one D6: on a 2+, that enemy unit suffers D3+1 **mortal wounds**."
+    },
+    {
+     "name": "Supreme Commander",
+     "text": "If this model is in your army, it must be your Warlord."
+    }
+   ],
+   "rules": [
+    "Doctrina Imperatives",
+    "Strategic Commander",
+    "Devastating Wounds",
+    "Blast",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Character",
+    "Cult Mechanicus",
+    "Epic Hero",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Mobile",
+    "Monster",
+    "Tech-Priest",
+    "Thulia Ghuld"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 205
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Thulia Ghuld",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Thulia Ghuld",
+     "choices": [
+      {
+       "name": "Jericho-class conversion resonator"
+      },
+      {
+       "name": "Rod of the War Forge"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Thulia Ghuld",
+      "names": [
+       "Thulia Ghuld"
+      ],
+      "default": [
+       "Jericho-class conversion resonator",
+       "Rod of the War Forge"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/cybernetica-datasmith": {
+   "name": "Cybernetica Datasmith",
+   "faction": "adeptus-mechanicus",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Cybernetica Datasmith",
+     "M": "6\"",
+     "T": "4",
+     "Sv": "2+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Mechanicus pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Power fist",
+     "range": "Melee",
+     "A": "2",
+     "WS": "3+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Battle Protocols",
+     "text": "At the start of the battle, if this model is leading a **KASTELAN ROBOTS** unit, that unit enters Aegis Protocols (see below). In your Command phase, if this model is leading a **KASTELAN ROBOTS** unit, you can select one protocol from those listed below for that unit to enter. Once a unit enters a protocol, it remains in that protocol until it enters a different one.\n- **Protector Protocol:** Add 2 to the Attacks characteristic of ranged weapons equipped by **KASTELAN ROBOT** models in that unit.\n- **Conqueror Protocol:** Add 2 to the Attacks characteristic of melee weapons equipped by **KASTELAN ROBOT** models in that unit.\n- **Aegis Protocol:** Add 1 to the Toughness characteristic of **KASTELAN ROBOT** models in that unit.",
+     "sumDef": "If Aegis Protocol: KASTELAN ROBOTS +1 T",
+     "sumDefOf": "3aa72642",
+     "sumOv": "Leading KASTELAN ROBOTS: they start the battle in Aegis Protocol (+1 T)",
+     "sumOvOf": "3aa72642"
+    },
+    {
+     "name": "Data-severed",
+     "text": "If there are no **KASTELAN ROBOT** models in this unit:\n- This unit loses **VEHICLE**.\n- This unit has **INFANTRY**."
+    },
+    {
+     "name": "Support",
+     "text": "This model can be attached to the following unit: KASTELAN ROBOTS"
+    }
+   ],
+   "rules": [
+    "Support",
+    "Doctrina Imperatives",
+    "Devastating Wounds",
+    "Pistol"
+   ],
+   "kw": [
+    "Character",
+    "Cybernetica Datasmith",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Legio Cybernetica",
+    "Tech-Priest",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 20
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Cybernetica Datasmith",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Cybernetica Datasmith",
+     "choices": [
+      {
+       "name": "Mechanicus pistol"
+      },
+      {
+       "name": "Power fist"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Cybernetica Datasmith",
+      "names": [
+       "Cybernetica Datasmith"
+      ],
+      "default": [
+       "Mechanicus pistol",
+       "Power fist"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/skitarii-marshal": {
+   "name": "Skitarii Marshal",
+   "faction": "adeptus-mechanicus",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Skitarii Marshal",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "4+",
+     "W": "3",
+     "Ld": "6+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Mechanicus pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Control stave",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Control Edict",
+     "text": "While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the **Hit roll**.",
+     "sumAtk": "While this model leads a unit: re-roll Hit rolls",
+     "sumAtkOf": "37eac5a6"
+    },
+    {
+     "name": "Servo-skull Uplink",
+     "text": "Once per battle, at the start of any phase, you can select one friendly **SKITARII** unit that is **Battle-shocked** and within 6\" of this model. That unit is no longer Battle-shocked.",
+     "sumOv": "Once per battle, at the start of any phase: one Battle-shocked SKITARII unit within 6\" of this model is no longer Battle-shocked",
+     "sumOvOf": "76025ecd"
+    },
+    {
+     "name": "Support",
+     "text": "This model can be attached to the following units: HASTARII EXTERMINATORS, HASTARII FUSILIERS, SECUTARII HOPLITES, SECUTARII PELTASTS, SKITARII RANGERS, SKITARII VANGUARD"
+    }
+   ],
+   "rules": [
+    "Support",
+    "Doctrina Imperatives",
+    "Devastating Wounds",
+    "Pistol"
+   ],
+   "kw": [
+    "Character",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Marshal",
+    "Skitarii"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 30
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Skitarii Marshal",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Skitarii Marshal",
+     "choices": [
+      {
+       "name": "Mechanicus pistol"
+      },
+      {
+       "name": "Control stave"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Skitarii Marshal",
+      "names": [
+       "Skitarii Marshal"
+      ],
+      "default": [
+       "Mechanicus pistol",
+       "Control stave"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/sydonian-skatros": {
+   "name": "Sydonian Skatros",
+   "faction": "adeptus-mechanicus",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Sydonian Skatros",
+     "M": "8\"",
+     "T": "4",
+     "Sv": "4+",
+     "W": "4",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Mechanicus pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Radium jezzail",
+     "range": "36\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "ANTI-INFANTRY 3+",
+      "HEAVY",
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Skatros transuranic arquebus",
+     "range": "36\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "ANTI-MONSTER 4+",
+      "ANTI-VEHICLE 4+",
+      "HEAVY",
+      "PRECISION"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Sydonian feet",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Dread Snipers",
+     "text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. That unit must take a **Battle-shock test**."
+    },
+    {
+     "name": "Achillan Eye",
+     "text": "Each time this model makes an attack with a radium jezzail that targets an **INFANTRY** unit, you can re-roll the **wound roll**. Each time this model makes an attack with a Skatros transuranic arquebus that targets a **MONSTER** or **VEHICLE** unit, you can re-roll the **wound roll**.",
+     "sumAtk": "Radium jezzail ⇒ vs INFANTRY: re-roll Wound rolls\nSkatros transuranic arquebus ⇒ vs MONSTER or VEHICLE: re-roll Wound rolls",
+     "sumAtkOf": "438ba352"
+    },
+    {
+     "name": "Sydonian Sentinel",
+     "text": "This model cannot be your **WARLORD**"
+    }
+   ],
+   "rules": [
+    "Lone Operative",
+    "Stealth",
+    "Doctrina Imperatives",
+    "Devastating Wounds",
+    "Pistol",
+    "Anti",
+    "Heavy",
+    "Precision"
+   ],
+   "kw": [
+    "Character",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Skatros",
+    "Skitarii",
+    "Sydonian"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 45
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Sydonian Skatros",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Sydonian Skatros",
+     "choices": [
+      {
+       "name": "Mechanicus pistol"
+      },
+      {
+       "name": "Radium jezzail"
+      },
+      {
+       "name": "Sydonian feet"
+      },
+      {
+       "name": "Skatros transuranic arquebus"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Sydonian Skatros",
+      "names": [
+       "Sydonian Skatros"
+      ],
+      "default": [
+       "Mechanicus pistol",
+       "Radium jezzail",
+       "Sydonian feet"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Sydonian Skatros"
+      ],
+      "from": [
+       "Radium jezzail"
+      ],
+      "to": [
+       [
+        "Skatros transuranic arquebus"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s radium jezzail can be replaced with 1 Skatros transuranic arquebus."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/tech-priest-dominus": {
+   "name": "Tech-priest Dominus",
+   "faction": "adeptus-mechanicus",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Tech-priest Dominus",
+     "M": "6\"",
+     "T": "4",
+     "Sv": "2+",
+     "W": "4",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "50mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "dissipated",
+     "group": "Eradication ray",
+     "range": "24\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "focused",
+     "group": "Eradication ray",
+     "range": "12\"",
+     "A": "D3",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Macrostubber",
+     "range": "12\"",
+     "A": "5",
+     "BS": "3+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Phosphor serpenta",
+     "range": "18\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Volkite blaster",
+     "range": "24\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "2",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Omnissian axe",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Lord of the Machine Cult",
+     "text": "While this model is leading a unit, models in that unit have the **Feel No Pain** 5+ ability. If that unit has the **ELECTRO-PRIESTS** keyword, models in that unit have the Feel No Pain 4+ ability instead.",
+     "sumDef": "While this model leads a unit: Feel No Pain 5+ (4+ if that unit is ELECTRO-PRIESTS)",
+     "sumDefOf": "8d9d17d6"
+    },
+    {
+     "name": "Data-spike",
+     "text": "At the start of the Fight phase, you can select one enemy **VEHICLE** unit within **Engagement Range** of this model’s unit and roll one D6: on a 4+, that enemy unit suffers D6 **mortal wounds** and, until the end of the phase, the Weapon Skill characteristic of melee weapons equipped by that enemy unit is worsened by 1."
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: CORPUSCARII ELECTRO-PRIESTS, FULGURITE ELECTRO-PRIESTS, HASTARII EXTERMINATORS, HASTARII FUSILIERS, KATAPHRON BREACHERS, KATAPHRON DESTROYERS, SECUTARII HOPLITES, SECUTARII PELTASTS, SERVITOR BATTLECLADE, SKITARII RANGERS, SKITARII VANGUARD"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Doctrina Imperatives",
+    "Strategic Commander",
+    "Pistol",
+    "Ignores Cover",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Character",
+    "Cult Mechanicus",
+    "Dominus",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Tech-Priest"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 60
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Tech-Priest Dominus",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Tech-Priest Dominus",
+     "choices": [
+      {
+       "name": "Macrostubber"
+      },
+      {
+       "name": "Volkite blaster"
+      },
+      {
+       "name": "Omnissian axe"
+      },
+      {
+       "name": "Phosphor serpenta"
+      },
+      {
+       "name": "Eradication ray"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Tech-Priest Dominus",
+      "names": [
+       "Tech-Priest Dominus"
+      ],
+      "default": [
+       "Macrostubber",
+       "Volkite blaster",
+       "Omnissian axe"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Tech-Priest Dominus"
+      ],
+      "from": [
+       "Macrostubber"
+      ],
+      "to": [
+       [
+        "Phosphor serpenta"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s macrostubber can be replaced with 1 phosphor serpenta."
+     },
+     {
+      "lines": [
+       "Tech-Priest Dominus"
+      ],
+      "from": [
+       "Volkite blaster"
+      ],
+      "to": [
+       [
+        "Eradication ray"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s volkite blaster can be replaced with 1 eradication ray."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/tech-priest-enginseer": {
+   "name": "Tech-Priest Enginseer",
+   "faction": "adeptus-mechanicus",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Tech-Priest Enginseer",
+     "M": "6\"",
+     "T": "4",
+     "Sv": "3+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Mechanicus pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Omnissian axe",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": []
+    },
+    {
+     "name": "Servo arm",
+     "range": "Melee",
+     "A": "1",
+     "WS": "4+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "EXTRA ATTACKS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Enginseer",
+     "text": "While this model is within 3\" of one or more friendly **ADEPTUS MECHANICUS VEHICLE** units, unless it is leading a unit, this model has the **Lone Operative** ability.",
+     "sumDef": "Within 3\" of an ADEPTUS MECHANICUS VEHICLE, unless leading: Lone Operative",
+     "sumDefOf": "c1523ba6"
+    },
+    {
+     "name": "Omnissiah’s Blessing",
+     "text": "In your Command phase, select one friendly **ADEPTUS MECHANICUS** model within 3\" of this model. That model regains up to D3 lost wounds and, if it is a **VEHICLE** model, until the start of your next Command phase, that model has the **Feel No Pain 5+** ability. Each model can only be selected for this ability once per Command phase.",
+     "sumDef": "Command phase: a VEHICLE within 3\" of the Tech-Priest Enginseer gets Feel No Pain 5+",
+     "sumDefOf": "524f48be"
+    },
+    {
+     "name": "Vengeance for the Omnissiah",
+     "text": "If a friendly **ADEPTUS MECHANICUS VEHICLE** model is destroyed within 12\" of this model, until the end of the battle, this model’s Omnissian axe has an Attacks characteristic of 6.",
+     "sumAtk": "After a friendly ADEPTUS MECHANICUS VEHICLE is destroyed within 12\": Omnissian axe A 6 for the battle",
+     "sumAtkOf": "3495342d"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: CORPUSCARII ELECTRO-PRIESTS, FULGURITE ELECTRO-PRIESTS, HASTARII EXTERMINATORS, HASTARII FUSILIERS, KATAPHRON BREACHERS, KATAPHRON DESTROYERS, SECUTARII HOPLITES, SECUTARII PELTASTS, SERVITOR BATTLECLADE, SKITARII RANGERS, SKITARII VANGUARD"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Doctrina Imperatives",
+    "Devastating Wounds",
+    "Pistol",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Character",
+    "Cult Mechanicus",
+    "Enginseer",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Tech-Priest"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 65
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Tech-Priest Enginseer",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Tech-Priest Enginseer",
+     "choices": [
+      {
+       "name": "Mechanicus pistol"
+      },
+      {
+       "name": "Omnissian axe"
+      },
+      {
+       "name": "Servo arm"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Tech-Priest Enginseer",
+      "names": [
+       "Tech-Priest Enginseer"
+      ],
+      "default": [
+       "Mechanicus pistol",
+       "Omnissian axe",
+       "Servo arm"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/tech-priest-manipulus": {
+   "name": "Tech-priest Manipulus",
+   "faction": "adeptus-mechanicus",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Tech-priest Manipulus",
+     "M": "6\"",
+     "T": "4",
+     "Sv": "2+",
+     "W": "4",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "50mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Magnarail lance",
+     "range": "36\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "7",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "HEAVY"
+     ]
+    },
+    {
+     "name": "Transonic cannon",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "4",
+     "AP": "0",
+     "D": "2",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Omnissian staff",
+     "range": "Melee",
+     "A": "4",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Galvanic Field",
+     "text": "While this model is leading a unit, weapons equipped by models in that unit have the **[LETHAL HITS]** ability.",
+     "sumAtk": "While this model leads a unit: weapons gain [LETHAL HITS]",
+     "sumAtkOf": "9132e2bb"
+    },
+    {
+     "name": "Defend the Divine Work",
+     "text": "Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, all models in this model’s unit have a 4+ invulnerable save.",
+     "sumDef": "Once per battle, if used: models in this model’s unit have a 4+ invulnerable save",
+     "sumDefOf": "76841d22",
+     "sumOv": "Once per battle, at the start of any phase, if used: models in this model’s unit have a 4+ invulnerable save",
+     "sumOvOf": "76841d22"
+    },
+    {
+     "name": "Leader",
+     "text": "This model can be attached to the following units: CORPUSCARII ELECTRO-PRIESTS, FULGURITE ELECTRO-PRIESTS, HASTARII EXTERMINATORS, HASTARII FUSILIERS, KATAPHRON BREACHERS, KATAPHRON DESTROYERS, SECUTARII HOPLITES, SECUTARII PELTASTS, SERVITOR BATTLECLADE, SKITARII RANGERS, SKITARII VANGUARD"
+    }
+   ],
+   "rules": [
+    "Leader",
+    "Doctrina Imperatives",
+    "Strategic Commander",
+    "Heavy",
+    "Devastating Wounds",
+    "Torrent"
+   ],
+   "kw": [
+    "Character",
+    "Cult Mechanicus",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Manipulus",
+    "Tech-Priest"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 60
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Tech-Priest Manipulus",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Tech-Priest Manipulus",
+     "choices": [
+      {
+       "name": "Magnarail lance"
+      },
+      {
+       "name": "Omnissian staff"
+      },
+      {
+       "name": "Transonic cannon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Tech-Priest Manipulus",
+      "names": [
+       "Tech-Priest Manipulus"
+      ],
+      "default": [
+       "Magnarail lance",
+       "Omnissian staff"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Tech-Priest Manipulus"
+      ],
+      "from": [
+       "Magnarail lance"
+      ],
+      "to": [
+       [
+        "Transonic cannon"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s magnarail lance can be replaced with 1 transonic cannon."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/technoarcheologist": {
+   "name": "Technoarcheologist",
+   "faction": "adeptus-mechanicus",
+   "role": "Character",
+   "stats": [
+    {
+     "name": "Technoarcheologist",
+     "M": "6\"",
+     "T": "4",
+     "Sv": "3+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Mechanicus pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Servo-arc claw",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ANTI-VEHICLE 4+",
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Seekers of Divine Arcana",
+     "text": "While this model is leading a unit, add 1 to the Objective Control characteristic of models in that unit."
+    },
+    {
+     "name": "Cogitative Instincts",
+     "text": "Enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12\" horizontally of this model."
+    },
+    {
+     "name": "Support",
+     "text": "This model can be attached to the following units: CORPUSCARII ELECTRO-PRIESTS, FULGURITE ELECTRO-PRIESTS, HASTARII EXTERMINATORS, HASTARII FUSILIERS, KATAPHRON BREACHERS, KATAPHRON DESTROYERS, SECUTARII HOPLITES, SECUTARII PELTASTS, SERVITOR BATTLECLADE, SKITARII RANGERS, SKITARII VANGUARD"
+    }
+   ],
+   "rules": [
+    "Support",
+    "Doctrina Imperatives",
+    "Devastating Wounds",
+    "Pistol",
+    "Anti"
+   ],
+   "kw": [
+    "Character",
+    "Cult Mechanicus",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Tech-Priest",
+    "Technoarcheologist"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 45
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Technoarcheologist",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Technoarcheologist",
+     "choices": [
+      {
+       "name": "Mechanicus pistol"
+      },
+      {
+       "name": "Servo-arc claw"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Technoarcheologist",
+      "names": [
+       "Technoarcheologist"
+      ],
+      "default": [
+       "Mechanicus pistol",
+       "Servo-arc claw"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/skitarii-rangers": {
+   "name": "Skitarii Rangers",
+   "faction": "adeptus-mechanicus",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Skitarii Rangers",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "4+",
+     "W": "1",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "25mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Mechanicus pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Arc rifle",
+     "range": "30\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "8",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "ANTI-VEHICLE 4+",
+      "DEVASTATING WOUNDS",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "Galvanic rifle",
+     "range": "30\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "standard",
+     "group": "Plasma caliver",
+     "range": "30\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma caliver",
+     "range": "30\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "HAZARDOUS"
+     ]
+    },
+    {
+     "name": "Transuranic arquebus",
+     "range": "36\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "7",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "HEAVY",
+      "PRECISION"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Alpha combat weapon",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "1",
+     "WS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Objective Scouted",
+     "text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+    },
+    {
+     "name": "Enhanced data-tether",
+     "text": "Each time you select the bearer’s unit as the target of a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    },
+    {
+     "name": "Omnispex",
+     "text": "Ranged weapons equipped by models in the bearer’s unit have the **[IGNORES COVER]** ability.",
+     "sumAtk": "Ranged weapons gain [IGNORES COVER]",
+     "sumAtkOf": "94f84dee"
+    }
+   ],
+   "rules": [
+    "Scouts 6\"",
+    "Doctrina Imperatives",
+    "Devastating Wounds",
+    "Pistol",
+    "Anti",
+    "Rapid Fire",
+    "Hazardous",
+    "Heavy",
+    "Precision"
+   ],
+   "kw": [
+    "Battleline",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Rangers",
+    "Skitarii"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 10,
+        "pts": 85
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Skitarii Ranger Alpha",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Skitarii Ranger",
+     "min": 0,
+     "max": 9,
+     "group": "9 Skitarii Rangers",
+     "groupMin": 9,
+     "groupMax": 9
+    },
+    {
+     "model": "Skitarii Ranger w/ arc rifle",
+     "min": 0,
+     "max": 9,
+     "group": "9 Skitarii Rangers",
+     "groupMin": 9,
+     "groupMax": 9
+    },
+    {
+     "model": "Skitarii Ranger w/ plasma caliver",
+     "min": 0,
+     "max": 9,
+     "group": "9 Skitarii Rangers",
+     "groupMin": 9,
+     "groupMax": 9
+    },
+    {
+     "model": "Skitarii Ranger w/ transuranic arquebus",
+     "min": 0,
+     "max": 9,
+     "group": "9 Skitarii Rangers",
+     "groupMin": 9,
+     "groupMax": 9
+    },
+    {
+     "model": "Skitarii Ranger w/ omnispex",
+     "min": 0,
+     "max": 9,
+     "group": "9 Skitarii Rangers",
+     "groupMin": 9,
+     "groupMax": 9
+    },
+    {
+     "model": "Skitarii Ranger w/ galvanic rifle",
+     "min": 0,
+     "max": 9,
+     "group": "9 Skitarii Rangers",
+     "groupMin": 9,
+     "groupMax": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Skitarii Ranger Alpha",
+     "choices": [
+      {
+       "name": "Galvanic rifle"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Mechanicus pistol"
+      },
+      {
+       "name": "Alpha combat weapon"
+      }
+     ]
+    },
+    {
+     "on": "Skitarii Ranger",
+     "choices": [
+      {
+       "name": "Galvanic rifle"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Arc rifle"
+      },
+      {
+       "name": "Plasma caliver"
+      },
+      {
+       "name": "Transuranic arquebus"
+      },
+      {
+       "name": "Enhanced data-tether"
+      },
+      {
+       "name": "Omnispex"
+      }
+     ]
+    },
+    {
+     "on": "Skitarii Ranger w/ arc rifle",
+     "choices": [
+      {
+       "name": "Galvanic rifle"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Arc rifle"
+      },
+      {
+       "name": "Plasma caliver"
+      },
+      {
+       "name": "Transuranic arquebus"
+      },
+      {
+       "name": "Enhanced data-tether"
+      },
+      {
+       "name": "Omnispex"
+      }
+     ]
+    },
+    {
+     "on": "Skitarii Ranger w/ plasma caliver",
+     "choices": [
+      {
+       "name": "Galvanic rifle"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Arc rifle"
+      },
+      {
+       "name": "Plasma caliver"
+      },
+      {
+       "name": "Transuranic arquebus"
+      },
+      {
+       "name": "Enhanced data-tether"
+      },
+      {
+       "name": "Omnispex"
+      }
+     ]
+    },
+    {
+     "on": "Skitarii Ranger w/ transuranic arquebus",
+     "choices": [
+      {
+       "name": "Galvanic rifle"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Arc rifle"
+      },
+      {
+       "name": "Plasma caliver"
+      },
+      {
+       "name": "Transuranic arquebus"
+      },
+      {
+       "name": "Enhanced data-tether"
+      },
+      {
+       "name": "Omnispex"
+      }
+     ]
+    },
+    {
+     "on": "Skitarii Ranger w/ omnispex",
+     "choices": [
+      {
+       "name": "Galvanic rifle"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Arc rifle"
+      },
+      {
+       "name": "Plasma caliver"
+      },
+      {
+       "name": "Transuranic arquebus"
+      },
+      {
+       "name": "Enhanced data-tether"
+      },
+      {
+       "name": "Omnispex"
+      }
+     ]
+    },
+    {
+     "on": "Skitarii Ranger w/ galvanic rifle",
+     "choices": [
+      {
+       "name": "Galvanic rifle"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Arc rifle"
+      },
+      {
+       "name": "Plasma caliver"
+      },
+      {
+       "name": "Transuranic arquebus"
+      },
+      {
+       "name": "Enhanced data-tether"
+      },
+      {
+       "name": "Omnispex"
+      }
+     ]
+    },
+    {
+     "on": "unit",
+     "choices": [
+      {
+       "name": "Enhanced data-tether"
+      },
+      {
+       "name": "Omnispex"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Skitarii Ranger Alpha",
+      "names": [
+       "Skitarii Ranger Alpha"
+      ],
+      "default": [
+       "Galvanic rifle",
+       "Close combat weapon"
+      ]
+     },
+     {
+      "model": "Skitarii Ranger",
+      "names": [
+       "Skitarii Ranger",
+       "Skitarii Ranger w/ arc rifle",
+       "Skitarii Ranger w/ plasma caliver",
+       "Skitarii Ranger w/ transuranic arquebus",
+       "Skitarii Ranger w/ omnispex",
+       "Skitarii Ranger w/ galvanic rifle"
+      ],
+      "default": [
+       "Galvanic rifle",
+       "Close combat weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Skitarii Ranger Alpha"
+      ],
+      "from": [
+       "Galvanic rifle"
+      ],
+      "to": [
+       [
+        "Mechanicus pistol"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Skitarii Ranger Alpha’s galvanic rifle can be replaced with 1 Mechanicus pistol."
+     },
+     {
+      "lines": [
+       "Skitarii Ranger"
+      ],
+      "from": [
+       "Galvanic rifle"
+      ],
+      "to": [
+       [
+        "Arc rifle"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Skitarii Ranger’s galvanic rifle can be replaced with 1 arc rifle."
+     },
+     {
+      "lines": [
+       "Skitarii Ranger"
+      ],
+      "from": [
+       "Galvanic rifle"
+      ],
+      "to": [
+       [
+        "Plasma caliver"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Skitarii Ranger’s galvanic rifle can be replaced with 1 plasma caliver."
+     },
+     {
+      "lines": [
+       "Skitarii Ranger"
+      ],
+      "from": [
+       "Galvanic rifle"
+      ],
+      "to": [
+       [
+        "Transuranic arquebus"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Skitarii Ranger’s galvanic rifle can be replaced with 1 transuranic arquebus."
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Skitarii Ranger Alpha"
+      ],
+      "to": [
+       [
+        "Alpha combat weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Skitarii Ranger Alpha can be equipped with 1 Alpha combat weapon."
+     },
+     {
+      "lines": [
+       "Skitarii Ranger"
+      ],
+      "to": [
+       [
+        "Enhanced data-tether"
+       ],
+       [
+        "Omnispex"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Skitarii Ranger equipped with a galvanic rifle can be equipped with one of the following:",
+      "need": [
+       "Galvanic rifle"
+      ]
+     }
+    ]
+   }
+  },
+  "adeptus-mechanicus/skitarii-vanguard": {
+   "name": "Skitarii Vanguard",
+   "faction": "adeptus-mechanicus",
+   "role": "Battleline",
+   "stats": [
+    {
+     "name": "Skitarii Vanguard",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "4+",
+     "W": "1",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "25mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Mechanicus pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Arc rifle",
+     "range": "30\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "8",
+     "AP": "-1",
+     "D": "D3",
+     "kw": [
+      "ANTI-VEHICLE 4+",
+      "DEVASTATING WOUNDS",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "standard",
+     "group": "Plasma caliver",
+     "range": "30\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "supercharge",
+     "group": "Plasma caliver",
+     "range": "30\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "HAZARDOUS"
+     ]
+    },
+    {
+     "name": "Radium carbine",
+     "range": "18\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 4+"
+     ]
+    },
+    {
+     "name": "Transuranic arquebus",
+     "range": "36\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "7",
+     "AP": "-2",
+     "D": "D3",
+     "kw": [
+      "HEAVY",
+      "PRECISION"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Alpha combat weapon",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "1",
+     "WS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Rad-saturation",
+     "tag": "Aura",
+     "text": "While an enemy unit (excluding **VEHICLE** units) is within 3\" of this unit, subtract 1 from the Objective Control characteristic of models in that unit.",
+     "sumFoe": "Enemy units (not VEHICLE) within 3\" of this unit: −1 OC",
+     "sumFoeOf": "f599675f"
+    },
+    {
+     "name": "Enhanced data-tether",
+     "text": "Each time you select the bearer’s unit as the target of a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    },
+    {
+     "name": "Omnispex",
+     "text": "Ranged weapons equipped by models in the bearer’s unit have the **[IGNORES COVER]** ability.",
+     "sumAtk": "Ranged weapons gain [IGNORES COVER]",
+     "sumAtkOf": "94f84dee"
+    }
+   ],
+   "rules": [
+    "Doctrina Imperatives",
+    "Devastating Wounds",
+    "Pistol",
+    "Anti",
+    "Rapid Fire",
+    "Hazardous",
+    "Heavy",
+    "Precision"
+   ],
+   "kw": [
+    "Battleline",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Skitarii",
+    "Vanguard"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 10,
+        "pts": 80
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Skitarii Vanguard Alpha",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Skitarii Vanguard",
+     "min": 9,
+     "max": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Skitarii Vanguard Alpha",
+     "choices": [
+      {
+       "name": "Radium carbine"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Mechanicus pistol"
+      },
+      {
+       "name": "Alpha combat weapon"
+      }
+     ]
+    },
+    {
+     "on": "Skitarii Vanguard",
+     "choices": [
+      {
+       "name": "Radium carbine"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Arc rifle"
+      },
+      {
+       "name": "Plasma caliver"
+      },
+      {
+       "name": "Transuranic arquebus"
+      },
+      {
+       "name": "Enhanced data-tether"
+      },
+      {
+       "name": "Omnispex"
+      }
+     ]
+    },
+    {
+     "on": "unit",
+     "choices": [
+      {
+       "name": "Enhanced data-tether"
+      },
+      {
+       "name": "Omnispex"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Skitarii Vanguard Alpha",
+      "names": [
+       "Skitarii Vanguard Alpha"
+      ],
+      "default": [
+       "Radium carbine",
+       "Close combat weapon"
+      ]
+     },
+     {
+      "model": "Skitarii Vanguard",
+      "names": [
+       "Skitarii Vanguard"
+      ],
+      "default": [
+       "Radium carbine",
+       "Close combat weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Skitarii Vanguard Alpha"
+      ],
+      "from": [
+       "Radium carbine"
+      ],
+      "to": [
+       [
+        "Mechanicus pistol"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Skitarii Vanguard Alpha’s radium carbine can be replaced with 1 Mechanicus pistol."
+     },
+     {
+      "lines": [
+       "Skitarii Vanguard"
+      ],
+      "from": [
+       "Radium carbine"
+      ],
+      "to": [
+       [
+        "Arc rifle"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Skitarii Vanguard’s radium carbine can be replaced with 1 arc rifle."
+     },
+     {
+      "lines": [
+       "Skitarii Vanguard"
+      ],
+      "from": [
+       "Radium carbine"
+      ],
+      "to": [
+       [
+        "Plasma caliver"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Skitarii Vanguard’s radium carbine can be replaced with 1 plasma caliver."
+     },
+     {
+      "lines": [
+       "Skitarii Vanguard"
+      ],
+      "from": [
+       "Radium carbine"
+      ],
+      "to": [
+       [
+        "Transuranic arquebus"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Skitarii Vanguard’s radium carbine can be replaced with 1 transuranic arquebus."
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Skitarii Vanguard Alpha"
+      ],
+      "to": [
+       [
+        "Alpha combat weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Skitarii Vanguard Alpha can be equipped with 1 Alpha combat weapon."
+     },
+     {
+      "lines": [
+       "Skitarii Vanguard"
+      ],
+      "to": [
+       [
+        "Enhanced data-tether"
+       ],
+       [
+        "Omnispex"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Skitarii Vanguard equipped with a radium carbine can be equipped with one of the following:",
+      "need": [
+       "Radium carbine"
+      ]
+     }
+    ]
+   }
+  },
+  "adeptus-mechanicus/skorpius-dunerider": {
+   "name": "Skorpius Dunerider",
+   "faction": "adeptus-mechanicus",
+   "role": "Dedicated Transport",
+   "stats": [
+    {
+     "name": "Skorpius Dunerider",
+     "M": "12\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "11",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "–",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Cognis heavy stubber array",
+     "range": "36\"",
+     "A": "9",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 9",
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured hull",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Broad Spectrum Data-tether",
+     "text": "Each time you target this unit with a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    },
+    {
+     "name": "Fire Support",
+     "text": "In your Shooting phase, after this model has shot, select one enemy unit it scored one or more hits against this phase. Until the end of the phase, each time a friendly model that disembarked from this Transport this turn makes an attack that targets that enemy unit, you can re-roll the **Wound roll**.",
+     "sumAtk": "After this model has shot, pick one enemy unit it hit this phase: friendly models that disembarked from this Transport this turn re-roll Wound rolls vs that unit",
+     "sumAtkOf": "537aa5eb"
+    },
+    {
+     "name": "Transport",
+     "tag": "Capacity",
+     "text": "This model has a **transport capacity** of 12 **ADEPTUS MECHANICUS INFANTRY** models. It cannot transport **JUMP PACK**, **KATAPHRON** or **SYDONIAN SKATROS** models."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Firing Deck 2",
+    "Doctrina Imperatives",
+    "Rapid Fire",
+    "Sustained Hits",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Dedicated Transport",
+    "Faction: Adeptus Mechanicus",
+    "Frame",
+    "Imperium",
+    "Skitarii",
+    "Skorpius Dunerider",
+    "Smoke",
+    "Transport",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 3,
+      "models": [
+       {
+        "models": 1,
+        "pts": 75
+       }
+      ]
+     },
+     {
+      "from": 4,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 85
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Skorpius Dunerider",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Skorpius Dunerider",
+     "choices": [
+      {
+       "name": "Cognis heavy stubber array"
+      },
+      {
+       "name": "Armoured hull"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Skorpius Dunerider",
+      "names": [
+       "Skorpius Dunerider"
+      ],
+      "default": [
+       "Cognis heavy stubber array",
+       "Armoured hull"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/corpuscarii-electro-priests": {
+   "name": "Corpuscarii Electro-priests",
+   "faction": "adeptus-mechanicus",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Corpuscarii Electro-priests",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "7+",
+     "W": "1",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Electrostatic gauntlets",
+     "range": "12\"",
+     "A": "3",
+     "BS": "3+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "SUSTAINED HITS 2"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Electrostatic gauntlets",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 2"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Electro-shock",
+     "text": "In your Shooting phase, after this unit has shot, select one enemy unit (excluding **MONSTERS** and **VEHICLES**) hit by one or more of those attacks. Until the end of your opponent’s next turn, that enemy unit is shocked. While a unit is shocked, subtract 2\" from its Move characteristic and subtract 2 from **Advance** and **Charge rolls** made for it.",
+     "sumFoe": "After this unit has shot: one enemy unit (excluding MONSTERS and VEHICLES) it hit is shocked until the end of your opponent’s next turn: −2\" Move and −2 to Advance and Charge rolls",
+     "sumFoeOf": "53dd0f78"
+    }
+   ],
+   "rules": [
+    "Feel No Pain 5+",
+    "Doctrina Imperatives",
+    "Pistol",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Corpuscarii",
+    "Cult Mechanicus",
+    "Electro-Priests",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 50
+       },
+       {
+        "models": 10,
+        "pts": 100
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Corpuscarii Electro-priests",
+     "min": 5,
+     "max": 10
+    }
+   ],
+   "options": [
+    {
+     "on": "Corpuscarii Electro-priests",
+     "choices": [
+      {
+       "name": "Electrostatic gauntlets"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Corpuscarii Electro-priests",
+      "names": [
+       "Corpuscarii Electro-priests"
+      ],
+      "default": [
+       "Electrostatic gauntlets"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/fulgurite-electro-priests": {
+   "name": "Fulgurite Electro-priests",
+   "faction": "adeptus-mechanicus",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Fulgurite Electro-priests",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "7+",
+     "W": "1",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "32mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Electroleech stave",
+     "range": "Melee",
+     "A": "2",
+     "WS": "3+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Electro-infusion",
+     "text": "While a **CHARACTER** model is leading this unit, each time an attack targets this unit, subtract 1 from the **Wound roll**.",
+     "sumDef": "While a CHARACTER model leads this unit: attacks against this unit get −1 to Wound rolls",
+     "sumDefOf": "a78cf1e7"
+    }
+   ],
+   "rules": [
+    "Feel No Pain 5+",
+    "Doctrina Imperatives",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Cult Mechanicus",
+    "Electro-Priests",
+    "Faction: Adeptus Mechanicus",
+    "Fulgurite",
+    "Imperium",
+    "Infantry"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 55
+       },
+       {
+        "models": 10,
+        "pts": 110
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Fulgurite Electro-priests",
+     "min": 5,
+     "max": 10
+    }
+   ],
+   "options": [
+    {
+     "on": "Fulgurite Electro-priests",
+     "choices": [
+      {
+       "name": "Electroleech stave"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Fulgurite Electro-priests",
+      "names": [
+       "Fulgurite Electro-priests"
+      ],
+      "default": [
+       "Electroleech stave"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/hastarii-exterminators": {
+   "name": "Hastarii Exterminators",
+   "faction": "adeptus-mechanicus",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Hastarii Exterminators",
+     "M": "5\"",
+     "T": "4",
+     "Sv": "3+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Hastarii arc blaster",
+     "range": "18\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ANTI-VEHICLE 4+",
+      "DEVASTATING WOUNDS"
+     ]
+    },
+    {
+     "name": "dissipated",
+     "group": "Eradication caster",
+     "range": "30\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ANTI-INFANTRY 4+"
+     ]
+    },
+    {
+     "name": "focused",
+     "group": "Eradication caster",
+     "range": "15\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ANTI-INFANTRY 4+"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close-combat weapon",
+     "range": "Melee",
+     "A": "1",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Power weapon",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Attached Unit",
+     "text": "If a **CHARACTER** unit from your army can be **attached** to a **SKITARII RANGERS** unit, it can be attached to this unit instead"
+    },
+    {
+     "name": "Broad-spectrum Targeting Augurs",
+     "text": "Each time a model in this unit makes an attack with an eradication caster that targets a unit (excluding **MONSTER** and **VEHICLE** units), that attack has the **[SUSTAINED HITS 1]** ability.",
+     "sumAtk": "vs non-MONSTER/VEHICLE units: [SUSTAINED HITS 1]",
+     "sumAtkOf": "24ae25ed"
+    }
+   ],
+   "rules": [
+    "Doctrina Imperatives",
+    "Anti",
+    "Devastating Wounds"
+   ],
+   "kw": [
+    "Exterminators",
+    "Faction: Adeptus Mechanicus",
+    "Hastarii",
+    "Imperium",
+    "Infantry",
+    "Skitarii"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 5,
+        "pts": 90
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 105
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Hastarii Exterminator Alpha",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Hastarii Exterminator",
+     "min": 4,
+     "max": 4
+    }
+   ],
+   "options": [
+    {
+     "on": "Hastarii Exterminator Alpha",
+     "choices": [
+      {
+       "name": "Hastarii arc blaster"
+      },
+      {
+       "name": "Eradication caster"
+      },
+      {
+       "name": "Power weapon"
+      }
+     ]
+    },
+    {
+     "on": "Hastarii Exterminator",
+     "choices": [
+      {
+       "name": "Hastarii arc blaster"
+      },
+      {
+       "name": "Eradication caster"
+      },
+      {
+       "name": "Close-combat weapon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Hastarii Exterminator Alpha",
+      "names": [
+       "Hastarii Exterminator Alpha"
+      ],
+      "default": [
+       "Hastarii arc blaster",
+       "Eradication caster",
+       "Power weapon"
+      ]
+     },
+     {
+      "model": "Hastarii Exterminator",
+      "names": [
+       "Hastarii Exterminator"
+      ],
+      "default": [
+       "Hastarii arc blaster",
+       "Eradication caster",
+       "Close-combat weapon"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/hastarii-fusiliers": {
+   "name": "Hastarii Fusiliers",
+   "faction": "adeptus-mechanicus",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Hastarii Fusiliers",
+     "M": "5\"",
+     "T": "4",
+     "Sv": "3+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Neutron fusil",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    },
+    {
+     "name": "Hastarii phosphor blaster",
+     "range": "18\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close-combat weapon",
+     "range": "Melee",
+     "A": "1",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Power weapon",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Attached Unit",
+     "text": "If a **CHARACTER** unit from your army can be **attached** to a **SKITARII RANGERS** unit, it can be attached to this unit instead"
+    },
+    {
+     "name": "Monocular Targeting Helms",
+     "text": "Each time a model in this unit makes an attack with a neutron fusil against a **MONSTER** or **VEHICLE** unit, that attack has the **[IGNORES COVER]** ability.",
+     "sumAtk": "vs MONSTER or VEHICLE units: neutron fusil gains [IGNORES COVER]",
+     "sumAtkOf": "4d95542c"
+    }
+   ],
+   "rules": [
+    "Doctrina Imperatives",
+    "Ignores Cover"
+   ],
+   "kw": [
+    "Faction: Adeptus Mechanicus",
+    "Fusiliers",
+    "Hastarii",
+    "Imperium",
+    "Infantry",
+    "Skitarii"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 5,
+        "pts": 105
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 120
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Hastarii Fusilier Alpha",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Hastarii Fusilier",
+     "min": 4,
+     "max": 4
+    }
+   ],
+   "options": [
+    {
+     "on": "Hastarii Fusilier Alpha",
+     "choices": [
+      {
+       "name": "Neutron fusil"
+      },
+      {
+       "name": "Hastarii phosphor blaster"
+      },
+      {
+       "name": "Power weapon"
+      }
+     ]
+    },
+    {
+     "on": "Hastarii Fusilier",
+     "choices": [
+      {
+       "name": "Neutron fusil"
+      },
+      {
+       "name": "Hastarii phosphor blaster"
+      },
+      {
+       "name": "Close-combat weapon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Hastarii Fusilier Alpha",
+      "names": [
+       "Hastarii Fusilier Alpha"
+      ],
+      "default": [
+       "Neutron fusil",
+       "Hastarii phosphor blaster",
+       "Power weapon"
+      ]
+     },
+     {
+      "model": "Hastarii Fusilier",
+      "names": [
+       "Hastarii Fusilier"
+      ],
+      "default": [
+       "Neutron fusil",
+       "Hastarii phosphor blaster",
+       "Close-combat weapon"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/kataphron-breachers": {
+   "name": "Kataphron Breachers",
+   "faction": "adeptus-mechanicus",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Kataphron Breachers",
+     "M": "5\"",
+     "T": "7",
+     "Sv": "3+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "6+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Heavy arc rifle",
+     "range": "30\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "ANTI-VEHICLE 4+",
+      "RAPID FIRE 2"
+     ]
+    },
+    {
+     "name": "Torsion cannon",
+     "range": "36\"",
+     "A": "D3",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ANTI-INFANTRY 2+",
+      "BLAST"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Arc claw",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ANTI-VEHICLE 4+"
+     ]
+    },
+    {
+     "name": "Hydraulic claw",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Breaching Command",
+     "text": "Each time a model in this unit makes an attack, re-roll a **Hit roll** of 1. While this unit is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, you can re-roll the Hit roll instead.",
+     "sumAtk": "Re-roll Hit rolls of 1; within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit: re-roll Hit rolls",
+     "sumAtkOf": "e798ca7d"
+    }
+   ],
+   "rules": [
+    "Doctrina Imperatives",
+    "Anti",
+    "Rapid Fire",
+    "Blast"
+   ],
+   "kw": [
+    "Breachers",
+    "Cult Mechanicus",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Kataphron"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 3,
+        "pts": 130
+       },
+       {
+        "models": 6,
+        "pts": 260
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Kataphron Breacher",
+     "min": 3,
+     "max": 6
+    }
+   ],
+   "options": [
+    {
+     "on": "Kataphron Breacher",
+     "choices": [
+      {
+       "name": "Heavy arc rifle"
+      },
+      {
+       "name": "Arc claw"
+      },
+      {
+       "name": "Torsion cannon"
+      },
+      {
+       "name": "Hydraulic claw"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Kataphron Breacher",
+      "names": [
+       "Kataphron Breacher"
+      ],
+      "default": [
+       "Heavy arc rifle",
+       "Arc claw"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Kataphron Breacher"
+      ],
+      "from": [
+       "Heavy arc rifle"
+      ],
+      "to": [
+       [
+        "Torsion cannon"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their heavy arc rifle replaced with 1 torsion cannon."
+     },
+     {
+      "lines": [
+       "Kataphron Breacher"
+      ],
+      "from": [
+       "Arc claw"
+      ],
+      "to": [
+       [
+        "Hydraulic claw"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their arc claw replaced with 1 hydraulic claw."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/kataphron-destroyers": {
+   "name": "Kataphron Destroyers",
+   "faction": "adeptus-mechanicus",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Kataphron Destroyers",
+     "M": "5\"",
+     "T": "6",
+     "Sv": "3+",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "6+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Cognis flamer",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Heavy grav-cannon",
+     "range": "30\"",
+     "A": "4",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ANTI-VEHICLE 2+"
+     ]
+    },
+    {
+     "name": "standard",
+     "group": "Kataphron plasma culverin",
+     "range": "36\"",
+     "A": "4",
+     "BS": "4+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "supercharge",
+     "group": "Kataphron plasma culverin",
+     "range": "36\"",
+     "A": "4",
+     "BS": "4+",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "kw": [
+      "HAZARDOUS"
+     ]
+    },
+    {
+     "name": "Phosphor blaster",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "RAPID FIRE 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Sentinel Directives",
+     "text": "Each time you target this unit with the **Fire Overwatch** Stratagem, hits are scored on unmodified **Hit rolls** of 5+ when resolving that Stratagem."
+    }
+   ],
+   "rules": [
+    "Doctrina Imperatives",
+    "Ignores Cover",
+    "Torrent",
+    "Anti",
+    "Hazardous",
+    "Rapid Fire"
+   ],
+   "kw": [
+    "Cult Mechanicus",
+    "Destroyers",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Kataphron"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 3,
+        "pts": 100
+       },
+       {
+        "models": 6,
+        "pts": 200
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Kataphron Destroyer",
+     "min": 3,
+     "max": 6
+    }
+   ],
+   "options": [
+    {
+     "on": "Kataphron Destroyer",
+     "choices": [
+      {
+       "name": "Heavy grav-cannon"
+      },
+      {
+       "name": "Phosphor blaster"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Kataphron plasma culverin"
+      },
+      {
+       "name": "Cognis flamer"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Kataphron Destroyer",
+      "names": [
+       "Kataphron Destroyer"
+      ],
+      "default": [
+       "Heavy grav-cannon",
+       "Phosphor blaster",
+       "Close combat weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Kataphron Destroyer"
+      ],
+      "from": [
+       "Heavy grav-cannon"
+      ],
+      "to": [
+       [
+        "Kataphron plasma culverin"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their heavy grav-cannon replaced with 1 Kataphron plasma culverin."
+     },
+     {
+      "lines": [
+       "Kataphron Destroyer"
+      ],
+      "from": [
+       "Phosphor blaster"
+      ],
+      "to": [
+       [
+        "Cognis flamer"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their phosphor blaster replaced with 1 cognis flamer."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/pteraxii-skystalkers": {
+   "name": "Pteraxii Skystalkers",
+   "faction": "adeptus-mechanicus",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Pteraxii Skystalkers",
+     "M": "12\"",
+     "T": "4",
+     "Sv": "4+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Flechette blaster",
+     "range": "12\"",
+     "A": "5",
+     "BS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Flechette carbine",
+     "range": "18\"",
+     "A": "6",
+     "BS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Taser goad",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 2"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Ride the Thermals",
+     "text": "In your Shooting phase, after this unit has shot, if it is not within **Engagement Range** of one or more enemy units, it can do one of the following:\n- Make a **Normal move** of up to 6\".\n- Make a Normal move of up to 12\", provided every model in this unit ends that move wholly within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units.\nIn either case, if it does, until the end of the turn, this unit is not eligible to declare a charge."
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Doctrina Imperatives",
+    "Pistol",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Faction: Adeptus Mechanicus",
+    "Fly",
+    "Grenades",
+    "Imperium",
+    "Infantry",
+    "Jump Pack",
+    "Pteraxii",
+    "Skitarii",
+    "Skystalkers"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 5,
+        "pts": 75
+       },
+       {
+        "models": 10,
+        "pts": 150
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 85
+       },
+       {
+        "models": 10,
+        "pts": 160
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Pteraxii Skystalker Alpha",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Pteraxii Skystalker",
+     "min": 4,
+     "max": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Pteraxii Skystalker Alpha",
+     "choices": [
+      {
+       "name": "Flechette blaster"
+      },
+      {
+       "name": "Taser goad"
+      }
+     ]
+    },
+    {
+     "on": "Pteraxii Skystalker",
+     "choices": [
+      {
+       "name": "Flechette carbine"
+      },
+      {
+       "name": "Close combat weapon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Pteraxii Skystalker Alpha",
+      "names": [
+       "Pteraxii Skystalker Alpha"
+      ],
+      "default": [
+       "Flechette blaster",
+       "Taser goad"
+      ]
+     },
+     {
+      "model": "Pteraxii Skystalker",
+      "names": [
+       "Pteraxii Skystalker"
+      ],
+      "default": [
+       "Flechette carbine",
+       "Close combat weapon"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/pteraxii-sterylizors": {
+   "name": "Pteraxii Sterylizors",
+   "faction": "adeptus-mechanicus",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Pteraxii Sterylizors",
+     "M": "12\"",
+     "T": "4",
+     "Sv": "4+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Flechette blaster",
+     "range": "12\"",
+     "A": "5",
+     "BS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Phosphor torch",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Pteraxii talons",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Taser goad",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 2"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Searing Conflagration",
+     "text": "Each time a model in this unit makes an attack with a phosphor torch that targets an enemy unit within range of an objective marker, re-roll a **Wound roll** of 1. If this unit is also within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, each time such an attack targets such a unit, you can re-roll the Wound roll instead.",
+     "sumAtk": "phosphor torch vs an enemy unit within range of an objective marker: re-roll Wound rolls of 1 (re-roll Wound rolls if this unit is also within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)",
+     "sumAtkOf": "54fe61cb"
+    }
+   ],
+   "rules": [
+    "Deep Strike",
+    "Doctrina Imperatives",
+    "Pistol",
+    "Ignores Cover",
+    "Torrent",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Faction: Adeptus Mechanicus",
+    "Fly",
+    "Imperium",
+    "Infantry",
+    "Jump Pack",
+    "Pteraxii",
+    "Skitarii",
+    "Sterylizors"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 5,
+        "pts": 75
+       },
+       {
+        "models": 10,
+        "pts": 150
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 85
+       },
+       {
+        "models": 10,
+        "pts": 160
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Pteraxii Sterylizor Alpha",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Pteraxii Sterylizor",
+     "min": 4,
+     "max": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Pteraxii Sterylizor Alpha",
+     "choices": [
+      {
+       "name": "Flechette blaster"
+      },
+      {
+       "name": "Pteraxii talons"
+      },
+      {
+       "name": "Taser goad"
+      }
+     ]
+    },
+    {
+     "on": "Pteraxii Sterylizor",
+     "choices": [
+      {
+       "name": "Phosphor torch"
+      },
+      {
+       "name": "Pteraxii talons"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Pteraxii Sterylizor Alpha",
+      "names": [
+       "Pteraxii Sterylizor Alpha"
+      ],
+      "default": [
+       "Flechette blaster",
+       "Pteraxii talons",
+       "Taser goad"
+      ]
+     },
+     {
+      "model": "Pteraxii Sterylizor",
+      "names": [
+       "Pteraxii Sterylizor"
+      ],
+      "default": [
+       "Phosphor torch",
+       "Pteraxii talons"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/servitor-battleclade": {
+   "name": "Servitor Battleclade",
+   "faction": "adeptus-mechanicus",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Servitor Underseer",
+     "M": "6\"",
+     "T": "4",
+     "Sv": "4+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "6+",
+     "base": "32mm"
+    },
+    {
+     "name": "Combat Servitors and Gun Servitors",
+     "M": "6\"",
+     "T": "4",
+     "Sv": "4+",
+     "W": "1",
+     "Ld": "8+",
+     "OC": "1",
+     "InSv": "6+",
+     "base": "32mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Heavy arc rifle",
+     "range": "30\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "ANTI-VEHICLE 4+",
+      "RAPID FIRE 1"
+     ]
+    },
+    {
+     "name": "Heavy bolter",
+     "range": "36\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "HEAVY",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Incendine igniter",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Mechanicus pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Meltagun",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "kw": [
+      "MELTA 2"
+     ]
+    },
+    {
+     "name": "Phosphor blaster",
+     "range": "24\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "RAPID FIRE 1"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Dataspikes",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Servo-claw",
+     "range": "Melee",
+     "A": "2",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Attached Unit",
+     "text": "If a **CHARACTER** unit from your army with the Leader ability can be attached to a **KATAPHRON BREACHERS** unit, it can be attached to this unit instead."
+    },
+    {
+     "name": "Network Override",
+     "text": "While this unit contains one or more Tech-Priest models, this unit is:\n- Eligible to perform an Action in a turn in which it Advanced.\n- Eligible to shoot in a turn in which it started an Action."
+    }
+   ],
+   "rules": [
+    "Doctrina Imperatives",
+    "Anti",
+    "Rapid Fire",
+    "Heavy",
+    "Sustained Hits",
+    "Ignores Cover",
+    "Torrent",
+    "Devastating Wounds",
+    "Pistol",
+    "Melta"
+   ],
+   "kw": [
+    "Cult Mechanicus",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Servitor Battleclade",
+    "Tech-Priest"
+   ],
+   "kwOnly": {
+    "Tech-Priest": "Underseer"
+   },
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 9,
+        "pts": 75
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 9,
+        "pts": 85
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Servitor Underseer",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Gun Servitor",
+     "min": 2,
+     "max": 2
+    },
+    {
+     "model": "Combat Servitor",
+     "min": 6,
+     "max": 6
+    }
+   ],
+   "options": [
+    {
+     "on": "Servitor Underseer",
+     "choices": [
+      {
+       "name": "Mechanicus pistol"
+      },
+      {
+       "name": "Dataspikes"
+      }
+     ]
+    },
+    {
+     "on": "Gun Servitor",
+     "choices": [
+      {
+       "name": "Heavy arc rifle"
+      },
+      {
+       "name": "Servo-claw"
+      },
+      {
+       "name": "Heavy bolter"
+      }
+     ]
+    },
+    {
+     "on": "Combat Servitor",
+     "choices": [
+      {
+       "name": "Phosphor blaster"
+      },
+      {
+       "name": "Servo-claw"
+      },
+      {
+       "name": "Meltagun"
+      },
+      {
+       "name": "Incendine igniter"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Servitor Underseer",
+      "names": [
+       "Servitor Underseer"
+      ],
+      "default": [
+       "Mechanicus pistol",
+       "Dataspikes"
+      ]
+     },
+     {
+      "model": "Gun Servitor",
+      "names": [
+       "Gun Servitor"
+      ],
+      "default": [
+       "Heavy arc rifle",
+       "Servo-claw"
+      ]
+     },
+     {
+      "model": "Combat Servitor",
+      "names": [
+       "Combat Servitor"
+      ],
+      "default": [
+       "Phosphor blaster",
+       "Servo-claw"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Gun Servitor"
+      ],
+      "from": [
+       "Heavy arc rifle"
+      ],
+      "to": [
+       [
+        "Heavy bolter"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Gun Servitor is equipped with: heavy bolter; servo-claw."
+     },
+     {
+      "lines": [
+       "Combat Servitor"
+      ],
+      "from": [
+       "Phosphor blaster"
+      ],
+      "to": [
+       [
+        "Meltagun"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Combat Servitor model can have its 1 phosphor blaster replaced with 1 meltagun."
+     },
+     {
+      "lines": [
+       "Combat Servitor"
+      ],
+      "from": [
+       "Phosphor blaster"
+      ],
+      "to": [
+       [
+        "Incendine igniter"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 3
+      },
+      "text": "Up to 3 Combat Servitor models can each have their 1 phosphor blaster replaced with 1 incendine igniter."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/sicarian-infiltrators": {
+   "name": "Sicarian Infiltrators",
+   "faction": "adeptus-mechanicus",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Sicarian Infiltrators",
+     "M": "8\"",
+     "T": "4",
+     "Sv": "4+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Flechette blaster",
+     "range": "12\"",
+     "A": "5",
+     "BS": "4+",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Stubcarbine",
+     "range": "12\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Power weapon",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "4",
+     "AP": "-2",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Taser goad",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "SUSTAINED HITS 2"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Voices in the Code",
+     "text": "At the start of the Fight phase, each enemy unit within **Engagement Range** of one or more units with this ability must take a **Battle-shock test**."
+    },
+    {
+     "name": "Neurostatic Interference",
+     "tag": "Aura",
+     "text": "While an enemy unit is within 6\" of this unit, each time a Battle-shock or **Leadership test** is taken for that unit, subtract 1 from that test. While this unit is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, subtract 2 from that test instead."
+    }
+   ],
+   "rules": [
+    "Infiltrators",
+    "Stealth",
+    "Doctrina Imperatives",
+    "Pistol",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Infiltrators",
+    "Sicarian",
+    "Skitarii"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 5,
+        "pts": 75
+       },
+       {
+        "models": 10,
+        "pts": 155
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 85
+       },
+       {
+        "models": 10,
+        "pts": 165
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Sicarian Infiltrator Princeps",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Sicarian Infiltrator",
+     "min": 4,
+     "max": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Sicarian Infiltrator Princeps",
+     "choices": [
+      {
+       "name": "Stubcarbine"
+      },
+      {
+       "name": "Power weapon"
+      },
+      {
+       "name": "Flechette blaster"
+      },
+      {
+       "name": "Taser goad"
+      }
+     ]
+    },
+    {
+     "on": "Sicarian Infiltrator",
+     "choices": [
+      {
+       "name": "Stubcarbine"
+      },
+      {
+       "name": "Power weapon"
+      },
+      {
+       "name": "Flechette blaster"
+      },
+      {
+       "name": "Taser goad"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Sicarian Infiltrator Princeps",
+      "names": [
+       "Sicarian Infiltrator Princeps"
+      ],
+      "default": [
+       "Stubcarbine",
+       "Power weapon"
+      ]
+     },
+     {
+      "model": "Sicarian Infiltrator",
+      "names": [
+       "Sicarian Infiltrator"
+      ],
+      "default": [
+       "Stubcarbine",
+       "Power weapon"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Sicarian Infiltrator Princeps",
+       "Sicarian Infiltrator"
+      ],
+      "from": [
+       "Stubcarbine",
+       "Power weapon"
+      ],
+      "to": [
+       [
+        "Flechette blaster",
+        "Taser goad"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their stubcarbine and power weapon replaced with 1 flechette blaster and 1 taser goad."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/sicarian-ruststalkers": {
+   "name": "Sicarian Ruststalkers",
+   "faction": "adeptus-mechanicus",
+   "role": "Infantry",
+   "stats": [
+    {
+     "name": "Sicarian Ruststalkers",
+     "M": "8\"",
+     "T": "4",
+     "Sv": "4+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "1",
+     "InSv": "5+",
+     "base": "40mm"
+    }
+   ],
+   "melee": [
+    {
+     "name": "Transonic blades",
+     "range": "Melee",
+     "A": "5",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Transonic blades and chordclaw",
+     "range": "Melee",
+     "A": "5",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "ANTI-INFANTRY 3+",
+      "DEVASTATING WOUNDS",
+      "PRECISION"
+     ]
+    },
+    {
+     "name": "Transonic razor and chordclaw",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ANTI-INFANTRY 3+",
+      "PRECISION"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Optimised Gait",
+     "text": "Add 1 to **Advance** and **Charge rolls** made for this unit. While this unit is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, add 2 to Advance and Charge rolls made for this unit instead.",
+     "sumSt": "+1 to Advance and Charge rolls (+2 within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)",
+     "sumStOf": "791e26b2"
+    }
+   ],
+   "rules": [
+    "Stealth",
+    "Doctrina Imperatives",
+    "Devastating Wounds",
+    "Precision",
+    "Anti"
+   ],
+   "kw": [
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Infantry",
+    "Ruststalkers",
+    "Sicarian",
+    "Skitarii"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 5,
+        "pts": 75
+       },
+       {
+        "models": 10,
+        "pts": 160
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 5,
+        "pts": 85
+       },
+       {
+        "models": 10,
+        "pts": 170
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Sicarian Ruststalker Princeps",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Sicarian Ruststalker",
+     "min": 4,
+     "max": 9
+    }
+   ],
+   "options": [
+    {
+     "on": "Sicarian Ruststalker Princeps",
+     "choices": [
+      {
+       "name": "Transonic razor and chordclaw"
+      },
+      {
+       "name": "Transonic blades and chordclaw"
+      }
+     ]
+    },
+    {
+     "on": "Sicarian Ruststalker",
+     "choices": [
+      {
+       "name": "Transonic razor and chordclaw"
+      },
+      {
+       "name": "Transonic blades"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Sicarian Ruststalker Princeps",
+      "names": [
+       "Sicarian Ruststalker Princeps"
+      ],
+      "default": [
+       "Transonic razor and chordclaw"
+      ]
+     },
+     {
+      "model": "Sicarian Ruststalker",
+      "names": [
+       "Sicarian Ruststalker"
+      ],
+      "default": [
+       "Transonic razor and chordclaw"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Sicarian Ruststalker"
+      ],
+      "from": [
+       "Transonic razor and chordclaw"
+      ],
+      "to": [
+       [
+        "Transonic blades"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of Sicarian Ruststalkers can each have their transonic razor and chordclaw replaced with 1 transonic blades."
+     },
+     {
+      "lines": [
+       "Sicarian Ruststalker Princeps"
+      ],
+      "from": [
+       "Transonic razor and chordclaw"
+      ],
+      "to": [
+       [
+        "Transonic blades and chordclaw"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "The Sicarian Ruststalker Princeps’ transonic razor and chordclaw can be replaced with 1 transonic blades and chordclaw."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/serberys-raiders": {
+   "name": "Serberys Raiders",
+   "faction": "adeptus-mechanicus",
+   "role": "Mounted",
+   "stats": [
+    {
+     "name": "Serberys Raiders",
+     "M": "12\"",
+     "T": "4",
+     "Sv": "4+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "60×35.5mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Mechanicus pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS",
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Galvanic carbine",
+     "range": "18\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "DEVASTATING WOUNDS"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Cavalry sabre and clawed limbs",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Tactica Obliqua",
+     "text": "In your opponent’s Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within **Engagement Range** of one or more enemy units, it can do one of the following:\n- Make a **Normal move** of up to D6\"\n- Make a Normal move of up to 6\" provided every model in this unit ends that move wholly within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units."
+    },
+    {
+     "name": "Enhanced data-tether",
+     "text": "Each time you select the bearer’s unit as the target of a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    }
+   ],
+   "rules": [
+    "Scouts 9\"",
+    "Doctrina Imperatives",
+    "Devastating Wounds",
+    "Pistol"
+   ],
+   "kw": [
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Mounted",
+    "Serberys Raiders",
+    "Skitarii"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 3,
+        "pts": 60
+       },
+       {
+        "models": 6,
+        "pts": 105
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Serberys Raider Alpha",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Serberys Raider",
+     "min": 2,
+     "max": 5
+    }
+   ],
+   "options": [
+    {
+     "on": "Serberys Raider Alpha",
+     "choices": [
+      {
+       "name": "Mechanicus pistol"
+      },
+      {
+       "name": "Galvanic carbine"
+      },
+      {
+       "name": "Cavalry sabre and clawed limbs"
+      }
+     ]
+    },
+    {
+     "on": "Serberys Raider",
+     "choices": [
+      {
+       "name": "Galvanic carbine"
+      },
+      {
+       "name": "Cavalry sabre and clawed limbs"
+      },
+      {
+       "name": "Enhanced data-tether"
+      }
+     ]
+    },
+    {
+     "on": "unit",
+     "choices": [
+      {
+       "name": "Enhanced data-tether"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Serberys Raider Alpha",
+      "names": [
+       "Serberys Raider Alpha"
+      ],
+      "default": [
+       "Mechanicus pistol",
+       "Galvanic carbine",
+       "Cavalry sabre and clawed limbs"
+      ]
+     },
+     {
+      "model": "Serberys Raider",
+      "names": [
+       "Serberys Raider"
+      ],
+      "default": [
+       "Galvanic carbine",
+       "Cavalry sabre and clawed limbs"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": [
+     {
+      "lines": [
+       "Serberys Raider"
+      ],
+      "to": [
+       [
+        "Enhanced data-tether"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 1
+      },
+      "text": "1 Serberys Raider can be equipped with 1 enhanced data-tether."
+     }
+    ]
+   }
+  },
+  "adeptus-mechanicus/serberys-sulphurhounds": {
+   "name": "Serberys Sulphurhounds",
+   "faction": "adeptus-mechanicus",
+   "role": "Mounted",
+   "stats": [
+    {
+     "name": "Serberys Sulphurhounds",
+     "M": "12\"",
+     "T": "4",
+     "Sv": "4+",
+     "W": "2",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "60×35.5mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Mechanicus pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "PISTOL",
+      "DEVASTATING WOUNDS"
+     ]
+    },
+    {
+     "name": "Phosphor blast carbine",
+     "range": "18\"",
+     "A": "D6",
+     "BS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "BLAST",
+      "IGNORES COVER"
+     ]
+    },
+    {
+     "name": "Phosphor pistol",
+     "range": "12\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Sulphur breath",
+     "range": "9\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "3",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "PISTOL",
+      "TORRENT"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Cavalry arc maul",
+     "range": "Melee",
+     "A": "1",
+     "WS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "ANTI-VEHICLE 4+",
+      "DEVASTATING WOUNDS",
+      "EXTRA ATTACKS"
+     ]
+    },
+    {
+     "name": "Clawed limbs",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Line-breakers",
+     "text": "Each time this unit ends a **Charge move**, select one enemy unit within **Engagement Range** of it and roll one D6 for each model in this unit that is within Engagement Range of that enemy unit, adding 2 to the result if this unit started its Charge move within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units. For each 4+, that enemy unit suffers 1 **mortal wound**."
+    }
+   ],
+   "rules": [
+    "Doctrina Imperatives",
+    "Pistol",
+    "Devastating Wounds",
+    "Blast",
+    "Ignores Cover",
+    "Torrent",
+    "Anti",
+    "Extra Attacks"
+   ],
+   "kw": [
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Mounted",
+    "Serberys Sulphurhounds",
+    "Skitarii"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 3,
+        "pts": 55
+       },
+       {
+        "models": 6,
+        "pts": 95
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Serberys Sulphurhound Alpha",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "model": "Serberys Sulphurhound",
+     "min": 2,
+     "max": 5
+    }
+   ],
+   "options": [
+    {
+     "on": "Serberys Sulphurhound Alpha",
+     "choices": [
+      {
+       "name": "Mechanicus pistol"
+      },
+      {
+       "name": "Sulphur breath"
+      },
+      {
+       "name": "Cavalry arc maul"
+      },
+      {
+       "name": "Clawed limbs"
+      }
+     ]
+    },
+    {
+     "on": "Serberys Sulphurhound",
+     "choices": [
+      {
+       "name": "Phosphor pistol"
+      },
+      {
+       "name": "Sulphur breath"
+      },
+      {
+       "name": "Clawed limbs"
+      },
+      {
+       "name": "Phosphor blast carbine"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Serberys Sulphurhound Alpha",
+      "names": [
+       "Serberys Sulphurhound Alpha"
+      ],
+      "default": [
+       "Mechanicus pistol",
+       "Sulphur breath",
+       "Cavalry arc maul",
+       "Clawed limbs"
+      ]
+     },
+     {
+      "model": "Serberys Sulphurhound",
+      "names": [
+       "Serberys Sulphurhound"
+      ],
+      "default": [
+       "Phosphor pistol",
+       "Phosphor pistol",
+       "Sulphur breath",
+       "Clawed limbs"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Serberys Sulphurhound"
+      ],
+      "from": [
+       "Phosphor pistol",
+       "Phosphor pistol"
+      ],
+      "to": [
+       [
+        "Phosphor blast carbine",
+        "Phosphor pistol"
+       ]
+      ],
+      "limit": {
+       "kind": "per",
+       "every": 3,
+       "n": 1
+      },
+      "text": "For every 3 models in this unit, 1 Serberys Sulphurhound’s 2 phosphor pistols can be replaced with 1 phosphor blast carbine and 1 phosphor pistol."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/kastelan-robots": {
+   "name": "Kastelan Robots",
+   "faction": "adeptus-mechanicus",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Kastelan Robots",
+     "M": "6\"",
+     "T": "9",
+     "Sv": "2+",
+     "W": "7",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "60mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Heavy phosphor blaster",
+     "range": "36\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER"
+     ]
+    },
+    {
+     "name": "Incendine combustor",
+     "range": "12\"",
+     "A": "D6",
+     "BS": "–",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TORRENT"
+     ]
+    },
+    {
+     "name": "Kastelan phosphor blaster",
+     "range": "24\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER"
+     ]
+    },
+    {
+     "name": "Twin Kastelan phosphor blaster",
+     "range": "24\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "1",
+     "kw": [
+      "IGNORES COVER",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    },
+    {
+     "name": "Kastelan fist",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "12",
+     "AP": "-2",
+     "D": "3",
+     "kw": []
+    },
+    {
+     "name": "Twin Kastelan fist",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "12",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Robotic Bodyguard",
+     "text": "While a **CYBERNETICA DATASMITH** model is leading this unit, that model has the **Feel No Pain** 4+ ability.",
+     "sumDef": "A CYBERNETICA DATASMITH leading this unit has Feel No Pain 4+",
+     "sumDefOf": "128a9dc3"
+    },
+    {
+     "name": "Repulsor Grid",
+     "text": "When an enemy unit targets this unit with ranged attacks, until that enemy unit has shot, when this unit makes a **save roll**:\n- On an unmodified 6, that enemy unit suffers 1 **mortal wound** after that enemy unit has shot.",
+     "sumDef": "When shot: each unmodified save of 6, 1 mortal wound to the shooter",
+     "sumDefOf": "a9d06bd4"
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Doctrina Imperatives",
+    "Ignores Cover",
+    "Torrent",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Kastelan Robots",
+    "Legio Cybernetica",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 2,
+        "pts": 150
+       },
+       {
+        "models": 4,
+        "pts": 320
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 2,
+        "pts": 180
+       },
+       {
+        "models": 4,
+        "pts": 350
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Kastelan Robot",
+     "min": 2,
+     "max": 4
+    }
+   ],
+   "options": [
+    {
+     "on": "Kastelan Robot",
+     "choices": [
+      {
+       "name": "Incendine combustor"
+      },
+      {
+       "name": "Twin Kastelan fist"
+      },
+      {
+       "name": "Kastelan phosphor blaster"
+      },
+      {
+       "name": "Kastelan fist"
+      },
+      {
+       "name": "Twin Kastelan phosphor blaster"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Heavy phosphor blaster"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Kastelan Robot",
+      "names": [
+       "Kastelan Robot"
+      ],
+      "default": [
+       "Incendine combustor",
+       "Twin Kastelan fist"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Kastelan Robot"
+      ],
+      "from": [
+       "Twin Kastelan fist"
+      ],
+      "to": [
+       [
+        "Kastelan phosphor blaster",
+        "Kastelan fist"
+       ],
+       [
+        "Twin Kastelan phosphor blaster",
+        "Close combat weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their twin Kastelan fist replaced with one of the following:"
+     },
+     {
+      "lines": [
+       "Kastelan Robot"
+      ],
+      "from": [
+       "Incendine combustor"
+      ],
+      "to": [
+       [
+        "Heavy phosphor blaster"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their incendine combustor replaced with 1 heavy phosphor blaster."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/archaeopter-fusilave": {
+   "name": "Archaeopter Fusilave",
+   "faction": "adeptus-mechanicus",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Archaeopter Fusilave",
+     "M": "–",
+     "T": "9",
+     "Sv": "3+",
+     "W": "10",
+     "Ld": "7+",
+     "OC": "–",
+     "InSv": "–",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Cognis heavy stubber array",
+     "range": "36\"",
+     "A": "9",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 9",
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured hull",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Bomb Rack",
+     "text": "At the end of your opponent’s Fight phase, select one **visible** enemy unit (excluding **Lone Operative** units) within 24\" of this unit, and roll six D6 for that unit: for each 4+, that unit suffers 1 **mortal wound**."
+    },
+    {
+     "name": "Chaff Launcher",
+     "text": "The bearer has the **SMOKE** keyword."
+    },
+    {
+     "name": "Command Uplink",
+     "text": "Each time you select the bearer’s unit as the target of a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Doctrina Imperatives",
+    "Rapid Fire",
+    "Sustained Hits",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Aircraft",
+    "Archaeopter Fusilave",
+    "Faction: Adeptus Mechanicus",
+    "Fly",
+    "Imperium",
+    "Skitarii",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 160
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Archaeopter Fusilave",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Archaeopter Fusilave",
+     "choices": [
+      {
+       "name": "Cognis heavy stubber array"
+      },
+      {
+       "name": "Armoured hull"
+      },
+      {
+       "name": "Command uplink"
+      },
+      {
+       "name": "Chaff launcher"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Archaeopter Fusilave",
+      "names": [
+       "Archaeopter Fusilave"
+      ],
+      "default": [
+       "Cognis heavy stubber array",
+       "Armoured hull"
+      ],
+      "wargear": [
+       "Command uplink"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Archaeopter Fusilave"
+      ],
+      "from": [
+       "Command uplink"
+      ],
+      "to": [
+       [
+        "Chaff launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s command uplink can be replaced with 1 chaff launcher."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/archaeopter-stratoraptor": {
+   "name": "Archaeopter Stratoraptor",
+   "faction": "adeptus-mechanicus",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Archaeopter Stratoraptor",
+     "M": "–",
+     "T": "9",
+     "Sv": "3+",
+     "W": "10",
+     "Ld": "7+",
+     "OC": "–",
+     "InSv": "–",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Cognis heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Heavy phosphor blaster",
+     "range": "36\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER"
+     ]
+    },
+    {
+     "name": "Twin cognis lascannon",
+     "range": "48\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": [
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured hull",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Strafing Run",
+     "text": "Each time this model makes a ranged attack that targets an enemy unit (excluding units that can **FLY**), add 1 to the **Hit roll**.",
+     "sumAtk": "Ranged attacks vs units that cannot FLY: +1 to Hit rolls",
+     "sumAtkOf": "30576497"
+    },
+    {
+     "name": "Chaff Launcher",
+     "text": "The bearer has the **SMOKE** keyword."
+    },
+    {
+     "name": "Command Uplink",
+     "text": "Each time you select the bearer’s unit as the target of a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Doctrina Imperatives",
+    "Rapid Fire",
+    "Sustained Hits",
+    "Ignores Cover",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Aircraft",
+    "Archaeopter Stratoraptor",
+    "Faction: Adeptus Mechanicus",
+    "Fly",
+    "Imperium",
+    "Skitarii",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 185
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Archaeopter Stratoraptor",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Archaeopter Stratoraptor",
+     "choices": [
+      {
+       "name": "Cognis heavy stubber"
+      },
+      {
+       "name": "Heavy phosphor blaster"
+      },
+      {
+       "name": "Twin cognis lascannon"
+      },
+      {
+       "name": "Armoured hull"
+      },
+      {
+       "name": "Command uplink"
+      },
+      {
+       "name": "Chaff launcher"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Archaeopter Stratoraptor",
+      "names": [
+       "Archaeopter Stratoraptor"
+      ],
+      "default": [
+       "Cognis heavy stubber",
+       "Cognis heavy stubber",
+       "Heavy phosphor blaster",
+       "Heavy phosphor blaster",
+       "Twin cognis lascannon",
+       "Armoured hull"
+      ],
+      "wargear": [
+       "Command uplink"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Archaeopter Stratoraptor"
+      ],
+      "from": [
+       "Command uplink"
+      ],
+      "to": [
+       [
+        "Chaff launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s command uplink can be replaced with 1 chaff launcher."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/archaeopter-transvector": {
+   "name": "Archaeopter Transvector",
+   "faction": "adeptus-mechanicus",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Archaeopter Transvector",
+     "M": "14\"",
+     "T": "9",
+     "Sv": "3+",
+     "W": "10",
+     "Ld": "7+",
+     "OC": "0",
+     "InSv": "–",
+     "base": "170×109mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Cognis heavy stubber array",
+     "range": "36\"",
+     "A": "9",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 9",
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured hull",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Aerial Deployment",
+     "text": "In your first Movement phase, this unit can make an **ingress move**."
+    },
+    {
+     "name": "Chaff Launcher",
+     "text": "The bearer has the **SMOKE** keyword."
+    },
+    {
+     "name": "Command Uplink",
+     "text": "Each time you select the bearer’s unit as the target of a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    },
+    {
+     "name": "Transport",
+     "tag": "Capacity",
+     "text": "This model has a transport capacity of 11 **SKITARII INFANTRY** or **TECH-PRIEST INFANTRY** models. It cannot transport **JUMP PACK**, **KATAPHRON** or **SYDONIAN SKATROS** models."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Deep Strike",
+    "Hover",
+    "Doctrina Imperatives",
+    "Rapid Fire",
+    "Sustained Hits",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Archaeopter Transvector",
+    "Faction: Adeptus Mechanicus",
+    "Fly",
+    "Imperium",
+    "Skitarii",
+    "Transport",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 145
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Archaeopter Transvector",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Archaeopter Transvector",
+     "choices": [
+      {
+       "name": "Cognis heavy stubber array"
+      },
+      {
+       "name": "Armoured hull"
+      },
+      {
+       "name": "Command uplink"
+      },
+      {
+       "name": "Chaff launcher"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Archaeopter Transvector",
+      "names": [
+       "Archaeopter Transvector"
+      ],
+      "default": [
+       "Cognis heavy stubber array",
+       "Armoured hull"
+      ],
+      "wargear": [
+       "Command uplink"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Archaeopter Transvector"
+      ],
+      "from": [
+       "Command uplink"
+      ],
+      "to": [
+       [
+        "Chaff launcher"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s command uplink can be replaced with 1 chaff launcher."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/skorpius-disintegrator": {
+   "name": "Skorpius Disintegrator",
+   "faction": "adeptus-mechanicus",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Skorpius Disintegrator",
+     "M": "10\"",
+     "T": "10",
+     "Sv": "2+",
+     "W": "12",
+     "Ld": "7+",
+     "OC": "3",
+     "InSv": "–",
+     "base": "Hull"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Belleros energy cannon",
+     "range": "36\"",
+     "A": "2D6",
+     "BS": "4+",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "kw": [
+      "BLAST",
+      "INDIRECT FIRE"
+     ]
+    },
+    {
+     "name": "Cognis heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Disruptor missile launcher",
+     "range": "36\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "9",
+     "AP": "-2",
+     "D": "D6",
+     "kw": [
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Ferrumite cannon",
+     "range": "48\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": []
+    }
+   ],
+   "melee": [
+    {
+     "name": "Armoured hull",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Broad Spectrum Data-tether",
+     "text": "Each time you target this unit with a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    },
+    {
+     "name": "Blistering Salvoes",
+     "text": "Each time this model makes an attack with a belleros energy cannon that targets an **INFANTRY** unit, add 1 to the **Hit roll**. Each time this model makes an attack with a ferrumite cannon that targets a **MONSTER** or **VEHICLE** unit, add 1 to the Hit roll.",
+     "sumAtk": "Belleros energy cannon ⇒ vs INFANTRY: +1 to Hit rolls\nFerrumite cannon ⇒ vs MONSTER or VEHICLE: +1 to Hit rolls",
+     "sumAtkOf": "8ddcceb7"
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Doctrina Imperatives",
+    "Blast",
+    "Indirect Fire",
+    "Rapid Fire",
+    "Sustained Hits",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Faction: Adeptus Mechanicus",
+    "Frame",
+    "Imperium",
+    "Skitarii",
+    "Skorpius Disintegrator",
+    "Smoke",
+    "Vehicle"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 170
+       }
+      ]
+     }
+    ],
+    "wargear": [
+     {
+      "name": "Ferrumite cannon",
+      "pts": 10
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Skorpius Disintegrator",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Skorpius Disintegrator",
+     "choices": [
+      {
+       "name": "Belleros energy cannon"
+      },
+      {
+       "name": "Cognis heavy stubber"
+      },
+      {
+       "name": "Disruptor missile launcher"
+      },
+      {
+       "name": "Armoured hull"
+      },
+      {
+       "name": "Ferrumite cannon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Skorpius Disintegrator",
+      "names": [
+       "Skorpius Disintegrator"
+      ],
+      "default": [
+       "Belleros energy cannon",
+       "Cognis heavy stubber",
+       "Cognis heavy stubber",
+       "Cognis heavy stubber",
+       "Disruptor missile launcher",
+       "Armoured hull"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Skorpius Disintegrator"
+      ],
+      "from": [
+       "Belleros energy cannon"
+      ],
+      "to": [
+       [
+        "Ferrumite cannon"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s belleros energy cannon can be replaced with 1 ferrumite cannon."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/ironstrider-ballistarii": {
+   "name": "Ironstrider Ballistarii",
+   "faction": "adeptus-mechanicus",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Ironstrider Ballistarii",
+     "M": "10\"",
+     "T": "7",
+     "Sv": "3+",
+     "W": "7",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "105×70mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Twin cognis autocannon",
+     "range": "48\"",
+     "A": "4",
+     "BS": "4+",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "kw": [
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Twin cognis lascannon",
+     "range": "48\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "kw": [
+      "SUSTAINED HITS 1",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Ironstrider feet",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Elevated Strider",
+     "text": "This unit is eligible to shoot in a turn in which it Fell Back or Advanced, and you can re-roll Desperate Escape tests taken for models in this unit."
+    },
+    {
+     "name": "Broad Spectrum Data-tether",
+     "text": "Each time you target this unit with a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Doctrina Imperatives",
+    "Sustained Hits",
+    "Twin-linked"
+   ],
+   "kw": [
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Ironstrider Ballistarii",
+    "Skitarii",
+    "Smoke",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": 2,
+      "models": [
+       {
+        "models": 1,
+        "pts": 85
+       },
+       {
+        "models": 2,
+        "pts": 170
+       },
+       {
+        "models": 3,
+        "pts": 265
+       }
+      ]
+     },
+     {
+      "from": 3,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 100
+       },
+       {
+        "models": 2,
+        "pts": 185
+       },
+       {
+        "models": 3,
+        "pts": 280
+       }
+      ]
+     }
+    ],
+    "wargear": [
+     {
+      "name": "Twin cognis lascannon",
+      "pts": 5
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Ironstrider Ballistarii",
+     "min": 0,
+     "max": 3,
+     "group": "1-3 Ironstrider Ballistarii",
+     "groupMin": 1,
+     "groupMax": 3
+    },
+    {
+     "model": "Ironstrider Ballistarius (Twin cognis lascannon)",
+     "min": 0,
+     "max": 3,
+     "group": "1-3 Ironstrider Ballistarii",
+     "groupMin": 1,
+     "groupMax": 3
+    },
+    {
+     "model": "Ironstrider Ballistarius (Twin cognis autocannon)",
+     "min": 0,
+     "max": 3,
+     "group": "1-3 Ironstrider Ballistarii",
+     "groupMin": 1,
+     "groupMax": 3
+    }
+   ],
+   "options": [
+    {
+     "on": "Ironstrider Ballistarii",
+     "choices": [
+      {
+       "name": "Twin cognis autocannon"
+      },
+      {
+       "name": "Ironstrider feet"
+      },
+      {
+       "name": "Twin cognis lascannon"
+      }
+     ]
+    },
+    {
+     "on": "Ironstrider Ballistarius (Twin cognis lascannon)",
+     "choices": [
+      {
+       "name": "Twin cognis autocannon"
+      },
+      {
+       "name": "Ironstrider feet"
+      },
+      {
+       "name": "Twin cognis lascannon"
+      }
+     ]
+    },
+    {
+     "on": "Ironstrider Ballistarius (Twin cognis autocannon)",
+     "choices": [
+      {
+       "name": "Twin cognis autocannon"
+      },
+      {
+       "name": "Ironstrider feet"
+      },
+      {
+       "name": "Twin cognis lascannon"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Ironstrider Ballistarii",
+      "names": [
+       "Ironstrider Ballistarii",
+       "Ironstrider Ballistarius (Twin cognis lascannon)",
+       "Ironstrider Ballistarius (Twin cognis autocannon)"
+      ],
+      "default": [
+       "Twin cognis autocannon",
+       "Ironstrider feet"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Ironstrider Ballistarii"
+      ],
+      "from": [
+       "Twin cognis autocannon"
+      ],
+      "to": [
+       [
+        "Twin cognis lascannon"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "Any number of models can each have their twin cognis autocannon replaced with 1 twin cognis lascannon."
+     }
+    ],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/onager-dunecrawler": {
+   "name": "Onager Dunecrawler",
+   "faction": "adeptus-mechanicus",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Onager Dunecrawler",
+     "M": "8\"",
+     "T": "10",
+     "Sv": "2+",
+     "W": "11",
+     "Ld": "7+",
+     "OC": "3",
+     "InSv": "4+",
+     "base": "130mm"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Cognis heavy stubber",
+     "range": "36\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "kw": [
+      "RAPID FIRE 3",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Daedalus missile launcher",
+     "range": "48\"",
+     "A": "2",
+     "BS": "4+",
+     "S": "10",
+     "AP": "-2",
+     "D": "D6+1",
+     "kw": [
+      "ANTI-FLY 2+"
+     ]
+    },
+    {
+     "name": "dissipated",
+     "group": "Eradication beamer",
+     "range": "36\"",
+     "A": "3D3",
+     "BS": "4+",
+     "S": "9",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "BLAST",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "focused",
+     "group": "Eradication beamer",
+     "range": "18\"",
+     "A": "3D3",
+     "BS": "4+",
+     "S": "10",
+     "AP": "-3",
+     "D": "3",
+     "kw": [
+      "BLAST",
+      "SUSTAINED HITS 1"
+     ]
+    },
+    {
+     "name": "Neutron laser",
+     "range": "48\"",
+     "A": "3",
+     "BS": "4+",
+     "S": "16",
+     "AP": "-4",
+     "D": "D6+2",
+     "kw": [
+      "HEAVY"
+     ]
+    },
+    {
+     "name": "Icarus array",
+     "range": "48\"",
+     "A": "6",
+     "BS": "4+",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "ANTI-FLY 4+",
+      "TWIN-LINKED"
+     ]
+    },
+    {
+     "name": "Twin Onager heavy phosphor blaster",
+     "range": "36\"",
+     "A": "12",
+     "BS": "4+",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "TWIN-LINKED"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Dunecrawler legs",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Emanatus Force Field",
+     "tag": "Aura",
+     "text": "While a friendly **ADEPTUS MECHANICUS BATTLELINE** model is wholly within 6\" of this model, that **BATTLELINE** model has a 4+ invulnerable save against ranged attacks.",
+     "sumDef": "ADEPTUS MECHANICUS BATTLELINE models wholly within 6\" of the Onager Dunecrawler: 4+ invulnerable save vs ranged attacks",
+     "sumDefOf": "e4ba4568"
+    },
+    {
+     "name": "Scuttling Walker",
+     "text": "Each time this model makes a **Normal**, **Advance** or **Fall Back move**, it can move through friendly **MONSTER** and **VEHICLE** models and sections of **terrain features** that are 4\" or less in height."
+    },
+    {
+     "name": "Damaged: 1-4 wounds remaining",
+     "damaged": "1-4",
+     "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**."
+    },
+    {
+     "name": "Broad spectrum data-tether",
+     "text": "The bearer loses the **SMOKE** keyword, but each time you target the bearer with a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    }
+   ],
+   "rules": [
+    "Deadly Demise D3",
+    "Doctrina Imperatives",
+    "Rapid Fire",
+    "Sustained Hits",
+    "Anti",
+    "Blast",
+    "Heavy",
+    "Twin-linked",
+    "Ignores Cover"
+   ],
+   "kw": [
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Onager Dunecrawler",
+    "Skitarii",
+    "Smoke",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 160
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Onager Dunecrawler",
+     "min": 1,
+     "max": 1
+    }
+   ],
+   "options": [
+    {
+     "on": "Onager Dunecrawler",
+     "choices": [
+      {
+       "name": "Eradication beamer"
+      },
+      {
+       "name": "Dunecrawler legs"
+      },
+      {
+       "name": "Daedalus missile launcher"
+      },
+      {
+       "name": "Icarus array"
+      },
+      {
+       "name": "Neutron laser"
+      },
+      {
+       "name": "Cognis heavy stubber"
+      },
+      {
+       "name": "Twin Onager heavy phosphor blaster"
+      },
+      {
+       "name": "Broad spectrum data-tether"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Onager Dunecrawler",
+      "names": [
+       "Onager Dunecrawler"
+      ],
+      "default": [
+       "Eradication beamer",
+       "Dunecrawler legs"
+      ]
+     }
+    ],
+    "swaps": [
+     {
+      "lines": [
+       "Onager Dunecrawler"
+      ],
+      "from": [
+       "Eradication beamer"
+      ],
+      "to": [
+       [
+        "Daedalus missile launcher",
+        "Icarus array"
+       ],
+       [
+        "Neutron laser",
+        "Cognis heavy stubber"
+       ],
+       [
+        "Twin Onager heavy phosphor blaster"
+       ]
+      ],
+      "limit": {
+       "kind": "each",
+       "n": 1
+      },
+      "text": "This model’s eradication beamer can be replaced with one of the following:"
+     }
+    ],
+    "adds": [
+     {
+      "lines": [
+       "Onager Dunecrawler"
+      ],
+      "to": [
+       [
+        "Cognis heavy stubber"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 additional cognis heavy stubber."
+     },
+     {
+      "lines": [
+       "Onager Dunecrawler"
+      ],
+      "to": [
+       [
+        "Broad spectrum data-tether"
+       ]
+      ],
+      "limit": {
+       "kind": "each"
+      },
+      "text": "This model can be equipped with 1 broad spectrum data-tether."
+     }
+    ]
+   }
+  },
+  "adeptus-mechanicus/sydonian-dragoons-with-radium-jezzails": {
+   "name": "Sydonian Dragoons with Radium Jezzails",
+   "faction": "adeptus-mechanicus",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Sydonian Dragoons with Radium Jezzails",
+     "M": "10\"",
+     "T": "7",
+     "Sv": "3+",
+     "W": "7",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "105×70mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Phosphor serpenta",
+     "range": "18\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "PISTOL"
+     ]
+    },
+    {
+     "name": "Radium jezzail",
+     "range": "36\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-2",
+     "D": "3",
+     "kw": [
+      "ANTI-INFANTRY 3+",
+      "HEAVY",
+      "PRECISION"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Ironstrider feet",
+     "range": "Melee",
+     "A": "3",
+     "WS": "4+",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "kw": []
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Focused Hunters",
+     "text": "At the start of the battle, select one unit from your opponent’s army. Until the end of the battle, each time a model in this unit makes an attack that targets that unit, you can re-roll the **Hit roll**.",
+     "sumAtk": "vs the enemy unit picked at the start of the battle: re-roll Hit rolls",
+     "sumAtkOf": "7e410608",
+     "sumOv": "At the start of the battle: pick one enemy unit; this unit re-rolls Hit rolls vs that unit for the battle",
+     "sumOvOf": "7e410608"
+    },
+    {
+     "name": "Broad Spectrum Data-tether",
+     "text": "Each time you target this unit with a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Stealth",
+    "Doctrina Imperatives",
+    "Ignores Cover",
+    "Pistol",
+    "Anti",
+    "Heavy",
+    "Precision"
+   ],
+   "kw": [
+    "Dragoons with Radium Jezzails",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Skitarii",
+    "Smoke",
+    "Sydonian",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 50
+       },
+       {
+        "models": 2,
+        "pts": 90
+       },
+       {
+        "models": 3,
+        "pts": 130
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Sydonian Dragoon",
+     "min": 1,
+     "max": 3
+    }
+   ],
+   "options": [
+    {
+     "on": "Sydonian Dragoon",
+     "choices": [
+      {
+       "name": "Phosphor serpenta"
+      },
+      {
+       "name": "Radium jezzail"
+      },
+      {
+       "name": "Ironstrider feet"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Sydonian Dragoon",
+      "names": [
+       "Sydonian Dragoon"
+      ],
+      "default": [
+       "Phosphor serpenta",
+       "Radium jezzail",
+       "Ironstrider feet"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  },
+  "adeptus-mechanicus/sydonian-dragoons-with-taser-lances": {
+   "name": "Sydonian Dragoons with Taser Lances",
+   "faction": "adeptus-mechanicus",
+   "role": "Vehicle",
+   "stats": [
+    {
+     "name": "Sydonian Dragoons with Taser Lances",
+     "M": "10\"",
+     "T": "7",
+     "Sv": "3+",
+     "W": "7",
+     "Ld": "7+",
+     "OC": "2",
+     "InSv": "5+",
+     "base": "105×70mm Oval"
+    }
+   ],
+   "ranged": [
+    {
+     "name": "Phosphor serpenta",
+     "range": "18\"",
+     "A": "1",
+     "BS": "4+",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "kw": [
+      "IGNORES COVER",
+      "PISTOL"
+     ]
+    }
+   ],
+   "melee": [
+    {
+     "name": "Taser lance",
+     "range": "Melee",
+     "A": "4",
+     "WS": "4+",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "kw": [
+      "ANTI-WALKER 2+",
+      "LANCE",
+      "SUSTAINED HITS 2"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Dynamic Efficiency",
+     "text": "This unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, and you can re-roll Desperate Escape tests taken for models in this unit."
+    },
+    {
+     "name": "Broad Spectrum Data-tether",
+     "text": "Each time you target this unit with a **Stratagem**, roll one D6: on a 5+, you gain 1CP."
+    }
+   ],
+   "rules": [
+    "Deadly Demise 1",
+    "Stealth",
+    "Doctrina Imperatives",
+    "Ignores Cover",
+    "Pistol",
+    "Anti",
+    "Lance",
+    "Sustained Hits"
+   ],
+   "kw": [
+    "Dragoons with Taser Lances",
+    "Faction: Adeptus Mechanicus",
+    "Imperium",
+    "Skitarii",
+    "Smoke",
+    "Sydonian",
+    "Vehicle",
+    "Walker"
+   ],
+   "points": {
+    "costs": [
+     {
+      "from": 1,
+      "to": null,
+      "models": [
+       {
+        "models": 1,
+        "pts": 60
+       },
+       {
+        "models": 2,
+        "pts": 120
+       },
+       {
+        "models": 3,
+        "pts": 170
+       }
+      ]
+     }
+    ]
+   },
+   "composition": [
+    {
+     "model": "Sydonian Dragoon",
+     "min": 1,
+     "max": 3
+    }
+   ],
+   "options": [
+    {
+     "on": "Sydonian Dragoon",
+     "choices": [
+      {
+       "name": "Phosphor serpenta"
+      },
+      {
+       "name": "Taser lance"
+      }
+     ]
+    }
+   ],
+   "loadout": {
+    "lines": [
+     {
+      "model": "Sydonian Dragoon",
+      "names": [
+       "Sydonian Dragoon"
+      ],
+      "default": [
+       "Phosphor serpenta",
+       "Taser lance"
+      ]
+     }
+    ],
+    "swaps": [],
+    "adds": []
+   }
+  }
+ },
+ "detachments": [
+  {
+   "name": "Rad-Zone Corps",
+   "dp": 2,
+   "dispositions": [
+    "Take and Hold"
+   ]
+  },
+  {
+   "name": "Skitarii Hunter Cohort",
+   "dp": 2,
+   "dispositions": [
+    "Reconnaissance"
+   ]
+  },
+  {
+   "name": "Data-Psalm Conclave",
+   "dp": 2,
+   "dispositions": [
+    "Disruption"
+   ]
+  },
+  {
+   "name": "Explorator Maniple",
+   "dp": 2,
+   "dispositions": [
+    "Priority Assets"
+   ]
+  },
+  {
+   "name": "Cohort Cybernetica",
+   "dp": 1,
+   "dispositions": [
+    "Take and Hold"
+   ]
+  },
+  {
+   "name": "Eradication Cohort",
+   "dp": 2,
+   "dispositions": [
+    "Purge the Foe"
+   ]
+  },
+  {
+   "name": "Haloscreed Battle Clade",
+   "dp": 3,
+   "dispositions": [
+    "Priority Assets",
+    "Purge the Foe"
+   ]
+  },
+  {
+   "name": "Cohort Acquisitus",
+   "dp": 1,
+   "dispositions": [
+    "Reconnaissance"
+   ]
+  },
+  {
+   "name": "Lords of the Forge",
+   "dp": 2,
+   "dispositions": [
+    "Priority Assets"
+   ]
+  },
+  {
+   "name": "Luminen Auto-choir",
+   "dp": 1,
+   "dispositions": [
+    "Disruption"
+   ]
+  }
+ ],
+ "detachmentRows": {
+  "rad-zone-corps": {
+   "name": "Rad-Zone Corps",
+   "dispositions": [
+    "Take and Hold"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Rad-bombardment",
+    "text": "BATTLE ROUND\n1\nBOMBARDMENT\nAt the start of the first battle round, for each enemy unit within your opponent’s deployment zone, your opponent must decide whether that unit will take cover or stand firm. You then roll one D6 for each of those enemy units and apply the relevant result below:\n- **Unit Standing Firm:** On a 3+, that unit suffers D3 **mortal wounds**.\n- **Unit Taking Cover:** That unit is **battle-shocked**. On a 5+, that unit suffers D3 **mortal wounds**.\nBATTLE ROUND\n2\nONWARDS\nFALLOUT\nAt the start of your Command phase during the second, third, fourth and fifth battle rounds, roll one D6 for each enemy unit within your opponent’s deployment zone. On a 3+, that unit suffers 1 mortal wound and must take a Battle-shock test.",
+    "sumOv": "Start of battle round 1: your opponent picks for each enemy unit in their deployment zone, take cover (Battle-shocked; 5+: D3 mortal wounds) or stand firm (3+: D3 mortal wounds); your Command phase in battle rounds 2–5: each enemy unit in their deployment zone, 3+: 1 mortal wound and a Battle-shock test",
+    "sumOvOf": "82f7d918"
+   },
+   "enhancements": [
+    {
+     "name": "Radial Suffusion",
+     "pts": 25,
+     "text": "**ADEPTUS MECHANICUS** model only. From the second battle round onwards, when resolving the Fallout effect of the Rad-bombardment Detachment rule, if the bearer is on the battlefield, roll one D6 for each enemy unit within 6\" of your opponent’s deployment zone, in addition to those that are within your opponent’s deployment zone."
+    },
+    {
+     "name": "Malphonic Susurrus",
+     "pts": 20,
+     "text": "**ADEPTUS MECHANICUS** model only. While the bearer is leading a unit, models in that unit have the **Stealth** ability.",
+     "sumDef": "While the bearer leads a unit: Stealth",
+     "sumDefOf": "b00972d3"
+    },
+    {
+     "name": "Peerless Eradicator",
+     "pts": 20,
+     "text": "**ADEPTUS MECHANICUS** model only. While the bearer is leading a unit, ranged weapons equipped by models in that unit have the **[SUSTAINED HITS 1]** ability.",
+     "sumAtk": "While the bearer leads a unit: ranged weapons gain [SUSTAINED HITS 1]",
+     "sumAtkOf": "9236cefd"
+    },
+    {
+     "name": "Autoclavic Denunciation",
+     "pts": 15,
+     "text": "**ADEPTUS MECHANICUS** model only. Ranged weapons equipped by the bearer have the **[ANTI-INFANTRY 2+]** and **[ANTI-MONSTER 4+]** abilities.",
+     "sumAtk": "The bearer’s ranged weapons gain [ANTI-INFANTRY 2+] and [ANTI-MONSTER 4+]",
+     "sumAtkOf": "f43a71a2"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "baleful-halo",
+     "name": "Baleful Halo",
+     "cp": 2,
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **ADEPTUS MECHANICUS** unit from your army (excluding **VEHICLE** units) that was selected as the target of one or more of that enemy unit’s attacks. If that unit is **BATTLELINE**, you can also target one friendly **SKITARII** unit (excluding **BATTLELINE** units) within 6\" of it.",
+     "effect": "Until the end of the phase, each time an attack targets one of those units from your army, subtract 1 from the **Wound roll**.",
+     "gist": "an ADEPTUS MECHANICUS unit (not VEHICLE) that enemy unit targeted (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): attacks against those units get −1 to Wound rolls",
+     "gistOf": "2c89a127"
+    },
+    {
+     "id": "extinction-order",
+     "name": "Extinction Order",
+     "cp": 1,
+     "when": "Your Command phase.",
+     "target": "One **TECH-PRIEST** model from your army and one objective marker within 24\" of that model.",
+     "effect": "Roll one D6 for each enemy unit within range of that objective marker. On a 4+, that unit suffers 1 **mortal wound** and it must take a **Battle-shock test**.",
+     "gist": "one TECH-PRIEST model and an objective marker within 24\" of it: roll one D6 per enemy unit within range of that marker; 4+: 1 mortal wound and a Battle-shock test",
+     "gistOf": "cd748846"
+    },
+    {
+     "id": "aggressor-imperative",
+     "name": "Aggressor Imperative",
+     "cp": 1,
+     "when": "Your Movement phase.",
+     "target": "One **SKITARII** unit from your army that has not been selected to move this phase. If that unit is **BATTLELINE**, you can also target one friendly **SKITARII** unit (excluding **BATTLELINE** units) within 6\" of it.",
+     "effect": "Until the end of the phase, each time one of those units Advances, do not make an **Advance roll** for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit.",
+     "gist": "a SKITARII unit not yet selected to move (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): when it Advances, no Advance roll; +6\" Move instead",
+     "gistOf": "b9472e89"
+    },
+    {
+     "id": "pre-calibrated-purge-solution",
+     "name": "Pre-Calibrated Purge Solution",
+     "cp": 1,
+     "when": "Your Shooting phase.",
+     "target": "One **ADEPTUS MECHANICUS** unit from your army that has not been selected to shoot this phase. If that unit is **BATTLELINE**, you can also target one friendly **SKITARII** unit (excluding **BATTLELINE** units) within 6\" of it.",
+     "effect": "Until the end of the phase, each time a model in one of those units makes a ranged attack, if the target of that attack is within your opponent’s deployment zone, you can re-roll the **Hit roll**.",
+     "gist": "an ADEPTUS MECHANICUS unit not yet selected to shoot (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): ranged attacks vs a target within your opponent’s deployment zone re-roll Hit rolls",
+     "gistOf": "b7abe6ea"
+    },
+    {
+     "id": "lethal-dosage",
+     "name": "Lethal Dosage",
+     "cp": 1,
+     "when": "Your Shooting phase.",
+     "target": "One **ADEPTUS MECHANICUS** unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the **[LETHAL HITS]** ability.",
+     "gist": "ADEPTUS MECHANICUS: ranged weapons gain [LETHAL HITS]",
+     "gistOf": "5a49d25d"
+    },
+    {
+     "id": "bulwark-imperative",
+     "name": "Bulwark Imperative",
+     "cp": 2,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One **SKITARII** unit from your army that was selected as the target of one or more of the attacking unit’s attacks. If that unit is **BATTLELINE**, you can also target one friendly **SKITARII** unit (excluding **BATTLELINE** units) within 6\" of it.",
+     "effect": "Until the end of the phase, models in those units from your army have a 4+ invulnerable save.",
+     "gist": "a SKITARII unit the attacking unit targeted (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): 4+ invulnerable save",
+     "gistOf": "e440152a"
+    }
+   ]
+  },
+  "skitarii-hunter-cohort": {
+   "name": "Skitarii Hunter Cohort",
+   "dispositions": [
+    "Reconnaissance"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Stealth Optimisation",
+    "text": "In your opponent’s Shooting phase, when an enemy unit is **selected to shoot**, friendly **SKITARII INFANTRY**/**SKITARII MOUNTED**/**IRONSTRIDER BALLISTARII** units more than 12\" from that enemy unit have **Stealth** until that unit has shot."
+   },
+   "enhancements": [
+    {
+     "name": "Cantic Thrallnet",
+     "pts": 25,
+     "text": "**SKITARII MARSHAL** model only. At the start of the battle round, you can select one friendly **SKITARII** unit within 12\" of the bearer. Until the start of the next battle round, the Protector Imperative and the Conqueror Imperative are both active for that unit.",
+     "sumOv": "At the start of each battle round: one SKITARII unit within 12\" of the bearer has both the Protector Imperative and the Conqueror Imperative active until the next battle round",
+     "sumOvOf": "55c01b01"
+    },
+    {
+     "name": "Clandestine Infiltrator",
+     "pts": 15,
+     "text": "**SKITARII** model only. The bearer, and models in any unit they are leading, have the **Infiltrators** and **Scouts** 6\" abilities.",
+     "sumOv": "The bearer and the unit it leads: Infiltrators and Scouts 6\"",
+     "sumOvOf": "9928baeb"
+    },
+    {
+     "name": "Veiled Hunter",
+     "pts": 10,
+     "text": "**SKITARII MARSHAL** model only. After both players have deployed their armies, you can select up to three **SKITARII INFANTRY** units from your army and redeploy all of those units. When doing so, any of those units can be placed into **Strategic Reserves**, regardless of how many units are already in Strategic Reserves.",
+     "sumOv": "Redeploy up to three SKITARII INFANTRY units after both armies have deployed, Strategic Reserves allowed",
+     "sumOvOf": "df5f67b4"
+    },
+    {
+     "name": "Battle-sphere Uplink",
+     "pts": 25,
+     "text": "**SKITARII** model only. In your Shooting phase, after the bearer’s unit has shot, if it is not within **Engagement Range** of one or more enemy units, that unit can make a **Normal move** of up to 6\". If it does, until the end of the turn, that unit is not eligible to declare a charge."
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "bionic-endurance",
+     "name": "Bionic Endurance",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **SICARIAN**, **PTERAXII** or **SYDONIAN** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have the **Feel No Pain 5+** ability.",
+     "gist": "a SICARIAN, PTERAXII or SYDONIAN unit the attacking unit targeted: Feel No Pain 5+",
+     "gistOf": "88dc0e16"
+    },
+    {
+     "id": "binharic-offence",
+     "name": "Binharic Offence",
+     "cp": 2,
+     "when": "The start of your Shooting phase or the start of the Fight phase.",
+     "target": "Two **SKITARII** units from your army that have not been selected to shoot or fight this phase, and one enemy unit.",
+     "effect": "Until the end of the phase, improve the Armour Penetration characteristic of weapons equipped by models in both of your units by 1.",
+     "restrictions": "Until the end of the phase, each time a model in either of your units makes an attack, it can only target that enemy unit (and only if it is an eligible target].",
+     "gist": "2 SKITARII units not yet selected to shoot or fight, and one enemy unit: +1 AP; their attacks can only target that enemy unit",
+     "gistOf": "15788785"
+    },
+    {
+     "id": "expedited-purge-protocol",
+     "name": "Expedited Purge Protocol",
+     "cp": 1,
+     "when": "Your Charge phase.",
+     "target": "One **SKITARII** unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced.",
+     "gist": "a SKITARII unit is eligible to declare a charge in a turn in which it Advanced",
+     "gistOf": "44c4af6f"
+    },
+    {
+     "id": "isolate-and-destroy",
+     "name": "Isolate and Destroy",
+     "cp": 1,
+     "when": "Your Shooting phase.",
+     "target": "One **SICARIAN**, **PTERAXII**, **SYDONIAN**,\n**IRONSTRIDER BALLISTARII** or **SKITARII MOUNTED** unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, if there are no other enemy units within 6\" of the unit targeted by that attack, add 1 to the **Wound roll**.",
+     "gist": "a SICARIAN, PTERAXII, SYDONIAN, IRONSTRIDER BALLISTARII or SKITARII MOUNTED unit: +1 to Wound rolls vs a target with no other enemy unit within 6\" of it",
+     "gistOf": "f947645f"
+    },
+    {
+     "id": "shroud-protocols",
+     "name": "Shroud Protocols",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One **SKITARII INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+     "gist": "a SKITARII INFANTRY unit the attacking unit targeted can only be targeted by ranged attacks of models within 18\"",
+     "gistOf": "89aca221"
+    },
+    {
+     "id": "programmed-withdrawal",
+     "name": "Programmed Withdrawal",
+     "cp": 1,
+     "when": "End of your opponent’s Fight phase.",
+     "target": "Up to two **SICARIAN** units from your army, or one **SKITARII INFANTRY** or **SKITARII MOUNTED** unit from your army.",
+     "effect": "Remove those units from the battlefield and place them into **Strategic Reserves**.",
+     "restrictions": "Each unit targeted with this Stratagem must be more than 3\" away from all enemy units.",
+     "needs": {
+      "all": [
+       "Skitarii"
+      ],
+      "any": [
+       "Infantry",
+       "Mounted"
+      ]
+     },
+     "gist": "up to two SICARIAN units, or one SKITARII INFANTRY or SKITARII MOUNTED unit, each more than 3\" from all enemy units: removed and placed into Strategic Reserves",
+     "gistOf": "b9fa3102"
+    }
+   ]
+  },
+  "data-psalm-conclave": {
+   "name": "Data-Psalm Conclave",
+   "dispositions": [
+    "Disruption"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Benedictions Of The Omnissiah",
+    "text": "At the start of the first battle round, select one of the following Benedictions of the Omnissiah to be active for **CULT MECHANICUS** units from your army until the end of the battle:\n**Panegyric Procession**\nEach time a **CULT MECHANICUS** model from your army makes a ranged attack that targets a unit within half range, improve the Armour Penetration characteristic of that attack by 1.\n**Citation in Savagery**\nEach time a **CULT MECHANICUS** unit from your army is selected to fight, if that unit made a **Charge move** this turn, until the end of the phase, add 1 to the Strength and Attacks characteristics of melee weapons equipped by models in that unit.",
+    "sumAtk": "Panegyric Procession ⇒ If Panegyric Procession is active: CULT MECHANICUS ranged attacks vs a unit within half range: +1 AP\nCitation in Savagery ⇒ If Citation in Savagery is active: a CULT MECHANICUS unit that made a Charge move this turn: +1 S and +1 A in melee",
+    "sumAtkOf": "4afea263",
+    "sumOv": "At the start of battle round 1, pick one for CULT MECHANICUS units for the battle: Panegyric Procession or Citation in Savagery",
+    "sumOvOf": "4afea263"
+   },
+   "enhancements": [
+    {
+     "name": "Mechanicus Locum",
+     "pts": 5,
+     "text": "**TECH-PRIEST** model only. The bearer has a Leadership characteristic of 6+ and, once per battle, at the start of any phase, you can select one friendly **CULT MECHANICUS** unit that is **Battle-shocked** and within 12\" of the bearer. That unit is no longer Battle-shocked.",
+     "sumOv": "The bearer has Ld 6+; once per battle, at the start of any phase: one Battle-shocked CULT MECHANICUS unit within 12\" of the bearer is no longer Battle-shocked",
+     "sumOvOf": "364f021b"
+    },
+    {
+     "name": "Mantle of the Gnosticarch",
+     "pts": 10,
+     "text": "**TECH-PRIEST** model only. Each time an attack is allocated to the bearer, change the Damage characteristic of that attack to 1.",
+     "sumDef": "Attacks allocated to the bearer: Damage becomes 1",
+     "sumDefOf": "c0353dbb"
+    },
+    {
+     "name": "Data-blessed Autosermon",
+     "pts": 15,
+     "text": "**TECH-PRIEST** model only. Once per battle, at the start of your Command phase, you can select the Benediction of the Omnissiah you did not select at the start of the first battle round. Until the start of your next Command phase, that Benediction of the Omnissiah is active for the bearer’s unit in addition to the one that is currently active for your army.",
+     "sumOv": "Once per battle, at the start of your Command phase: the Benediction of the Omnissiah not picked at the start of battle round 1 is active for the bearer’s unit too, until your next Command phase",
+     "sumOvOf": "00619ac6"
+    },
+    {
+     "name": "Temporcopia",
+     "pts": 20,
+     "text": "**TECH-PRIEST** model only. The bearer’s unit has the **Fights First** ability."
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "incantation-of-the-iron-soul",
+     "name": "Incantation of the Iron Soul",
+     "cp": 1,
+     "when": "Any phase, just after you allocate a **mortal wound** to a **CULT MECHANICUS** model from your army.",
+     "target": "That **CULT MECHANICUS** model’s unit.",
+     "effect": "Until the end of the phase, **CULT MECHANICUS** models in your unit have the **Feel No Pain 4+** ability against **mortal wounds**.",
+     "gist": "after a mortal wound is allocated to a CULT MECHANICUS model: CULT MECHANICUS models in its unit have Feel No Pain 4+ vs mortal wounds",
+     "gistOf": "23fee795"
+    },
+    {
+     "id": "chant-of-the-remorseless-fist",
+     "name": "Chant of the Remorseless Fist",
+     "cp": 1,
+     "when": "Fight phase.",
+     "target": "One **CULT MECHANICUS** unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a **CULT MECHANICUS** model in your unit makes a melee attack, add 1 to the **Wound roll**.",
+     "gist": "CULT MECHANICUS models: +1 to Wound rolls in melee",
+     "gistOf": "33e16998"
+    },
+    {
+     "id": "verse-of-vengeance",
+     "name": "Verse of Vengeance",
+     "cp": 1,
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One **CULT MECHANICUS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a **CULT MECHANICUS** model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.",
+     "gist": "a CULT MECHANICUS unit the attacking unit targeted: each time a CULT MECHANICUS model of it that has not fought this phase is destroyed, on a D6 roll of 4+ it is not removed: it can fight after the attacking unit has finished its attacks, then is removed",
+     "gistOf": "7814b59e"
+    },
+    {
+     "id": "tribute-of-emphatic-veneration",
+     "name": "Tribute of Emphatic Veneration",
+     "cp": 1,
+     "when": "Start of your Movement phase.",
+     "target": "One **CULT MECHANICUS** unit from your army and one enemy unit within 18\" of it.",
+     "effect": "That enemy unit must take a **Battle-shock test**. If that test is failed, until the start of your next Command phase, each time a model in that enemy unit makes an attack, subtract 1 from the **Hit roll**.",
+     "gist": "one enemy unit within 18\" of a CULT MECHANICUS unit takes a Battle-shock test; if failed, −1 to its Hit rolls until your next Command phase",
+     "gistOf": "1c6655e8"
+    },
+    {
+     "id": "litany-of-the-electromancer",
+     "name": "Litany of the Electromancer",
+     "cp": 1,
+     "when": "Your Shooting phase.",
+     "target": "One **CULT MECHANICUS** unit from your army.",
+     "effect": "Roll one D6 for each enemy unit within 6\" of one or more **CULT MECHANICUS** models in your unit, adding 1 to the result if that model is an **ELECTRO-PRIEST**. On a 5+, that enemy unit suffers D3 **mortal wounds**.",
+     "gist": "each enemy unit within 6\" of a CULT MECHANICUS model of this unit: one D6 (+1 if that model is an ELECTRO-PRIEST); 5+: D3 mortal wounds",
+     "gistOf": "2d4eaf64"
+    },
+    {
+     "id": "luminescent-blessing",
+     "name": "Luminescent Blessing",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One **CULT MECHANICUS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, **CULT MECHANICUS** models in your unit have a 4+ invulnerable save.",
+     "gist": "a CULT MECHANICUS unit the attacking unit targeted: its CULT MECHANICUS models have a 4+ invulnerable save",
+     "gistOf": "72043b61"
+    }
+   ]
+  },
+  "explorator-maniple": {
+   "name": "Explorator Maniple",
+   "dispositions": [
+    "Priority Assets"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "Acquisition At Any Cost",
+    "text": "At the start of your Command phase, select one objective marker. Until the start of your next Command phase, that objective marker is your Acquisition objective marker. Each time an **ADEPTUS MECHANICUS** model from your army makes an attack, if that model’s unit is within range of your Acquisition objective marker, or if the target of that attack is within range of your Acquisition objective marker, re-roll a **Wound roll** of 1.",
+    "sumAtk": "Pick an objective marker at the start of your Command phase: ADEPTUS MECHANICUS attacks re-roll Wound rolls of 1 if the attacker’s unit or the target is within range of it",
+    "sumAtkOf": "f8f94946"
+   },
+   "enhancements": [
+    {
+     "name": "Magos",
+     "pts": 10,
+     "text": "**TECH-PRIEST** model only. At the end of your Command phase, if the bearer is within range of your Acquisition objective marker, roll one D6: on a 4+, you gain 1CP."
+    },
+    {
+     "name": "Genetor",
+     "pts": 20,
+     "text": "**TECH-PRIEST** model only. While the bearer is leading a unit that is within range of your Acquisition objective marker, models in that unit have a 4+ invulnerable save.",
+     "sumDef": "While the bearer leads a unit within range of your Acquisition objective marker: 4+ invulnerable save",
+     "sumDefOf": "44c4f56e"
+    },
+    {
+     "name": "Logis",
+     "pts": 15,
+     "text": "**TECH-PRIEST** model only. While the bearer is leading a unit, each time a model in that unit makes an attack that targets a unit within range of your Acquisition objective marker, add 1 to the **Hit roll**.",
+     "sumAtk": "While the bearer leads a unit, vs a unit within range of your Acquisition objective marker: +1 to Hit rolls",
+     "sumAtkOf": "e724167e"
+    },
+    {
+     "name": "Artisan",
+     "pts": 10,
+     "text": "**TECH-PRIEST** model only. While the bearer is leading a unit that is within range of your Acquisition objective marker, once per phase, you can change the result of one **Hit roll**, one **Wound roll** or one saving throw made for that unit to an unmodified 6.",
+     "sumDef": "While the bearer leads a unit within range of your Acquisition objective marker: once per phase (one use, shared with Hit and Wound rolls), one saving throw for that unit becomes an unmodified 6",
+     "sumDefOf": "8ee88364"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "cached-acquisition",
+     "name": "Cached Acquisition",
+     "cp": 1,
+     "when": "Any phase.",
+     "target": "One **ADEPTUS MECHANICUS** unit from your army that was just destroyed while it was within range of an objective marker you controlled. You can use this Stratagem on that unit even though it was just destroyed.",
+     "effect": "That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+     "gist": "an ADEPTUS MECHANICUS unit just destroyed within range of an objective marker you controlled: that marker stays yours until your opponent’s Level of Control over it is greater than yours at the end of a phase",
+     "gistOf": "3c79cc74"
+    },
+    {
+     "id": "priority-reclamation",
+     "name": "Priority Reclamation",
+     "cp": 1,
+     "when": "Fight phase, just before an **ADEPTUS MECHANICUS** unit from your army Consolidates.",
+     "target": "That **ADEPTUS MECHANICUS** unit.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a Consolidation move, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within range of your Acquisition objective marker.",
+     "restrictions": "You cannot target a unit with this Stratagem if it is within 3\" of one or more enemy units.",
+     "gist": "an ADEPTUS MECHANICUS unit not within 3\" of enemy units Consolidates up to 6\" instead of 3\", if it ends within range of your Acquisition objective marker",
+     "gistOf": "c8356e10"
+    },
+    {
+     "id": "infoslave-skull",
+     "name": "Infoslave Skull",
+     "cp": 1,
+     "when": "Your Command phase.",
+     "target": "One **TECH-PRIEST** model from your army and one objective marker within 24\" of that model (excluding your Acquisition objective marker].",
+     "effect": "Until the start of your next Command phase, that objective marker is also considered to be one of your Acquisition objective markers for all rules purposes.",
+     "gist": "one TECH-PRIEST model and an objective marker within 24\" of it (not your Acquisition objective marker): that marker is also one of your Acquisition objective markers",
+     "gistOf": "22a44849"
+    },
+    {
+     "id": "auto-oracular-retrieval",
+     "name": "Auto-Oracular Retrieval",
+     "cp": 2,
+     "when": "Your Shooting phase.",
+     "target": "One **ADEPTUS MECHANICUS** unit from your army that disembarked from a **TRANSPORT** this turn.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a ranged attack that targets an enemy unit within range of your Acquisition objective marker, add 1 to the **Wound roll**.",
+     "gist": "an ADEPTUS MECHANICUS unit that disembarked from a TRANSPORT this turn: +1 to Wound rolls with ranged attacks vs an enemy unit within range of your Acquisition objective marker",
+     "gistOf": "4feb1597"
+    },
+    {
+     "id": "incense-exhausts",
+     "name": "Incense Exhausts",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One **ADEPTUS MECHANICUS INFANTRY** unit\nfrom your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly **ADEPTUS MECHANICUS SMOKE** unit within 6\" of it.",
+     "effect": "Until the end of the phase, both of those units have the **Stealth** ability and the **Benefit of Cover**.",
+     "gist": "an ADEPTUS MECHANICUS INFANTRY unit the attacking unit targeted and one ADEPTUS MECHANICUS SMOKE unit within 6\" of it: both have Stealth and the Benefit of Cover",
+     "gistOf": "81c35f8d"
+    },
+    {
+     "id": "reactive-safeguard",
+     "name": "Reactive Safeguard",
+     "cp": 1,
+     "when": "Your opponent’s Charge phase, just after an enemy unit has declared a charge.",
+     "target": "One **ADEPTUS MECHANICUS INFANTRY**\nunit from your army within range of your Acquisition objective marker that was selected as a target of that charge, and one friendly **ADEPTUS MECHANICUS TRANSPORT**.",
+     "effect": "Your unit can embark within that **TRANSPORT**.",
+     "restrictions": "Every model in your unit must be within 3\" of that **TRANSPORT** and there must be sufficient **transport capacity** to embark the entire unit.",
+     "gist": "an ADEPTUS MECHANICUS INFANTRY unit within range of your Acquisition objective marker that is a target of that charge embarks within an ADEPTUS MECHANICUS TRANSPORT (every model within 3\" of it, enough transport capacity for the whole unit)",
+     "gistOf": "eaa5e819"
+    }
+   ]
+  },
+  "haloscreed-battle-clade": {
+   "name": "Haloscreed Battle Clade",
+   "dispositions": [
+    "Priority Assets",
+    "Purge the Foe"
+   ],
+   "dp": 3,
+   "rule": {
+    "name": "Noospheric Transference",
+    "text": "In your Command phase, select one or more **ADEPTUS MECHANICUS** units from your army (including units that are embarked within **TRANSPORTS**). The maximum number of units you can select depends on the battle size, as follows:\n- **INCURSION:** 1 UNIT\n- **STRIKE FORCE:** 2 UNITS\n- **ONSLAUGHT:** 3 UNITS\nUntil the start of your next Command phase, those units gain the **HALO OVERRIDE** keyword. Then, select one of the Override abilities below. Until the start of your next Command phase, units from your army with the **HALO OVERRIDE** keyword have the selected Override ability:\nElectromotive Energisation\nAdd 2\" to the Move characteristic of models in this unit.\nMicroactuator Bracing\nAdd 1 to the Toughness characteristic of models in this unit.\nPredation Protocols\nThis unit is eligible to declare a charge in a turn in which it Advanced.\nMuted Servomotors\nModels in this unit have the **Stealth** ability.",
+    "sumDef": "If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T; if it has HALO OVERRIDE and Muted Servomotors is picked: Stealth",
+    "sumDefOf": "6ab4eb1b",
+    "sumSt": "If this unit has HALO OVERRIDE and Electromotive Energisation is picked: +2\" Move",
+    "sumStOf": "6ab4eb1b"
+   },
+   "enhancements": [
+    {
+     "name": "Transoracular Dyad Wafers",
+     "pts": 15,
+     "text": "**CYBERNETICA DATASMITH** model only. When the bearer is **attached** to a **KASTELAN ROBOTS** unit, until the end of the battle, models in that unit gain the **HALO OVERRIDE** keyword. That unit cannot be selected when selecting units as part of the Noospheric Transference Detachment rule."
+    },
+    {
+     "name": "Cognitive Reinforcement",
+     "pts": 30,
+     "text": "**ADEPTUS MECHANICUS** model only (excluding **CYBERNETICA DATASMITH** models). The Conqueror Imperative and Protector Imperative are both active for the bearer’s unit."
+    },
+    {
+     "name": "Sanctified Ordnance",
+     "pts": 10,
+     "text": "**ADEPTUS MECHANICUS** model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit and, each time a Hazardous test is taken for that unit, you can re-roll the result.",
+     "sumAtk": "Ranged weapons of the bearer’s unit: +6\" range; re-roll Hazardous tests",
+     "sumAtkOf": "9526af35"
+    },
+    {
+     "name": "Inloaded Lethality",
+     "pts": 15,
+     "text": "**TECH-PRIEST DOMINUS** or **TECH-PRIEST MANIPULUS** model only. Add 3 to the Attacks characteristic of the bearer’s melee weapons and add 1 to the Damage characteristic of the bearer’s melee weapons.",
+     "sumAtk": "The bearer’s melee weapons: +3 A and +1 D",
+     "sumAtkOf": "ec204f86"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "eradication-protocols",
+     "name": "Eradication Protocols",
+     "cp": 1,
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One **ADEPTUS MECHANICUS** unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, re-roll a **Wound roll** of 1, and, if it is a **HALO OVERRIDE** unit, re-roll a **Hit roll** of 1.",
+     "gist": "ADEPTUS MECHANICUS: re-roll Wound rolls of 1 (and Hit rolls of 1 if it is a HALO OVERRIDE unit)",
+     "gistOf": "2f1b777f"
+    },
+    {
+     "id": "targeting-override",
+     "name": "Targeting Override",
+     "cp": 1,
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One **ADEPTUS MECHANICUS** unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, an unmodified **Hit roll** of 5+ scores a Critical Hit.",
+     "gist": "ADEPTUS MECHANICUS: Critical Hits on 5+",
+     "gistOf": "f2533cc3"
+    },
+    {
+     "id": "neural-overload",
+     "name": "Neural Overload",
+     "cp": 1,
+     "when": "Your Movement phase.",
+     "target": "One **ADEPTUS MECHANICUS** unit from your army.",
+     "effect": "If your unit is a **HALO OVERRIDE** unit, it suffers D3 **mortal wounds**. Select one Override ability. Until the start of your next Command phase, that ability is active for your unit.\n**Designer’s Note:** This means that if the targeted unit already has the **HALO OVERRIDE** keyword, it can be affected by multiple Override abilities at the same time, but suffers mortal wounds to do so. Alternatively, if your unit does not have the **HALO OVERRIDE** keyword, it instead has the chosen Override ability until the start of your next Command phase, but does not benefit from any other Override abilities that are active.",
+     "gist": "an ADEPTUS MECHANICUS unit has one picked Override ability until your next Command phase (a HALO OVERRIDE unit suffers D3 mortal wounds)",
+     "gistOf": "a8da6749"
+    },
+    {
+     "id": "aggressive-impulse",
+     "name": "Aggressive Impulse",
+     "cp": 1,
+     "when": "Your Movement phase.",
+     "target": "One **SKORPIUS DUNERIDER** model from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the turn, each time an **ADEPTUS MECHANICUS** unit disembarks from that model after it has made a **Normal move**, that unit is still eligible to declare a charge this turn.",
+     "gist": "an ADEPTUS MECHANICUS unit that disembarks from this SKORPIUS DUNERIDER after its Normal move is still eligible to declare a charge this turn",
+     "gistOf": "f622fc80"
+    },
+    {
+     "id": "guided-retreat",
+     "name": "Guided Retreat",
+     "cp": 1,
+     "when": "Your Movement phase, when a friendly **ADEPTUS MECHANICUS** unit is selected to make a **fall-back move**.",
+     "target": "That **ADEPTUS MECHANICUS** unit.",
+     "effect": "- If your unit is a **HALO OVERRIDE** unit, your unit can re-roll **hazard rolls**.\n- That **fall-back move** does not prevent your unit from:\n- Being **eligible to shoot**.\n- Being **eligible to declare a charge**.",
+     "gist": "a HALO OVERRIDE unit can re-roll hazard rolls; an ADEPTUS MECHANICUS unit’s fall-back move does not stop it being eligible to shoot or declare a charge",
+     "gistOf": "8940514d"
+    },
+    {
+     "id": "analytical-divination",
+     "name": "Analytical Divination",
+     "cp": 1,
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.",
+     "target": "One **ADEPTUS MECHANICUS INFANTRY** unit (excluding **KATAPHRON** units) from your army that is within 8\" of that enemy unit and not within **Engagement Range** of one or more enemy units.",
+     "effect": "Your unit can make a **Normal move** of up to D6\", or up to 6\" instead if it is a **HALO OVERRIDE** unit.",
+     "gist": "an unengaged ADEPTUS MECHANICUS INFANTRY unit (not KATAPHRON) within 8\" of that enemy unit can make a Normal move of up to D6\" (up to 6\" if it is a HALO OVERRIDE unit)",
+     "gistOf": "5793fcc9"
+    }
+   ]
+  },
+  "cohort-acquisitus": {
+   "name": "Cohort Acquisitus",
+   "dispositions": [
+    "Reconnaissance"
+   ],
+   "dp": 1,
+   "rule": {
+    "name": "Noospheric Recon",
+    "text": "- Friendly **PTERAXII**/**INFILTRATORS**/**RANGERS**/**SERBERYS RAIDERS**/ **SERBERYS SULPHURHOUNDS** units have **RECON AUGURY**.\n- Friendly **RECON AUGURY** units have the following ability:\n**Enhanced Augurs:** In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is **analysed**:\n- While a unit is **analysed**, that unit has +3\" detection** range**.",
+    "sumOv": "PTERAXII/INFILTRATORS/RANGERS/SERBERYS RAIDERS/SERBERYS SULPHURHOUNDS units have RECON AUGURY; in your Shooting phase each can pick one visible enemy unit within 12\": that unit is analysed (+3\" detection range)",
+    "sumOvOf": "66e270f4"
+   },
+   "enhancements": [
+    {
+     "name": "Explorator Dispensation",
+     "pts": 20,
+     "text": "**SKITARII MARSHAL** model only. This unit has Infiltrators.",
+     "sumOv": "This unit has Infiltrators",
+     "sumOvOf": "160aeddd"
+    },
+    {
+     "name": "Stealth-Screened Cybercanids",
+     "pts": 15,
+     "upgrade": true,
+     "text": "**SERBERYS RAIDERS** unit only. This unit has Lone** Operative 15\"**.",
+     "sumDef": "Lone Operative 15\"",
+     "sumDefOf": "48c817b0"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "defect-scrutiny",
+     "name": "Defect Scrutiny",
+     "cp": 1,
+     "when": "Your Shooting phase, when a friendly **ADEPTUS MECHANICUS** unit is selected to shoot.",
+     "target": "That **ADEPTUS MECHANICUS** unit.",
+     "effect": "Select one visible enemy unit within 12\" of a friendly **RECON AUGURY** unit. Your unit’s ranged attacks that target that enemy unit have [IGNORES** COVER]**.",
+     "gist": "pick one visible enemy unit within 12\" of a RECON AUGURY unit: this unit’s ranged attacks vs that unit gain [IGNORES COVER]",
+     "gistOf": "6c8b06a5"
+    },
+    {
+     "id": "repolarised-augurs",
+     "name": "Repolarised Augurs",
+     "cp": 1,
+     "when": "Start of your opponent’s Movement phase.",
+     "target": "One friendly unengaged** RECON AUGURY** unit.",
+     "effect": "Your unit has -3\" detection** range** until the end of the turn.",
+     "gist": "an unengaged RECON AUGURY unit has −3\" detection range",
+     "gistOf": "6df04424"
+    },
+    {
+     "id": "clandestine-reposition",
+     "name": "Clandestine Reposition",
+     "cp": 1,
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One friendly unengaged** INFILTRATORS**/**PTERAXII** unit.",
+     "effect": "Place your unit in strategic reserves.",
+     "gist": "an unengaged INFILTRATORS/PTERAXII unit is placed in Strategic Reserves",
+     "gistOf": "4c8c90ec"
+    }
+   ]
+  },
+  "lords-of-the-forge": {
+   "name": "Lords of the Forge",
+   "dispositions": [
+    "Priority Assets"
+   ],
+   "dp": 2,
+   "rule": {
+    "name": "War-Form Mantles",
+    "text": "Friendly **TECH-PRIEST** models have:\n- 4+ InSv.\n- Feel** No Pain 5+**.\nFriendly **TECH-PRIEST** models have the following ability:\n**Baffling Data Screed:** In your Shooting phase, when this unit is selected to shoot, if this unit is not battle-shocked, you can use this ability. If you do, roll one D6:\n- On a 2+, select one enemy **VEHICLE** unit within 12\" of this unit. That enemy unit makes a battle-shock** roll**, with -1 to that **battle-shock roll**. A unit cannot be selected for this ability more than once per turn.\n- Or: On 2+, those ranged attacks do not prevent this unit from being hidden.",
+    "sumDef": "TECH-PRIEST models: 4+ invulnerable save and Feel No Pain 5+",
+    "sumDefOf": "9befe817"
+   },
+   "enhancements": [
+    {
+     "name": "Vingh’s Wafers of Dynamism",
+     "pts": 25,
+     "text": "**CYBERNETICA DATASMITH** model only. At the start of the first battle round, if this unit is an **attached unit**, this unit has **MOBILE** until the end of the battle.",
+     "sumOv": "At the start of battle round 1, if this unit is an attached unit: MOBILE for the battle",
+     "sumOvOf": "7bef60c4"
+    },
+    {
+     "name": "TL-4Ø9",
+     "pts": 30,
+     "text": "**TECH-PRIEST** model only. This model has the following weapon:\nTL-4Ø9: 24\" A3 BS2+ S11 AP-2 DD3+2 [DEVASTATING WOUNDS, HAZARDOUS]"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "scriptural-prognosis",
+     "name": "Scriptural Prognosis",
+     "cp": 1,
+     "when": "In your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **TECH-PRIEST** unit that is within range of an objective.",
+     "target": "That **TECH-PRIEST** unit.",
+     "effect": "Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+     "gist": "a TECH-PRIEST unit within range of an objective that an enemy unit targets: attacks against it get −1 AP",
+     "gistOf": "1ab201e5"
+    },
+    {
+     "id": "overloaded-safeguards",
+     "name": "Overloaded Safeguards",
+     "cp": 1,
+     "when": "Your Movement phase, when a friendly **TECH-PRIEST** unit is selected to make a fall-back** move**.",
+     "target": "That **TECH-PRIEST** unit.",
+     "effect": "That move does not prevent your unit from being eligible to shoot**/declare a charge**.",
+     "gist": "a TECH-PRIEST unit’s fall-back move does not stop it being eligible to shoot or declare a charge",
+     "gistOf": "0a4d01f4"
+    },
+    {
+     "id": "holy-avarice",
+     "name": "Holy Avarice",
+     "cp": 1,
+     "when": "Your Shooting phase, when a friendly **TECH-PRIEST** unit starts an action.",
+     "target": "That **TECH-PRIEST** unit.",
+     "effect": "That action does not prevent your unit from being eligible to shoot.",
+     "gist": "a TECH-PRIEST unit that starts an action is still eligible to shoot",
+     "gistOf": "04eea283"
+    }
+   ]
+  },
+  "luminen-auto-choir": {
+   "name": "Luminen Auto-choir",
+   "dispositions": [
+    "Disruption"
+   ],
+   "dp": 1,
+   "rule": {
+    "name": "Cyber-Static Canticles",
+    "text": "- Friendly **CORPUSCARII** units’ ranged attacks have [LETHAL** HITS]**.\n- When a friendly **FULGURITE** unit has fought, that unit heals D3 wounds.\nThis detachment has the **DATA-PSALM** tag and cannot be taken with another **DATA-PSALM detachment**.",
+    "sumAtk": "CORPUSCARII units: ranged attacks gain [LETHAL HITS]",
+    "sumAtkOf": "6fb8695f"
+   },
+   "enhancements": [
+    {
+     "name": "Voltagheist Reliquary",
+     "pts": 15,
+     "text": "**TECH-PRIEST** model only. Enemy units cannot target this unit with snap** shooting** attacks.",
+     "sumDef": "Enemy units cannot target this unit with snap shooting attacks",
+     "sumDefOf": "7b2fa531"
+    },
+    {
+     "name": "Electromiasmic Brazier",
+     "pts": 10,
+     "text": "**TECH-PRIEST** model only. This unit has Stealth.",
+     "sumDef": "Stealth",
+     "sumDefOf": "dc7e581b"
+    }
+   ],
+   "stratagems": [
+    {
+     "id": "echoes-of-the-conduit-wars",
+     "name": "Echoes of the Conduit Wars",
+     "cp": 1,
+     "when": "Your Shooting phase or the Fight phase, when a friendly **ELECTRO-PRIESTS** unit is selected** to attack**.",
+     "target": "That **ELECTRO-PRIESTS** unit.",
+     "effect": "Your unit’s attacks that target a unit within range of an **objective** can:\n- Re-roll hit** rolls** of 1.\n- Re-roll wound** rolls** of 1.",
+     "gist": "ELECTRO-PRIESTS attacks vs a unit within range of an objective: re-roll Hit rolls of 1 and Wound rolls of 1",
+     "gistOf": "d4a07bcf"
+    },
+    {
+     "id": "chant-of-electrotraction",
+     "name": "Chant of Electrotraction",
+     "cp": 1,
+     "when": "Your Movement phase, when a friendly **ELECTRO-PRIESTS** unit is selected to make an advance** move**.",
+     "target": "That **ELECTRO-PRIESTS** unit.",
+     "effect": "That move does not prevent your unit from being eligible to declare a charge.",
+     "gist": "an ELECTRO-PRIESTS unit’s advance move does not stop it being eligible to declare a charge",
+     "gistOf": "736849ce"
+    },
+    {
+     "id": "momentum-feedback",
+     "name": "Momentum Feedback",
+     "cp": 1,
+     "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged** ELECTRO-PRIESTS** unit has shot.",
+     "target": "That **ELECTRO-PRIESTS** unit.",
+     "effect": "Your unit can make a surge** move** of up to D6\".",
+     "gist": "an unengaged ELECTRO-PRIESTS unit the enemy unit targeted can make a surge move of up to D6\"",
+     "gistOf": "9c2d54fa"
+    }
+   ]
+  }
+ },
+ "excluded": [
+  {
+   "name": "Terrax-pattern Termite",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Adeptus Mechanicus (Warhammer Legends) (11th edition, version 1.5))",
+   "page": "adeptus-mechanicus/Terrax-pattern-Termite"
+  },
+  {
+   "name": "X-101",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Adeptus Mechanicus (Warhammer Legends) (11th edition, version 1.5))",
+   "page": "adeptus-mechanicus/X-101"
+  },
+  {
+   "name": "Secutarii Hoplites",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Adeptus Mechanicus (Warhammer Legends) (11th edition, version 1.5))",
+   "page": "adeptus-mechanicus/Secutarii-Hoplites"
+  },
+  {
+   "name": "Secutarii Peltasts",
+   "kind": "legends",
+   "why": "Wahapedia marks it Warhammer Legends (Faction Pack. Adeptus Mechanicus (Warhammer Legends) (11th edition, version 1.5))",
+   "page": "adeptus-mechanicus/Secutarii-Peltasts"
+  },
+  {
+   "name": "Tech-priest Dominus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (imperial-knights)",
+   "page": "imperial-knights/Tech-priest-Dominus"
+  },
+  {
+   "name": "Tech-priest Manipulus",
+   "kind": "ally",
+   "why": "a datasheet of another faction’s pages (imperial-knights)",
+   "page": "imperial-knights/Tech-priest-Manipulus"
+  }
+ ],
+ "weaponNames": [],
+ "packApplied": [],
+ "handApplied": [
+  {
+   "id": "adeptus-mechanicus/thulia-ghuld",
+   "field": "ability[Rod of the War Forge].note",
+   "app": "FAQ (Faction Pack 1.5): “When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the unit that ability affects?” “When you have selected the Icon of War ability you want to use.”",
+   "was": null,
+   "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026), FAQS: “Q: When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the unit that ability affects? A: When you have selected the Icon of War ability you want to use.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 774-776; Wahapedia prints the same FAQ on her page, verify/.cache/waha/ds/adeptus-mechanicus_Thulia-Ghuld.html), quoted under its label on the ability that selects an Icon of War ability."
+  },
+  {
+   "id": "detachment:rad-zone-corps",
+   "field": "rule:Rad-bombardment.text",
+   "app": "BATTLE ROUND\n1\nBOMBARDMENT\nAt the start of the first battle round, for each enemy unit within your opponent’s deployment zone, your opponent must decide whether that unit will take cover or stand firm. You then roll one D6 for each of those enemy units and apply the relevant result below:\n- **Unit Standing Firm:** On a 3+, that unit suffers D3 **mortal wounds**.\n- **Unit Taking Cover:** That unit is **battle-shocked**. On a 5+, that unit suffers D3 **mortal wounds**.\nBATTLE ROUND\n2\nONWARDS\nFALLOUT\nAt the start of your Command phase during the second, third, fourth and fifth battle rounds, roll one D6 for each enemy unit within your opponent’s deployment zone. On a 3+, that unit suffers 1 mortal wound and must take a Battle-shock test.",
+   "was": "BATTLE ROUND\n1\nBOMBARDMENT\nAt the start of the first battle round, for each enemy unit within your opponent’s deployment zone, your opponent must decide whether that unit will take cover or stand firm. You then roll one D6 for each of those enemy units and apply the relevant result below:\n- **Unit Standing Firm:** On a 3+, that unit suffers D3 **mortal wounds**.\n- **Unit Taking Cover:** That unit is **battle-shocked**. On a 5+, that unit suffers D3 **mortal wounds**\nBATTLE ROUND\n2\nONWARDS\nFALLOUT\nAt the start of your Command phase during the second, third, fourth and fifth battle rounds, roll one D6 for each enemy unit within your opponent’s deployment zone. On a 3+, that unit suffers 1 mortal wound and must take a Battle-shock test.",
+   "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026), Rules Updates: “Rad-bombardment Detachment Rule, Battle Round 1 Section, Unit Taking Cover Section / Change to: ‘• That unit is battle-shocked. • On a 5+, that unit suffers D3 mortal wounds.’” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 703-708): the same words as Wahapedia's (its errata box prints the same update, verify/.cache/waha/adeptus-mechanicus.txt lines 52 and 61), with the full stop Wahapedia leaves out; kept on the section's one line as Wahapedia lays it out (the pack's two bullets are the section's two sentences; verify/deviations-texts.json)."
+  },
+  {
+   "id": "detachment:cohort-acquisitus",
+   "field": "enhancement:Explorator Dispensation.text",
+   "app": "**SKITARII MARSHAL** model only. This unit has Infiltrators.",
+   "was": "**SKITARII MARSHAL** model only. This unit has Infiltrators",
+   "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026) prints “SKITARII MARSHAL model only. This unit has Infiltrators.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt line 59), with its full stop; Wahapedia leaves it out (verify/.cache/waha/adeptus-mechanicus.txt line 500). The pack (texts.js holds the app to it)."
+  },
+  {
+   "id": "detachment:luminen-auto-choir",
+   "field": "enhancement:Voltagheist Reliquary.text",
+   "app": "**TECH-PRIEST** model only. Enemy units cannot target this unit with snap** shooting** attacks.",
+   "was": "**TECH-PRIEST** model only. Enemy units cannot target this unit with snap** shooting** attacks",
+   "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026) prints “TECH-PRIEST model only. Enemy units cannot target this unit with snap shooting attacks.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 165-166), with its full stop; Wahapedia leaves it out (verify/.cache/waha/adeptus-mechanicus.txt line 585). The pack (texts.js holds the app to it); Wahapedia's markup kept."
+  },
+  {
+   "id": "detachment:haloscreed-battle-clade",
+   "field": "rule:Noospheric Transference.text",
+   "app": "In your Command phase, select one or more **ADEPTUS MECHANICUS** units from your army (including units that are embarked within **TRANSPORTS**). The maximum number of units you can select depends on the battle size, as follows:\n- **INCURSION:** 1 UNIT\n- **STRIKE FORCE:** 2 UNITS\n- **ONSLAUGHT:** 3 UNITS\nUntil the start of your next Command phase, those units gain the **HALO OVERRIDE** keyword. Then, select one of the Override abilities below. Until the start of your next Command phase, units from your army with the **HALO OVERRIDE** keyword have the selected Override ability:\nElectromotive Energisation\nAdd 2\" to the Move characteristic of models in this unit.\nMicroactuator Bracing\nAdd 1 to the Toughness characteristic of models in this unit.\nPredation Protocols\nThis unit is eligible to declare a charge in a turn in which it Advanced.\nMuted Servomotors\nModels in this unit have the **Stealth** ability.",
+   "was": "In your Command phase, select one or more **ADEPTUS MECHANICUS** units from your army (including units that are embarked within **TRANSPORTS**). The maximum number of units you can select depends on the battle size, as follows:\n**INCURSION:1 UNIT**\n**STRIKE FORCE2 UNITS**\n**ONSLAUGHT3 UNITS**\nUntil the start of your next Command phase, those units gain the **HALO OVERRIDE** keyword. Then, select one of the Override abilities below. Until the start of your next Command phase, units from your army with the **HALO OVERRIDE** keyword have the selected Override ability:\nElectromotive Energisation\nAdd 2\" to the Move characteristic of models in this unit.\nMicroactuator Bracing\nAdd 1 to the Toughness characteristic of models in this unit.\nPredation Protocols\nThis unit is eligible to declare a charge in a turn in which it Advanced.\nMuted Servomotors\nModels in this unit have the **Stealth** ability.",
+   "why": "Layout: the battle-size table as GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026) prints it, “INCURSION: 1 UNIT / STRIKE FORCE: 2 UNITS / ONSLAUGHT: 3 UNITS” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 320-322), one row to a line with the battle size in bold, as the Necrons' Hyperphasing table (catalog-necrons.json); Wahapedia's text runs the cells together and drops two colons (“STRIKE FORCE2 UNITS”, verify/.cache/waha/adeptus-mechanicus.txt lines 416-418). Every word GW's, nothing added (verify/deviations-texts.json)."
+  },
+  {
+   "id": "detachment:haloscreed-battle-clade",
+   "field": "enhancement:Sanctified Ordnance.text",
+   "app": "**ADEPTUS MECHANICUS** model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit and, each time a Hazardous test is taken for that unit, you can re-roll the result.",
+   "was": "**ADEPTUS MECHANICUS** model only. Add 6\" to the range characteristic of ranged weapons equipped by models in the bearer’s unit and, each time a Hazardous test is taken for that unit, you can re-roll the result.",
+   "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026) prints “Add 6\\\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 335-337), the characteristic's name in capitals as GW prints it; Wahapedia prints “range” (verify/.cache/waha/adeptus-mechanicus.txt line 439). The pack; the detachment's pack page is compared by hand (its two-line title, verify/deviations-texts.json)."
+  },
+  {
+   "id": "detachment:haloscreed-battle-clade",
+   "field": "stratagem:Aggressive Impulse.effect",
+   "app": "Until the end of the turn, each time an **ADEPTUS MECHANICUS** unit disembarks from that model after it has made a **Normal move**, that unit is still eligible to declare a charge this turn.",
+   "was": "Until the end of the turn, each time an **ADEPTUS MECHANICUS** unit disembarks from that model after it has made a **Normal move**, that unit makes an **assault disembark move** (Core Rules, 18.06) for that disembarkation.",
+   "why": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026), the detachment's own page: “EFFECT: Until the end of the turn, each time an Adeptus Mechanicus unit disembarks from that model after it has made a Normal move, that unit is still eligible to declare a charge this turn.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 362-366; the 14 Oct pack the same). Wahapedia prints “that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.” (verify/.cache/waha/adeptus-mechanicus.txt line 467), GW's Core and Key Universal Rules Updates (“If a rule allows a unit to be eligible to declare a charge after disembarking from a TRANSPORT model that made a normal move that turn, that unit makes an assault disembark move (18.06) for that disembarkation (instead of a disembark move).”, verify/.cache/gw/eng_wh40k_coreandkey_universal_rules_updates-lu3grocned-rphh78bl6k.txt lines 37-41) written into the stratagem. The newest GW document that prints the stratagem is the 9 Dec pack, followed literally (decision admech|aggressive-impulse, verify/review/todo-admech.json)."
+  },
+  {
+   "id": "detachment:skitarii-hunter-cohort",
+   "field": "stratagem:Programmed Withdrawal.needs",
+   "app": {
+    "all": [
+     "Skitarii"
+    ],
+    "any": [
+     "Infantry",
+     "Mounted"
+    ]
+   },
+   "was": null,
+   "why": "Which units the stratagem is for, written by hand: verify/derive.js does not read a TARGET of alternatives (“Up to two SICARIAN units from your army, or one SKITARII INFANTRY or SKITARII MOUNTED unit from your army.”, Wahapedia, verify/.cache/waha/adeptus-mechanicus.txt). Every SICARIAN datasheet is SKITARII INFANTRY (its KEYWORDS), so a SKITARII unit that is INFANTRY or MOUNTED is every unit the words name; the number of targets is GW's words, shown on the stratagem (an AI judgement, a review item)."
+  }
+ ],
+ "modelNames": [],
+ "unread": [],
+ "aiRead": true
+}

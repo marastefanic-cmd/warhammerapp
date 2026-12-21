@@ -327,5 +327,19 @@
   "reason": "The page prints DAEMON PRINCE WITH WINGS, the end of the datasheet's name after its Faction keyword's name (“Heretic Astartes Daemon Prince with Wings”), and the keyword Cabal of Chaos's Empyric Wellspring names it by (\"**HERETIC ASTARTES DAEMON PRINCE**/**DAEMON PRINCE WITH WINGS** unit\"); keywords.js reads it as no name keyword (neither a whole-name nor a head match). Accepted as its name keyword.",
   "evidence": "verify/.cache/waha/ds/chaos-space-marines_Heretic-Astartes-Daemon-Prince-With-Wings.html: KEYWORDS \"MONSTER; FLY; CHARACTER; CHAOS; DAEMON; DAEMON PRINCE WITH WINGS\"; verify/.cache/waha/chaos-space-marines.txt § Cabal of Chaos (Empyric Wellspring).",
   "by": "wt-next (to review: verify/review/todo-csm.json)"
+ },
+ {
+  "datasheet": "adeptus-mechanicus/Corpuscarii Electro-priests",
+  "nameKeyword": "Electro-Priests",
+  "from": "page",
+  "reason": "A head match (the name’s ELECTRO-PRIESTS, after “Corpuscarii”), accepted: the page prints ELECTRO-PRIESTS, the keyword of both Electro-Priests datasheets, which GW’s rules name them by (Luminen Auto-choir’s “friendly ELECTRO-PRIESTS unit”, Litany of the Electromancer’s “ELECTRO-PRIEST”), and CORPUSCARII of its own; no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/adeptus-mechanicus_Corpuscarii-Electro-priests.html: KEYWORDS \"INFANTRY; IMPERIUM; CULT MECHANICUS; CORPUSCARII; ELECTRO-PRIESTS\"."
+ },
+ {
+  "datasheet": "adeptus-mechanicus/Fulgurite Electro-priests",
+  "nameKeyword": "Electro-Priests",
+  "from": "page",
+  "reason": "A head match (the name’s ELECTRO-PRIESTS, after “Fulgurite”), accepted: the page prints ELECTRO-PRIESTS, the keyword of both Electro-Priests datasheets, which GW’s rules name them by (Luminen Auto-choir’s “friendly ELECTRO-PRIESTS unit”, Litany of the Electromancer’s “ELECTRO-PRIEST”), and FULGURITE of its own; no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/adeptus-mechanicus_Fulgurite-Electro-priests.html: KEYWORDS \"INFANTRY; IMPERIUM; CULT MECHANICUS; ELECTRO-PRIESTS; FULGURITE\"."
  }
 ]

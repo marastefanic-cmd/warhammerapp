@@ -169,6 +169,11 @@ function restrictions(D){
   const inRun = (t, k) => [...String(t).matchAll(/\*\*(.+?)\*\*/g)].some(m => new RegExp('(^|[^A-Z’\'])' + esc(String(k).toUpperCase()) + '($|[^A-Z’\'])').test(m[1]));
   if(inRun('When **mustering** your army, each NECRONS MONSTER unit from your **army** has', 'Monster') || !inRun('When mustering your army, each **NECRONS MONSTER** unit from your army has', 'Monster'))
     fail('build-index.js inRun: its fixed cases (MONSTER between two bold runs is not bold; inside **NECRONS MONSTER** it is) do not hold');
+  // (a set of keywords as one bold run itself, exactly: "**TECH-PRIEST DOMINUS**" is TECH-PRIEST and DOMINUS, "**TECH-PRIEST**/**DOMINUS**"
+  // or "**TECH-PRIEST** DOMINUS" are not, nor is DOMINUS alone in "**TECH-PRIEST DOMINUS**")
+  const isRun = (t, ks) => [...String(t).matchAll(/\*\*(.+?)\*\*/g)].some(m => m[1].trim().toUpperCase() === ks.map(k => String(k).toUpperCase()).join(' '));
+  if(!isRun('**TECH-PRIEST DOMINUS**/**MARSHAL**', ['Tech-Priest', 'Dominus']) || isRun('**TECH-PRIEST**/**DOMINUS**', ['Tech-Priest', 'Dominus']) || isRun('**TECH-PRIEST** DOMINUS units', ['Tech-Priest', 'Dominus']) || isRun('**TECH-PRIEST DOMINUS**', ['Dominus']))
+    fail('build-index.js isRun: its fixed cases (TECH-PRIEST DOMINUS one run; not two runs, not a run and a plain word, not a part of a run) do not hold');
   const WORDS = { 1:'one', 2:'two', 3:'three', 4:'four', 5:'five', 6:'six' };
   const said = (t, n) => new RegExp('\\b' + n + '\\b').test(t) || (WORDS[n] && new RegExp('\\b' + WORDS[n] + '\\b', 'i').test(t));
   const KINDS = { exclude:['all', 'factions'], none:['any', 'except'], cap:['with'], warlord:['not'], require:['with'], enhancements:['units'], tag:[], unchecked:[], count:['with'], mark:['marks', 'of', 'except'], markNot:['mark', 'not'], markAttached:['with'] };   // (mark, markNot, markAttached: Pactbound Zealots' Marks of Chaos, 14 Dec 2026)   // (count: Deathwatch Support's Deathwatch Allies, 9 Dec 2026)
@@ -184,6 +189,10 @@ function restrictions(D){
     else if(!ruleText(d).includes(x.text)) fail(where + ': not in the detachment’s rule text as data.js has it');
     if(!KINDS[c.kind]) fail(where + ': check kind ' + c.kind + ' is none of ' + Object.keys(KINDS).join(', '));
     for(const f of KINDS[c.kind]) for(const k of c[f] || []) if(!bold(x.text, k)) fail(where + ': ' + k + ' (' + f + ') is not printed in bold in its words');
+    // (a cap's anyOf, units of several names: each set's keywords, in its order, are one bold run of its words by itself, "**TECH-PRIEST
+    // DOMINUS**" for TECH-PRIEST and DOMINUS: each run tested alone, never across two; its fixed cases below)
+    if(c.kind === 'cap' && c.anyOf){ if(c.with) fail(where + ': a cap has with or anyOf, not both');
+      for(const ks of c.anyOf) if(!Array.isArray(ks) || !ks.length || !isRun(x.text, ks)) fail(where + ': ' + JSON.stringify(ks) + ' (anyOf) is not one bold run of its words'); }
     if(c.kind === 'tag' && !bold(x.text, c.tag)) fail(where + ': the tag ' + c.tag + ' is not printed in its words');
     // (an unchecked restriction that binds only units with some keywords, if:{ all }: each printed in bold in its words, "**NECRONS MONSTER**")
     if(c.kind === 'unchecked' && c.if) for(const k of c.if.all || []) if(!inRun(x.text, k)) fail(where + ': ' + k + ' (if) is not printed in bold in its words');

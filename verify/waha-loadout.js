@@ -68,7 +68,12 @@ module.exports = function read(sheet, rows, opts) {
   }
   // the names New Recruit uses for a line (opts.nrModels: { <GW model>: [names] }), GW's own first
   const lines = comp.map(c => ({ model: c.model, names: [c.model].concat(((opts.nrModels || {})[c.gw]) || ((opts.nrModels || {})[c.model]) || []).filter((x, i, a) => a.findIndex(y => n0(y) === n0(x)) === i), default: [], wargear: [] }));
-  const lineFor = who => { const s = sing(who); return lines.filter(l => sing(l.model) === s || sing(l.model).endsWith(' ' + s) || s.endsWith(' ' + sing(l.model))); };
+  // (and GW's misspelling of a line's model, one letter off from exactly one of its lines: the Adeptus Mechanicus' "Every Hastarii Fusiller is
+  // equipped with: …" of its line "4 Hastarii Fusiliers")
+  const off1 = (a, b) => { if (Math.abs(a.length - b.length) > 1 || a === b) return false; let i = 0; while (i < a.length && a[i] === b[i]) i++;
+    return a.slice(i + 1) === b.slice(i + 1) || a.slice(i) === b.slice(i + 1) || a.slice(i + 1) === b.slice(i); };
+  const lineFor = who => { const s = sing(who), hit = lines.filter(l => sing(l.model) === s || sing(l.model).endsWith(' ' + s) || s.endsWith(' ' + sing(l.model)));
+    if (hit.length) return hit; const near = lines.filter(l => off1(sing(l.model), s)); return near.length === 1 ? near : []; };
   const one = lines.length === 1;
   // ---- "equipped with": "Every model is equipped with: …", "This model is equipped with: …", "The Gore Hound is equipped with: …",
   // "The Jakhal Pack Leader and every Jakhal is equipped with: …", "Every Flesh Hound is equipped with: …"
@@ -81,7 +86,8 @@ module.exports = function read(sheet, rows, opts) {
     // (a count of the line's models, "2 Havocs are equipped with: Havoc autocannon; close combat weapon." and again, "2 Havocs are equipped
     // with: Havoc lascannon; close combat weapon.": the first group's items the line's default, each later group's a swap from the
     // first's for that many of its models, numbered)
-    const num = /^(\d+) (.+)$/.exec(m[1].replace(/^The /, '')), subj = num ? num[2] : m[1].replace(/^The /, '');
+    // (GW's "model" after a line's name, "The Pteraxii Skystalker Alpha model is equipped with: …", "Every Serberys Raider model is …": that line)
+    const subj0 = m[1].replace(/^The /, '').replace(/^(?!(?:This|Every|Each) model$)(.*\S) model$/, '$1'), num = /^(\d+) (.+)$/.exec(subj0), subj = num ? num[2] : subj0;
     const whole = lines.filter(l => sing(l.model) === sing(subj.replace(/^(every|each|the)\s+/i, '')));
     let to = /^(Every model|This model|Each model)$/i.test(subj) ? lines : whole.length ? whole : subj.split(/\s+and\s+/).flatMap(s => lineFor(s.replace(/^(every|each|the)\s+/i, '')));
     if (!to.length) { unread.push(e); continue; }
@@ -111,7 +117,7 @@ module.exports = function read(sheet, rows, opts) {
     if (sents.length && /following(?: \((?:duplicates are not allowed|you cannot select the same option more than once)\))?:$/.test(sents[sents.length - 1].t) && (/^\d+ /.test(l) || !/\.$/.test(l)) && !/\bcan\b/.test(l)) { sents[sents.length - 1].alts.push(/^\d+ /.test(l) ? l : '1 ' + l); continue; }
     sents.push({ t: l, alts: [] });
   }
-  const swaps = numbered.slice(), adds = numberedAdds.slice(), caps = {}; let starNote = false;
+  const swaps = numbered.slice(), adds = numberedAdds.slice(), caps = {}, keptStar = new Set(); let starNote = false;
   // (an alternative marked "*", "1 plasma pistol*", with the footnote "* Maximum 1 per model.": at most one of it a model, caps)
   const starred = new Set();
   const capOf = t => t.replace(/\s*\(a model cannot be equipped with more than one ([^)]+)\)/i, (m0, x) => { caps[itemName(x)] = 1; return ''; }).replace(/^(.*?)\s*\*\s*$/, (m0, x) => { for (const it of items(x)) starred.add(it.name); return x; });
@@ -130,6 +136,8 @@ module.exports = function read(sheet, rows, opts) {
   for (const s of sents) {
     const t = s.t; let m;
     if (/^\* Maximum 1 per model\.?$/.test(t)) { starNote = true; continue; }
+    // ("* That model’s galvanic rifle cannot be replaced.": the starred alternatives of an addition that needs that item, which need holds)
+    if ((m = /^\* That model’s (.+?) cannot be replaced\.?$/.exec(t)) && adds.some(a => a.starKeeps === itemName(m[1]))) { keptStar.add(itemName(m[1])); continue; }
     // a footnote's limits: "*This model cannot be equipped with both a X and a Y. This model cannot be equipped with more than 1 X, and it
     // cannot be equipped with more than 1 Y."
     if (/cannot be equipped with/.test(t)) {
@@ -185,7 +193,8 @@ module.exports = function read(sheet, rows, opts) {
       if ((m = /^For every (\d+) models in this unit, (?:up to )?(\d+) (?:(.+?) )?models? can (?:each )?have their (.+?) replaced with (.+)$/.exec(tt))) { const w = m[3] || 'model'; push(swaps, { who: w, from: fromOf(m[4], w), to: toOf(m[5], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       if ((m = /^Up to (\d+) (.+?) models can each have their (.+?) replaced with (.+)$/.exec(tt))) { push(swaps, { who: m[2], from: fromOf(m[3], m[2]), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
       if ((m = /^All (.+?) models in this unit can each have their (.+?) replaced with (.+)$/.exec(tt))) { push(swaps, { who: m[1], from: fromOf(m[2], m[1]), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
-      if ((m = /^(\d+) (.+?) models? can have their (.+?) replaced with (.+)$/.exec(tt))) { push(swaps, { who: m[2], from: fromOf(m[3], m[2]), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
+      // (and "its", "1 Combat Servitor model can have its 1 phosphor blaster replaced with 1 meltagun.", the Adeptus Mechanicus' Servitor Battleclade)
+      if ((m = /^(\d+) (.+?) models? can have (?:their|its) (.+?) replaced with (.+)$/.exec(tt))) { push(swaps, { who: m[2], from: fromOf(m[3], m[2]), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
       // ("This unit can be equipped with 1 Watcher in the Dark": one, on the unit, New Recruit's selection on the unit; "For every 5 models in
       // this unit, 1 model equipped with a Deathwatch Bolt Rifle can be equipped with 1 Astartes Grenade Launcher": an addition for a model that
       // has that item, need; "If this model is equipped with 1 Neo-volkite Pistol, it can be equipped with 1 Storm Shield (this model’s 1
@@ -199,7 +208,9 @@ module.exports = function read(sheet, rows, opts) {
       if ((m = /^If this model is not equipped with (?:an? |1 )(.+?), it can be equipped with (.+)$/.exec(tt)) && !/ or can /.test(tt)) { push(adds, { who: one ? lines[0].model : 'model', not: [itemName(m[1])], to: toOf(m[2], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
       if ((m = /^For every (\d+) models in this unit, (\d+) model equipped with (?:an? |1 )(.+?) can be equipped with (.+)$/.exec(tt))) { push(adds, { who: 'model', not: [], need: [itemName(m[3])], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       if ((m = /^If this model is equipped with (?:an? |1 )(.+?), it can be equipped with (.+?) \(this model’s (?:1 )?(.+?) cannot be replaced\)\.?$/.exec(tt)) && itemName(m[1]) === itemName(m[3])) { push(adds, { who: one ? lines[0].model : 'model', not: [], need: [itemName(m[1])], to: toOf(m[2], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
-      if ((m = /^(?:This model’s|The (.+?)’s) (.+?) can be replaced with (.+)$/.exec(t))) { push(swaps, { who: m[1] || (one ? lines[0].model : 'model'), from: fromOf(m[2], m[1] || (one ? lines[0].model : 'model')), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: m[1] ? 'unit' : 'each', n: 1 }, text: t }); continue; }
+      // (and a name ending in "s" with GW's apostrophe alone, "The Sicarian Ruststalker Princeps’ transonic razor and chordclaw can be replaced
+      // with …": the line "Sicarian Ruststalker Princeps", its "s" read as the singular's, as sing reads the line's name)
+      if ((m = /^(?:This model’s|The (.+?)(?:’s|s’)) (.+?) can be replaced with (.+)$/.exec(t))) { push(swaps, { who: m[1] || (one ? lines[0].model : 'model'), from: fromOf(m[2], m[1] || (one ? lines[0].model : 'model')), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: m[1] ? 'unit' : 'each', n: 1 }, text: t }); continue; }
       if ((m = /^For every (\d+) models in this unit, (\d+) (.+?)’s (.+?) can be replaced with (.+)$/.exec(t))) { push(swaps, { who: m[3] === 'model' ? 'model' : who1(m[3]), from: fromOf(m[4], m[3] === 'model' ? 'model' : who1(m[3])), to: toOf(m[5], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       if ((m = /^For every (\d+) models in this unit, up to (\d+) models can each have their (.+?) replaced with (.+)$/.exec(t))) { push(swaps, { who: 'model', from: fromOf(m[3], 'model'), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       if ((m = /^(?:Any number of (?:(.+?) )?models|All models in this unit) can each be equipped with (.+)$/.exec(t))) { push(adds, { who: m[1] || 'model', not: [], to: toOf(m[2], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
@@ -212,6 +223,10 @@ module.exports = function read(sheet, rows, opts) {
       if ((m = /^Any number of (?!.*\bmodels\b)(.+?) can each have their (.+?) replaced with (.+)$/.exec(t))) { const w = who1(m[1]); push(swaps, { who: w, from: fromOf(m[2], w), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
       if ((m = /^(\d+) (.+?)’s (.+?) can be replaced with (.+)$/.exec(t))) { push(swaps, { who: m[2] === 'model' ? 'model' : m[2], from: fromOf(m[3], m[2] === 'model' ? 'model' : m[2]), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
       if ((m = /^For every (\d+) models in this unit, (\d+) (.+?)(?: models?)? can be equipped with (.+)$/.exec(t))) { push(adds, { who: m[3] === 'model' ? 'model' : m[3], not: [], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
+      // ("1 Skitarii Ranger equipped with a galvanic rifle can be equipped with one of the following: 1 enhanced data-tether*; 1 omnispex*", with
+      // the footnote "* That model’s galvanic rifle cannot be replaced.": an addition for a model that has that item after its swaps, need, the
+      // footnote what need holds; read only with that footnote below it, keptStar)
+      if ((m = /^(\d+) (.+?) equipped with (?:an? |1 )(.+?) can be equipped with (.+)$/.exec(t)) && !/ or can /.test(t) && lineFor(m[2]).length) { push(adds, { who: m[2], not: [], need: [itemName(m[3])], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t, starKeeps: itemName(m[3]) }); continue; }
       if ((m = /^(\d+) (.+?)(?: (?:that is )?not equipped with (?:an?|1) (.+?))? can be equipped with (.+)$/.exec(t)) && !/ or can /.test(t)) { push(adds, { who: m[2] === 'model' ? 'model' : m[2], not: m[3] ? [itemName(m[3])] : [], to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
       // ("1 Tzaangor not equipped with a herd banner can be equipped with 1 brayhorn.": "that is" is optional)
       // ("This model can be equipped with 1 havoc launcher or can replace 1 combi-bolter with 1 havoc launcher.": the add or the swap, one of
@@ -221,6 +236,8 @@ module.exports = function read(sheet, rows, opts) {
       // ("For each Helbrute fist this model is equipped with, it can be equipped with one of the following: 1 combi-bolter; 1 heavy flamer":
       // an addition taken once for each of that item the model has, after its swaps: per)
       if ((m = /^For each (.+?) this model is equipped with, it can be equipped with (.+)$/.exec(t))) { push(adds, { who: one ? lines[0].model : 'model', not: [], to: toOf(m[2], s.alts).map(a => flat(a)), limit: { kind: 'each' }, per: itemName(m[1]), text: t }); continue; }
+      // ("The Skitarii Ranger Alpha can be equipped with 1 Alpha combat weapon.": that one model of its line)
+      if ((m = /^The (.+?) can be equipped with (.+)$/.exec(t)) && !/ or can /.test(t) && lineFor(m[1]).length) { push(adds, { who: m[1], not: [], to: toOf(m[2], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: 1 }, text: t }); continue; }
       if ((m = /^This model can be equipped with (.+)$/.exec(t)) && !/ or can /.test(t)) { push(adds, { who: one ? lines[0].model : 'model', not: [], to: toOf(m[1], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
     } catch (e) {}
     unread.push(t + (s.alts.length ? ' ' + s.alts.join('; ') : ''));
@@ -228,6 +245,8 @@ module.exports = function read(sheet, rows, opts) {
   // (the "*" footnote: each starred alternative at most one a model; the footnote with no star is not read. A star another footnote
   // explains, the Hive Tyrant's "*This model cannot be equipped with both …", is that footnote's)
   if (starNote && starred.size) for (const x of starred) caps[x] = 1; else if (starNote) unread.push('* Maximum 1 per model.');
+  // (an addition that needs an item, its alternatives starred, with no "* That model’s … cannot be replaced." below it: not read)
+  for (const a of adds) if (a.starKeeps && !keptStar.has(a.starKeeps)) { unread.push(a.text); a.bad = true; }
   // a swap's or add's model: a line of the datasheet (by GW's name, in the singular), or any model ("model")
   for (const x of swaps.concat(adds)) {
     // (a choice with nothing to choose, its alternatives not read: unread, never an empty swap)

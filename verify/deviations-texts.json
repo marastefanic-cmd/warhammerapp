@@ -825,5 +825,174 @@
   "where": "GW Faction Pack Necrons PDF p29, Rules Updates: HYPERCRYPT LEGION DETACHMENT / Hyperphasing Detachment Rule, Battle Size Table",
   "reason": "Layout: the Battle Size table of Hyperphasing as the pack's Rules Update changes it (“Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’”), written one row to a line with the battle size in bold, under GW's column heads BATTLE SIZE and NUMBER OF UNITS (verify/sources/hand/catalog-necrons.json detachmentTexts, as the Chaos Space Marines' Warp Portals table); Wahapedia's text runs the cells together (“IncursionUp to 1 units”) and still prints “Up to 1 units”. Every word GW's, nothing added.",
   "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt lines 1074-1078 (Hyperphasing Detachment Rule, Battle Size Table, Change to: ‘Incursion: Up to 1 unit / Strike Force: Up to 2 units / Onslaught: Up to 3 units’); verify/.cache/waha/necrons.txt lines 336-339 and its errata box, lines 343-347."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:rad-zone-corps/rule",
+  "field": "text",
+  "app": "- **Unit Taking Cover:** That unit is **battle-shocked**. On a 5+, that unit suffers D3 **mortal wounds**.",
+  "source": "not a line of the source; closest source line differs at \"… suffers d3 mortal wounds[.…]\" vs \"[…]\"",
+  "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+  "reason": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026) Rules Updates change the Unit Taking Cover section to “• That unit is battle-shocked. • On a 5+, that unit suffers D3 mortal wounds.”: Wahapedia's words, with the full stop Wahapedia leaves out after “mortal wounds” (its errata box prints the same update). The app keeps the section on Wahapedia's one line with GW's full stop (verify/sources/hand/catalog-adeptus-mechanicus.json detachmentTexts); every word GW's.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 703-708 (‘• That unit is battle-shocked. • On a 5+, that unit suffers D3 mortal wounds.’); verify/.cache/waha/adeptus-mechanicus.txt lines 52 and 59-63."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:rad-zone-corps/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: - Unit Taking Cover: That unit is battle-shocked. On a 5+, that unit suffers D3 mortal wounds",
+  "where": "Wahapedia adeptus-mechanicus § Rad-Zone Corps 2DP",
+  "reason": "The same: GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026) Rules Updates change the Unit Taking Cover section to “• That unit is battle-shocked. • On a 5+, that unit suffers D3 mortal wounds.”: Wahapedia's words, with the full stop Wahapedia leaves out after “mortal wounds” (its errata box prints the same update). The app keeps the section on Wahapedia's one line with GW's full stop (verify/sources/hand/catalog-adeptus-mechanicus.json detachmentTexts); every word GW's.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 703-708 (‘• That unit is battle-shocked. • On a 5+, that unit suffers D3 mortal wounds.’); verify/.cache/waha/adeptus-mechanicus.txt lines 52 and 59-63."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:haloscreed-battle-clade",
+  "field": "source",
+  "app": "Haloscreed Battle Clade",
+  "source": "detachment Haloscreed Battle Clade is in the contents but no page starts with its name",
+  "where": "GW Faction Pack Adeptus Mechanicus",
+  "reason": "The Faction Pack prints Haloscreed Battle Clade's name broken over two lines (“HALOSCREED” / “BATTLE CLADE”), so verify/texts.js finds no page that starts with it, as for the Tyranids' Subterranean Assault and the Emperor's Children's Court of the Phoenician; the app's detachment is checked against Wahapedia's. Its words were compared with the pack's by hand (pages 6-7, verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 293-415): the rule (Noospheric Transference and its four Override abilities), the four enhancements and the six stratagems are the same words but for Sanctified Ordnance's “Range” and Aggressive Impulse's EFFECT, which the app follows (verify/sources/hand/catalog-adeptus-mechanicus.json detachmentTexts), and the battle-size table's layout.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 293-294 (“HALOSCREED” / “BATTLE CLADE”); line 17 (contents: “Haloscreed Battle Clade … 7”); lines 293-415 the detachment's two pages."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:haloscreed-battle-clade/rule",
+  "field": "text",
+  "app": "- **INCURSION:** 1 UNIT",
+  "source": "not a line of the source",
+  "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+  "reason": "Layout: Noospheric Transference's battle-size table as GW's Faction Pack Adeptus Mechanicus 1.5 prints it (“INCURSION: 1 UNIT / STRIKE FORCE: 2 UNITS / ONSLAUGHT: 3 UNITS”), one row to a line, the battle size in bold (verify/sources/hand/catalog-adeptus-mechanicus.json detachmentTexts, as the Necrons' Hyperphasing table); Wahapedia's text runs the cells together and drops the colons (“STRIKE FORCE2 UNITS”). Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 316-322; verify/.cache/waha/adeptus-mechanicus.txt lines 413-418."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:haloscreed-battle-clade/rule",
+  "field": "text",
+  "app": "- **STRIKE FORCE:** 2 UNITS",
+  "source": "not a line of the source; closest source line differs at \"…strike force[: 2 units…]\" vs \"[2 units…]\"",
+  "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+  "reason": "Layout: Noospheric Transference's battle-size table as GW's Faction Pack Adeptus Mechanicus 1.5 prints it (“INCURSION: 1 UNIT / STRIKE FORCE: 2 UNITS / ONSLAUGHT: 3 UNITS”), one row to a line, the battle size in bold (verify/sources/hand/catalog-adeptus-mechanicus.json detachmentTexts, as the Necrons' Hyperphasing table); Wahapedia's text runs the cells together and drops the colons (“STRIKE FORCE2 UNITS”). Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 316-322; verify/.cache/waha/adeptus-mechanicus.txt lines 413-418."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:haloscreed-battle-clade/rule",
+  "field": "text",
+  "app": "- **ONSLAUGHT:** 3 UNITS",
+  "source": "not a line of the source",
+  "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+  "reason": "Layout: Noospheric Transference's battle-size table as GW's Faction Pack Adeptus Mechanicus 1.5 prints it (“INCURSION: 1 UNIT / STRIKE FORCE: 2 UNITS / ONSLAUGHT: 3 UNITS”), one row to a line, the battle size in bold (verify/sources/hand/catalog-adeptus-mechanicus.json detachmentTexts, as the Necrons' Hyperphasing table); Wahapedia's text runs the cells together and drops the colons (“STRIKE FORCE2 UNITS”). Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 316-322; verify/.cache/waha/adeptus-mechanicus.txt lines 413-418."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:haloscreed-battle-clade/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: INCURSION:1 UNIT",
+  "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+  "reason": "The same: Layout: Noospheric Transference's battle-size table as GW's Faction Pack Adeptus Mechanicus 1.5 prints it (“INCURSION: 1 UNIT / STRIKE FORCE: 2 UNITS / ONSLAUGHT: 3 UNITS”), one row to a line, the battle size in bold (verify/sources/hand/catalog-adeptus-mechanicus.json detachmentTexts, as the Necrons' Hyperphasing table); Wahapedia's text runs the cells together and drops the colons (“STRIKE FORCE2 UNITS”). Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 316-322; verify/.cache/waha/adeptus-mechanicus.txt lines 413-418."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:haloscreed-battle-clade/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: STRIKE FORCE2 UNITS",
+  "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+  "reason": "The same: Layout: Noospheric Transference's battle-size table as GW's Faction Pack Adeptus Mechanicus 1.5 prints it (“INCURSION: 1 UNIT / STRIKE FORCE: 2 UNITS / ONSLAUGHT: 3 UNITS”), one row to a line, the battle size in bold (verify/sources/hand/catalog-adeptus-mechanicus.json detachmentTexts, as the Necrons' Hyperphasing table); Wahapedia's text runs the cells together and drops the colons (“STRIKE FORCE2 UNITS”). Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 316-322; verify/.cache/waha/adeptus-mechanicus.txt lines 413-418."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:haloscreed-battle-clade/rule",
+  "field": "text (missing)",
+  "app": "",
+  "source": "source line missing from the app: ONSLAUGHT3 UNITS",
+  "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP",
+  "reason": "The same: Layout: Noospheric Transference's battle-size table as GW's Faction Pack Adeptus Mechanicus 1.5 prints it (“INCURSION: 1 UNIT / STRIKE FORCE: 2 UNITS / ONSLAUGHT: 3 UNITS”), one row to a line, the battle size in bold (verify/sources/hand/catalog-adeptus-mechanicus.json detachmentTexts, as the Necrons' Hyperphasing table); Wahapedia's text runs the cells together and drops the colons (“STRIKE FORCE2 UNITS”). Every word GW's, nothing added.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 316-322; verify/.cache/waha/adeptus-mechanicus.txt lines 413-418."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:haloscreed-battle-clade/stratagem:aggressive-impulse",
+  "field": "effect",
+  "app": "Until the end of the turn, each time an **ADEPTUS MECHANICUS** unit disembarks from that model after it has made a **Normal move**, that unit is still eligible to declare a charge this turn.",
+  "source": "Until the end of the turn, each time an ADEPTUS MECHANICUS unit disembarks from that model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation. | differs at \"…made a normal move, that unit [is still eligible to declare a charge th…]\" vs source \"…made a normal move, that unit [makes an assault disembark move (core ru…]\"",
+  "where": "Wahapedia adeptus-mechanicus § Haloscreed Battle Clade 3DP (AGGRESSIVE IMPULSE)",
+  "reason": "GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026), the detachment's own page (which verify/texts.js cannot find, its two-line title, above): “EFFECT: Until the end of the turn, each time an Adeptus Mechanicus unit disembarks from that model after it has made a Normal move, that unit is still eligible to declare a charge this turn.” Wahapedia writes GW's Core and Key Universal Rules Updates (“that unit makes an assault disembark move (18.06) for that disembarkation”) into the stratagem. The app follows the pack, the newest GW document that prints the stratagem (decision admech|aggressive-impulse, verify/review/todo-admech.json).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 351-366; verify/.cache/waha/adeptus-mechanicus.txt line 467; verify/.cache/gw/eng_wh40k_coreandkey_universal_rules_updates-lu3grocned-rphh78bl6k.txt lines 37-41."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:lords-of-the-forge/enhancement:RANGE A BS S AP D",
+  "field": "missing",
+  "app": "",
+  "source": "RANGE A BS S AP D is in GW Faction Pack Adeptus Mechanicus PDF p3 but not in the app",
+  "where": "GW Faction Pack Adeptus Mechanicus PDF p3",
+  "reason": "Layout: the TL-4Ø9 enhancement prints its weapon's profile as a table (“TL-4ø9 [DEVASTATING WOUNDS, HAZARDOUS] / RANGE A BS S AP D / 24\" 3 2+ 11 -2 D3+2”); verify/texts.js reads the table's head “RANGE A BS S AP D” as an enhancement's heading and “TL-4Ø9” (an Ø, no three capital letters) as no heading. The app has GW's two enhancements, Vingh’s Wafers of Dynamism and TL-4Ø9, with Wahapedia's words (the profile on one line, “TL-4Ø9: 24\" A3 BS2+ S11 AP-2 DD3+2 [DEVASTATING WOUNDS, HAZARDOUS]”), the same words and numbers as the pack's.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 114-131; verify/.cache/waha/adeptus-mechanicus.txt (Lords of the Forge, Enhancements)."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:lords-of-the-forge/enhancement:Vingh’s Wafers of Dynamism",
+  "field": "text",
+  "app": "**CYBERNETICA DATASMITH** model only. At the start of the first battle round, if this unit is an **attached unit**, this unit has **MOBILE** until the end of the battle.",
+  "source": "matches the less authoritative Wahapedia text, not the Faction Pack: source: \"the inimitable holy programming within these doctrina wafers elicits a bullish agility in a datasmith's cybernetic wards. so commanded, such robots have scaled rusting piles of shifting scree, bulldozed their way through heretek defences and smashed breaches in space hulk passages. cybernetica datasmith model only. at the start of the first battle round, if this unit is an attached unit, this unit has mobile until the end of the battle. tl-4ø9 this modest-seeming casket is named for the almost indecipherable sigils on its ancient casing. the prevailing theocratic dogma is that this artefact is a weapon, for when its iris shutter is opened, a night-black beam of incredible power is released. tech-priest model only. this model has the following weapon: tl-4ø9 [devastating wounds, hazardous]\" | the app text differs before \"…\": app \" this unit has mobile until the end of the battle.\" vs source \"ing weapon: tl-4ø9 [devastating wounds, hazardous]\"",
+  "where": "GW Faction Pack Adeptus Mechanicus PDF p3",
+  "reason": "The same layout (above): verify/texts.js runs the next enhancement, TL-4Ø9, into Vingh’s Wafers of Dynamism's words. The pack's own words for it are “CYBERNETICA DATASMITH model only. At the start of the first battle round, if this unit is an attached unit, this unit has MOBILE until the end of the battle.”, the app's.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 114-120."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "detachment:lords-of-the-forge/enhancement:TL-4Ø9",
+  "field": "name",
+  "app": "TL-4Ø9",
+  "source": "not an enhancement of Lords of the Forge in GW Faction Pack Adeptus Mechanicus PDF p3",
+  "reason": "The same layout (above): verify/texts.js reads “TL-4Ø9” as no heading. GW's Faction Pack Adeptus Mechanicus 1.5 prints the enhancement “TL-4Ø9” (its weapon “TL-4ø9”), GW's points page “TL-4Ø9” under LORDS OF THE FORGE's ENHANCEMENTS.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 122-129; verify/.cache/gw-site/adeptus-mechanicus.txt (LORDS OF THE FORGE)."
+ },
+ {
+  "army": "catalog",
+  "unit": "adeptus-mechanicus/sicarian-infiltrators",
+  "field": "rules (Sicarian Infiltrators)",
+  "app": "Infiltrators, Stealth, Doctrina Imperatives, Pistol, Sustained Hits",
+  "source": "Rules Updates: \"Remove ‘Leader’, add ‘Support’.\"",
+  "where": "GW Faction Pack Adeptus Mechanicus PDF p19, Rules Updates: DATASHEETS / Sicarian Infiltrators, Melee Weapons Power Weapon RANGE A WS S AP D Melee 4 4+ 4 -2 1 Taser Goad [SUSTAINED HITS 2] RANGE A WS S AP D Melee 3 4+ 6 -1 1 Sicarian Ruststalkers, Melee Weapons Transonic Blades [DEVASTATING WOUNDS, PRECISION] RANGE A WS S AP D Melee 5 4+ 5 -1 1 Transonic Blades and Chordclaw [ANTI-INFANTRY 3+, DEVASTATING WOUNDS, PRECISION] RANGE A WS S AP D Melee 5 4+ 5 -2 1 Transonic Razor and Chordclaw [ANTI-INFANTRY 3+, PRECISION] RANGE A WS S AP D Melee 3 4+ 5 -2 2 Skitarii Marshal, Core Abilities section",
+  "reason": "Layout: GW's Faction Pack Adeptus Mechanicus 1.5 prints its Rules Updates in two columns, and verify/texts.js --updates runs the right column's Sicarian Infiltrators and Sicarian Ruststalkers weapon profiles into the title of the next entry, “Skitarii Marshal, Core Abilities section / Remove ‘Leader’, add ‘Support’.” That update is the Skitarii Marshal's, whose row has Support and no Leader (Wahapedia prints the update applied); the Sicarians have neither.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 759-791 (Sicarian Infiltrators, Melee Weapons …; Skitarii Marshal, Core Abilities section / Remove ‘Leader’, add ‘Support’.)"
+ },
+ {
+  "army": "catalog",
+  "unit": "adeptus-mechanicus/sicarian-ruststalkers",
+  "field": "rules (Sicarian Ruststalkers)",
+  "app": "Stealth, Doctrina Imperatives, Devastating Wounds, Precision, Anti",
+  "source": "Rules Updates: \"Remove ‘Leader’, add ‘Support’.\"",
+  "where": "GW Faction Pack Adeptus Mechanicus PDF p19, Rules Updates: DATASHEETS / Sicarian Infiltrators, Melee Weapons Power Weapon RANGE A WS S AP D Melee 4 4+ 4 -2 1 Taser Goad [SUSTAINED HITS 2] RANGE A WS S AP D Melee 3 4+ 6 -1 1 Sicarian Ruststalkers, Melee Weapons Transonic Blades [DEVASTATING WOUNDS, PRECISION] RANGE A WS S AP D Melee 5 4+ 5 -1 1 Transonic Blades and Chordclaw [ANTI-INFANTRY 3+, DEVASTATING WOUNDS, PRECISION] RANGE A WS S AP D Melee 5 4+ 5 -2 1 Transonic Razor and Chordclaw [ANTI-INFANTRY 3+, PRECISION] RANGE A WS S AP D Melee 3 4+ 5 -2 2 Skitarii Marshal, Core Abilities section",
+  "reason": "The same two-column run-on as for the Sicarian Infiltrators (above): the update is the Skitarii Marshal's.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 759-791."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "rulesUpdate",
+  "field": "RAD-ZONE CORPS DETACHMENT / Rad-bombardment Detachment Rule, Battle Round 1 Section, Unit Taking Cover Section",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: • That unit is battle-shocked.\n• On a 5+, that unit suffers D3 mortal wounds.",
+  "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: RAD-ZONE CORPS DETACHMENT / Rad-bombardment Detachment Rule, Battle Round 1 Section, Unit Taking Cover Section",
+  "reason": "GW's Faction Pack Adeptus Mechanicus 1.5 Rules Update of the Unit Taking Cover section (“• That unit is battle-shocked. • On a 5+, that unit suffers D3 mortal wounds.”) is in the app's Rad-bombardment text, on the section's one line (declared above); texts.js does not match a section of a detachment rule's table to its line.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 703-708."
+ },
+ {
+  "army": "adeptus-mechanicus",
+  "unit": "rulesUpdate",
+  "field": "DATASHEETS / Archaeopter Fusilave, Archaeopter Stratoraptor – Core Abilities section",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Remove 'Hover'. ",
+  "where": "GW Faction Pack Adeptus Mechanicus PDF p17, Rules Updates: DATASHEETS / Archaeopter Fusilave, Archaeopter Stratoraptor – Core Abilities section",
+  "reason": "GW's Faction Pack Adeptus Mechanicus 1.5 Rules Update “Archaeopter Fusilave, Archaeopter Stratoraptor – Core Abilities section / Remove 'Hover'.” is applied: Wahapedia's datasheets print no Hover (the update applied) and neither row has it, so no app text is left for the update to match.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 690-693; verify/.cache/waha/ds/adeptus-mechanicus_Archaeopter-Fusilave.html and adeptus-mechanicus_Archaeopter-Stratoraptor.html (CORE ABILITIES: Deadly Demise D3)."
  }
 ]

@@ -1,0 +1,1519 @@
+[
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/belisarius-cawl · Invocation of Machine Vengeance",
+  "judgement": {
+   "sumAtk": "If Invocation of Machine Vengeance is picked: pick an enemy unit at the start of your Command phase; friendly ADEPTUS MECHANICUS units re-roll Hit rolls vs that unit"
+  },
+  "source": {
+   "ability": "Invocation of Machine Vengeance",
+   "text": "At the start of your Command phase, select one unit from your opponent’s army. Until the start of your next Command phase, that enemy unit is your Machine Vengeance target. Each time a model in a friendly **ADEPTUS MECHANICUS** unit makes an attack that targets your Machine Vengeance target, you can re-roll the **Hit roll**."
+  },
+  "key": "e48e378adeab365a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · adeptus-mechanicus/belisarius-cawl · Mantra of Discipline",
+  "judgement": {
+   "sumSt": "If Mantra of Discipline is picked: Belisarius Cawl has BATTLELINE; ADEPTUS MECHANICUS units within 6\" of Belisarius Cawl: +1 OC and +1 to Battle-shock and Leadership tests"
+  },
+  "source": {
+   "ability": "Mantra of Discipline",
+   "text": "This model has the **BATTLELINE** keyword and has the following ability:\n- **Binharic Courage (Aura):** While a friendly **ADEPTUS MECHANICUS** unit is within 6\" of this model, add 1 to the Objective Control characteristic of models in that unit and each time you take a Battle-shock or **Leadership test** for that unit, add 1 to that test."
+  },
+  "key": "00190abae1b5c5eb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · adeptus-mechanicus/belisarius-cawl · Shroudpsalm",
+  "judgement": {
+   "sumDef": "If Shroudpsalm, within 6\" of Belisarius Cawl: Stealth"
+  },
+  "source": {
+   "ability": "Shroudpsalm",
+   "text": "While a friendly **ADEPTUS MECHANICUS** unit is within 6\" of this model, that unit has the **Stealth** ability."
+  },
+  "key": "6faa741ba9222398"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · adeptus-mechanicus/cybernetica-datasmith · Battle Protocols",
+  "judgement": {
+   "sumDef": "If Aegis Protocol: KASTELAN ROBOTS +1 T"
+  },
+  "source": {
+   "ability": "Battle Protocols",
+   "text": "At the start of the battle, if this model is leading a **KASTELAN ROBOTS** unit, that unit enters Aegis Protocols (see below). In your Command phase, if this model is leading a **KASTELAN ROBOTS** unit, you can select one protocol from those listed below for that unit to enter. Once a unit enters a protocol, it remains in that protocol until it enters a different one.\n- **Protector Protocol:** Add 2 to the Attacks characteristic of ranged weapons equipped by **KASTELAN ROBOT** models in that unit.\n- **Conqueror Protocol:** Add 2 to the Attacks characteristic of melee weapons equipped by **KASTELAN ROBOT** models in that unit.\n- **Aegis Protocol:** Add 1 to the Toughness characteristic of **KASTELAN ROBOT** models in that unit."
+  },
+  "key": "daa6d3b7d4ade440"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/skitarii-marshal · Control Edict",
+  "judgement": {
+   "sumAtk": "While this model leads a unit: re-roll Hit rolls"
+  },
+  "source": {
+   "ability": "Control Edict",
+   "text": "While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the **Hit roll**."
+  },
+  "key": "d952aa564601dc23"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · adeptus-mechanicus/skitarii-marshal · Servo-skull Uplink",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of any phase: one Battle-shocked SKITARII unit within 6\" of this model is no longer Battle-shocked"
+  },
+  "source": {
+   "ability": "Servo-skull Uplink",
+   "text": "Once per battle, at the start of any phase, you can select one friendly **SKITARII** unit that is **Battle-shocked** and within 6\" of this model. That unit is no longer Battle-shocked."
+  },
+  "key": "8fbc291148abc1ac"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/sydonian-skatros · Achillan Eye",
+  "judgement": {
+   "sumAtk": "Radium jezzail ⇒ vs INFANTRY: re-roll Wound rolls\nSkatros transuranic arquebus ⇒ vs MONSTER or VEHICLE: re-roll Wound rolls"
+  },
+  "source": {
+   "ability": "Achillan Eye",
+   "text": "Each time this model makes an attack with a radium jezzail that targets an **INFANTRY** unit, you can re-roll the **wound roll**. Each time this model makes an attack with a Skatros transuranic arquebus that targets a **MONSTER** or **VEHICLE** unit, you can re-roll the **wound roll**."
+  },
+  "key": "f3cdd941cdd726d7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · adeptus-mechanicus/tech-priest-dominus · Lord of the Machine Cult",
+  "judgement": {
+   "sumDef": "While this model leads a unit: Feel No Pain 5+ (4+ if that unit is ELECTRO-PRIESTS)"
+  },
+  "source": {
+   "ability": "Lord of the Machine Cult",
+   "text": "While this model is leading a unit, models in that unit have the **Feel No Pain** 5+ ability. If that unit has the **ELECTRO-PRIESTS** keyword, models in that unit have the Feel No Pain 4+ ability instead."
+  },
+  "key": "3d39dcf845714321"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/tech-priest-manipulus · Galvanic Field",
+  "judgement": {
+   "sumAtk": "While this model leads a unit: weapons gain [LETHAL HITS]"
+  },
+  "source": {
+   "ability": "Galvanic Field",
+   "text": "While this model is leading a unit, weapons equipped by models in that unit have the **[LETHAL HITS]** ability."
+  },
+  "key": "c90686b7e93b4fcf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · adeptus-mechanicus/tech-priest-manipulus · Defend the Divine Work",
+  "judgement": {
+   "sumDef": "Once per battle, if used: models in this model’s unit have a 4+ invulnerable save"
+  },
+  "source": {
+   "ability": "Defend the Divine Work",
+   "text": "Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, all models in this model’s unit have a 4+ invulnerable save."
+  },
+  "key": "a453f9112dba4a83"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · adeptus-mechanicus/tech-priest-manipulus · Defend the Divine Work",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of any phase, if used: models in this model’s unit have a 4+ invulnerable save"
+  },
+  "source": {
+   "ability": "Defend the Divine Work",
+   "text": "Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, all models in this model’s unit have a 4+ invulnerable save."
+  },
+  "key": "cc8b7fd3b9c37f47"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/skitarii-vanguard · Omnispex",
+  "judgement": {
+   "sumAtk": "Ranged weapons gain [IGNORES COVER]"
+  },
+  "source": {
+   "ability": "Omnispex",
+   "text": "Ranged weapons equipped by models in the bearer’s unit have the **[IGNORES COVER]** ability."
+  },
+  "key": "0a15cc29a045b5d5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumFoe",
+  "where": "catalog · adeptus-mechanicus/skitarii-vanguard · Rad-saturation",
+  "judgement": {
+   "sumFoe": "Enemy units (not VEHICLE) within 3\" of this unit: −1 OC"
+  },
+  "source": {
+   "ability": "Rad-saturation",
+   "text": "While an enemy unit (excluding **VEHICLE** units) is within 3\" of this unit, subtract 1 from the Objective Control characteristic of models in that unit."
+  },
+  "key": "d186b253ded64253"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/skorpius-dunerider · Fire Support",
+  "judgement": {
+   "sumAtk": "After this model has shot, pick one enemy unit it hit this phase: friendly models that disembarked from this Transport this turn re-roll Wound rolls vs that unit"
+  },
+  "source": {
+   "ability": "Fire Support",
+   "text": "In your Shooting phase, after this model has shot, select one enemy unit it scored one or more hits against this phase. Until the end of the phase, each time a friendly model that disembarked from this Transport this turn makes an attack that targets that enemy unit, you can re-roll the **Wound roll**."
+  },
+  "key": "545b50be89cf787b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumFoe",
+  "where": "catalog · adeptus-mechanicus/corpuscarii-electro-priests · Electro-shock",
+  "judgement": {
+   "sumFoe": "After this unit has shot: one enemy unit (excluding MONSTERS and VEHICLES) it hit is shocked until the end of your opponent’s next turn: −2\" Move and −2 to Advance and Charge rolls"
+  },
+  "source": {
+   "ability": "Electro-shock",
+   "text": "In your Shooting phase, after this unit has shot, select one enemy unit (excluding **MONSTERS** and **VEHICLES**) hit by one or more of those attacks. Until the end of your opponent’s next turn, that enemy unit is shocked. While a unit is shocked, subtract 2\" from its Move characteristic and subtract 2 from **Advance** and **Charge rolls** made for it."
+  },
+  "key": "3afd0010a7711af0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · adeptus-mechanicus/fulgurite-electro-priests · Electro-infusion",
+  "judgement": {
+   "sumDef": "While a CHARACTER model leads this unit: attacks against this unit get −1 to Wound rolls"
+  },
+  "source": {
+   "ability": "Electro-infusion",
+   "text": "While a **CHARACTER** model is leading this unit, each time an attack targets this unit, subtract 1 from the **Wound roll**."
+  },
+  "key": "dd5f9dd174af346c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/hastarii-exterminators · Broad-spectrum Targeting Augurs",
+  "judgement": {
+   "sumAtk": "vs non-MONSTER/VEHICLE units: [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "ability": "Broad-spectrum Targeting Augurs",
+   "text": "Each time a model in this unit makes an attack with an eradication caster that targets a unit (excluding **MONSTER** and **VEHICLE** units), that attack has the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "f03a5200f8c4b6b7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/hastarii-fusiliers · Monocular Targeting Helms",
+  "judgement": {
+   "sumAtk": "vs MONSTER or VEHICLE units: neutron fusil gains [IGNORES COVER]"
+  },
+  "source": {
+   "ability": "Monocular Targeting Helms",
+   "text": "Each time a model in this unit makes an attack with a neutron fusil against a **MONSTER** or **VEHICLE** unit, that attack has the **[IGNORES COVER]** ability."
+  },
+  "key": "c2f3ec83a42d77f3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/kataphron-breachers · Breaching Command",
+  "judgement": {
+   "sumAtk": "Re-roll Hit rolls of 1; within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit: re-roll Hit rolls"
+  },
+  "source": {
+   "ability": "Breaching Command",
+   "text": "Each time a model in this unit makes an attack, re-roll a **Hit roll** of 1. While this unit is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, you can re-roll the Hit roll instead."
+  },
+  "key": "5826d8d2a1b6ffb3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/pteraxii-sterylizors · Searing Conflagration",
+  "judgement": {
+   "sumAtk": "phosphor torch vs an enemy unit within range of an objective marker: re-roll Wound rolls of 1 (re-roll Wound rolls if this unit is also within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)"
+  },
+  "source": {
+   "ability": "Searing Conflagration",
+   "text": "Each time a model in this unit makes an attack with a phosphor torch that targets an enemy unit within range of an objective marker, re-roll a **Wound roll** of 1. If this unit is also within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, each time such an attack targets such a unit, you can re-roll the Wound roll instead."
+  },
+  "key": "6e41fb8726088287"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · adeptus-mechanicus/sicarian-ruststalkers · Optimised Gait",
+  "judgement": {
+   "sumSt": "+1 to Advance and Charge rolls (+2 within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)"
+  },
+  "source": {
+   "ability": "Optimised Gait",
+   "text": "Add 1 to **Advance** and **Charge rolls** made for this unit. While this unit is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, add 2 to Advance and Charge rolls made for this unit instead."
+  },
+  "key": "a3be3b5296bf282d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/archaeopter-stratoraptor · Strafing Run",
+  "judgement": {
+   "sumAtk": "Ranged attacks vs units that cannot FLY: +1 to Hit rolls"
+  },
+  "source": {
+   "ability": "Strafing Run",
+   "text": "Each time this model makes a ranged attack that targets an enemy unit (excluding units that can **FLY**), add 1 to the **Hit roll**."
+  },
+  "key": "2465ff048b9f7c47"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · adeptus-mechanicus/sydonian-dragoons-with-radium-jezzails · Focused Hunters",
+  "judgement": {
+   "sumAtk": "vs the enemy unit picked at the start of the battle: re-roll Hit rolls"
+  },
+  "source": {
+   "ability": "Focused Hunters",
+   "text": "At the start of the battle, select one unit from your opponent’s army. Until the end of the battle, each time a model in this unit makes an attack that targets that unit, you can re-roll the **Hit roll**."
+  },
+  "key": "b8a52bf18ff68ab5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · adeptus-mechanicus/sydonian-dragoons-with-radium-jezzails · Focused Hunters",
+  "judgement": {
+   "sumOv": "At the start of the battle: pick one enemy unit; this unit re-rolls Hit rolls vs that unit for the battle"
+  },
+  "source": {
+   "ability": "Focused Hunters",
+   "text": "At the start of the battle, select one unit from your opponent’s army. Until the end of the battle, each time a model in this unit makes an attack that targets that unit, you can re-roll the **Hit roll**."
+  },
+  "key": "6f2da026ac1652c6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Pantheon of Woe · Animus Damper",
+  "judgement": {
+   "sumDef": "Once per turn, start of your opponent’s Shooting phase: one visible enemy VEHICLE takes a Leadership test; its attacks get −1 to Hit rolls this phase (also −1 to Wound rolls if failed)"
+  },
+  "source": {
+   "enhancement": "Animus Damper",
+   "text": "**C’TAN SHARD OF THE VOID DRAGON** model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy **VEHICLE** unit **visible** to the bearer. That unit must take a **Leadership test**. Until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the **Hit roll** and, if that Leadership test was failed, subtract 1 from the **Wound roll** as well."
+  },
+  "key": "6799db6cc9bef3c8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Cohort Cybernetica · Lord of Machines",
+  "judgement": {
+   "sumDef": "Once per turn, at the start of your opponent’s Shooting phase: one enemy VEHICLE unit within 12\" of and visible to the bearer takes a Leadership test; if passed, −1 to its Hit rolls this phase; if failed, it is not eligible to shoot this phase"
+  },
+  "source": {
+   "enhancement": "Lord of Machines",
+   "text": "**TECH-PRIEST** model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit within 12\" of and visible to the bearer. That unit must take a **Leadership test**: if that test is passed, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**; if that test is failed, that unit is not eligible to shoot this phase."
+  },
+  "key": "70d0757da5e763bf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Cohort Cybernetica · Arch-negator",
+  "judgement": {
+   "sumAtk": "The bearer’s ranged weapons gain [ANTI-VEHICLE 4+]"
+  },
+  "source": {
+   "enhancement": "Arch-negator",
+   "text": "**TECH-PRIEST** model only. Ranged weapons equipped by the bearer have the **[ANTI-VEHICLE 4+]** ability."
+  },
+  "key": "026db21a7745c324"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Eradication Cohort · Belicosa-class Capacitor Vanes",
+  "judgement": {
+   "sumAtk": "Ranged weapons of the bearer’s unit: +6\" range and +1 S"
+  },
+  "source": {
+   "enhancement": "Belicosa-class Capacitor Vanes",
+   "text": "**ADEPTUS MECHANICUS** model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit, and add 1 to the Strength characteristic of those weapons."
+  },
+  "key": "cd72a88fb3bf8e63"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Eradication Cohort · Omnissiah’s Fury",
+  "judgement": {
+   "sumAtk": "The bearer’s melee weapons: +2 A, +1 AP and +1 D"
+  },
+  "source": {
+   "enhancement": "Omnissiah’s Fury",
+   "text": "**SKITARII MARSHAL** model only. Add 2 to the Attacks characteristic of melee weapons equipped by the bearer, and improve the Armour Penetration and Damage characteristics of those weapons by 1."
+  },
+  "key": "29b493e737b91c8a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Adeptus Mechanicus · Rad-Zone Corps rule · Rad-bombardment",
+  "judgement": {
+   "sumOv": "Start of battle round 1: your opponent picks for each enemy unit in their deployment zone, take cover (Battle-shocked; 5+: D3 mortal wounds) or stand firm (3+: D3 mortal wounds); your Command phase in battle rounds 2–5: each enemy unit in their deployment zone, 3+: 1 mortal wound and a Battle-shock test"
+  },
+  "source": {
+   "rule": "Rad-bombardment",
+   "text": "BATTLE ROUND\n1\nBOMBARDMENT\nAt the start of the first battle round, for each enemy unit within your opponent’s deployment zone, your opponent must decide whether that unit will take cover or stand firm. You then roll one D6 for each of those enemy units and apply the relevant result below:\n- **Unit Standing Firm:** On a 3+, that unit suffers D3 **mortal wounds**.\n- **Unit Taking Cover:** That unit is **battle-shocked**. On a 5+, that unit suffers D3 **mortal wounds**.\nBATTLE ROUND\n2\nONWARDS\nFALLOUT\nAt the start of your Command phase during the second, third, fourth and fifth battle rounds, roll one D6 for each enemy unit within your opponent’s deployment zone. On a 3+, that unit suffers 1 mortal wound and must take a Battle-shock test."
+  },
+  "key": "c06deb81cf573bf9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Rad-Zone Corps · Baleful Halo",
+  "judgement": {
+   "gist": "an ADEPTUS MECHANICUS unit (not VEHICLE) that enemy unit targeted (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): attacks against those units get −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Baleful Halo",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **ADEPTUS MECHANICUS** unit from your army (excluding **VEHICLE** units) that was selected as the target of one or more of that enemy unit’s attacks. If that unit is **BATTLELINE**, you can also target one friendly **SKITARII** unit (excluding **BATTLELINE** units) within 6\" of it.\nEFFECT: Until the end of the phase, each time an attack targets one of those units from your army, subtract 1 from the **Wound roll**."
+  },
+  "key": "af526325053a0e2a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Rad-Zone Corps · Extinction Order",
+  "judgement": {
+   "gist": "one TECH-PRIEST model and an objective marker within 24\" of it: roll one D6 per enemy unit within range of that marker; 4+: 1 mortal wound and a Battle-shock test"
+  },
+  "source": {
+   "stratagem": "Extinction Order",
+   "text": "WHEN: Your Command phase.\nTARGET: One **TECH-PRIEST** model from your army and one objective marker within 24\" of that model.\nEFFECT: Roll one D6 for each enemy unit within range of that objective marker. On a 4+, that unit suffers 1 **mortal wound** and it must take a **Battle-shock test**."
+  },
+  "key": "8069830cfe5dd577"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Rad-Zone Corps · Aggressor Imperative",
+  "judgement": {
+   "gist": "a SKITARII unit not yet selected to move (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): when it Advances, no Advance roll; +6\" Move instead"
+  },
+  "source": {
+   "stratagem": "Aggressor Imperative",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **SKITARII** unit from your army that has not been selected to move this phase. If that unit is **BATTLELINE**, you can also target one friendly **SKITARII** unit (excluding **BATTLELINE** units) within 6\" of it.\nEFFECT: Until the end of the phase, each time one of those units Advances, do not make an **Advance roll** for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit."
+  },
+  "key": "62a3fd37415aaf55"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Rad-Zone Corps · Pre-Calibrated Purge Solution",
+  "judgement": {
+   "gist": "an ADEPTUS MECHANICUS unit not yet selected to shoot (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): ranged attacks vs a target within your opponent’s deployment zone re-roll Hit rolls"
+  },
+  "source": {
+   "stratagem": "Pre-Calibrated Purge Solution",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **ADEPTUS MECHANICUS** unit from your army that has not been selected to shoot this phase. If that unit is **BATTLELINE**, you can also target one friendly **SKITARII** unit (excluding **BATTLELINE** units) within 6\" of it.\nEFFECT: Until the end of the phase, each time a model in one of those units makes a ranged attack, if the target of that attack is within your opponent’s deployment zone, you can re-roll the **Hit roll**."
+  },
+  "key": "b2169cbcbdfe1e7e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Rad-Zone Corps · Lethal Dosage",
+  "judgement": {
+   "gist": "ADEPTUS MECHANICUS: ranged weapons gain [LETHAL HITS]"
+  },
+  "source": {
+   "stratagem": "Lethal Dosage",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **ADEPTUS MECHANICUS** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the **[LETHAL HITS]** ability."
+  },
+  "key": "d1cf4c6cf115034a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Rad-Zone Corps · Bulwark Imperative",
+  "judgement": {
+   "gist": "a SKITARII unit the attacking unit targeted (and, if it is BATTLELINE, one non-BATTLELINE SKITARII unit within 6\" of it): 4+ invulnerable save"
+  },
+  "source": {
+   "stratagem": "Bulwark Imperative",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **SKITARII** unit from your army that was selected as the target of one or more of the attacking unit’s attacks. If that unit is **BATTLELINE**, you can also target one friendly **SKITARII** unit (excluding **BATTLELINE** units) within 6\" of it.\nEFFECT: Until the end of the phase, models in those units from your army have a 4+ invulnerable save."
+  },
+  "key": "50165b9fdef29b20"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Rad-Zone Corps · Malphonic Susurrus",
+  "judgement": {
+   "sumDef": "While the bearer leads a unit: Stealth"
+  },
+  "source": {
+   "enhancement": "Malphonic Susurrus",
+   "text": "**ADEPTUS MECHANICUS** model only. While the bearer is leading a unit, models in that unit have the **Stealth** ability."
+  },
+  "key": "9bdd417fe8d1f19a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Rad-Zone Corps · Peerless Eradicator",
+  "judgement": {
+   "sumAtk": "While the bearer leads a unit: ranged weapons gain [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "enhancement": "Peerless Eradicator",
+   "text": "**ADEPTUS MECHANICUS** model only. While the bearer is leading a unit, ranged weapons equipped by models in that unit have the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "d9957a145c8e321d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Rad-Zone Corps · Autoclavic Denunciation",
+  "judgement": {
+   "sumAtk": "The bearer’s ranged weapons gain [ANTI-INFANTRY 2+] and [ANTI-MONSTER 4+]"
+  },
+  "source": {
+   "enhancement": "Autoclavic Denunciation",
+   "text": "**ADEPTUS MECHANICUS** model only. Ranged weapons equipped by the bearer have the **[ANTI-INFANTRY 2+]** and **[ANTI-MONSTER 4+]** abilities."
+  },
+  "key": "edac395727b932b0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Skitarii Hunter Cohort · Bionic Endurance",
+  "judgement": {
+   "gist": "a SICARIAN, PTERAXII or SYDONIAN unit the attacking unit targeted: Feel No Pain 5+"
+  },
+  "source": {
+   "stratagem": "Bionic Endurance",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **SICARIAN**, **PTERAXII** or **SYDONIAN** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, models in your unit have the **Feel No Pain 5+** ability."
+  },
+  "key": "88ac162a9cd0d6b7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Skitarii Hunter Cohort · Binharic Offence",
+  "judgement": {
+   "gist": "2 SKITARII units not yet selected to shoot or fight, and one enemy unit: +1 AP; their attacks can only target that enemy unit"
+  },
+  "source": {
+   "stratagem": "Binharic Offence",
+   "text": "WHEN: The start of your Shooting phase or the start of the Fight phase.\nTARGET: Two **SKITARII** units from your army that have not been selected to shoot or fight this phase, and one enemy unit.\nEFFECT: Until the end of the phase, improve the Armour Penetration characteristic of weapons equipped by models in both of your units by 1.\nRESTRICTIONS: Until the end of the phase, each time a model in either of your units makes an attack, it can only target that enemy unit (and only if it is an eligible target]."
+  },
+  "key": "3240bd8c3c42e9cd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Skitarii Hunter Cohort · Expedited Purge Protocol",
+  "judgement": {
+   "gist": "a SKITARII unit is eligible to declare a charge in a turn in which it Advanced"
+  },
+  "source": {
+   "stratagem": "Expedited Purge Protocol",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **SKITARII** unit from your army.\nEFFECT: Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced."
+  },
+  "key": "efe928cdf799dee8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Skitarii Hunter Cohort · Isolate and Destroy",
+  "judgement": {
+   "gist": "a SICARIAN, PTERAXII, SYDONIAN, IRONSTRIDER BALLISTARII or SKITARII MOUNTED unit: +1 to Wound rolls vs a target with no other enemy unit within 6\" of it"
+  },
+  "source": {
+   "stratagem": "Isolate and Destroy",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **SICARIAN**, **PTERAXII**, **SYDONIAN**,\n**IRONSTRIDER BALLISTARII** or **SKITARII MOUNTED** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, if there are no other enemy units within 6\" of the unit targeted by that attack, add 1 to the **Wound roll**."
+  },
+  "key": "fefbb228af024ea3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Skitarii Hunter Cohort · Shroud Protocols",
+  "judgement": {
+   "gist": "a SKITARII INFANTRY unit the attacking unit targeted can only be targeted by ranged attacks of models within 18\""
+  },
+  "source": {
+   "stratagem": "Shroud Protocols",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **SKITARII INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+  },
+  "key": "9533201555698641"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Skitarii Hunter Cohort · Programmed Withdrawal",
+  "judgement": {
+   "gist": "up to two SICARIAN units, or one SKITARII INFANTRY or SKITARII MOUNTED unit, each more than 3\" from all enemy units: removed and placed into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Programmed Withdrawal",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: Up to two **SICARIAN** units from your army, or one **SKITARII INFANTRY** or **SKITARII MOUNTED** unit from your army.\nEFFECT: Remove those units from the battlefield and place them into **Strategic Reserves**.\nRESTRICTIONS: Each unit targeted with this Stratagem must be more than 3\" away from all enemy units."
+  },
+  "key": "033969de49e606a8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Skitarii Hunter Cohort · Cantic Thrallnet",
+  "judgement": {
+   "sumOv": "At the start of each battle round: one SKITARII unit within 12\" of the bearer has both the Protector Imperative and the Conqueror Imperative active until the next battle round"
+  },
+  "source": {
+   "enhancement": "Cantic Thrallnet",
+   "text": "**SKITARII MARSHAL** model only. At the start of the battle round, you can select one friendly **SKITARII** unit within 12\" of the bearer. Until the start of the next battle round, the Protector Imperative and the Conqueror Imperative are both active for that unit."
+  },
+  "key": "541f5f8844d447a6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Skitarii Hunter Cohort · Clandestine Infiltrator",
+  "judgement": {
+   "sumOv": "The bearer and the unit it leads: Infiltrators and Scouts 6\""
+  },
+  "source": {
+   "enhancement": "Clandestine Infiltrator",
+   "text": "**SKITARII** model only. The bearer, and models in any unit they are leading, have the **Infiltrators** and **Scouts** 6\" abilities."
+  },
+  "key": "fc5aab1b9de1a9b1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Skitarii Hunter Cohort · Veiled Hunter",
+  "judgement": {
+   "sumOv": "Redeploy up to three SKITARII INFANTRY units after both armies have deployed, Strategic Reserves allowed"
+  },
+  "source": {
+   "enhancement": "Veiled Hunter",
+   "text": "**SKITARII MARSHAL** model only. After both players have deployed their armies, you can select up to three **SKITARII INFANTRY** units from your army and redeploy all of those units. When doing so, any of those units can be placed into **Strategic Reserves**, regardless of how many units are already in Strategic Reserves."
+  },
+  "key": "303eb9e26dee534e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Adeptus Mechanicus · Data-Psalm Conclave rule · Benedictions Of The Omnissiah",
+  "judgement": {
+   "sumAtk": "Panegyric Procession ⇒ If Panegyric Procession is active: CULT MECHANICUS ranged attacks vs a unit within half range: +1 AP\nCitation in Savagery ⇒ If Citation in Savagery is active: a CULT MECHANICUS unit that made a Charge move this turn: +1 S and +1 A in melee"
+  },
+  "source": {
+   "rule": "Benedictions Of The Omnissiah",
+   "text": "At the start of the first battle round, select one of the following Benedictions of the Omnissiah to be active for **CULT MECHANICUS** units from your army until the end of the battle:\n**Panegyric Procession**\nEach time a **CULT MECHANICUS** model from your army makes a ranged attack that targets a unit within half range, improve the Armour Penetration characteristic of that attack by 1.\n**Citation in Savagery**\nEach time a **CULT MECHANICUS** unit from your army is selected to fight, if that unit made a **Charge move** this turn, until the end of the phase, add 1 to the Strength and Attacks characteristics of melee weapons equipped by models in that unit."
+  },
+  "key": "76f82d1297348f94"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Adeptus Mechanicus · Data-Psalm Conclave rule · Benedictions Of The Omnissiah",
+  "judgement": {
+   "sumOv": "At the start of battle round 1, pick one for CULT MECHANICUS units for the battle: Panegyric Procession or Citation in Savagery"
+  },
+  "source": {
+   "rule": "Benedictions Of The Omnissiah",
+   "text": "At the start of the first battle round, select one of the following Benedictions of the Omnissiah to be active for **CULT MECHANICUS** units from your army until the end of the battle:\n**Panegyric Procession**\nEach time a **CULT MECHANICUS** model from your army makes a ranged attack that targets a unit within half range, improve the Armour Penetration characteristic of that attack by 1.\n**Citation in Savagery**\nEach time a **CULT MECHANICUS** unit from your army is selected to fight, if that unit made a **Charge move** this turn, until the end of the phase, add 1 to the Strength and Attacks characteristics of melee weapons equipped by models in that unit."
+  },
+  "key": "ddc961832272de24"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Data-Psalm Conclave · Incantation of the Iron Soul",
+  "judgement": {
+   "gist": "after a mortal wound is allocated to a CULT MECHANICUS model: CULT MECHANICUS models in its unit have Feel No Pain 4+ vs mortal wounds"
+  },
+  "source": {
+   "stratagem": "Incantation of the Iron Soul",
+   "text": "WHEN: Any phase, just after you allocate a **mortal wound** to a **CULT MECHANICUS** model from your army.\nTARGET: That **CULT MECHANICUS** model’s unit.\nEFFECT: Until the end of the phase, **CULT MECHANICUS** models in your unit have the **Feel No Pain 4+** ability against **mortal wounds**."
+  },
+  "key": "1786719295d037a3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Data-Psalm Conclave · Chant of the Remorseless Fist",
+  "judgement": {
+   "gist": "CULT MECHANICUS models: +1 to Wound rolls in melee"
+  },
+  "source": {
+   "stratagem": "Chant of the Remorseless Fist",
+   "text": "WHEN: Fight phase.\nTARGET: One **CULT MECHANICUS** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a **CULT MECHANICUS** model in your unit makes a melee attack, add 1 to the **Wound roll**."
+  },
+  "key": "b0ab9111efb9fe69"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Data-Psalm Conclave · Verse of Vengeance",
+  "judgement": {
+   "gist": "a CULT MECHANICUS unit the attacking unit targeted: each time a CULT MECHANICUS model of it that has not fought this phase is destroyed, on a D6 roll of 4+ it is not removed: it can fight after the attacking unit has finished its attacks, then is removed"
+  },
+  "source": {
+   "stratagem": "Verse of Vengeance",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **CULT MECHANICUS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a **CULT MECHANICUS** model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
+  },
+  "key": "24706a3b3190234b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Data-Psalm Conclave · Tribute of Emphatic Veneration",
+  "judgement": {
+   "gist": "one enemy unit within 18\" of a CULT MECHANICUS unit takes a Battle-shock test; if failed, −1 to its Hit rolls until your next Command phase"
+  },
+  "source": {
+   "stratagem": "Tribute of Emphatic Veneration",
+   "text": "WHEN: Start of your Movement phase.\nTARGET: One **CULT MECHANICUS** unit from your army and one enemy unit within 18\" of it.\nEFFECT: That enemy unit must take a **Battle-shock test**. If that test is failed, until the start of your next Command phase, each time a model in that enemy unit makes an attack, subtract 1 from the **Hit roll**."
+  },
+  "key": "b7cb6092abbfcec5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Data-Psalm Conclave · Litany of the Electromancer",
+  "judgement": {
+   "gist": "each enemy unit within 6\" of a CULT MECHANICUS model of this unit: one D6 (+1 if that model is an ELECTRO-PRIEST); 5+: D3 mortal wounds"
+  },
+  "source": {
+   "stratagem": "Litany of the Electromancer",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **CULT MECHANICUS** unit from your army.\nEFFECT: Roll one D6 for each enemy unit within 6\" of one or more **CULT MECHANICUS** models in your unit, adding 1 to the result if that model is an **ELECTRO-PRIEST**. On a 5+, that enemy unit suffers D3 **mortal wounds**."
+  },
+  "key": "c037e3df0378aa18"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Data-Psalm Conclave · Luminescent Blessing",
+  "judgement": {
+   "gist": "a CULT MECHANICUS unit the attacking unit targeted: its CULT MECHANICUS models have a 4+ invulnerable save"
+  },
+  "source": {
+   "stratagem": "Luminescent Blessing",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **CULT MECHANICUS** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, **CULT MECHANICUS** models in your unit have a 4+ invulnerable save."
+  },
+  "key": "8ec686f61e448394"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Data-Psalm Conclave · Mechanicus Locum",
+  "judgement": {
+   "sumOv": "The bearer has Ld 6+; once per battle, at the start of any phase: one Battle-shocked CULT MECHANICUS unit within 12\" of the bearer is no longer Battle-shocked"
+  },
+  "source": {
+   "enhancement": "Mechanicus Locum",
+   "text": "**TECH-PRIEST** model only. The bearer has a Leadership characteristic of 6+ and, once per battle, at the start of any phase, you can select one friendly **CULT MECHANICUS** unit that is **Battle-shocked** and within 12\" of the bearer. That unit is no longer Battle-shocked."
+  },
+  "key": "c9a53474f72ecca3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Data-Psalm Conclave · Mantle of the Gnosticarch",
+  "judgement": {
+   "sumDef": "Attacks allocated to the bearer: Damage becomes 1"
+  },
+  "source": {
+   "enhancement": "Mantle of the Gnosticarch",
+   "text": "**TECH-PRIEST** model only. Each time an attack is allocated to the bearer, change the Damage characteristic of that attack to 1."
+  },
+  "key": "6ea4283d59571753"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Data-Psalm Conclave · Data-blessed Autosermon",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of your Command phase: the Benediction of the Omnissiah not picked at the start of battle round 1 is active for the bearer’s unit too, until your next Command phase"
+  },
+  "source": {
+   "enhancement": "Data-blessed Autosermon",
+   "text": "**TECH-PRIEST** model only. Once per battle, at the start of your Command phase, you can select the Benediction of the Omnissiah you did not select at the start of the first battle round. Until the start of your next Command phase, that Benediction of the Omnissiah is active for the bearer’s unit in addition to the one that is currently active for your army."
+  },
+  "key": "7f1490c79ee48300"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Adeptus Mechanicus · Explorator Maniple rule · Acquisition At Any Cost",
+  "judgement": {
+   "sumAtk": "Pick an objective marker at the start of your Command phase: ADEPTUS MECHANICUS attacks re-roll Wound rolls of 1 if the attacker’s unit or the target is within range of it"
+  },
+  "source": {
+   "rule": "Acquisition At Any Cost",
+   "text": "At the start of your Command phase, select one objective marker. Until the start of your next Command phase, that objective marker is your Acquisition objective marker. Each time an **ADEPTUS MECHANICUS** model from your army makes an attack, if that model’s unit is within range of your Acquisition objective marker, or if the target of that attack is within range of your Acquisition objective marker, re-roll a **Wound roll** of 1."
+  },
+  "key": "c43f7433fb9e80e9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Explorator Maniple · Cached Acquisition",
+  "judgement": {
+   "gist": "an ADEPTUS MECHANICUS unit just destroyed within range of an objective marker you controlled: that marker stays yours until your opponent’s Level of Control over it is greater than yours at the end of a phase"
+  },
+  "source": {
+   "stratagem": "Cached Acquisition",
+   "text": "WHEN: Any phase.\nTARGET: One **ADEPTUS MECHANICUS** unit from your army that was just destroyed while it was within range of an objective marker you controlled. You can use this Stratagem on that unit even though it was just destroyed.\nEFFECT: That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+  },
+  "key": "9f2019cdcfe401ee"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Explorator Maniple · Priority Reclamation",
+  "judgement": {
+   "gist": "an ADEPTUS MECHANICUS unit not within 3\" of enemy units Consolidates up to 6\" instead of 3\", if it ends within range of your Acquisition objective marker"
+  },
+  "source": {
+   "stratagem": "Priority Reclamation",
+   "text": "WHEN: Fight phase, just before an **ADEPTUS MECHANICUS** unit from your army Consolidates.\nTARGET: That **ADEPTUS MECHANICUS** unit.\nEFFECT: Until the end of the phase, each time a model in your unit makes a Consolidation move, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within range of your Acquisition objective marker.\nRESTRICTIONS: You cannot target a unit with this Stratagem if it is within 3\" of one or more enemy units."
+  },
+  "key": "a01b0f09b015a1cf"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Explorator Maniple · Infoslave Skull",
+  "judgement": {
+   "gist": "one TECH-PRIEST model and an objective marker within 24\" of it (not your Acquisition objective marker): that marker is also one of your Acquisition objective markers"
+  },
+  "source": {
+   "stratagem": "Infoslave Skull",
+   "text": "WHEN: Your Command phase.\nTARGET: One **TECH-PRIEST** model from your army and one objective marker within 24\" of that model (excluding your Acquisition objective marker].\nEFFECT: Until the start of your next Command phase, that objective marker is also considered to be one of your Acquisition objective markers for all rules purposes."
+  },
+  "key": "d72fc71e7a3e6bb9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Explorator Maniple · Auto-Oracular Retrieval",
+  "judgement": {
+   "gist": "an ADEPTUS MECHANICUS unit that disembarked from a TRANSPORT this turn: +1 to Wound rolls with ranged attacks vs an enemy unit within range of your Acquisition objective marker"
+  },
+  "source": {
+   "stratagem": "Auto-Oracular Retrieval",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **ADEPTUS MECHANICUS** unit from your army that disembarked from a **TRANSPORT** this turn.\nEFFECT: Until the end of the phase, each time a model in your unit makes a ranged attack that targets an enemy unit within range of your Acquisition objective marker, add 1 to the **Wound roll**."
+  },
+  "key": "17d32113635b04ed"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Explorator Maniple · Incense Exhausts",
+  "judgement": {
+   "gist": "an ADEPTUS MECHANICUS INFANTRY unit the attacking unit targeted and one ADEPTUS MECHANICUS SMOKE unit within 6\" of it: both have Stealth and the Benefit of Cover"
+  },
+  "source": {
+   "stratagem": "Incense Exhausts",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **ADEPTUS MECHANICUS INFANTRY** unit\nfrom your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly **ADEPTUS MECHANICUS SMOKE** unit within 6\" of it.\nEFFECT: Until the end of the phase, both of those units have the **Stealth** ability and the **Benefit of Cover**."
+  },
+  "key": "ea19b646eec9691e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Explorator Maniple · Reactive Safeguard",
+  "judgement": {
+   "gist": "an ADEPTUS MECHANICUS INFANTRY unit within range of your Acquisition objective marker that is a target of that charge embarks within an ADEPTUS MECHANICUS TRANSPORT (every model within 3\" of it, enough transport capacity for the whole unit)"
+  },
+  "source": {
+   "stratagem": "Reactive Safeguard",
+   "text": "WHEN: Your opponent’s Charge phase, just after an enemy unit has declared a charge.\nTARGET: One **ADEPTUS MECHANICUS INFANTRY**\nunit from your army within range of your Acquisition objective marker that was selected as a target of that charge, and one friendly **ADEPTUS MECHANICUS TRANSPORT**.\nEFFECT: Your unit can embark within that **TRANSPORT**.\nRESTRICTIONS: Every model in your unit must be within 3\" of that **TRANSPORT** and there must be sufficient **transport capacity** to embark the entire unit."
+  },
+  "key": "7796813ad63a686d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Explorator Maniple · Genetor",
+  "judgement": {
+   "sumDef": "While the bearer leads a unit within range of your Acquisition objective marker: 4+ invulnerable save"
+  },
+  "source": {
+   "enhancement": "Genetor",
+   "text": "**TECH-PRIEST** model only. While the bearer is leading a unit that is within range of your Acquisition objective marker, models in that unit have a 4+ invulnerable save."
+  },
+  "key": "9d972af734260afe"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Explorator Maniple · Logis",
+  "judgement": {
+   "sumAtk": "While the bearer leads a unit, vs a unit within range of your Acquisition objective marker: +1 to Hit rolls"
+  },
+  "source": {
+   "enhancement": "Logis",
+   "text": "**TECH-PRIEST** model only. While the bearer is leading a unit, each time a model in that unit makes an attack that targets a unit within range of your Acquisition objective marker, add 1 to the **Hit roll**."
+  },
+  "key": "0578516878dd3f39"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Explorator Maniple · Artisan",
+  "judgement": {
+   "sumDef": "While the bearer leads a unit within range of your Acquisition objective marker: once per phase (one use, shared with Hit and Wound rolls), one saving throw for that unit becomes an unmodified 6"
+  },
+  "source": {
+   "enhancement": "Artisan",
+   "text": "**TECH-PRIEST** model only. While the bearer is leading a unit that is within range of your Acquisition objective marker, once per phase, you can change the result of one **Hit roll**, one **Wound roll** or one saving throw made for that unit to an unmodified 6."
+  },
+  "key": "a31fcf4c33ef6df2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Adeptus Mechanicus · Haloscreed Battle Clade rule · Noospheric Transference",
+  "judgement": {
+   "sumDef": "If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T; if it has HALO OVERRIDE and Muted Servomotors is picked: Stealth"
+  },
+  "source": {
+   "rule": "Noospheric Transference",
+   "text": "In your Command phase, select one or more **ADEPTUS MECHANICUS** units from your army (including units that are embarked within **TRANSPORTS**). The maximum number of units you can select depends on the battle size, as follows:\n- **INCURSION:** 1 UNIT\n- **STRIKE FORCE:** 2 UNITS\n- **ONSLAUGHT:** 3 UNITS\nUntil the start of your next Command phase, those units gain the **HALO OVERRIDE** keyword. Then, select one of the Override abilities below. Until the start of your next Command phase, units from your army with the **HALO OVERRIDE** keyword have the selected Override ability:\nElectromotive Energisation\nAdd 2\" to the Move characteristic of models in this unit.\nMicroactuator Bracing\nAdd 1 to the Toughness characteristic of models in this unit.\nPredation Protocols\nThis unit is eligible to declare a charge in a turn in which it Advanced.\nMuted Servomotors\nModels in this unit have the **Stealth** ability."
+  },
+  "key": "367eaea567cefd2d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumSt",
+  "where": "Adeptus Mechanicus · Haloscreed Battle Clade rule · Noospheric Transference",
+  "judgement": {
+   "sumSt": "If this unit has HALO OVERRIDE and Electromotive Energisation is picked: +2\" Move"
+  },
+  "source": {
+   "rule": "Noospheric Transference",
+   "text": "In your Command phase, select one or more **ADEPTUS MECHANICUS** units from your army (including units that are embarked within **TRANSPORTS**). The maximum number of units you can select depends on the battle size, as follows:\n- **INCURSION:** 1 UNIT\n- **STRIKE FORCE:** 2 UNITS\n- **ONSLAUGHT:** 3 UNITS\nUntil the start of your next Command phase, those units gain the **HALO OVERRIDE** keyword. Then, select one of the Override abilities below. Until the start of your next Command phase, units from your army with the **HALO OVERRIDE** keyword have the selected Override ability:\nElectromotive Energisation\nAdd 2\" to the Move characteristic of models in this unit.\nMicroactuator Bracing\nAdd 1 to the Toughness characteristic of models in this unit.\nPredation Protocols\nThis unit is eligible to declare a charge in a turn in which it Advanced.\nMuted Servomotors\nModels in this unit have the **Stealth** ability."
+  },
+  "key": "a1db39cb066a47bc"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Haloscreed Battle Clade · Eradication Protocols",
+  "judgement": {
+   "gist": "ADEPTUS MECHANICUS: re-roll Wound rolls of 1 (and Hit rolls of 1 if it is a HALO OVERRIDE unit)"
+  },
+  "source": {
+   "stratagem": "Eradication Protocols",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **ADEPTUS MECHANICUS** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, re-roll a **Wound roll** of 1, and, if it is a **HALO OVERRIDE** unit, re-roll a **Hit roll** of 1."
+  },
+  "key": "cfe7a759b1a97556"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Haloscreed Battle Clade · Targeting Override",
+  "judgement": {
+   "gist": "ADEPTUS MECHANICUS: Critical Hits on 5+"
+  },
+  "source": {
+   "stratagem": "Targeting Override",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **ADEPTUS MECHANICUS** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, an unmodified **Hit roll** of 5+ scores a Critical Hit."
+  },
+  "key": "b29eb741dbd82750"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Haloscreed Battle Clade · Neural Overload",
+  "judgement": {
+   "gist": "an ADEPTUS MECHANICUS unit has one picked Override ability until your next Command phase (a HALO OVERRIDE unit suffers D3 mortal wounds)"
+  },
+  "source": {
+   "stratagem": "Neural Overload",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **ADEPTUS MECHANICUS** unit from your army.\nEFFECT: If your unit is a **HALO OVERRIDE** unit, it suffers D3 **mortal wounds**. Select one Override ability. Until the start of your next Command phase, that ability is active for your unit.\n**Designer’s Note:** This means that if the targeted unit already has the **HALO OVERRIDE** keyword, it can be affected by multiple Override abilities at the same time, but suffers mortal wounds to do so. Alternatively, if your unit does not have the **HALO OVERRIDE** keyword, it instead has the chosen Override ability until the start of your next Command phase, but does not benefit from any other Override abilities that are active."
+  },
+  "key": "3e22f3726dcfff03"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Haloscreed Battle Clade · Aggressive Impulse",
+  "judgement": {
+   "gist": "an ADEPTUS MECHANICUS unit that disembarks from this SKORPIUS DUNERIDER after its Normal move is still eligible to declare a charge this turn"
+  },
+  "source": {
+   "stratagem": "Aggressive Impulse",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **SKORPIUS DUNERIDER** model from your army that has not been selected to move this phase.\nEFFECT: Until the end of the turn, each time an **ADEPTUS MECHANICUS** unit disembarks from that model after it has made a **Normal move**, that unit is still eligible to declare a charge this turn."
+  },
+  "key": "e0db5902e64a3758"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Haloscreed Battle Clade · Guided Retreat",
+  "judgement": {
+   "gist": "a HALO OVERRIDE unit can re-roll hazard rolls; an ADEPTUS MECHANICUS unit’s fall-back move does not stop it being eligible to shoot or declare a charge"
+  },
+  "source": {
+   "stratagem": "Guided Retreat",
+   "text": "WHEN: Your Movement phase, when a friendly **ADEPTUS MECHANICUS** unit is selected to make a **fall-back move**.\nTARGET: That **ADEPTUS MECHANICUS** unit.\nEFFECT: - If your unit is a **HALO OVERRIDE** unit, your unit can re-roll **hazard rolls**.\n- That **fall-back move** does not prevent your unit from:\n- Being **eligible to shoot**.\n- Being **eligible to declare a charge**."
+  },
+  "key": "c5a47a6af137907c"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Haloscreed Battle Clade · Analytical Divination",
+  "judgement": {
+   "gist": "an unengaged ADEPTUS MECHANICUS INFANTRY unit (not KATAPHRON) within 8\" of that enemy unit can make a Normal move of up to D6\" (up to 6\" if it is a HALO OVERRIDE unit)"
+  },
+  "source": {
+   "stratagem": "Analytical Divination",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.\nTARGET: One **ADEPTUS MECHANICUS INFANTRY** unit (excluding **KATAPHRON** units) from your army that is within 8\" of that enemy unit and not within **Engagement Range** of one or more enemy units.\nEFFECT: Your unit can make a **Normal move** of up to D6\", or up to 6\" instead if it is a **HALO OVERRIDE** unit."
+  },
+  "key": "782ae252283ad113"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Haloscreed Battle Clade · Sanctified Ordnance",
+  "judgement": {
+   "sumAtk": "Ranged weapons of the bearer’s unit: +6\" range; re-roll Hazardous tests"
+  },
+  "source": {
+   "enhancement": "Sanctified Ordnance",
+   "text": "**ADEPTUS MECHANICUS** model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit and, each time a Hazardous test is taken for that unit, you can re-roll the result."
+  },
+  "key": "70469f70d68f7034"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Haloscreed Battle Clade · Inloaded Lethality",
+  "judgement": {
+   "sumAtk": "The bearer’s melee weapons: +3 A and +1 D"
+  },
+  "source": {
+   "enhancement": "Inloaded Lethality",
+   "text": "**TECH-PRIEST DOMINUS** or **TECH-PRIEST MANIPULUS** model only. Add 3 to the Attacks characteristic of the bearer’s melee weapons and add 1 to the Damage characteristic of the bearer’s melee weapons."
+  },
+  "key": "9321bb2ab851c94d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Adeptus Mechanicus · Cohort Acquisitus rule · Noospheric Recon",
+  "judgement": {
+   "sumOv": "PTERAXII/INFILTRATORS/RANGERS/SERBERYS RAIDERS/SERBERYS SULPHURHOUNDS units have RECON AUGURY; in your Shooting phase each can pick one visible enemy unit within 12\": that unit is analysed (+3\" detection range)"
+  },
+  "source": {
+   "rule": "Noospheric Recon",
+   "text": "- Friendly **PTERAXII**/**INFILTRATORS**/**RANGERS**/**SERBERYS RAIDERS**/ **SERBERYS SULPHURHOUNDS** units have **RECON AUGURY**.\n- Friendly **RECON AUGURY** units have the following ability:\n**Enhanced Augurs:** In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is **analysed**:\n- While a unit is **analysed**, that unit has +3\" detection** range**."
+  },
+  "key": "7dee2e991a930c50"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Cohort Acquisitus · Defect Scrutiny",
+  "judgement": {
+   "gist": "pick one visible enemy unit within 12\" of a RECON AUGURY unit: this unit’s ranged attacks vs that unit gain [IGNORES COVER]"
+  },
+  "source": {
+   "stratagem": "Defect Scrutiny",
+   "text": "WHEN: Your Shooting phase, when a friendly **ADEPTUS MECHANICUS** unit is selected to shoot.\nTARGET: That **ADEPTUS MECHANICUS** unit.\nEFFECT: Select one visible enemy unit within 12\" of a friendly **RECON AUGURY** unit. Your unit’s ranged attacks that target that enemy unit have [IGNORES** COVER]**."
+  },
+  "key": "49e3f796434ebdd0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Cohort Acquisitus · Repolarised Augurs",
+  "judgement": {
+   "gist": "an unengaged RECON AUGURY unit has −3\" detection range"
+  },
+  "source": {
+   "stratagem": "Repolarised Augurs",
+   "text": "WHEN: Start of your opponent’s Movement phase.\nTARGET: One friendly unengaged** RECON AUGURY** unit.\nEFFECT: Your unit has -3\" detection** range** until the end of the turn."
+  },
+  "key": "a457015033529bbb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Cohort Acquisitus · Clandestine Reposition",
+  "judgement": {
+   "gist": "an unengaged INFILTRATORS/PTERAXII unit is placed in Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Clandestine Reposition",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: One friendly unengaged** INFILTRATORS**/**PTERAXII** unit.\nEFFECT: Place your unit in strategic reserves."
+  },
+  "key": "2ddf2d24ed3760c1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Cohort Acquisitus · Explorator Dispensation",
+  "judgement": {
+   "sumOv": "This unit has Infiltrators"
+  },
+  "source": {
+   "enhancement": "Explorator Dispensation",
+   "text": "**SKITARII MARSHAL** model only. This unit has Infiltrators."
+  },
+  "key": "8fb773dcd545a22f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Cohort Acquisitus · Stealth-Screened Cybercanids",
+  "judgement": {
+   "sumDef": "Lone Operative 15\""
+  },
+  "source": {
+   "enhancement": "Stealth-Screened Cybercanids",
+   "text": "**SERBERYS RAIDERS** unit only. This unit has Lone** Operative 15\"**."
+  },
+  "key": "a4ef2a8fbd09ff57"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Adeptus Mechanicus · Lords of the Forge rule · War-Form Mantles",
+  "judgement": {
+   "sumDef": "TECH-PRIEST models: 4+ invulnerable save and Feel No Pain 5+"
+  },
+  "source": {
+   "rule": "War-Form Mantles",
+   "text": "Friendly **TECH-PRIEST** models have:\n- 4+ InSv.\n- Feel** No Pain 5+**.\nFriendly **TECH-PRIEST** models have the following ability:\n**Baffling Data Screed:** In your Shooting phase, when this unit is selected to shoot, if this unit is not battle-shocked, you can use this ability. If you do, roll one D6:\n- On a 2+, select one enemy **VEHICLE** unit within 12\" of this unit. That enemy unit makes a battle-shock** roll**, with -1 to that **battle-shock roll**. A unit cannot be selected for this ability more than once per turn.\n- Or: On 2+, those ranged attacks do not prevent this unit from being hidden."
+  },
+  "key": "0e858b060a07d900"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Lords of the Forge · Scriptural Prognosis",
+  "judgement": {
+   "gist": "a TECH-PRIEST unit within range of an objective that an enemy unit targets: attacks against it get −1 AP"
+  },
+  "source": {
+   "stratagem": "Scriptural Prognosis",
+   "text": "WHEN: In your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **TECH-PRIEST** unit that is within range of an objective.\nTARGET: That **TECH-PRIEST** unit.\nEFFECT: Attacks that target your unit have -1 **AP** until that enemy unit has attacked."
+  },
+  "key": "e4dfde063418cd80"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Lords of the Forge · Overloaded Safeguards",
+  "judgement": {
+   "gist": "a TECH-PRIEST unit’s fall-back move does not stop it being eligible to shoot or declare a charge"
+  },
+  "source": {
+   "stratagem": "Overloaded Safeguards",
+   "text": "WHEN: Your Movement phase, when a friendly **TECH-PRIEST** unit is selected to make a fall-back** move**.\nTARGET: That **TECH-PRIEST** unit.\nEFFECT: That move does not prevent your unit from being eligible to shoot**/declare a charge**."
+  },
+  "key": "83509f555c3d782f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Lords of the Forge · Holy Avarice",
+  "judgement": {
+   "gist": "a TECH-PRIEST unit that starts an action is still eligible to shoot"
+  },
+  "source": {
+   "stratagem": "Holy Avarice",
+   "text": "WHEN: Your Shooting phase, when a friendly **TECH-PRIEST** unit starts an action.\nTARGET: That **TECH-PRIEST** unit.\nEFFECT: That action does not prevent your unit from being eligible to shoot."
+  },
+  "key": "d9acb7d81e3ea7c6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Lords of the Forge · Vingh’s Wafers of Dynamism",
+  "judgement": {
+   "sumOv": "At the start of battle round 1, if this unit is an attached unit: MOBILE for the battle"
+  },
+  "source": {
+   "enhancement": "Vingh’s Wafers of Dynamism",
+   "text": "**CYBERNETICA DATASMITH** model only. At the start of the first battle round, if this unit is an **attached unit**, this unit has **MOBILE** until the end of the battle."
+  },
+  "key": "3a8954c50956e09a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Adeptus Mechanicus · Luminen Auto-choir rule · Cyber-Static Canticles",
+  "judgement": {
+   "sumAtk": "CORPUSCARII units: ranged attacks gain [LETHAL HITS]"
+  },
+  "source": {
+   "rule": "Cyber-Static Canticles",
+   "text": "- Friendly **CORPUSCARII** units’ ranged attacks have [LETHAL** HITS]**.\n- When a friendly **FULGURITE** unit has fought, that unit heals D3 wounds.\nThis detachment has the **DATA-PSALM** tag and cannot be taken with another **DATA-PSALM detachment**."
+  },
+  "key": "8dccc67a50ad23c4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Luminen Auto-choir · Echoes of the Conduit Wars",
+  "judgement": {
+   "gist": "ELECTRO-PRIESTS attacks vs a unit within range of an objective: re-roll Hit rolls of 1 and Wound rolls of 1"
+  },
+  "source": {
+   "stratagem": "Echoes of the Conduit Wars",
+   "text": "WHEN: Your Shooting phase or the Fight phase, when a friendly **ELECTRO-PRIESTS** unit is selected** to attack**.\nTARGET: That **ELECTRO-PRIESTS** unit.\nEFFECT: Your unit’s attacks that target a unit within range of an **objective** can:\n- Re-roll hit** rolls** of 1.\n- Re-roll wound** rolls** of 1."
+  },
+  "key": "5df381e385c5d724"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Luminen Auto-choir · Chant of Electrotraction",
+  "judgement": {
+   "gist": "an ELECTRO-PRIESTS unit’s advance move does not stop it being eligible to declare a charge"
+  },
+  "source": {
+   "stratagem": "Chant of Electrotraction",
+   "text": "WHEN: Your Movement phase, when a friendly **ELECTRO-PRIESTS** unit is selected to make an advance** move**.\nTARGET: That **ELECTRO-PRIESTS** unit.\nEFFECT: That move does not prevent your unit from being eligible to declare a charge."
+  },
+  "key": "ee6159e7a7a8e13a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Adeptus Mechanicus · Luminen Auto-choir · Momentum Feedback",
+  "judgement": {
+   "gist": "an unengaged ELECTRO-PRIESTS unit the enemy unit targeted can make a surge move of up to D6\""
+  },
+  "source": {
+   "stratagem": "Momentum Feedback",
+   "text": "WHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged** ELECTRO-PRIESTS** unit has shot.\nTARGET: That **ELECTRO-PRIESTS** unit.\nEFFECT: Your unit can make a surge** move** of up to D6\"."
+  },
+  "key": "f7a797db9a2cb11f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Luminen Auto-choir · Voltagheist Reliquary",
+  "judgement": {
+   "sumDef": "Enemy units cannot target this unit with snap shooting attacks"
+  },
+  "source": {
+   "enhancement": "Voltagheist Reliquary",
+   "text": "**TECH-PRIEST** model only. Enemy units cannot target this unit with snap** shooting** attacks."
+  },
+  "key": "0d753013892cc745"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Luminen Auto-choir · Electromiasmic Brazier",
+  "judgement": {
+   "sumDef": "Stealth"
+  },
+  "source": {
+   "enhancement": "Electromiasmic Brazier",
+   "text": "**TECH-PRIEST** model only. This unit has Stealth."
+  },
+  "key": "4659bd75ed82e4a1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Adeptus Mechanicus army rule · Doctrina Imperatives",
+  "judgement": {
+   "sumAtk": "If Protector Imperative is active: ranged weapons gain [HEAVY] and +1 BS; if Conqueror Imperative is active: ranged weapons gain [ASSAULT], melee weapons +1 WS, and if BATTLELINE or within 6\" of one: +1 AP"
+  },
+  "source": {
+   "rule": "Doctrina Imperatives",
+   "text": "At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below.\nProtector Imperative: - Ranged weapons equipped by models in this unit have the **[HEAVY]** ability.\n- Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n- Each time a melee attack targets this unit, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, subtract 1 from the **Hit roll**.\nConqueror Imperative: - Ranged weapons equipped by models in this unit have the **[ASSAULT]** ability.\n- Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n- Each time a model in this unit makes an attack, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "432ebc2dde7ae73a"
+ },
+ {
+  "next": "helper: an army rule summary of a faction with no list, approved before ee70581 with the same text and listed for the review (result-admech admech-1221|helpers-army-rules)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Adeptus Mechanicus army rule · Strategic Commander",
+  "judgement": {
+   "sumOv": "Start of each round, if a model with this ability is your WARLORD: +1CP"
+  },
+  "source": {
+   "rule": "Strategic Commander",
+   "text": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP."
+  },
+  "key": "81bce240ff924f83"
+ },
+ {
+  "next": "helper: an army rule summary of a faction with no list, approved before ee70581 with the same text and listed for the review (result-admech admech-1221|helpers-army-rules)",
+  "army": "catalog",
+  "kind": "rule-sumDef",
+  "where": "Adeptus Mechanicus army rule · Doctrina Imperatives",
+  "judgement": {
+   "sumDef": "Protector Imperative ⇒ If Protector Imperative is active, BATTLELINE or within 6\" of one: −1 to Hit rolls vs melee"
+  },
+  "source": {
+   "rule": "Doctrina Imperatives",
+   "text": "At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below.\nProtector Imperative: - Ranged weapons equipped by models in this unit have the **[HEAVY]** ability.\n- Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n- Each time a melee attack targets this unit, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, subtract 1 from the **Hit roll**.\nConqueror Imperative: - Ranged weapons equipped by models in this unit have the **[ASSAULT]** ability.\n- Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n- Each time a model in this unit makes an attack, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "fb1fd0463c8580b8"
+ },
+ {
+  "next": "helper: an army rule summary of a faction with no list, approved before ee70581 with the same text and listed for the review (result-admech admech-1221|helpers-army-rules)",
+  "army": "catalog",
+  "kind": "rule-sumOv",
+  "where": "Adeptus Mechanicus army rule · Doctrina Imperatives",
+  "judgement": {
+   "sumOv": "Pick one at the start of each round: Protector Imperative; Conqueror Imperative"
+  },
+  "source": {
+   "rule": "Doctrina Imperatives",
+   "text": "At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below.\nProtector Imperative: - Ranged weapons equipped by models in this unit have the **[HEAVY]** ability.\n- Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n- Each time a melee attack targets this unit, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, subtract 1 from the **Hit roll**.\nConqueror Imperative: - Ranged weapons equipped by models in this unit have the **[ASSAULT]** ability.\n- Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n- Each time a model in this unit makes an attack, if this unit has the **BATTLELINE** keyword and/or it is within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "c5e7d55750092360"
+ },
+ {
+  "next": "a decision to check (Adeptus Mechanicus catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "admech|doctrina-gap",
+  "where": "The known gap: the 9 Dec Faction Pack and Doctrina Imperatives",
+  "decision": "What it is: GW's Faction Pack Adeptus Mechanicus 1.5 (9 Dec 2026) prints Doctrina Imperatives only as two Rules Updates, “Doctrina Imperatives / Change Protector Imperative to: ▪ … ▪ … ▪ … subtract 1 from the Hit roll.'” and “Change Conqueror Imperative to: ▪ … ▪ … ▪ … improve the Armour Penetration characteristic of that attack by 1.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 676-695), and an “Add 'Doctrina Imperatives'.” to nine datasheets it does not print (“Belisarius Cawl, Corpuscarii Electro-Priests, Cybernetica Datasmith, Fulgurite Electro-Priests, Kastelan Robots, Tech-Priest Dominus, Tech-Priest Enginseer, Tech-Priest Manipulus, Technoarcheologist – Faction Abilities section”, lines 683-689). So: (1) the army rule's opening paragraph (“At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below.”) is in no GW document of the cache but Wahapedia (verify/.cache/waha/adeptus-mechanicus.txt line 20; GW's rules site prints only the same two Rules Updates, verify/.cache/gw-site/adeptus-mechanicus-updates.txt lines 92-102); (2) the Protector Imperative's new text is closed by a quote it never opens (and GW's site opens it on the Conqueror's only), so the pack does not mark where it starts; (3) the add list names nine datasheets and leaves out the other Cult Mechanicus datasheets (Kataphron Breachers, Kataphron Destroyers), whose Wahapedia pages print the ability (as every one of the 34 does), while the pack's own datasheets of Thulia Ghuld, the Hastarii and the Servitor Battleclade print “FACTION: Doctrina Imperatives” (lines 432, 496, 556, 611). Decided by rule 2 (the literal reading of the newest GW text; Wahapedia counts as GW): the bullets are the pack's (word for word Wahapedia's, texts.js holds them to the pack, the approved summary of before ee70581 kept), the new text starting after “to:” as the Conqueror's does; the opening paragraph is Wahapedia's; which datasheets have the ability is GW's datasheets' (Wahapedia's 34, the pack's own four agreeing), the add list adding to them and taking nothing away. No effect is guessed: nothing of GW's words leaves the effect in doubt, so no refusal."
+ },
+ {
+  "next": "a decision to check (Adeptus Mechanicus catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "admech|aggressive-impulse",
+  "where": "Haloscreed Battle Clade · Aggressive Impulse: the pack’s EFFECT over Wahapedia’s",
+  "decision": "GW's Faction Pack Adeptus Mechanicus 1.5 prints the stratagem on the detachment's own page: “EFFECT: Until the end of the turn, each time an Adeptus Mechanicus unit disembarks from that model after it has made a Normal move, that unit is still eligible to declare a charge this turn.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 351-366; the 14 Oct pack the same, its lines 369-370). Wahapedia prints “… that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.” (verify/.cache/waha/adeptus-mechanicus.txt line 467), GW's Core and Key Universal Rules Updates (“If a rule allows a unit to be eligible to declare a charge after disembarking from a TRANSPORT model that made a normal move that turn, that unit makes an assault disembark move (18.06) for that disembarkation (instead of a disembark move).”, verify/.cache/gw/eng_wh40k_coreandkey_universal_rules_updates-lu3grocned-rphh78bl6k.txt lines 37-41) written into the stratagem. Decided by rule 2: the newest GW document that prints the stratagem is the 9 Dec pack, followed literally (verify/sources/hand/catalog-adeptus-mechanicus.json detachmentTexts; verify/texts.js holds the app to the pack, and calls Wahapedia's text the less authoritative). The universal update, a rule of play of the Core Rules, still applies in play; the app does not add it to the stratagem's words. Its gist: “an ADEPTUS MECHANICUS unit that disembarks from this SKORPIUS DUNERIDER after its Normal move is still eligible to declare a charge this turn”."
+ },
+ {
+  "next": "a decision to check (Adeptus Mechanicus catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "admech|purge-not-built-in",
+  "where": "Purge goes the Foe: a fixture, not a built-in list",
+  "decision": "The only Adeptus Mechanicus list of the owner's is Purge goes the Foe (verify/sources/fixtures/nr-json/purge-goes-the-foe.json, the export of 11 Dec, Cohort Cybernetica and Eradication Cohort). At GW's points of 9 Dec it costs 2145 pts, over its Strike Force's 2000 (git 78673ba: “Purge goes the Foe 2145, over the Strike Force limit, shown so (illegal)”), and the owner removed every built-in list on 11 Dec with “remove invalid lists in general actually. Clean wipe” (git 9dd06f7). U w0t m8? (Necrons) came back as a built-in list because it is within its limit (1995 of 2000). Decided by rule 1 (the owner's ruling on invalid lists): Purge goes the Foe is not brought back into ARMIES; it stays the test-only fixture, held by import-test 7b''''''' (recognised in full; refused today only at values a rule changes that the two-reader rule does not confirm yet: Omnispex's [IGNORES COVER], Cyber-psalm Programming's +2\" M). No builder.js build moves for it."
+ },
+ {
+  "next": "a decision to check (Adeptus Mechanicus catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "admech|thulia-strategic-commander",
+  "where": "Thulia Ghuld’s Strategic Commander: the pack’s Rules Updates over its own datasheet page",
+  "decision": "GW's Faction Pack Adeptus Mechanicus 1.5 adds, in red (a change of this version), “Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities / Add ‘Strategic Commander’.” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 668-671; GW's rules site the same, verify/.cache/gw-site/adeptus-mechanicus-updates.txt lines 25-26), while the pack's own Thulia Ghuld datasheet prints “FACTION: Doctrina Imperatives” alone (line 432). Decided by rule 2: the Rules Update is the newest text of the document (red, after its first iteration), and Wahapedia's datasheet prints both; Thulia Ghuld's Rules line has Doctrina Imperatives and Strategic Commander."
+ },
+ {
+  "next": "a decision to check (Adeptus Mechanicus catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "admech|rad-zone-layout",
+  "where": "Rad-Zone Corps · Unit Taking Cover: the pack’s two bullets on the section’s one line",
+  "decision": "The pack's Rules Update: “Rad-bombardment Detachment Rule, Battle Round 1 Section, Unit Taking Cover Section / Change to: ‘• That unit is battle-shocked. • On a 5+, that unit suffers D3 mortal wounds.’” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.txt lines 703-708). The words are Wahapedia's (verify/.cache/waha/adeptus-mechanicus.txt line 52) but for the full stop after “mortal wounds”, which the app adds. Laid out as Wahapedia lays the section out, on its one line under “**Unit Taking Cover:**”, the two sentences in GW's order: the app's bullets are one level, and two bullets under the section's own bullet would read as two more results of the table. Every word GW's, declared (verify/deviations-texts.json)."
+ },
+ {
+  "next": "a decision to check (Adeptus Mechanicus catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "admech|programmed-withdrawal",
+  "where": "Skitarii Hunter Cohort · Programmed Withdrawal: which units it is for",
+  "decision": "Its TARGET is two alternatives: “Up to two SICARIAN units from your army, or one SKITARII INFANTRY or SKITARII MOUNTED unit from your army.”, which verify/derive.js does not read. needs written in the hand file as { all:[Skitarii], any:[Infantry, Mounted] }: every SICARIAN datasheet of the catalogue (Sicarian Infiltrators, Sicarian Ruststalkers) is SKITARII INFANTRY by its KEYWORDS, so the units the two alternatives select together are the second's; verify/evidence.js now reads such a TARGET only where every datasheet the first alternative selects the second selects too, and checks the needs against it. How many units it targets is GW's words on the stratagem, kept in its gist (“up to two SICARIAN units, or one SKITARII INFANTRY or SKITARII MOUNTED unit, …”)."
+ },
+ {
+  "next": "a decision to check (Adeptus Mechanicus catalogue, 20 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "admech|forgepact-build",
+  "where": "Imperial Knights · Questor Forgepact · Mechanicus Allies: built, not refused",
+  "decision": "GW (the IK Faction Pack 1.3, as data.js holds it): “Mechanicus Allies: You can include TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD units in your army (see Codex: Adeptus Mechanicus). The combined points value of such units cannot exceed 500 points.” Until today such a unit was refused, quoted, while the app had no Adeptus Mechanicus datasheets (the owner's decision, result-next.json). With the catalogue, decided by rule 2 (its literal words): a unit of those names is built into the Imperial Knights list from the Adeptus Mechanicus catalogue; a name is the unit whose datasheet has every keyword of one bold name (TECH-PRIEST and DOMINUS; MARSHAL; RANGERS; VANGUARD); the 500 points count those units, enhancements included (Core Rules 25.04), the cap now of any one name (restrictions.json anyOf; it was written with all five keywords at once, which no unit could meet); a unit the words do not name (a Tech-Priest Enginseer, a Kastelan) is not recognized, refused, and so is any Adeptus Mechanicus unit in another Imperial Knights detachment. Not decided here and so not changed: Iconoclast Fiefdom's Wretched Thralls (“- You can include DAMNED units …”, Chaos Knights) stays refused as before. In an Imperial Knights list the Adeptus Mechanicus units' Faction ability Doctrina Imperatives is on their Rules line (GW's datasheets), and tapping it opens GW's words of the Adeptus Mechanicus army rule with its source, “Adeptus Mechanicus army rule” (app.html ruleFor: a label not found in the list's own faction opens the army rule of a faction one of the list's units has by its datasheet's Faction keyword; the reviewer's better decision, result-admech admech|forgepact-build, taken by the coordinator); no line, summary or box of it is placed in that list: GW's words of the rule carry no Army Faction condition, so whether it applies in an Imperial Knights army is not guessed either way. Strategic Commander opens the Imperial Knights' own army rule of the same words."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "verify/waha-loadout.js",
+  "change": "WARGEAR OPTIONS forms read (9 Adeptus Mechanicus datasheets had sentences not read): an “equipped with” line whose subject ends in “model” (“The Pteraxii Skystalker Alpha model is equipped with: …”); a line's model one letter off from exactly one line (GW's “Every Hastarii Fusiller is equipped with”, line “Hastarii Fusiliers”); “1 Combat Servitor model can have its 1 phosphor blaster replaced with 1 meltagun.” (its); “The Sicarian Ruststalker Princeps’ … can be replaced with …” (s’); “The Skitarii Ranger Alpha can be equipped with 1 Alpha combat weapon.” (one model of that line); “1 Skitarii Ranger equipped with a galvanic rifle can be equipped with one of the following: 1 enhanced data-tether*; 1 omnispex*” with “* That model’s galvanic rifle cannot be replaced.” (need: the item after its swaps; not read without the footnote). The other factions' catalogues read by verify/from-waha.js give the same rows with and without the change (all eight compared, 0 rows differ)."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "verify/gw-order.js",
+  "change": "A box of named abilities whose parts have lines of their own (subsOwn) is split into its abilities also where another ability selects “one of the abilities in the <box> section” (selectsFrom): Belisarius Cawl’s CANTICLES OF THE OMNISSIAH (Mantra of Discipline’s “- **Binharic Courage (Aura):** …”) reads as Invocation of Machine Vengeance, Mantra of Discipline and Shroudpsalm (Aura), each “Canticles of the Omnissiah: pick one”, beside the ability Canticles of the Omnissiah; before, the box was one more ability named Canticles of the Omnissiah (two of one name). The other factions' catalogues: 0 rows differ."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "verify/effects-extract.js",
+  "change": "Four readings (Adeptus Mechanicus boxes only; BOXES of every other source unchanged but the two Questor Forgepact reaches below): targetKw reads “targets an enemy unit (excluding units that can **FLY**)” (Strafing Run: none:[Fly]) and “makes an attack with a neutron fusil against a **MONSTER** or **VEHICLE** unit” (Monocular Targeting Helms: any:[Monster, Vehicle]; it had no condition); DEFENCE reads “each time an attack targets one of those units from your army” (Baleful Halo: a defence box, −1 to Wound rolls of attacks against them; it had been an attack box of your own melee); an “instead” alternative “each time such an attack targets such a unit” keeps the first part’s target condition (Searing Conflagration: within range of an objective marker)."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "verify/lines.js",
+  "change": "LS: a detachment or army rule sentence that changes Toughness is held by a defence box with df t (as every Toughness change is: Unholy Fortitude, Brazen Form, Daemonic Allegiance), not only a stat box: the Haloscreed Battle Clade’s Microactuator Bracing."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "verify/catalog.js",
+  "change": "points: a “per <wargear>” cost’s name compared without case (GW’s rules site “Twin Cognis Lascannon 5”, the Ironstrider Ballistarii’s weapon row “Twin cognis lascannon”); its number as printed."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "verify/evidence.js",
+  "change": "targets: a TARGET of two alternatives, “Up to two X units from your army, or one Y unit from your army.”, read as the second alternative where every datasheet of the database the first selects the second selects too, else not read (Programmed Withdrawal: SICARIAN within SKITARII INFANTRY)."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "verify/build-index.js, verify/sources/restrictions.json",
+  "change": "Questor Forgepact’s Mechanicus Allies cap: check { kind:cap, anyOf:[[Tech-Priest, Dominus], [Tech-Priest, Manipulus], [Marshal], [Rangers], [Vanguard]], points:500 } (was with: [Tech-Priest Dominus, Tech-Priest Manipulus, Marshal, Rangers, Vanguard], every keyword at once). build-index holds each set to one bold run of the words by itself, exactly (isRun: the run equals the set’s keywords joined; fixed cases at every run: “**TECH-PRIEST DOMINUS**/**MARSHAL**” passes for TECH-PRIEST DOMINUS; “**TECH-PRIEST**/**DOMINUS**”, “**TECH-PRIEST** DOMINUS units” and DOMINUS alone in “**TECH-PRIEST DOMINUS**” do not). The DATA-PSALM tag: Luminen Auto-choir (its sentence) and Data-Psalm Conclave (GW’s points page “UNIQUE: DATA-PSALM”, gwSite); notRestrictions: adeptus-mechanicus/Strategic Commander."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "builder.js",
+  "change": "buildUnit: a unit of another army a detachment rule of its own name lets in (“**Mechanicus Allies:** You can include …”) is built from that army’s catalogue where the app has it: the datasheet of that faction (its Faction keyword’s) a known export has shown under its id, else the one of exactly its name, whose keywords are every word of one bold name; else refused as before (a keyword form, “- You can include **DAMNED** units”, unchanged). restrictionErrors cap: anyOf (a unit of any one keyword set), its message naming the names (“the list’s TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD units cost 570 pts, over 500 (…)”)."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "data.js FACTIONS imperial-knights",
+  "change": "Questor Forgepact’s Vengeance of the Machine Cult and In the Shadow of Giants: needs { all:[Faction: Adeptus Mechanicus] } (was [Adeptus Mechanicus], a keyword no row had; verify/derive.js derives the Faction keyword now that the catalogue’s rows carry it); BOXES of Cogbound Alliance (Assisted Targeting) and Knight of the Opus Machina: reach { all:[Faction: Adeptus Mechanicus] } (effects-migrate, the same reason). The only BOXES of a source of another faction that differ from d1d3012 (r|1f2x1c8, a|81l2gm); AGREE unchanged."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "data.js FACTIONS adeptus-mechanicus",
+  "change": "Restored from before ee70581 (army rules; Cohort Cybernetica and Eradication Cohort as approved), with the eight detachments verify/from-waha.js adds. Cyber-psalm Programming and Murderous Imperative get verify/derive.js’s phases (before, none: derive asks for them); Lord of Machines, Arch-negator, Belicosa-class Capacitor Vanes and Omnissiah’s Fury get a sumAtk (LM asks for them; helper items above); the Doctrina Imperatives comment cites the 9 Dec pack."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "verify/deviations-texts.json, -catalog.json, -keywords.json",
+  "change": "17 texts deviations (Haloscreed Battle Clade’s pack page not found, its two-line title, compared by hand; its battle-size table and Aggressive Impulse; Lords of the Forge’s TL-4Ø9 profile table; the Sicarians’ run-on Rules Update title, the Skitarii Marshal’s; Rad-Zone Corps’ Unit Taking Cover layout; the Archaeopters’ Hover update already applied); 4 catalog (Thulia Ghuld’s “Archmagos Terminus Thulia Ghuld”, the Ironstrider Ballistarius entries New Recruit names by weapon); 2 keywords (Corpuscarii and Fulgurite Electro-priests: ELECTRO-PRIESTS a head match)."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "verify/import-test.js",
+  "change": "Section 7: Adeptus Mechanicus in the app (IN_APP), purge-goes-the-foe out of the not-in-the-app list. 7b′: Questor Forgepact with a Tech-Priest Dominus and Skitarii Rangers built from the Adeptus Mechanicus catalogue; 570 pts of them refused quoting the 500; a Tech-Priest Enginseer there and a Tech-Priest Dominus in Valourstrike Lance not recognized. The unplaced check: every Adeptus Mechanicus enhancement placed. New 7b''''''': the fixture recognised in full, refused only at values a rule changes (pending reader 2 and agree); DATA-PSALM tag (both refused, quoted); Cawl and Thulia with an Enginseer the Warlord (Supreme Commander, 25.04); an unattached Cybernetica Datasmith (Support); Skitarii Rangers with two arc rifles refused, an omnispex on a galvanic-rifle model recognised, on an arc-rifle model refused. NR_IDS rewritten (verify/import-ids.js --write; verify/sources/nr-ids.json)."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "round 2, after reader 2 and agree (7479450)",
+  "change": "The boxes reader 2 does not confirm (agree class B, “not counted here: see the rule”) are drawn as one line with no options: Doctrina Imperatives’ two attack boxes (its defence box is agreed, its option line Protector Imperative kept), Battle Protocols’ defence box, Noospheric Transference’s two defence boxes. Their summaries for those placements are now one plain line each (LM): Doctrina Imperatives sumAtk “If Protector Imperative is active: [HEAVY] and +1 BS; if Conqueror Imperative is active: [ASSAULT] and +1 WS, and if BATTLELINE or within 6\" of one: +1 AP” (was the approved two option lines; the same words but the option names and “and”), Battle Protocols sumDef “If Aegis Protocol: KASTELAN ROBOTS +1 T” (the approved option line’s text without “Aegis Protocol ⇒”), Noospheric Transference sumDef “If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T; if it has HALO OVERRIDE and Muted Servomotors is picked: Stealth”. LN: Belicosa-class Capacitor Vanes and Sanctified Ordnance say “+6\" range” as the counted label does (was “Range”). import-test 7b': purge-goes-the-foe built and held to what it builds (2145 pts said over 2000, the Datasmith and Kastelan Robots M 8\" from Cyber-psalm Programming, the Rangers’ five ranged weapons [IGNORES COVER] from Omnispex, Necromechanic and Martial Signatum Amplificator on their bearers, Belisarius Cawl the Warlord); the Rangers with an omnispex built (2005 pts, the omnispex model’s Omnispex given, no Enhanced data-tether)."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "round 3, result-admech (1e75e8b)",
+  "change": "The reviewer's 12 fixes. Summaries: Monocular Targeting Helms and Searing Conflagration name their weapon (the box is not counted, so no weapon prefix is drawn); Lord of Machines a sumDef (the When targeted line on every unit, the enemy's attacks made worse), no sumAtk, the reviewer's words; its sumFoe of round 3 dropped in round 4, as reader 2 does not confirm its foe box (AGREE d:[0], 6d0d32f), so no enemy line is drawn and only the When targeted line (not counted) is shown; Verse of Vengeance's gist in the reviewer's words; Doctrina Imperatives' plain sumAtk names ranged and melee weapons (the reviewer's words; the line is one source line, drawn under both kinds of weapon). Boxes (verify/effects-extract.js; reader 2 and agree to be re-run): a|1f4q0h3 Lord of Machines, the enemy unit's attacks on the defence side (foe, −1 to Hit rolls if its Leadership test is passed; the failed test's “not eligible to shoot” not counted), only for a sentence that opens “That unit must take a Leadership test: if that test is passed, … each time a model in that unit makes an attack” after an earlier one selects an enemy unit (the Necrons' Animus Damper, worded otherwise, unchanged); r|1e6sg18 War-Form Mantles, no “used” (ownPart: “you can use this ability” read only in the part of the rule a sentence is in, not an ability the rule gives after “the following ability:”), which also drops the same wrong “used” from a|1dw0mdq, the Dark Angels' Standard of the Emperor Ascendant (Gladius Task Force), whose “Feel No Pain 5+” is no use of its Ancient Exhortation (AGREE d:[0] there today); s|pxk015 Vengeance of the Machine Cult on the attack side (nc atk: friendly ADEPTUS MECHANICUS units' attacks on a marked unit). No other box changed. The gate reads the new foe box: verify/evidence.js G4 skips a sentence held as a foe defence box of its words; verify/coverage.js (DC) takes “if that test is failed, that unit is not eligible to …” as the test’s other outcome, not a condition, and a foe box’s “select one enemy … unit within N inches” as which unit, not a range condition. app.html ruleFor: the fallback above (decision admech|forgepact-build). verify/helpers.js: the army rules of a catalogued faction no list has are items (army “catalog”): Doctrina Imperatives' sumAtk (round 2, to check), its sumDef and sumOv and Strategic Commander's sumOv (approved before ee70581, the same text; listed here for the review as the coordinator asked); for the other factions, 8 new items (Imperial Knights' Code Chivalric 3, Chaos Knights' Harbingers of Dread 4, Thousand Sons' Cabal of Sorcerers 1) in verify/review/todo-army-rules.json; Chaos Space Marines' Dark Pacts was approved already. builder.js: a weapon ability a rule or wargear gives a unit's weapons (markRules) is put on its Rules line with that rule as why, single and attached units (the owner's rule, “all it carries”): the imported Rangers get Ignores Cover (import-test 7b' holds it); build-parity: the 15 built lists byte for byte, no other list changes; docs/tables.md says so."
+ },
+ {
+  "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
+  "where": "round 5, result-admech-2 (8b9d7a0) admech-1221|animus-damper",
+  "change": "The Necrons’ Animus Damper (Pantheon of Woe, a|1bp1g6n), the same wrong side as Lord of Machines: GW “Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit visible to the bearer. That unit must take a Leadership test. Until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll and, if that Leadership test was failed, subtract 1 from the Wound roll as well.” verify/effects-extract.js reads it on the defence side as the enemy unit’s attacks (foe): d hitMinus 1, and the failed test’s −1 to the Wound roll as its own box with the condition “if that Leadership test was failed” (the “, and, if” clause rule); the Lord of Machines rule widened only to its wording: a sentence “Until the end of the phase, each time a model in that unit makes an attack …” whose sentence before is “That unit must take a Leadership test.” and the one before that selects an enemy unit. Not counted until reader 2 confirms it. Its summary, the same words, is now a sumDef, no sumAtk (verify/sources/hand/catalog-necrons.json, verify/sources/catalog/necrons.json, data.js): “Once per turn, start of your opponent’s Shooting phase: one visible enemy VEHICLE takes a Leadership test; its attacks get −1 to Hit rolls this phase (also −1 to Wound rolls if failed)”. No other box changed (a|1bp1g6n only, against 9c48d14)."
+ }
+]

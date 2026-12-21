@@ -147,6 +147,9 @@ for(const [key, src] of S){
     if(ncQ.some(q => q.includes(n.slice(0, 40)))) continue;
     if(/\bselect one (?:visible )?enemy unit\b/.test(E.norm(u.prevS || '')) && /\b(?:models in that unit|that unit's)\b/.test(n) && !/\btargets? that (?:enemy )?unit\b/.test(n)) continue;
     if(X.enemyLeadThat(u, n)) continue;   // (a bullet about the attacks of the enemy unit its line names: the defence side)
+    // (a sentence reader 1 holds as an enemy unit's attacks made worse, a defence box of its words with foe: the defence side, "That unit must
+    // take a Leadership test: if that test is passed, …, each time a model in that unit makes an attack, subtract 1 from the Hit roll" (Lord of Machines))
+    if((o.d || []).some(b => b.foe && E.norm(b.quote) === n)) continue;
     for(const [id, p] of X.findFx(n).fx) if(!(src.type === 'core' && src.wkw && E.FX[id] && E.FX[id].label(p) === '[' + src.wkw + ']') && !have.includes(id + ':' + p) && !have.some(h => h.startsWith(id + ':'))) fail('G4', key + ' ' + src.name, id + ' ' + p + ' in “' + u.s.slice(0, 90) + '” is in no box');
   }
 }
@@ -198,6 +201,15 @@ function targetNeeds(s){
     const spans = [...m[1].matchAll(/\*\*([^*]+)\*\*/g)].map(x => x[1]);
     r = { how:'explicit', needs:{ all:[], any:spans.map(x => spanKw(x)).map(ks => ks.length === 1 ? ks[0] : null), none:[] }, reasons:[{ rule:'closed: one bold run each', match:m[0] }] };
     if(r.needs.any.some(x => !x)) r = { how:'none', reasons:[{ rule:'unparsed', match:first }] };
+  }
+  // "Up to two **SICARIAN** units from your army, or one **SKITARII INFANTRY** or **SKITARII MOUNTED** unit from your army." (Programmed
+  // Withdrawal): two alternatives, each read alone as a TARGET of its own; the union is the second where every datasheet of the database the
+  // first selects the second selects too (every SICARIAN datasheet is SKITARII INFANTRY), else not read
+  if(r.how === 'none' && (m = /^Up to (?:two|three) (.+?) units from your army, or one (.+?) unit from your army\.$/.exec(first))){
+    const one = x => targetNeeds({ target:'One ' + x + ' unit from your army.' }), A = one(m[1]), B2 = one(m[2]);
+    const meets = (n, kw) => { const has = k => kw.some(x => x.toLowerCase() === String(k).toLowerCase()); return (n.all || []).every(has) && (!(n.any || []).length || n.any.some(has)) && !(n.none || []).some(has); };
+    const rows = Object.values(D.datasheets || {}).map(x => x.kw || []), within = A.how !== 'none' && B2.how !== 'none' && rows.some(kw => meets(A.needs, kw)) && rows.every(kw => !meets(A.needs, kw) || meets(B2.needs, kw));
+    r = within ? { how:'explicit', needs:B2.needs, reasons:[{ rule:'closed: alternatives, the first within the second by every datasheet', match:first }] } : { how:'none', reasons:[{ rule:'unparsed', match:first }] };
   }
   // "That enemy unit." (Avenge the Masters!: the enemy unit that destroyed yours): a TARGET that names no unit of yours, so no needs
   // (the stratagem is for any unit of the army; its WHEN says which of yours sets it off)

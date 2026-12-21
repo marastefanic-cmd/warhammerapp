@@ -1,0 +1,233 @@
+[
+ {
+  "key": "c2f3ec83a42d77f3",
+  "where": "ability-sumAtk · catalog · adeptus-mechanicus/hastarii-fusiliers · Monocular Targeting Helms",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Monocular Targeting Helms): “Each time a model in this unit makes an attack with a neutron fusil against a MONSTER or VEHICLE unit, that attack has the [IGNORES COVER] ability.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. My fix of b44a4b8c8a66e427, word for word. Drawn on the Hastarii Fusiliers as “vs MONSTER or VEHICLE units: neutron fusil gains [IGNORES COVER]” (app code run in node, catalog:adeptus-mechanicus lists), so it no longer reads as the phosphor blaster’s too.",
+  "text": {
+   "sumAtk": "vs MONSTER or VEHICLE units: neutron fusil gains [IGNORES COVER]"
+  }
+ },
+ {
+  "key": "6e41fb8726088287",
+  "where": "ability-sumAtk · catalog · adeptus-mechanicus/pteraxii-sterylizors · Searing Conflagration",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Searing Conflagration): “Each time a model in this unit makes an attack with a phosphor torch that targets an enemy unit within range of an objective marker, re-roll a Wound roll of 1. If this unit is also within 6\" of one or more friendly ADEPTUS MECHANICUS BATTLELINE units, each time such an attack targets such a unit, you can re-roll the Wound roll instead.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. My fix of de35f992defc4a4a, word for word; drawn on the Pteraxii Sterylizors naming the phosphor torch (app code run in node).",
+  "text": {
+   "sumAtk": "phosphor torch vs an enemy unit within range of an objective marker: re-roll Wound rolls of 1 (re-roll Wound rolls if this unit is also within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)"
+  }
+ },
+ {
+  "key": "70d0757da5e763bf",
+  "where": "enhancement-sumDef · Cohort Cybernetica · Lord of Machines",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Lord of Machines): “TECH-PRIEST model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit within 12\" of and visible to the bearer. That unit must take a Leadership test: if that test is passed, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll; if that test is failed, that unit is not eligible to shoot this phase.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The words of my fix, placed now as the box is: a|1f4q0h3 is a defence box with foe (hitMinus 1 on “if that test is passed”, the failed test’s “not eligible to shoot” a dnc), not counted (AGREE d:[0]), and the program draws it as a “Granted by: <bearer> (enhancement)” When-targeted line on every unit of the list (seen on the Skitarii Rangers and every Datasmith of catalog:adeptus-mechanicus:cohort-cybernetica). That is the right side: the −1 is to the enemy VEHICLE unit’s attacks, whichever of your units it shoots. With the foe box unconfirmed, dropping the sumFoe (9c48d14) is right: a sumFoe line would need a counted foe box to be placed.",
+  "text": {
+   "sumDef": "Once per turn, at the start of your opponent’s Shooting phase: one enemy VEHICLE unit within 12\" of and visible to the bearer takes a Leadership test; if passed, −1 to its Hit rolls this phase; if failed, it is not eligible to shoot this phase"
+  }
+ },
+ {
+  "key": "24706a3b3190234b",
+  "where": "strat-gist · Adeptus Mechanicus · Data-Psalm Conclave · Verse of Vengeance",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Verse of Vengeance): “WHEN: Fight phase, just after an enemy unit has selected its targets. TARGET: One CULT MECHANICUS unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time a CULT MECHANICUS model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. My fix of 0bd229269c647015, word for word: the D6 roll to stay, when it fights, then removed.",
+  "text": {
+   "gist": "a CULT MECHANICUS unit the attacking unit targeted: each time a CULT MECHANICUS model of it that has not fought this phase is destroyed, on a D6 roll of 4+ it is not removed: it can fight after the attacking unit has finished its attacks, then is removed"
+  }
+ },
+ {
+  "key": "432ebc2dde7ae73a",
+  "where": "rule-sumAtk · Adeptus Mechanicus army rule · Doctrina Imperatives",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Doctrina Imperatives): “At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below. Protector Imperative: - Ranged weapons equipped by models in this unit have the [HEAVY] ability. - Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1. - Each time a melee attack targets this unit, if this unit has the BATTLELINE keyword and/or it is within 6\" of one or more friendly ADEPTUS MECHANICUS BATTLELINE …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. My fix of admech-1221|round2, word for word: [HEAVY] and +1 BS named as ranged, [ASSAULT] ranged, +1 WS melee, +1 AP for any attack with its BATTLELINE condition. One plain line (box b agree class B), drawn under both kinds of weapon, now correct under each.",
+  "text": {
+   "sumAtk": "If Protector Imperative is active: ranged weapons gain [HEAVY] and +1 BS; if Conqueror Imperative is active: ranged weapons gain [ASSAULT], melee weapons +1 WS, and if BATTLELINE or within 6\" of one: +1 AP"
+  }
+ },
+ {
+  "key": "81bce240ff924f83",
+  "where": "rule-sumOv · Adeptus Mechanicus army rule · Strategic Commander",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Strategic Commander): “At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Approved before ee70581 with this text; the 9 Dec pack’s red ARMY RULES addition (Rules Updates, p17) is its text.",
+  "text": {
+   "sumOv": "Start of each round, if a model with this ability is your WARLORD: +1CP"
+  }
+ },
+ {
+  "key": "fb1fd0463c8580b8",
+  "where": "rule-sumDef · Adeptus Mechanicus army rule · Doctrina Imperatives",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Doctrina Imperatives): “At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below. Protector Imperative: - Ranged weapons equipped by models in this unit have the [HEAVY] ability. - Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1. - Each time a melee attack targets this unit, if this unit has the BATTLELINE keyword and/or it is within 6\" of one or more friendly ADEPTUS MECHANICUS BATTLELINE …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The Protector Imperative’s defence bullet with its BATTLELINE/6\" condition and “melee”; the option frame is the program’s (its d box is agreed, so it is drawn with its option). Approved before ee70581 with this text.",
+  "text": {
+   "sumDef": "Protector Imperative ⇒ If Protector Imperative is active, BATTLELINE or within 6\" of one: −1 to Hit rolls vs melee"
+  }
+ },
+ {
+  "key": "c5e7d55750092360",
+  "where": "rule-sumOv · Adeptus Mechanicus army rule · Doctrina Imperatives",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Doctrina Imperatives): “At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below. Protector Imperative: - Ranged weapons equipped by models in this unit have the [HEAVY] ability. - Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1. - Each time a melee attack targets this unit, if this unit has the BATTLELINE keyword and/or it is within 6\" of one or more friendly ADEPTUS MECHANICUS BATTLELINE …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The choice and its two names; “you can” and “for your army” are fine print. Approved before ee70581 with this text.",
+  "text": {
+   "sumOv": "Pick one at the start of each round: Protector Imperative; Conqueror Imperative"
+  }
+ },
+ {
+  "key": "f8031809c36109f2",
+  "where": "rule-sumAtk · Imperial Knights army rule · Code Chivalric",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Code Chivalric): “If your Army Faction is IMPERIAL KNIGHTS, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below. To determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed. To determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The owner’s own approved example (docs/summaries.md rounds 5-6: “Each time this model shoots or fights: re-roll one Hit roll and one Wound roll”, rule 19 for the Quality’s number and name).",
+  "text": {
+   "sumAtk": "Quality 1–2 ⇒ If your Quality is 1–2 (martial valour), each time this model shoots or fights: re-roll one Hit roll and one Wound roll"
+  }
+ },
+ {
+  "key": "b4e20a97c74cb6ad",
+  "where": "rule-sumSt · Imperial Knights army rule · Code Chivalric",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Code Chivalric): “If your Army Faction is IMPERIAL KNIGHTS, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below. To determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed. To determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Both stat Qualities with their numbers and names (rule 19); +2\" Move, +1 Advance and Charge, +2 OC, Leadership improved by 1, as GW.",
+  "text": {
+   "sumSt": "If your Quality is 3–4 (eager for the challenge): +2\" Move, +1 to Advance and Charge rolls; if 5–6 (legacy unsullied): +2 OC, Leadership improved by 1"
+  }
+ },
+ {
+  "key": "2b525ed34d53d7fb",
+  "where": "rule-sumOv · Imperial Knights army rule · Code Chivalric",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Code Chivalric): “If your Army Faction is IMPERIAL KNIGHTS, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below. To determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed. To determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The Oath’s steps and the CP: GW “1CP, or 2CP if you randomly selected your Deed and/or Quality” as “+1CP (2CP if rolled)”; the Army Faction condition is the list’s.",
+  "text": {
+   "sumOv": "Pick or roll a Deed and a Quality at Read Mission Objectives; Deed done: Honoured, +1CP (2CP if rolled)"
+  }
+ },
+ {
+  "key": "cb27fd825f77e77e",
+  "where": "rule-sumAtk · Chaos Knights army rule · Harbingers of Dread",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Harbingers of Dread): “If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right. Any Dread abilities that have been selected are active for your army until the end of the battle. …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Doom: +1 to Wound rolls vs a Battle-shocked target, its option named (rule 18).",
+  "text": {
+   "sumAtk": "Doom ⇒ If Doom is active: +1 to Wound rolls vs Battle-shocked targets"
+  }
+ },
+ {
+  "key": "765865ff522d8dbc",
+  "where": "rule-sumDef · Chaos Knights army rule · Harbingers of Dread",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Harbingers of Dread): “If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right. Any Dread abilities that have been selected are active for your army until the end of the battle. …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Darkness: GW “friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot”, in your opponent’s Shooting phase, kept.",
+  "text": {
+   "sumDef": "If Darkness is active, in your opponent’s Shooting phase: Stealth vs an enemy unit shooting from more than 12\" away"
+  }
+ },
+ {
+  "key": "82dbef5d5bd447d1",
+  "where": "rule-sumOv · Chaos Knights army rule · Harbingers of Dread",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Harbingers of Dread): “If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right. Any Dread abilities that have been selected are active for your army until the end of the battle. …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The rounds are the 9 Dec text’s (“first, second and fourth battle rounds”, re-rolling duplicates); Despair given as its current words (a battle-shock roll, no more −1 Ld); the other Dreads named, as the Overview line result-ui-a approved (key 5ec3a0057440db40) — Doom and Darkness have their own lines.",
+  "text": {
+   "sumOv": "Deathly Terror from the start; pick one more Dread ability (or roll two, re-rolling duplicates) at the start of rounds 1, 2 and 4: Despair (your Command phase: an enemy unit within 12\" of your CHARACTER makes a Battle-shock roll); Doom; Darkness; Dismay; Delirium; Dominion"
+  }
+ },
+ {
+  "key": "64f4563d8d8bbd09",
+  "where": "rule-sumFoe · Chaos Knights army rule · Harbingers of Dread",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Harbingers of Dread): “If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability has Dread abilities, depending which are active for your army (see right). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 on the right. Any Dread abilities that have been selected are active for your army until the end of the battle. …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Deathly Terror as GW: within 9\", Leadership worsened by 1; the old “(−1 more if Despair is active)” rightly gone with Despair’s new words.",
+  "text": {
+   "sumFoe": "Deathly Terror: enemies within 9\": −1 Ld"
+  }
+ },
+ {
+  "key": "12621c7789b9c86d",
+  "where": "rule-sumAtk · Thousand Sons army rule · Cabal of Sorcerers",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Cabal of Sorcerers): “If your Army Faction is THOUSAND SONS, at the start of your Shooting phase, one or more models from your army with this ability can attempt Rituals from those listed below. To do so, select one model from your army with this ability that has not yet attempted a Ritual this turn and select one Ritual no model from your army has attempted to manifest this turn, then take a Psychic test for that model by following the sequence below. Psychic Test Sequence - Roll 2D6 - Channel the Warp (Optional) - Then, if one or more doubles or triples were rolled during this test, that model’s unit suffers D3 mortal wounds. - If that model is not destroyed, the …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows. One line per named Ritual that changes attacks (rule 22), each with its Warp Charge and its better result (Destiny’s Ruin re-roll Hit rolls of 1, all on 10+; Twist of Fate +1 AP, +2 on 12+), vs the unit picked.",
+  "text": {
+   "sumAtk": "Destiny’s Ruin ⇒ If Destiny’s Ruin is manifested (5): re-roll Hit rolls of 1 vs the enemy unit picked (all Hit rolls on 10+)\nTwist of Fate ⇒ If Twist of Fate is manifested (9): +1 AP vs the enemy unit picked (+2 on 12+)"
+  }
+ },
+ {
+  "key": "admech|forgepact-build",
+  "where": "Imperial Knights · Questor Forgepact · Mechanicus Allies: built, not refused",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "My better decision, taken: app.html ruleFor (af5c4b4) now, after the list’s own faction and the glossary, opens the army rule of a faction one of the list’s units has by its “Faction: <name>” keyword, with GW’s text and src “<faction> army rule”; Strategic Commander still resolves to Imperial Knights’ own first. Nothing is placed by it: ARMIES, BUILD_INDEX, BOXES of Imperial Knights unchanged (data.js diff 312e384 → 9c48d14), the gate’s lines, render and build-parity steps pass. The rest of the decision as in result-admech."
+ },
+ {
+  "key": "admech-1221|round3-summaries",
+  "where": "round 3 summaries (af5c4b4, 9c48d14)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "All five as my fixes said (helpers c2f3ec83a42d77f3, 6e41fb8726088287, 70d0757da5e763bf, 24706a3b3190234b, 432ebc2dde7ae73a), checked in data.js and drawn in the app code run in node. The round-4 removal of Lord of Machines’ sumFoe is right (an enemy line needs a counted foe box)."
+ },
+ {
+  "key": "admech-1221|round3-boxes",
+  "where": "verify/effects-extract.js, BOXES a|1f4q0h3, r|1e6sg18, s|pxk015, a|1dw0mdq",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "BOXES 312e384 → 9c48d14: 0 added, 0 removed, exactly four changed (a|1dw0mdq, a|1f4q0h3, r|1e6sg18, s|pxk015); AGREE.boxes: r|1e6sg18 d [0,0] → [\"A\",\"A\"], a|1f4q0h3 new d:[0], nothing else; DATASHEETS changed only the two AdMech rows of the summaries (Hastarii Fusiliers, Pteraxii Sterylizors); ARMIES, NR_IDS, BUILD_INDEX, CHECKLIST identical. Lord of Machines: the rule is narrow (a sentence opening “that unit must take a leadership test: if that test is passed, … each time a model in that unit makes an attack” after a sentence that selects an enemy unit): d hitMinus 1 on oncePerTurn and “if that test is passed”, foe, kind ranged (the opponent’s Shooting phase, until its end), the failed test’s clause a dnc, GW’s words split at GW’s semicolon. War-Form Mantles: ownPart cuts the text at the line ending “the following ability:”, so “you can use this ability” binds only the granted Baffling Data Screed; d[0] 4+ InSv and d[1] Feel No Pain 5+ now have on [] as GW (“Friendly TECH-PRIEST models have: - 4+ InSv. - Feel No Pain 5+.”), and reader 2 agrees (A, A). Vengeance of the Machine Cult: nc atk, the attack side, not counted. a|1dw0mdq: see admech-1221|dark-angels-standard."
+ },
+ {
+  "key": "admech-1221|dark-angels-standard",
+  "where": "Dark Angels · Standard of the Emperor Ascendant (BOXES a|1dw0mdq)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Correct against GW: Wahapedia dark-angels.txt lines 69-74, “ANCIENT model only. This model has: - +1 OC and Ld. - Feel No Pain 5+. - The following ability: Ancient Exhortation (Once per battle, per army): When this unit is selected to fight, you can use this ability. If you do, this unit’s melee attacks have +1 A until the end of the phase.” The Feel No Pain 5+ is had with no use; the d box now has on [] while the b box (+1 A) keeps oncePerBattle and used, as GW’s “If you do”. ownPart’s cut matches “- The following ability:” (the line ends “ability:”). AGREE stays d:[0] (not counted), no list holds it, and its summary “This model: Feel No Pain 5+” already said it unconditionally."
+ },
+ {
+  "key": "admech-1221|gate-readers",
+  "where": "verify/evidence.js G4, verify/coverage.js DC",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Both are narrow and change no box (they only read): coverage’s two skips need “if that test is failed” followed by “that unit is not eligible to”, and a foe box’s “select one … enemy … unit” before its range; evidence G4 skips a sentence only where a defence box with foe holds exactly that quote. The G4 skip is wider than Lord of Machines (any foe defence box’s own sentence), but such a box’s effects are held by verify/defence.js (D1-D8) instead; it passes."
+ },
+ {
+  "key": "admech-1221|rules-line",
+  "where": "builder.js Rules line, docs/tables.md",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "markRules are added (single parts: extra; attached units: ruleList), with the marking rule as the why. Imported purge-goes-the-foe: Rangers [\"Scouts 6\"\",\"Doctrina Imperatives\",\"Devastating Wounds\",\"Anti\",\"Rapid Fire\",\"Hazardous\",\"Heavy\",\"Precision\",\"Ignores Cover\"] (run myself), import-test 7b' holds it. No other list changes: build-parity 15 built byte for byte, ARMIES of data.js identical. docs/tables.md says the owner’s “all it carries”."
+ },
+ {
+  "key": "admech-1221|helpers-army-rules-2",
+  "where": "verify/helpers.js, verify/review/todo-army-rules.json",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "items() now adds rule-* items for the armyRules of every faction no list of the owner’s has (army \"catalog\"): the four AdMech items in todo-admech.json and eight others (Imperial Knights 3, Chaos Knights 4, Thousand Sons 1), all judged above. Factions with a list keep theirs under the list."
+ },
+ {
+  "key": "admech-1221|animus-damper",
+  "where": "Necrons · Pantheon of Woe · Animus Damper (BOXES a|1bp1g6n; data.js line 2923)",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "Asked: is it never silently wrong as is? Yes as to numbers: its box is \"a|1bp1g6n\":{\"nc\":[{\"quote\":\"Until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll and, if that Leadership test was failed, subtract 1 from the Wound roll as well.\",\"why\":\"its words are read by no catalogue effect\",\"atk\":true}]}, not counted, and its sumAtk names the enemy (“one visible enemy VEHICLE takes a Leadership test; its attacks get −1 to Hit rolls this phase (also −1 to Wound rolls if failed)”), so no value is changed and the words are GW’s effect. But it is the same wrong side as Lord of Machines: GW (“Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit visible to the bearer. That unit must take a Leadership test. Until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll …”) makes the enemy’s attacks worse, yet atk draws it under the C’tan’s own weapons and on no unit’s When targeted, where the attacked unit’s sheet would show it. No built-in list has it (only an import of the catalogue). Fix as Lord of Machines, its own wording read (a Leadership test sentence, then “Until the end of the phase, each time a model in that unit makes an attack …”).",
+  "fix": "a|1bp1g6n: the enemy unit’s attacks on the defence side (foe d hitMinus 1; the failed test’s −1 Wound as its own clause), its summary a sumDef in the same words, no sumAtk"
+ },
+ {
+  "key": "admech-1221|fixes-resolved",
+  "where": "result-admech’s 12 fixes",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Each resolved: b44a4b8c8a66e427: Monocular Targeting Helms names the neutron fusil (c2f3ec83a42d77f3); de35f992defc4a4a: Searing Conflagration names the phosphor torch (6e41fb8726088287); 51484fb03ca013c6: Lord of Machines: When-targeted line on every unit (70d0757da5e763bf); I proposed sumFoe, the sumDef placement on the foe defence box is better; 0bd229269c647015: Verse of Vengeance gist (24706a3b3190234b); admech|forgepact-build: ruleFor fallback; admech-1221|admech-faction: Lord of Machines has no sumAtk; admech-1221|round2: Doctrina sumAtk names the weapons (432ebc2dde7ae73a); admech-1221|lord-of-machines-side: a|1f4q0h3 foe defence box, failed test dnc; admech-1221|war-form-used: r|1e6sg18 on [], reader 2 agrees (A, A), counted; admech-1221|helpers-army-rules: helpers.js items, todo-army-rules.json; admech-1221|vengeance-side: s|pxk015 nc atk; admech-1221|rangers-rules-line: Rangers get Ignores Cover, why Omnispex. (Helper fixes cannot be auto-approved by approve.js where the key or kind changed; their new keys are approved above.)"
+ },
+ {
+  "key": "admech-1221|gate-2",
+  "where": "Gate at 9c48d14",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "node verify/run.js at 9c48d14 (no --accept): 29 of 31 steps PASS, among them evidence, lines, defence, agree, derive, marks, catalog, texts, keywords, words, import (472 checks, 0 failures), reimport, derived, screens at 390px and 320px, build-parity (15 built byte for byte, 0 differ). FAIL snapshots (healybois.txt changed, u-w0t-m8.txt new: this worktree’s verify/snapshots predate the release branch) and FAIL helpers (243 to check: todo-necrons-2’s 139, todo-admech’s 96, todo-army-rules’ 8). Snapshot sha256 (verify/out/snapshots, VERSION 2026-12-20.1): healybois 536cf5dc32749ffc2e8b49f9c1245b9a29f38aacc3232b5f8f08e7d8af0ef3aa, norns-go-choo-choo 86df8d78b2dc158e9bdc27809fe7d2c89b656f81f233e17de3a2559859ff8388, solar-dreads dc0458a1af27e42a583bcdf11b93a5e3392c21b8a90aa0e34f2ee88003f475dd, u-w0t-m8 28a75d6407b1c98febfde291af680c78893707fb8fbdd8fa8d7892a6dec4bc46, matching the builder’s. Generated files restored."
+ }
+]
