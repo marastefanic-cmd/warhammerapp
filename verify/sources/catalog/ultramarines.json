@@ -690,10 +690,11 @@
      "D": "3",
      "kw": [
       "TWIN-LINKED"
-     ]
+     ],
+     "group": "Gauntlets of Ultramar"
     },
     {
-     "name": "Overhead Smash",
+     "name": "Gauntlets of Ultramar (Overhead Smash)",
      "group": "Gauntlets of Ultramar",
      "range": "Melee",
      "A": "1",
@@ -1636,7 +1637,7 @@
    ],
    "melee": [
     {
-     "name": "Emperor’s Sword",
+     "name": "The Emperor's Sword",
      "range": "Melee",
      "A": "10",
      "WS": "2+",
@@ -1734,7 +1735,7 @@
      "on": "Roboute Guilliman",
      "choices": [
       {
-       "name": "Emperor’s Sword"
+       "name": "The Emperor's Sword"
       },
       {
        "name": "Hand of Dominion"
@@ -1750,7 +1751,7 @@
        "Roboute Guilliman"
       ],
       "default": [
-       "Emperor’s Sword",
+       "The Emperor's Sword",
        "Hand of Dominion"
       ]
      }
@@ -2094,7 +2095,7 @@
    ],
    "ranged": [
     {
-     "name": "Absolvor Bolt Pistol",
+     "name": "Absolvor bolt pistol",
      "range": "18\"",
      "A": "1",
      "BS": "3+",
@@ -2180,7 +2181,7 @@
      "on": "Apothecary",
      "choices": [
       {
-       "name": "Absolvor Bolt Pistol"
+       "name": "Absolvor bolt pistol"
       },
       {
        "name": "Reductor Pistol"
@@ -2199,7 +2200,7 @@
        "Apothecary"
       ],
       "default": [
-       "Absolvor Bolt Pistol",
+       "Absolvor bolt pistol",
        "Reductor Pistol",
        "Servo-armature"
       ]
@@ -4356,7 +4357,7 @@
    "role": "Character",
    "stats": [
     {
-     "name": "Librarian in Phobos Armour",
+     "name": "Librarian in Phobos Armor",
      "M": "8\"",
      "T": "4",
      "Sv": "3+",
@@ -4411,7 +4412,7 @@
    ],
    "melee": [
     {
-     "name": "Force Weapon",
+     "name": "Force weapon [Psychic]",
      "range": "Melee",
      "A": "4",
      "WS": "3+",
@@ -4517,7 +4518,7 @@
        "name": "Bolt Pistol"
       },
       {
-       "name": "Force Weapon"
+       "name": "Force weapon [Psychic]"
       },
       {
        "name": "Smite"
@@ -4534,7 +4535,7 @@
       ],
       "default": [
        "Bolt Pistol",
-       "Force Weapon",
+       "Force weapon [Psychic]",
        "Smite"
       ]
      }
@@ -6357,7 +6358,7 @@
      "base": "40mm"
     },
     {
-     "name": "Heavy Intercessor",
+     "name": "Heavy intercessor Squad",
      "M": "5\"",
      "T": "6",
      "Sv": "3+",
@@ -6629,7 +6630,7 @@
      "base": "32mm"
     },
     {
-     "name": "Intercessor",
+     "name": "Intercessor Squad",
      "M": "6\"",
      "T": "5",
      "Sv": "3+",
@@ -6642,7 +6643,7 @@
    ],
    "ranged": [
     {
-     "name": "Bolt Pistol",
+     "name": "Bolt pistol",
      "range": "12\"",
      "A": "1",
      "BS": "3+",
@@ -6770,7 +6771,7 @@
      "kw": []
     },
     {
-     "name": "Power Fist",
+     "name": "Power fist",
      "range": "Melee",
      "A": "3",
      "WS": "3+",
@@ -6869,7 +6870,7 @@
      "on": "Intercessor Sergeant",
      "choices": [
       {
-       "name": "Bolt Pistol"
+       "name": "Bolt pistol"
       },
       {
        "name": "Bolt Rifle"
@@ -6881,7 +6882,7 @@
        "name": "Chainsword"
       },
       {
-       "name": "Power Fist"
+       "name": "Power fist"
       },
       {
        "name": "Power Weapon"
@@ -6901,7 +6902,7 @@
      "on": "Intercessor",
      "choices": [
       {
-       "name": "Bolt Pistol"
+       "name": "Bolt pistol"
       },
       {
        "name": "Bolt Rifle"
@@ -6923,7 +6924,7 @@
        "Intercessor Sergeant"
       ],
       "default": [
-       "Bolt Pistol",
+       "Bolt pistol",
        "Bolt Rifle",
        "Knives and Fists"
       ]
@@ -6934,7 +6935,7 @@
        "Intercessor"
       ],
       "default": [
-       "Bolt Pistol",
+       "Bolt pistol",
        "Bolt Rifle",
        "Knives and Fists"
       ]
@@ -6953,7 +6954,7 @@
         "Chainsword"
        ],
        [
-        "Power Fist"
+        "Power fist"
        ],
        [
         "Power Weapon"
@@ -9000,7 +9001,7 @@
      "base": "32mm"
     },
     {
-     "name": "Assault Intercessor with Jump Pack",
+     "name": "Assault Intercessors with Jump Packs",
      "M": "12\"",
      "T": "5",
      "Sv": "3+",
@@ -9038,8 +9039,8 @@
      ]
     },
     {
-     "name": "Standard",
-     "group": "Plasma Pistol",
+     "name": "Plasma pistol (Standard)",
+     "group": "Plasma pistol",
      "range": "12\"",
      "A": "1",
      "BS": "3+",
@@ -9051,8 +9052,8 @@
      ]
     },
     {
-     "name": "Supercharge",
-     "group": "Plasma Pistol",
+     "name": "Plasma pistol (Supercharge)",
+     "group": "Plasma pistol",
      "range": "12\"",
      "A": "1",
      "BS": "3+",
@@ -9077,7 +9078,7 @@
      "kw": []
     },
     {
-     "name": "Power Fist",
+     "name": "Power fist",
      "range": "Melee",
      "A": "3",
      "WS": "3+",
@@ -9178,10 +9179,10 @@
        "name": "Hand Flamer"
       },
       {
-       "name": "Plasma Pistol"
+       "name": "Plasma pistol"
       },
       {
-       "name": "Power Fist"
+       "name": "Power fist"
       },
       {
        "name": "Power Weapon"
@@ -9198,7 +9199,7 @@
        "name": "Heavy Bolt Pistol"
       },
       {
-       "name": "Plasma Pistol"
+       "name": "Plasma pistol"
       }
      ]
     }
@@ -9239,7 +9240,7 @@
         "Hand Flamer"
        ],
        [
-        "Plasma Pistol"
+        "Plasma pistol"
        ]
       ],
       "limit": {
@@ -9257,7 +9258,7 @@
       ],
       "to": [
        [
-        "Power Fist"
+        "Power fist"
        ],
        [
         "Power Weapon"
@@ -9278,7 +9279,7 @@
       ],
       "to": [
        [
-        "Plasma Pistol"
+        "Plasma pistol"
        ]
       ],
       "limit": {
@@ -9376,7 +9377,7 @@
    ],
    "melee": [
     {
-     "name": "Master-crafted Power Sword",
+     "name": "Master-crafted power weapon",
      "range": "Melee",
      "A": "4",
      "WS": "3+",
@@ -9474,7 +9475,7 @@
        "name": "Heavy Bolt Pistol"
       },
       {
-       "name": "Master-crafted Power Sword"
+       "name": "Master-crafted power weapon"
       },
       {
        "name": "Neo-volkite Pistol"
@@ -9491,7 +9492,7 @@
        "name": "Heavy Bolt Pistol"
       },
       {
-       "name": "Master-crafted Power Sword"
+       "name": "Master-crafted power weapon"
       }
      ]
     },
@@ -9502,7 +9503,7 @@
        "name": "Heavy Bolt Pistol"
       },
       {
-       "name": "Master-crafted Power Sword"
+       "name": "Master-crafted power weapon"
       }
      ]
     }
@@ -9516,7 +9517,7 @@
       ],
       "default": [
        "Heavy Bolt Pistol",
-       "Master-crafted Power Sword"
+       "Master-crafted power weapon"
       ]
      },
      {
@@ -9527,7 +9528,7 @@
       ],
       "default": [
        "Heavy Bolt Pistol",
-       "Master-crafted Power Sword"
+       "Master-crafted power weapon"
       ]
      }
     ],
@@ -11025,7 +11026,7 @@
    "role": "Infantry",
    "stats": [
     {
-     "name": "Eradicator",
+     "name": "Eradicator Squad",
      "M": "5\"",
      "T": "6",
      "Sv": "3+",
@@ -11049,7 +11050,7 @@
    ],
    "ranged": [
     {
-     "name": "Bolt Pistol",
+     "name": "Bolt pistol",
      "range": "12\"",
      "A": "1",
      "BS": "3+",
@@ -11062,7 +11063,7 @@
     },
     {
      "name": "Melta Rifle",
-     "group": "Melta Rifle",
+     "group": "Melta rifle",
      "range": "18\"",
      "A": "1",
      "BS": "3+",
@@ -11074,8 +11075,8 @@
      ]
     },
     {
-     "name": "Hunter",
-     "group": "Melta Rifle",
+     "name": "Melta Rifle HUNTER:Monster/Vehicle",
+     "group": "Melta rifle",
      "hunter": true,
      "range": "18\"",
      "A": "1",
@@ -11101,7 +11102,7 @@
      ]
     },
     {
-     "name": "Hunter",
+     "name": "Multi-melta HUNTER:Monster/Vehicle",
      "group": "Multi-melta",
      "hunter": true,
      "range": "18\"",
@@ -11208,13 +11209,13 @@
      "on": "Eradicator Sergeant",
      "choices": [
       {
-       "name": "Bolt Pistol"
+       "name": "Bolt pistol"
       },
       {
        "name": "Ceramite Fists"
       },
       {
-       "name": "Melta Rifle"
+       "name": "Melta rifle"
       }
      ]
     },
@@ -11222,13 +11223,13 @@
      "on": "Eradicator",
      "choices": [
       {
-       "name": "Bolt Pistol"
+       "name": "Bolt pistol"
       },
       {
        "name": "Ceramite Fists"
       },
       {
-       "name": "Melta Rifle"
+       "name": "Melta rifle"
       },
       {
        "name": "Multi-melta"
@@ -11239,13 +11240,13 @@
      "on": "Eradicator with Multi-melta",
      "choices": [
       {
-       "name": "Bolt Pistol"
+       "name": "Bolt pistol"
       },
       {
        "name": "Ceramite Fists"
       },
       {
-       "name": "Melta Rifle"
+       "name": "Melta rifle"
       },
       {
        "name": "Multi-melta"
@@ -11261,9 +11262,9 @@
        "Eradicator Sergeant"
       ],
       "default": [
-       "Bolt Pistol",
+       "Bolt pistol",
        "Ceramite Fists",
-       "Melta Rifle"
+       "Melta rifle"
       ]
      },
      {
@@ -11273,9 +11274,9 @@
        "Eradicator with Multi-melta"
       ],
       "default": [
-       "Bolt Pistol",
+       "Bolt pistol",
        "Ceramite Fists",
-       "Melta Rifle"
+       "Melta rifle"
       ]
      }
     ],
@@ -11285,7 +11286,7 @@
        "Eradicator"
       ],
       "from": [
-       "Melta Rifle"
+       "Melta rifle"
       ],
       "to": [
        [
@@ -12526,7 +12527,7 @@
    ],
    "melee": [
     {
-     "name": "Hunter",
+     "name": "Hunter: Monster/Vehicle",
      "group": "Chainfist",
      "hunter": true,
      "range": "Melee",
@@ -16233,7 +16234,7 @@
      "base": "32mm"
     },
     {
-     "name": "Reiver",
+     "name": "Reiver Squad",
      "M": "8\"",
      "T": "4",
      "Sv": "3+",
@@ -16506,7 +16507,7 @@
    "role": "Infantry",
    "stats": [
     {
-     "name": "Scout",
+     "name": "Scout Squad",
      "M": "6\"",
      "T": "4",
      "Sv": "4+",
@@ -16530,7 +16531,7 @@
    ],
    "ranged": [
     {
-     "name": "Bolt Pistol",
+     "name": "Bolt pistol",
      "range": "12\"",
      "A": "1",
      "BS": "3+",
@@ -16705,7 +16706,7 @@
        "name": "Boltgun"
       },
       {
-       "name": "Bolt Pistol"
+       "name": "Bolt pistol"
       },
       {
        "name": "Combat Knife"
@@ -16725,7 +16726,7 @@
        "name": "Boltgun"
       },
       {
-       "name": "Bolt Pistol"
+       "name": "Bolt pistol"
       },
       {
        "name": "Combat Knife"
@@ -16754,7 +16755,7 @@
       ],
       "default": [
        "Boltgun",
-       "Bolt Pistol",
+       "Bolt pistol",
        "Combat Knife"
       ]
      },
@@ -16765,7 +16766,7 @@
       ],
       "default": [
        "Boltgun",
-       "Bolt Pistol",
+       "Bolt pistol",
        "Combat Knife"
       ]
      }
@@ -22981,9 +22982,297 @@
    "page": "space-marines/Whirlwind"
   }
  ],
- "weaponNames": [],
+ "weaponNames": [
+  {
+   "unit": "roboute-guilliman",
+   "kind": "melee",
+   "app": "The Emperor's Sword",
+   "gw": "Emperor’s Sword",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "librarian-in-phobos-armour",
+   "kind": "melee",
+   "app": "Force weapon [Psychic]",
+   "gw": "Force Weapon",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "marneus-calgar",
+   "kind": "melee",
+   "app": "Gauntlets of Ultramar - Gauntlets of Ultramar",
+   "gw": "Gauntlets of Ultramar",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "marneus-calgar",
+   "kind": "melee",
+   "app": "Gauntlets of Ultramar - Gauntlets of Ultramar (Overhead Smash)",
+   "gw": "Gauntlets of Ultramar - Overhead Smash",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "bladeguard-veteran-squad",
+   "kind": "melee",
+   "app": "Master-crafted power weapon",
+   "gw": "Master-crafted Power Sword",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "eradicator-squad-with-melta-rifles",
+   "kind": "ranged",
+   "app": "Bolt pistol",
+   "gw": "Bolt Pistol",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "eradicator-squad-with-melta-rifles",
+   "kind": "ranged",
+   "app": "Melta rifle - Melta Rifle",
+   "gw": "Melta Rifle - Melta Rifle",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "eradicator-squad-with-melta-rifles",
+   "kind": "ranged",
+   "app": "Melta rifle - Melta Rifle HUNTER:Monster/Vehicle",
+   "gw": "Melta Rifle - Hunter",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "eradicator-squad-with-melta-rifles",
+   "kind": "ranged",
+   "app": "Multi-melta - Multi-melta HUNTER:Monster/Vehicle",
+   "gw": "Multi-melta - Hunter",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "deathwatch-terminator-squad",
+   "kind": "melee",
+   "app": "Chainfist - Hunter: Monster/Vehicle",
+   "gw": "Chainfist - Hunter",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "intercessor-squad",
+   "kind": "ranged",
+   "app": "Bolt pistol",
+   "gw": "Bolt Pistol",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "intercessor-squad",
+   "kind": "melee",
+   "app": "Power fist",
+   "gw": "Power Fist",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "assault-intercessors-with-jump-packs",
+   "kind": "ranged",
+   "app": "Plasma pistol - Plasma pistol (Standard)",
+   "gw": "Plasma Pistol - Standard",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "assault-intercessors-with-jump-packs",
+   "kind": "ranged",
+   "app": "Plasma pistol - Plasma pistol (Supercharge)",
+   "gw": "Plasma Pistol - Supercharge",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "assault-intercessors-with-jump-packs",
+   "kind": "melee",
+   "app": "Power fist",
+   "gw": "Power Fist",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "apothecary",
+   "kind": "ranged",
+   "app": "Absolvor bolt pistol",
+   "gw": "Absolvor Bolt Pistol",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  },
+  {
+   "unit": "scout-squad",
+   "kind": "ranged",
+   "app": "Bolt pistol",
+   "gw": "Bolt Pistol",
+   "file": "verify/sources/hand/catalog-ultramarines.json nrNames"
+  }
+ ],
  "packApplied": [],
  "handApplied": [
+  {
+   "id": "ultramarines/roboute-guilliman",
+   "field": "melee[Emperor’s Sword].name",
+   "app": "The Emperor's Sword",
+   "was": "Emperor’s Sword",
+   "why": "New Recruit’s “The Emperor's Sword” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A10 WS2+ S10 AP-3 D2, Cleave 2, Devastating Wounds), GW’s Emperor’s Sword with the same values and keywords"
+  },
+  {
+   "id": "ultramarines/librarian-in-phobos-armour",
+   "field": "melee[Force Weapon].name",
+   "app": "Force weapon [Psychic]",
+   "was": "Force Weapon",
+   "why": "New Recruit’s “Force weapon [Psychic]” and profile “Librarian in Phobos Armor” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A4 WS3+ S6 AP-2 D2, Psychic; M8\" T4 Sv3+ W4 Ld6+ OC1), GW’s Force Weapon and Librarian in Phobos Armour profiles with the same values and keywords"
+  },
+  {
+   "id": "ultramarines/librarian-in-phobos-armour",
+   "field": "stats[Librarian in Phobos Armour].name",
+   "app": "Librarian in Phobos Armor",
+   "was": "Librarian in Phobos Armour",
+   "why": "New Recruit’s “Force weapon [Psychic]” and profile “Librarian in Phobos Armor” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A4 WS3+ S6 AP-2 D2, Psychic; M8\" T4 Sv3+ W4 Ld6+ OC1), GW’s Force Weapon and Librarian in Phobos Armour profiles with the same values and keywords"
+  },
+  {
+   "id": "ultramarines/marneus-calgar",
+   "field": "melee[Gauntlets of Ultramar].name",
+   "app": "Gauntlets of Ultramar - Gauntlets of Ultramar",
+   "was": "Gauntlets of Ultramar",
+   "why": "New Recruit’s “➤ Gauntlets of Ultramar” and “➤ Gauntlets of Ultramar (Overhead Smash)”, one pick-one weapon (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A6 WS2+ S10 AP-3 D3 and A1 WS2+ S14 AP-3 D3+3, Twin-linked (and Extra Attacks), with Sustained Hits 1: non-Monster/Vehicle, which is the list’s Furious Assault on the attached Bladeguard Veteran Squad, not the weapon’s), GW’s Gauntlets of Ultramar melee profiles with the same values and keywords"
+  },
+  {
+   "id": "ultramarines/marneus-calgar",
+   "field": "melee[Gauntlets of Ultramar - Overhead Smash].name",
+   "app": "Gauntlets of Ultramar - Gauntlets of Ultramar (Overhead Smash)",
+   "was": "Gauntlets of Ultramar - Overhead Smash",
+   "why": "New Recruit’s “➤ Gauntlets of Ultramar” and “➤ Gauntlets of Ultramar (Overhead Smash)”, one pick-one weapon (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A6 WS2+ S10 AP-3 D3 and A1 WS2+ S14 AP-3 D3+3, Twin-linked (and Extra Attacks), with Sustained Hits 1: non-Monster/Vehicle, which is the list’s Furious Assault on the attached Bladeguard Veteran Squad, not the weapon’s), GW’s Gauntlets of Ultramar melee profiles with the same values and keywords"
+  },
+  {
+   "id": "ultramarines/bladeguard-veteran-squad",
+   "field": "melee[Master-crafted Power Sword].name",
+   "app": "Master-crafted power weapon",
+   "was": "Master-crafted Power Sword",
+   "why": "New Recruit’s “Master-crafted power weapon” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A4 WS3+ S5 AP-2 D2, with Sustained Hits 1: non-Monster/Vehicle, the list’s Furious Assault on this unit), GW’s Master-crafted Power Sword with the same values and no keyword: the Bladeguard’s one melee weapon, which GW names otherwise"
+  },
+  {
+   "id": "ultramarines/eradicator-squad-with-melta-rifles",
+   "field": "ranged[Bolt Pistol].name",
+   "app": "Bolt pistol",
+   "was": "Bolt Pistol",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/eradicator-squad-with-melta-rifles, from The Risen’s export) and the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026) (Melta Rifle HUNTER:Monster/Vehicle 18\" A1 BS2+ S12 AP-3 D3+2 Melta 2; Multi-melta HUNTER:Monster/Vehicle A2 BS2+ S12 AP-3 D3+2 Melta 3; profile Eradicator Squad M5\" T6 Sv3+ W3 Ld6+ OC1): GW’s values and keywords"
+  },
+  {
+   "id": "ultramarines/eradicator-squad-with-melta-rifles",
+   "field": "ranged[Melta Rifle - Melta Rifle].name",
+   "app": "Melta rifle - Melta Rifle",
+   "was": "Melta Rifle - Melta Rifle",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/eradicator-squad-with-melta-rifles, from The Risen’s export) and the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026) (Melta Rifle HUNTER:Monster/Vehicle 18\" A1 BS2+ S12 AP-3 D3+2 Melta 2; Multi-melta HUNTER:Monster/Vehicle A2 BS2+ S12 AP-3 D3+2 Melta 3; profile Eradicator Squad M5\" T6 Sv3+ W3 Ld6+ OC1): GW’s values and keywords"
+  },
+  {
+   "id": "ultramarines/eradicator-squad-with-melta-rifles",
+   "field": "ranged[Melta Rifle - Hunter].name",
+   "app": "Melta rifle - Melta Rifle HUNTER:Monster/Vehicle",
+   "was": "Melta Rifle - Hunter",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/eradicator-squad-with-melta-rifles, from The Risen’s export) and the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026) (Melta Rifle HUNTER:Monster/Vehicle 18\" A1 BS2+ S12 AP-3 D3+2 Melta 2; Multi-melta HUNTER:Monster/Vehicle A2 BS2+ S12 AP-3 D3+2 Melta 3; profile Eradicator Squad M5\" T6 Sv3+ W3 Ld6+ OC1): GW’s values and keywords"
+  },
+  {
+   "id": "ultramarines/eradicator-squad-with-melta-rifles",
+   "field": "ranged[Multi-melta - Hunter].name",
+   "app": "Multi-melta - Multi-melta HUNTER:Monster/Vehicle",
+   "was": "Multi-melta - Hunter",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/eradicator-squad-with-melta-rifles, from The Risen’s export) and the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026) (Melta Rifle HUNTER:Monster/Vehicle 18\" A1 BS2+ S12 AP-3 D3+2 Melta 2; Multi-melta HUNTER:Monster/Vehicle A2 BS2+ S12 AP-3 D3+2 Melta 3; profile Eradicator Squad M5\" T6 Sv3+ W3 Ld6+ OC1): GW’s values and keywords"
+  },
+  {
+   "id": "ultramarines/eradicator-squad-with-melta-rifles",
+   "field": "stats[Eradicator].name",
+   "app": "Eradicator Squad",
+   "was": "Eradicator",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/eradicator-squad-with-melta-rifles, from The Risen’s export) and the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026) (Melta Rifle HUNTER:Monster/Vehicle 18\" A1 BS2+ S12 AP-3 D3+2 Melta 2; Multi-melta HUNTER:Monster/Vehicle A2 BS2+ S12 AP-3 D3+2 Melta 3; profile Eradicator Squad M5\" T6 Sv3+ W3 Ld6+ OC1): GW’s values and keywords"
+  },
+  {
+   "id": "ultramarines/deathwatch-terminator-squad",
+   "field": "melee[Chainfist - Hunter].name",
+   "app": "Chainfist - Hunter: Monster/Vehicle",
+   "was": "Chainfist - Hunter",
+   "why": "New Recruit’s “➤ Chainfist - Hunter: Monster/Vehicle” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A3 WS3+ S12 AP-2 D3), GW’s Chainfist Hunter profile with the same values"
+  },
+  {
+   "id": "ultramarines/heavy-intercessor-squad",
+   "field": "stats[Heavy Intercessor].name",
+   "app": "Heavy intercessor Squad",
+   "was": "Heavy Intercessor",
+   "why": "New Recruit’s profile “Heavy intercessor Squad” of the Heavy Intercessors (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): M5\" T6 Sv3+ W3 Ld6+ OC2), GW’s Heavy Intercessor profile with the same values"
+  },
+  {
+   "id": "ultramarines/reiver-squad",
+   "field": "stats[Reiver].name",
+   "app": "Reiver Squad",
+   "was": "Reiver",
+   "why": "New Recruit’s profile “Reiver Squad” of the Reivers (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): M8\" T4 Sv3+ W2 Ld6+ OC1), GW’s Reiver profile with the same values"
+  },
+  {
+   "id": "ultramarines/intercessor-squad",
+   "field": "ranged[Bolt Pistol].name",
+   "app": "Bolt pistol",
+   "was": "Bolt Pistol",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/intercessor-squad, from The Risen’s export): GW’s values"
+  },
+  {
+   "id": "ultramarines/intercessor-squad",
+   "field": "melee[Power Fist].name",
+   "app": "Power fist",
+   "was": "Power Fist",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/intercessor-squad, from The Risen’s export): GW’s values"
+  },
+  {
+   "id": "ultramarines/intercessor-squad",
+   "field": "stats[Intercessor].name",
+   "app": "Intercessor Squad",
+   "was": "Intercessor",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/intercessor-squad, from The Risen’s export): GW’s values"
+  },
+  {
+   "id": "ultramarines/assault-intercessors-with-jump-packs",
+   "field": "ranged[Plasma Pistol - Standard].name",
+   "app": "Plasma pistol - Plasma pistol (Standard)",
+   "was": "Plasma Pistol - Standard",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/assault-intercessors-with-jump-packs, from The Risen’s export): GW’s values"
+  },
+  {
+   "id": "ultramarines/assault-intercessors-with-jump-packs",
+   "field": "ranged[Plasma Pistol - Supercharge].name",
+   "app": "Plasma pistol - Plasma pistol (Supercharge)",
+   "was": "Plasma Pistol - Supercharge",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/assault-intercessors-with-jump-packs, from The Risen’s export): GW’s values"
+  },
+  {
+   "id": "ultramarines/assault-intercessors-with-jump-packs",
+   "field": "melee[Power Fist].name",
+   "app": "Power fist",
+   "was": "Power Fist",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/assault-intercessors-with-jump-packs, from The Risen’s export): GW’s values"
+  },
+  {
+   "id": "ultramarines/assault-intercessors-with-jump-packs",
+   "field": "stats[Assault Intercessor with Jump Pack].name",
+   "app": "Assault Intercessors with Jump Packs",
+   "was": "Assault Intercessor with Jump Pack",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/assault-intercessors-with-jump-packs, from The Risen’s export): GW’s values"
+  },
+  {
+   "id": "ultramarines/apothecary",
+   "field": "ranged[Absolvor Bolt Pistol].name",
+   "app": "Absolvor bolt pistol",
+   "was": "Absolvor Bolt Pistol",
+   "why": "New Recruit’s name, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/apothecary, from The Risen’s export): GW’s values"
+  },
+  {
+   "id": "ultramarines/scout-squad",
+   "field": "ranged[Bolt Pistol].name",
+   "app": "Bolt pistol",
+   "was": "Bolt Pistol",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/scout-squad, from The Risen’s export): GW’s values"
+  },
+  {
+   "id": "ultramarines/scout-squad",
+   "field": "stats[Scout].name",
+   "app": "Scout Squad",
+   "was": "Scout",
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/scout-squad, from The Risen’s export): GW’s values"
+  },
   {
    "id": "ultramarines/chaplain-on-bike",
    "field": "ranged[Twin Bolt Rifle]",

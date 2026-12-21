@@ -13817,7 +13817,7 @@ const DATASHEETS = {
   ],
   ranged:[
     { name:'Absolvor Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] },
-    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','RAPID FIRE 2'] }
+    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','ASSAULT','RAPID FIRE 2'] }
   ],
   melee:[
     { name:'Crozius Arcanum', range:'Melee', A:'5', WS:'2+', S:'6', AP:'-1', D:'2', kw:['CLEAVE 1'] }
@@ -13827,7 +13827,7 @@ const DATASHEETS = {
     { name:'Catechism of Fire', text:'In your Shooting phase, when this unit is **selected to shoot**, you can select one **visible** enemy unit. This unit’s ranged attacks that target that unit have **[DEVASTATING WOUNDS]**.', sumAtk:'Pick a visible enemy unit when this unit is selected to shoot: [DEVASTATING WOUNDS] vs it', sumAtkOf:'e7212f68' },
     { name:'Leader', text:'This model can be attached to the following units: OUTRIDER SQUAD, RAVENWING BLACK KNIGHTS' }
   ],
-  rules:['Leader','Combat Doctrines','Close-quarters','Twin-linked','Rapid Fire','Cleave'],
+  rules:['Leader','Combat Doctrines','Close-quarters','Twin-linked','Rapid Fire','Cleave','Assault'],
   kw:['Mounted','Chaplain','Character','Explosives','Imperium','Ravenwing','Chaplain on Bike','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:85 }] },{ from:3, to:null, models:[{ models:1, pts:95 }] }] },
   composition:[
@@ -14170,7 +14170,7 @@ const DATASHEETS = {
     { name:'Aggressor', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
   ],
   ranged:[
-    { name:'Auto Boltstorm Gauntlets', range:'18"', A:'3', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS','TWIN-LINKED'] },
+    { name:'Auto Boltstorm Gauntlets', range:'18"', A:'3', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED'] },
     { name:'Close Quarters', group:'Flamestorm Gauntlets', range:'12"', A:'3', BS:'–', S:'4', AP:'-1', D:'1', kw:['CLOSE-QUARTERS','TORRENT','TWIN-LINKED'] },
     { name:'Ranged', group:'Flamestorm Gauntlets', range:'12"', A:'3', BS:'–', S:'4', AP:'-1', D:'1', kw:['TWIN-LINKED','TORRENT','BLAST 2'] },
     { name:'Fragstorm Grenade Launcher', range:'18"', A:'3', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 1'] }
@@ -15118,7 +15118,7 @@ const DATASHEETS = {
     { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
     { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
     { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] },
-    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'2+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','ASSAULT','RAPID FIRE 2'] }
+    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','ASSAULT','RAPID FIRE 2'] }
   ],
   melee:[
     { name:'Chainsword', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
@@ -15373,7 +15373,7 @@ const DATASHEETS = {
   ranged:[
     { name:'Hunter-killer Missile', range:'48"', A:'1', BS:'2+', S:'14', AP:'-3', D:'D3+3', kw:['ONE SHOT'] },
     { name:'Hurricane Bolter', range:'24"', A:'6', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','RAPID FIRE 6'] },
-    { name:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+3', kw:['MELTA 3'] },
+    { name:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] },
     { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] },
     { name:'Twin Assault Cannon', range:'24"', A:'6', BS:'3+', S:'6', AP:'-2', D:'1', kw:['SUSTAINED HITS 1','TWIN-LINKED'] }
   ],
@@ -20020,8 +20020,8 @@ const DATASHEETS = {
     { name:'Gauntlets of Ultramar', range:'18"', A:'4', BS:'2+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS','TWIN-LINKED'] }
   ],
   melee:[
-    { name:'Gauntlets of Ultramar', range:'Melee', A:'6', WS:'2+', S:'10', AP:'-3', D:'3', kw:['TWIN-LINKED'] },
-    { name:'Overhead Smash', group:'Gauntlets of Ultramar', range:'Melee', A:'1', WS:'2+', S:'14', AP:'-3', D:'D3+3', kw:['EXTRA ATTACKS','TWIN-LINKED'] }
+    { name:'Gauntlets of Ultramar', range:'Melee', A:'6', WS:'2+', S:'10', AP:'-3', D:'3', kw:['TWIN-LINKED'], group:'Gauntlets of Ultramar' },
+    { name:'Gauntlets of Ultramar (Overhead Smash)', group:'Gauntlets of Ultramar', range:'Melee', A:'1', WS:'2+', S:'14', AP:'-3', D:'D3+3', kw:['EXTRA ATTACKS','TWIN-LINKED'] }
   ],
   abilities:[
     { name:'Codex Adept', text:'The **assault doctrine**, **devastator doctrine** and **tactical doctrine** are active for this unit.' },
@@ -20162,7 +20162,7 @@ const DATASHEETS = {
     { name:'Hand of Dominion', range:'36"', A:'4', BS:'2+', S:'6', AP:'-2', D:'2', kw:['RAPID FIRE 2','SUSTAINED HITS 1'] }
   ],
   melee:[
-    { name:'Emperor’s Sword', range:'Melee', A:'10', WS:'2+', S:'10', AP:'-3', D:'2', kw:['DEVASTATING WOUNDS','CLEAVE 2'] },
+    { name:'The Emperor\'s Sword', range:'Melee', A:'10', WS:'2+', S:'10', AP:'-3', D:'2', kw:['DEVASTATING WOUNDS','CLEAVE 2'] },
     { name:'Hand of Dominion', range:'Melee', A:'7', WS:'2+', S:'14', AP:'-4', D:'4', kw:['LETHAL HITS'] }
   ],
   abilities:[
@@ -20179,9 +20179,9 @@ const DATASHEETS = {
     { model:'Roboute Guilliman', min:1, max:1 }
   ],
   options:[
-    { on:'Roboute Guilliman', choices:[{ name:'Emperor’s Sword' },{ name:'Hand of Dominion' }] }
+    { on:'Roboute Guilliman', choices:[{ name:'The Emperor\'s Sword' },{ name:'Hand of Dominion' }] }
   ],
-  loadout:{ lines:[{ model:'Roboute Guilliman', names:['Roboute Guilliman'], default:['Emperor’s Sword','Hand of Dominion'] }], swaps:[], adds:[] }
+  loadout:{ lines:[{ model:'Roboute Guilliman', names:['Roboute Guilliman'], default:['The Emperor\'s Sword','Hand of Dominion'] }], swaps:[], adds:[] }
 },
 'ultramarines/ancient':{
   name:'Ancient', faction:'ultramarines', role:'Character',
@@ -20246,7 +20246,7 @@ const DATASHEETS = {
     { name:'Apothecary', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
   ],
   ranged:[
-    { name:'Absolvor Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] }
+    { name:'Absolvor bolt pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] }
   ],
   melee:[
     { name:'Reductor Pistol', range:'Melee', A:'1', WS:'3+', S:'5', AP:'-4', D:'2', kw:['EXTRA ATTACKS'] },
@@ -20263,9 +20263,9 @@ const DATASHEETS = {
     { model:'Apothecary', min:1, max:1 }
   ],
   options:[
-    { on:'Apothecary', choices:[{ name:'Absolvor Bolt Pistol' },{ name:'Reductor Pistol' },{ name:'Servo-armature' }] }
+    { on:'Apothecary', choices:[{ name:'Absolvor bolt pistol' },{ name:'Reductor Pistol' },{ name:'Servo-armature' }] }
   ],
-  loadout:{ lines:[{ model:'Apothecary', names:['Apothecary'], default:['Absolvor Bolt Pistol','Reductor Pistol','Servo-armature'] }], swaps:[], adds:[] }
+  loadout:{ lines:[{ model:'Apothecary', names:['Apothecary'], default:['Absolvor bolt pistol','Reductor Pistol','Servo-armature'] }], swaps:[], adds:[] }
 },
 'ultramarines/apothecary-biologis':{
   name:'Apothecary Biologis', faction:'ultramarines', role:'Character',
@@ -20620,7 +20620,7 @@ const DATASHEETS = {
 'ultramarines/librarian-in-phobos-armour':{
   name:'Librarian in Phobos Armour', faction:'ultramarines', role:'Character',
   stats:[
-    { name:'Librarian in Phobos Armour', M:'8"', T:'4', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+    { name:'Librarian in Phobos Armor', M:'8"', T:'4', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
   ],
   ranged:[
     { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
@@ -20628,7 +20628,7 @@ const DATASHEETS = {
     { name:'Witchfire', group:'Smite', range:'24"', A:'D6', BS:'3+', S:'6', AP:'-1', D:'2', kw:['PSYCHIC'] }
   ],
   melee:[
-    { name:'Force Weapon', range:'Melee', A:'4', WS:'3+', S:'6', AP:'-2', D:'2', kw:['PSYCHIC'] }
+    { name:'Force weapon [Psychic]', range:'Melee', A:'4', WS:'3+', S:'6', AP:'-2', D:'2', kw:['PSYCHIC'] }
   ],
   abilities:[
     { name:'Shrouding', tag:'psychic level 1', text:'When an enemy unit targets this unit, if this unit is not **battle-shocked**, you can make a psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- Attacks that target this unit have -1 to **hit rolls** until the end of the phase.', sumDef:'When targeted, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): −1 to Hit rolls vs attacks on this unit', sumDefOf:'c99822c4' },
@@ -20644,9 +20644,9 @@ const DATASHEETS = {
     { model:'Librarian in Phobos Armour', min:1, max:1 }
   ],
   options:[
-    { on:'Librarian in Phobos Armour', choices:[{ name:'Bolt Pistol' },{ name:'Force Weapon' },{ name:'Smite' }] }
+    { on:'Librarian in Phobos Armour', choices:[{ name:'Bolt Pistol' },{ name:'Force weapon [Psychic]' },{ name:'Smite' }] }
   ],
-  loadout:{ lines:[{ model:'Librarian in Phobos Armour', names:['Librarian in Phobos Armour'], default:['Bolt Pistol','Force Weapon','Smite'] }], swaps:[], adds:[] }
+  loadout:{ lines:[{ model:'Librarian in Phobos Armour', names:['Librarian in Phobos Armour'], default:['Bolt Pistol','Force weapon [Psychic]','Smite'] }], swaps:[], adds:[] }
 },
 'ultramarines/librarian-in-terminator-armour':{
   name:'Librarian in Terminator Armour', faction:'ultramarines', role:'Character',
@@ -20922,7 +20922,7 @@ const DATASHEETS = {
   name:'Heavy Intercessor Squad', faction:'ultramarines', role:'Battleline',
   stats:[
     { name:'Heavy Intercessor Sergeant', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'2', InSv:'–', base:'40mm' },
-    { name:'Heavy Intercessor', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'2', InSv:'–', base:'40mm' }
+    { name:'Heavy intercessor Squad', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'2', InSv:'–', base:'40mm' }
   ],
   ranged:[
     { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
@@ -20956,10 +20956,10 @@ const DATASHEETS = {
   name:'Intercessor Squad', faction:'ultramarines', role:'Battleline',
   stats:[
     { name:'Intercessor Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
-    { name:'Intercessor', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' }
+    { name:'Intercessor Squad', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' }
   ],
   ranged:[
-    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Bolt pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
     { name:'Focused Fire', group:'Bolt Rifle', range:'24"', A:'1', BS:'3+', S:'6', AP:'-1', D:'2', kw:['RAPID FIRE 1','HEAVY'] },
     { name:'Saturation', group:'Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['ASSAULT','RAPID FIRE 1'] },
     { name:'Frag', group:'Grenade Launcher', range:'24"', A:'4', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 1'] },
@@ -20971,7 +20971,7 @@ const DATASHEETS = {
   melee:[
     { name:'Chainsword', range:'Melee', A:'5', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
     { name:'Knives and Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] },
-    { name:'Power Fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Power fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
     { name:'Power Weapon', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] },
     { name:'Thunder Hammer', range:'Melee', A:'3', WS:'4+', S:'8', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] }
   ],
@@ -20987,10 +20987,10 @@ const DATASHEETS = {
     { model:'Intercessor', min:4, max:9 }
   ],
   options:[
-    { on:'Intercessor Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Bolt Rifle' },{ name:'Knives and Fists' },{ name:'Chainsword' },{ name:'Power Fist' },{ name:'Power Weapon' },{ name:'Thunder Hammer' },{ name:'Hand Flamer' },{ name:'Plasma Pistol' }] },
-    { on:'Intercessor', choices:[{ name:'Bolt Pistol' },{ name:'Bolt Rifle' },{ name:'Knives and Fists' },{ name:'Grenade Launcher' }] }
+    { on:'Intercessor Sergeant', choices:[{ name:'Bolt pistol' },{ name:'Bolt Rifle' },{ name:'Knives and Fists' },{ name:'Chainsword' },{ name:'Power fist' },{ name:'Power Weapon' },{ name:'Thunder Hammer' },{ name:'Hand Flamer' },{ name:'Plasma Pistol' }] },
+    { on:'Intercessor', choices:[{ name:'Bolt pistol' },{ name:'Bolt Rifle' },{ name:'Knives and Fists' },{ name:'Grenade Launcher' }] }
   ],
-  loadout:{ lines:[{ model:'Intercessor Sergeant', names:['Intercessor Sergeant'], default:['Bolt Pistol','Bolt Rifle','Knives and Fists'] },{ model:'Intercessor', names:['Intercessor'], default:['Bolt Pistol','Bolt Rifle','Knives and Fists'] }], swaps:[{ lines:['Intercessor Sergeant'], from:['Knives and Fists'], to:[['Chainsword'],['Power Fist'],['Power Weapon'],['Thunder Hammer']], limit:{ kind:'unit', n:1 }, text:'The Intercessor Sergeant can have their Knives and Fists replaced with one of the following:' },{ lines:['Intercessor Sergeant'], from:['Bolt Rifle'], to:[['Chainsword'],['Hand Flamer'],['Plasma Pistol'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Intercessor Sergeant can have their Bolt Rifle replaced with one of the following:' }], adds:[{ lines:['Intercessor'], to:[['Grenade Launcher']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Intercessor model can be equipped with 1 Grenade Launcher.' }] }
+  loadout:{ lines:[{ model:'Intercessor Sergeant', names:['Intercessor Sergeant'], default:['Bolt pistol','Bolt Rifle','Knives and Fists'] },{ model:'Intercessor', names:['Intercessor'], default:['Bolt pistol','Bolt Rifle','Knives and Fists'] }], swaps:[{ lines:['Intercessor Sergeant'], from:['Knives and Fists'], to:[['Chainsword'],['Power fist'],['Power Weapon'],['Thunder Hammer']], limit:{ kind:'unit', n:1 }, text:'The Intercessor Sergeant can have their Knives and Fists replaced with one of the following:' },{ lines:['Intercessor Sergeant'], from:['Bolt Rifle'], to:[['Chainsword'],['Hand Flamer'],['Plasma Pistol'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Intercessor Sergeant can have their Bolt Rifle replaced with one of the following:' }], adds:[{ lines:['Intercessor'], to:[['Grenade Launcher']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Intercessor model can be equipped with 1 Grenade Launcher.' }] }
 },
 'ultramarines/deathwatch-veterans':{
   name:'Deathwatch Veterans', faction:'ultramarines', role:'Battleline',
@@ -21206,17 +21206,17 @@ const DATASHEETS = {
   name:'Assault Intercessors with Jump Packs', faction:'ultramarines', role:'Infantry',
   stats:[
     { name:'Assault Intercessor Sergeant with Jump Pack', M:'12"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
-    { name:'Assault Intercessor with Jump Pack', M:'12"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+    { name:'Assault Intercessors with Jump Packs', M:'12"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
   ],
   ranged:[
     { name:'Hand Flamer', range:'9"', A:'3', BS:'–', S:'4', AP:'0', D:'1', kw:['CLOSE-QUARTERS','TORRENT'] },
     { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
-    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
-    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] }
+    { name:'Plasma pistol (Standard)', group:'Plasma pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Plasma pistol (Supercharge)', group:'Plasma pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] }
   ],
   melee:[
     { name:'Chainsword', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
-    { name:'Power Fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Power fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
     { name:'Power Weapon', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] }
   ],
   abilities:[
@@ -21230,10 +21230,10 @@ const DATASHEETS = {
     { model:'Assault Intercessor with Jump Pack', min:4, max:9 }
   ],
   options:[
-    { on:'Assault Intercessor Sergeant with Jump Pack', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Hand Flamer' },{ name:'Plasma Pistol' },{ name:'Power Fist' },{ name:'Power Weapon' }] },
-    { on:'Assault Intercessor with Jump Pack', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Plasma Pistol' }] }
+    { on:'Assault Intercessor Sergeant with Jump Pack', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Hand Flamer' },{ name:'Plasma pistol' },{ name:'Power fist' },{ name:'Power Weapon' }] },
+    { on:'Assault Intercessor with Jump Pack', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Plasma pistol' }] }
   ],
-  loadout:{ lines:[{ model:'Assault Intercessor Sergeant with Jump Pack', names:['Assault Intercessor Sergeant with Jump Pack'], default:['Chainsword','Heavy Bolt Pistol'] },{ model:'Assault Intercessor with Jump Pack', names:['Assault Intercessor with Jump Pack'], default:['Chainsword','Heavy Bolt Pistol'] }], swaps:[{ lines:['Assault Intercessor Sergeant with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Hand Flamer'],['Plasma Pistol']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant with Jump Pack can have their Heavy Bolt Pistol replaced with one of the following:' },{ lines:['Assault Intercessor Sergeant with Jump Pack'], from:['Chainsword'], to:[['Power Fist'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant with Jump Pack can have their Chainsword replaced with one of the following:' },{ lines:['Assault Intercessor with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Plasma Pistol']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Assault Intercessor with Jump Pack model can have their Heavy Bolt Pistol replaced with 1 Plasma Pistol.' }], adds:[] }
+  loadout:{ lines:[{ model:'Assault Intercessor Sergeant with Jump Pack', names:['Assault Intercessor Sergeant with Jump Pack'], default:['Chainsword','Heavy Bolt Pistol'] },{ model:'Assault Intercessor with Jump Pack', names:['Assault Intercessor with Jump Pack'], default:['Chainsword','Heavy Bolt Pistol'] }], swaps:[{ lines:['Assault Intercessor Sergeant with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Hand Flamer'],['Plasma pistol']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant with Jump Pack can have their Heavy Bolt Pistol replaced with one of the following:' },{ lines:['Assault Intercessor Sergeant with Jump Pack'], from:['Chainsword'], to:[['Power fist'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant with Jump Pack can have their Chainsword replaced with one of the following:' },{ lines:['Assault Intercessor with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Plasma pistol']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Assault Intercessor with Jump Pack model can have their Heavy Bolt Pistol replaced with 1 Plasma Pistol.' }], adds:[] }
 },
 'ultramarines/bladeguard-veteran-squad':{
   name:'Bladeguard Veteran Squad', faction:'ultramarines', role:'Infantry',
@@ -21248,7 +21248,7 @@ const DATASHEETS = {
     { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['HAZARDOUS','CLOSE-QUARTERS'] }
   ],
   melee:[
-    { name:'Master-crafted Power Sword', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'2', kw:[] }
+    { name:'Master-crafted power weapon', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'2', kw:[] }
   ],
   abilities:[
     { name:'Bladeguard', tag:'Once per turn, per unit', text:'In the Fight phase, when this unit is **selected to fight** or when an enemy unit targets this unit, you can select one of the following:\n- This unit’s melee attacks have +1 to **hit rolls**.\n- Or: Attacks that target this unit have -1 to **hit rolls**.', sumAtk:'Fight phase, if picked: +1 to Hit rolls in melee', sumAtkOf:'7366a778', sumDef:'Fight phase, if picked: −1 to Hit rolls vs attacks on this unit', sumDefOf:'7366a778' }
@@ -21262,11 +21262,11 @@ const DATASHEETS = {
     { model:'Bladeguard Veterans', min:0, max:5, group:'2-5 Bladeguard Veteran', groupMin:2, groupMax:5 }
   ],
   options:[
-    { on:'Bladeguard Veteran Sergeant', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted Power Sword' },{ name:'Neo-volkite Pistol' },{ name:'Plasma Pistol' }] },
-    { on:'Bladeguard Veteran', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted Power Sword' }] },
-    { on:'Bladeguard Veterans', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted Power Sword' }] }
+    { on:'Bladeguard Veteran Sergeant', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted power weapon' },{ name:'Neo-volkite Pistol' },{ name:'Plasma Pistol' }] },
+    { on:'Bladeguard Veteran', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted power weapon' }] },
+    { on:'Bladeguard Veterans', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted power weapon' }] }
   ],
-  loadout:{ lines:[{ model:'Bladeguard Veteran Sergeant', names:['Bladeguard Veteran Sergeant'], default:['Heavy Bolt Pistol','Master-crafted Power Sword'] },{ model:'Bladeguard Veteran', names:['Bladeguard Veteran','Bladeguard Veterans'], default:['Heavy Bolt Pistol','Master-crafted Power Sword'] }], swaps:[{ lines:['Bladeguard Veteran Sergeant'], from:['Heavy Bolt Pistol'], to:[['Neo-volkite Pistol'],['Plasma Pistol']], limit:{ kind:'unit', n:1 }, text:'The Bladeguard Veteran Sergeant can have their Heavy bolt pistol replaced with one of the following:' }], adds:[] }
+  loadout:{ lines:[{ model:'Bladeguard Veteran Sergeant', names:['Bladeguard Veteran Sergeant'], default:['Heavy Bolt Pistol','Master-crafted power weapon'] },{ model:'Bladeguard Veteran', names:['Bladeguard Veteran','Bladeguard Veterans'], default:['Heavy Bolt Pistol','Master-crafted power weapon'] }], swaps:[{ lines:['Bladeguard Veteran Sergeant'], from:['Heavy Bolt Pistol'], to:[['Neo-volkite Pistol'],['Plasma Pistol']], limit:{ kind:'unit', n:1 }, text:'The Bladeguard Veteran Sergeant can have their Heavy bolt pistol replaced with one of the following:' }], adds:[] }
 },
 'ultramarines/company-heroes':{
   name:'Company Heroes', faction:'ultramarines', role:'Infantry',
@@ -21442,15 +21442,15 @@ const DATASHEETS = {
 'ultramarines/eradicator-squad-with-melta-rifles':{
   name:'Eradicator Squad with Melta Rifles', faction:'ultramarines', role:'Infantry',
   stats:[
-    { name:'Eradicator', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
+    { name:'Eradicator Squad', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
     { name:'Eradicator Sergeant', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
   ],
   ranged:[
-    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
-    { name:'Melta Rifle', group:'Melta Rifle', range:'18"', A:'1', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 2'] },
-    { name:'Hunter', group:'Melta Rifle', hunter:true, range:'18"', A:'1', BS:'2+', S:'12', AP:'-3', D:'D3+2', kw:['MELTA 2'] },
+    { name:'Bolt pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Melta Rifle', group:'Melta rifle', range:'18"', A:'1', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 2'] },
+    { name:'Melta Rifle HUNTER:Monster/Vehicle', group:'Melta rifle', hunter:true, range:'18"', A:'1', BS:'2+', S:'12', AP:'-3', D:'D3+2', kw:['MELTA 2'] },
     { name:'Multi-melta', group:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] },
-    { name:'Hunter', group:'Multi-melta', hunter:true, range:'18"', A:'2', BS:'2+', S:'12', AP:'-3', D:'D3+2', kw:['MELTA 3'] }
+    { name:'Multi-melta HUNTER:Monster/Vehicle', group:'Multi-melta', hunter:true, range:'18"', A:'2', BS:'2+', S:'12', AP:'-3', D:'D3+2', kw:['MELTA 3'] }
   ],
   melee:[
     { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
@@ -21467,11 +21467,11 @@ const DATASHEETS = {
     { model:'Eradicator with Multi-melta', min:0, max:5, group:'2-5 Eradicator', groupMin:2, groupMax:5 }
   ],
   options:[
-    { on:'Eradicator Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Melta Rifle' }] },
-    { on:'Eradicator', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Melta Rifle' },{ name:'Multi-melta' }] },
-    { on:'Eradicator with Multi-melta', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Melta Rifle' },{ name:'Multi-melta' }] }
+    { on:'Eradicator Sergeant', choices:[{ name:'Bolt pistol' },{ name:'Ceramite Fists' },{ name:'Melta rifle' }] },
+    { on:'Eradicator', choices:[{ name:'Bolt pistol' },{ name:'Ceramite Fists' },{ name:'Melta rifle' },{ name:'Multi-melta' }] },
+    { on:'Eradicator with Multi-melta', choices:[{ name:'Bolt pistol' },{ name:'Ceramite Fists' },{ name:'Melta rifle' },{ name:'Multi-melta' }] }
   ],
-  loadout:{ lines:[{ model:'Eradicator Sergeant', names:['Eradicator Sergeant'], default:['Bolt Pistol','Ceramite Fists','Melta Rifle'] },{ model:'Eradicator', names:['Eradicator','Eradicator with Multi-melta'], default:['Bolt Pistol','Ceramite Fists','Melta Rifle'] }], swaps:[{ lines:['Eradicator'], from:['Melta Rifle'], to:[['Multi-melta']], limit:{ kind:'per', every:3, n:1 }, text:'For every 3 models in this unit, 1 Eradicator model can have their Melta Rifle replaced with 1 Multi-melta.' }], adds:[] }
+  loadout:{ lines:[{ model:'Eradicator Sergeant', names:['Eradicator Sergeant'], default:['Bolt pistol','Ceramite Fists','Melta rifle'] },{ model:'Eradicator', names:['Eradicator','Eradicator with Multi-melta'], default:['Bolt pistol','Ceramite Fists','Melta rifle'] }], swaps:[{ lines:['Eradicator'], from:['Melta rifle'], to:[['Multi-melta']], limit:{ kind:'per', every:3, n:1 }, text:'For every 3 models in this unit, 1 Eradicator model can have their Melta Rifle replaced with 1 Multi-melta.' }], adds:[] }
 },
 'ultramarines/hellblaster-squad':{
   name:'Hellblaster Squad', faction:'ultramarines', role:'Infantry',
@@ -21642,7 +21642,7 @@ const DATASHEETS = {
     { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] }
   ],
   melee:[
-    { name:'Hunter', group:'Chainfist', hunter:true, range:'Melee', A:'3', WS:'3+', S:'12', AP:'-2', D:'3', kw:[] },
+    { name:'Hunter: Monster/Vehicle', group:'Chainfist', hunter:true, range:'Melee', A:'3', WS:'3+', S:'12', AP:'-2', D:'3', kw:[] },
     { name:'Standard', group:'Chainfist', range:'Melee', A:'2', WS:'4+', S:'8', AP:'-2', D:'2', kw:[] },
     { name:'Power Fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
     { name:'Power Weapon', range:'Melee', A:'5', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] },
@@ -21993,7 +21993,7 @@ const DATASHEETS = {
   name:'Reiver Squad', faction:'ultramarines', role:'Infantry',
   stats:[
     { name:'Reiver Sergeant', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
-    { name:'Reiver', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+    { name:'Reiver Squad', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
   ],
   ranged:[
     { name:'Bolt Carbine', range:'18"', A:'3', BS:'3+', S:'5', AP:'-1', D:'1', kw:['PRECISION','ASSAULT'] },
@@ -22027,11 +22027,11 @@ const DATASHEETS = {
 'ultramarines/scout-squad':{
   name:'Scout Squad', faction:'ultramarines', role:'Infantry',
   stats:[
-    { name:'Scout', M:'6"', T:'4', Sv:'4+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
+    { name:'Scout Squad', M:'6"', T:'4', Sv:'4+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
     { name:'Scout Sergeant', M:'6"', T:'4', Sv:'4+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' }
   ],
   ranged:[
-    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Bolt pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
     { name:'Boltgun', range:'24"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 1'] },
     { name:'Heavy Bolter', range:'36"', A:'3', BS:'4+', S:'5', AP:'-1', D:'2', kw:['RAPID FIRE 2','SUSTAINED HITS 1','HEAVY'] },
     { name:'Frag', group:'Missile Launcher', range:'48"', A:'4', BS:'4+', S:'4', AP:'-1', D:'1', kw:['BLAST 1','HEAVY'] },
@@ -22054,10 +22054,10 @@ const DATASHEETS = {
     { model:'Scout', min:4, max:9 }
   ],
   options:[
-    { on:'Scout Sergeant', choices:[{ name:'Boltgun' },{ name:'Bolt Pistol' },{ name:'Combat Knife' },{ name:'Shotgun' },{ name:'Chainsword' }] },
-    { on:'Scout', choices:[{ name:'Boltgun' },{ name:'Bolt Pistol' },{ name:'Combat Knife' },{ name:'Shotgun' },{ name:'Sniper Rifle' },{ name:'Heavy Bolter' },{ name:'Missile Launcher' }] }
+    { on:'Scout Sergeant', choices:[{ name:'Boltgun' },{ name:'Bolt pistol' },{ name:'Combat Knife' },{ name:'Shotgun' },{ name:'Chainsword' }] },
+    { on:'Scout', choices:[{ name:'Boltgun' },{ name:'Bolt pistol' },{ name:'Combat Knife' },{ name:'Shotgun' },{ name:'Sniper Rifle' },{ name:'Heavy Bolter' },{ name:'Missile Launcher' }] }
   ],
-  loadout:{ lines:[{ model:'Scout Sergeant', names:['Scout Sergeant'], default:['Boltgun','Bolt Pistol','Combat Knife'] },{ model:'Scout', names:['Scout'], default:['Boltgun','Bolt Pistol','Combat Knife'] }], swaps:[{ lines:['Scout Sergeant'], from:['Boltgun'], to:[['Shotgun']], limit:{ kind:'unit', n:1 }, text:'The Scout Sergeant can have their Boltgun replaced with 1 Shotgun.' },{ lines:['Scout Sergeant'], from:['Combat Knife'], to:[['Chainsword']], limit:{ kind:'unit', n:1 }, text:'The Scout Sergeant can have their Combat Knife replaced with 1 Chainsword.' },{ lines:['Scout'], from:['Boltgun'], to:[['Shotgun']], limit:{ kind:'each' }, text:'Any number of Scout models can each have their Boltgun replaced with 1 Shotgun.' },{ lines:['Scout'], from:['Boltgun'], to:[['Sniper Rifle']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Scout model can have their Boltgun replaced with 1 Sniper Rifle.' },{ lines:['Scout'], from:['Boltgun'], to:[['Heavy Bolter'],['Missile Launcher']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Scout model can have their Boltgun replaced with one of the following:' }], adds:[] }
+  loadout:{ lines:[{ model:'Scout Sergeant', names:['Scout Sergeant'], default:['Boltgun','Bolt pistol','Combat Knife'] },{ model:'Scout', names:['Scout'], default:['Boltgun','Bolt pistol','Combat Knife'] }], swaps:[{ lines:['Scout Sergeant'], from:['Boltgun'], to:[['Shotgun']], limit:{ kind:'unit', n:1 }, text:'The Scout Sergeant can have their Boltgun replaced with 1 Shotgun.' },{ lines:['Scout Sergeant'], from:['Combat Knife'], to:[['Chainsword']], limit:{ kind:'unit', n:1 }, text:'The Scout Sergeant can have their Combat Knife replaced with 1 Chainsword.' },{ lines:['Scout'], from:['Boltgun'], to:[['Shotgun']], limit:{ kind:'each' }, text:'Any number of Scout models can each have their Boltgun replaced with 1 Shotgun.' },{ lines:['Scout'], from:['Boltgun'], to:[['Sniper Rifle']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Scout model can have their Boltgun replaced with 1 Sniper Rifle.' },{ lines:['Scout'], from:['Boltgun'], to:[['Heavy Bolter'],['Missile Launcher']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Scout model can have their Boltgun replaced with one of the following:' }], adds:[] }
 },
 'ultramarines/outrider-squad':{
   name:'Outrider Squad', faction:'ultramarines', role:'Mounted',

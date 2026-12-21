@@ -114,6 +114,22 @@
   "evidence": "verify/.cache/waha/ds/dark-angels_Assault-Intercessors-With-Jump-Packs.html; verify/sources/nr-json/the-risen.json (Assault Intercessors with Jump Packs)."
  },
  {
+  "ds": "ultramarines/assault-intercessors-with-jump-packs",
+  "kind": "stats",
+  "row": "Assault Intercessors with Jump Packs",
+  "wahaName": "Assault Intercessor with Jump Pack",
+  "reason": "New Recruit’s name of the profile, in the plural, as the Dark Angels’ row of this datasheet has it (verify/sources/hand/catalog-ultramarines.json nrNames); Wahapedia names it Assault Intercessor with Jump Pack.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Assault-Intercessors-With-Jump-Packs.html; data.js DATASHEETS dark-angels/assault-intercessors-with-jump-packs (verify/sources/nr-json/the-risen.json before ee70581)."
+ },
+ {
+  "ds": "ultramarines/bladeguard-veteran-squad",
+  "kind": "melee",
+  "row": "Master-crafted power weapon",
+  "wahaName": "Master-crafted Power Sword",
+  "reason": "New Recruit’s name of the Bladeguard Veterans’ melee weapon (the Nerf when fixture export: A4 WS3+ S5 AP-2 D2, its Sustained Hits 1 the list’s Furious Assault); GW’s datasheet names it Master-crafted Power Sword, with the same values. Weapon names follow New Recruit; the numbers are checked against this row.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Bladeguard-Veteran-Squad.html (row \"Master-crafted Power Sword\"); verify/sources/fixtures/nr-json/nerf-when.json (Bladeguard Veteran Squad, “Master-crafted power weapon”)."
+ },
+ {
   "ds": "dark-angels/lion-eljonson",
   "kind": "stats",
   "row": "Lion El’Jonson",
@@ -176,6 +192,38 @@
   },
   "reason": "GW’s Deathwatch faction updates v1.7 (9 Dec 2026, GW’s rules site, saved 13 Dec 2026) change Plasma Cannon – Supercharge (S 10 → 8); Wahapedia’s page prints the errata box but still has 10 in the profile. GW wins; drop this when Wahapedia updates.",
   "evidence": "verify/.cache/gw-site/deathwatch-updates.txt lines 21-22 (\"Plasma Cannon Strength Changed to 7 (Standard) and 8 (Supercharge)\"); verify/.cache/waha/ds/dark-angels_Deathwatch-Terminator-Squad.html (Plasma Cannon – Supercharge S 10)."
+ },
+ {
+  "ds": "dark-angels/land-raider-crusader",
+  "kind": "ranged",
+  "row": "Multi-melta",
+  "field": "D",
+  "app": "D3+2",
+  "waha": "D3+3",
+  "gw": {
+   "file": "gw-site/space-marines-updates.txt",
+   "lines": "31-32",
+   "quote": "Land Raider Crusader, Multi-melta Change D to 'D3+2'.",
+   "value": "D3+2"
+  },
+  "reason": "GW’s Space Marines faction updates v1.7 (9 Dec 2026, GW’s rules site, saved 13 Dec 2026; Codex: Space Marines, which the Dark Angels’ shared datasheets are) change the Land Raider Crusader’s Multi-melta (D D3+3 → D3+2); the Dark Angels’ cached Wahapedia page (13 Dec 2026) still has D3+3, Wahapedia’s page of 21 Dec 2026 has D3+2 (verify/.cache/waha/ds/ultramarines_Land-Raider-Crusader.html). GW wins; drop this when the Dark Angels’ pages are fetched again.",
+  "evidence": "verify/.cache/gw-site/space-marines-updates.txt lines 31-32 (\"Land Raider Crusader, Multi-melta / Change D to 'D3+2'.\"); verify/.cache/waha/ds/dark-angels_Land-Raider-Crusader.html (Multi-melta D D3+3)."
+ },
+ {
+  "ds": "dark-angels/outrider-squad",
+  "kind": "ranged",
+  "row": "Twin Bolt Rifle",
+  "field": "BS",
+  "app": "3+",
+  "waha": "2+",
+  "gw": {
+   "file": "gw-site/space-marines-updates.txt",
+   "lines": "33-34",
+   "quote": "Outrider Squad, Twin Bolt Rifle Change BS to '3+'.",
+   "value": "3+"
+  },
+  "reason": "GW’s Space Marines faction updates v1.7 (9 Dec 2026, GW’s rules site, saved 13 Dec 2026; Codex: Space Marines, which the Dark Angels’ shared datasheets are) change the Outrider Squad’s Twin Bolt Rifle (BS 2+ → 3+); the Dark Angels’ cached Wahapedia page (13 Dec 2026) still has 2+, Wahapedia’s page of 21 Dec 2026 has 3+ (verify/.cache/waha/ds/ultramarines_Outrider-Squad.html). GW wins; drop this when the Dark Angels’ pages are fetched again.",
+  "evidence": "verify/.cache/gw-site/space-marines-updates.txt lines 33-34 (\"Outrider Squad, Twin Bolt Rifle / Change BS to '3+'.\"); verify/.cache/waha/ds/dark-angels_Outrider-Squad.html (Twin Bolt Rifle BS 2+)."
  },
  {
   "ds": "imperial-knights/knight-destrier",

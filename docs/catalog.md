@@ -176,8 +176,12 @@ Ultramarines' own summaries are the removed Nerf when list's where GW's words ar
 A stratagem id the Dark Angels' detachment of the same name already has takes the faction after it (`armour-of-contempt-gladius-task-force-ultramarines`;
 verify/from-waha.js, verify/tables.js stratIds). Blade of Ultramar's Restrictions are an `exclude` entry, as Wrath of the Rock's; Deathwatch Support and
 Space Marine Chapters as the Dark Angels'. The Victrix Honour Guard's page has no WARGEAR OPTIONS of its own: the "WARGEAR OPTIONS / per Banner of
-Macragge / 15" lines of its costs are a cost, not an option (verify/waha-catalog.js). Nerf when (2140 pts at GW's points) stays a fixture: its 11 Dec
-export is refused at six units whose New Recruit names GW's datasheets print otherwise (import-test 7b''''''''').
+Macragge / 15" lines of its costs are a cost, not an option (verify/waha-catalog.js). New Recruit's names (the owner's rule) where GW's datasheet
+names a weapon or profile otherwise with the same values: learned from the Nerf when fixture export ("The Emperor's Sword", "Force weapon [Psychic]",
+the Gauntlets of Ultramar's "(Overhead Smash)", the Bladeguard's "Master-crafted power weapon", the HUNTER profiles, "Heavy intercessor Squad") and
+the Dark Angels' rows of the same datasheets, the hand file's `nrNames` (verify/from-waha.js: the row's values stay GW's). Nerf when (2140 pts at GW's
+points) stays a fixture, recognised in full and refused naming Deathwatch Support's words (import-test 7b'''''''''). The four Space Marines v1.7
+errata Wahapedia's 13 Dec pages lacked are applied to the Dark Angels' rows too (verify/sources/gw-dec9-datasheets.json).
 
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's

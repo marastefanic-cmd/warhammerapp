@@ -390,5 +390,56 @@
   "next": "a change to check (Ultramarines catalogue, 21 Dec 2026)",
   "where": "verify/sources/*",
   "change": "factions.json ultramarines; waha-datasheets.txt (88 pages); gw-dec9-datasheets.json (2 changes); restrictions.json (Blade of Ultramar, Deathwatch Support, Space Marine Chapters, 2 notRestrictions); catalog/ultramarines.json; hand/catalog-ultramarines.json; deviations-bases (15), -catalog (3), -keywords (28)."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 2, 21 Dec 2026; the coordinator’s decisions after reader2 and agree, 116540b)",
+  "key": "ultramarines-1221-r2|nr-names",
+  "where": "verify/sources/hand/catalog-ultramarines.json nrNames; verify/from-waha.js",
+  "decision": "Unit and weapon names follow New Recruit (the owner’s rule): New Recruit’s names are learned from the Nerf when fixture export (11 Dec 2026), as the Orks’ were from theirs, where GW’s datasheet names a weapon or profile otherwise, each profile checked against GW’s newest one first. Same values and keywords, the name taken: The Emperor's Sword (Roboute Guilliman: Melee A10 WS2+ S10 AP-3 D2, Cleave 2, Devastating Wounds), Force weapon [Psychic] (A4 WS3+ S6 AP-2 D2, Psychic), the profile Librarian in Phobos Armor (M8\" T4 Sv3+ W4 Ld6+ OC1), ➤ Chainfist - Hunter: Monster/Vehicle (A3 WS3+ S12 AP-2 D3), the Eradicators’ Melta Rifle / Multi-melta HUNTER:Monster/Vehicle (S12 BS2+ D3+2, Melta 2 / 3), the profiles Heavy intercessor Squad, Reiver Squad and Eradicator Squad. The Gauntlets of Ultramar’s “➤ Gauntlets of Ultramar” and “➤ Gauntlets of Ultramar (Overhead Smash)” and the Bladeguard’s “Master-crafted power weapon” print Sustained Hits 1: non-Monster/Vehicle besides GW’s values: that is the list’s Furious Assault (Assault Brethren Upgrade on the Bladeguard Veteran Squad, “This unit’s melee attacks have [Sustained Hits 1: non-Monster/Vehicle]”), applied by New Recruit to every melee weapon of the attached unit (the Wardens’ and Calgar’s too), not the weapons’: their values otherwise GW’s, so the names are taken and the rows keep GW’s profiles (no Sustained Hits); the import refuses that keyword as a value a rule changes the app cannot name yet (“… [SUSTAINED HITS 1: non-MONSTER/VEHICLE] is changed by a rule the app cannot name: not imported”). The Bladeguard’s weapon GW names Master-crafted Power Sword (same A4 WS3+ S5 AP-2 D2): the name is New Recruit’s, the numbers held to GW’s row (verify/deviations-numbers.json wahaName)."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 2, 21 Dec 2026; the coordinator’s decisions after reader2 and agree, 116540b)",
+  "key": "ultramarines-1221-r2|nr-names-dark-angels",
+  "where": "verify/sources/hand/catalog-ultramarines.json nrNames",
+  "decision": "Where the Dark Angels’ rows have New Recruit’s names for the same shared datasheet (from The Risen’s export), the Ultramarines’ rows take the same: Apothecary (Absolvor bolt pistol), Intercessor Squad (Bolt pistol, Power fist, profile Intercessor Squad), Assault Intercessors with Jump Packs (Plasma pistol (Standard) / (Supercharge), Power fist, profile Assault Intercessors with Jump Packs), Eradicator Squad with Melta Rifles (Bolt pistol, Melta rifle group, the HUNTER profiles, profile Eradicator Squad), Scout Squad (Bolt pistol, profile Scout Squad); values GW’s. Not the Terminator Assault Squad’s: the Dark Angels’ profiles “Assault Terminator (Sergeant) w/ Storm Shield” name The Risen’s wargear choice, not a profile of GW’s datasheet, and need New Recruit’s composition with it (deviations-catalog); the Ultramarines’ row keeps GW’s Terminator and Terminator Sergeant."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 2, 21 Dec 2026; the coordinator’s decisions after reader2 and agree, 116540b)",
+  "key": "ultramarines-1221-r2|nr-names-conflicts",
+  "where": "verify/import-test.js 7b’’’’’’’’’",
+  "decision": "With the names learned, the fixture is recognised in full: refused naming Deathwatch Support (“You can include up to one DEATHWATCH KILL TEAM unit …”: two Deathwatch Terminator Squads). With one of them, refused only at values a rule changes that the app cannot name yet (Furious Assault’s Sustained Hits 1 on the attached unit; the Deathwatch Terminators’ W, their Plasma cannon’s S 9/10 where GW’s 9 Dec errata says 7/8, their Thunder Hammer’s D 2 where GW prints 3: the export of 11 Dec has New Recruit’s older data, GW’s values kept) and at “Dainal Kornelius”, a model profile GW prints “Dainal Komelius” (round-2 decision 4). The fixture stays a fixture: 2140 pts at GW’s points, over Strike Force’s 2000, and over Deathwatch Support’s one DEATHWATCH KILL TEAM unit."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 2, 21 Dec 2026; the coordinator’s decisions after reader2 and agree, 116540b)",
+  "key": "ultramarines-1221-r2|dark-angels-errata",
+  "where": "verify/sources/gw-dec9-datasheets.json (dark-angels); verify/deviations-numbers.json",
+  "decision": "The four Space Marines v1.7 errata (9 Dec 2026, verify/.cache/gw-site/space-marines-updates.txt) applied to the Dark Angels’ rows, as to the Ultramarines’ (GW’s newest text wins over the Dark Angels’ 13 Dec Wahapedia pages): “Land Raider Crusader, Multi-melta / Change D to ‘D3+2’.” (lines 31-32), “Outrider Squad, Twin Bolt Rifle / Change BS to ‘3+’.” (33-34), “Auto Boltstorm Gauntlets / Ranged Weapons, Auto Boltstorm Gauntlets / Remove [CLOSE-QUARTERS].” (19-21, the Aggressor Squad’s), “Chaplain on Bike, Twin Bolt Rifle / Add [Assault].” (22-23). GW’s Dark Angels Faction Updates v1.7 (dark-angels-updates.txt) changes none of these datasheets (Belial, Lion El’Jonson, Icon of Old Caliban, The Deathwing only). The two numbers Wahapedia’s 13 Dec pages print otherwise are declared (deviations-numbers.json: D3+3, BS 2+), as the Dark Angels’ Deathwatch errata are. The Rules lines follow: the Chaplain on Bike gains Assault; the Aggressor Squad keeps Close-quarters (its Close Quarters fire mode has [CLOSE-QUARTERS]). The Risen is no built-in list since 11 Dec 2026 (data.js ARMIES: healybois, norns-go-choo-choo, solar-dreads, u-w0t-m8), and its fixture export has none of these four datasheets: no list changes."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 2, 21 Dec 2026; the coordinator’s decisions after reader2 and agree, 116540b)",
+  "key": "ultramarines-1221-r2|indomitor",
+  "where": "verify/sources/catalog/ultramarines.json, dark-angels.json (indomitor-kill-team)",
+  "decision": "GW’s literal scope kept: the erratum reads “Codex: Space Marines / Errata / Auto Boltstorm Gauntlets / Ranged Weapons, Auto Boltstorm Gauntlets / Remove [CLOSE-QUARTERS].” (space-marines-updates.txt lines 17-21), under Codex: Space Marines; the Indomitor Kill Team is a Codex Supplement: Deathwatch datasheet, whose own update (deathwatch-updates.txt: “Codex Supplement: Deathwatch / Errata / Combi-weapon - Damnatus …, Plasma Cannon Strength …, Unit Composition …”) does not name its Auto Boltstorm Gauntlets. Its gauntlets keep [CLOSE-QUARTERS], as GW’s Deathwatch datasheet (Wahapedia) prints them."
+ },
+ {
+  "next": "a decision to check (Ultramarines round 2, 21 Dec 2026; the coordinator’s decisions after reader2 and agree, 116540b)",
+  "key": "ultramarines-1221-r2|dainal",
+  "where": "verify/sources/catalog/ultramarines.json wardens-of-ultramar; verify/deviations-bases.json",
+  "decision": "Both kept as GW prints them: GW’s Wardens of Ultramar datasheet prints the model “Dainal Komelius” on its profile and “Dainal Kornelius” in its UNIT COMPOSITION (“1 Dainal Kornelius model”) and wargear line (“Dainal Kornelius is equipped with:”); GW’s base size guide and New Recruit say Kornelius. The profile is not renamed to New Recruit’s, so an export’s “Dainal Kornelius” profile is refused, named (“model Dainal Kornelius … not recognized (no profile of the datasheet Wardens of Ultramar has this name)”), never guessed."
+ },
+ {
+  "next": "a change to check (Ultramarines round 2, 21 Dec 2026)",
+  "where": "verify/from-waha.js",
+  "change": "nrNames (hand file): a row’s weapon and profile take New Recruit’s name after the rows are built, its values GW’s; its loadout’s and options’ item renamed where every row of the old name was; listed in the catalogue’s weaponNames and handApplied. No other faction’s hand file has nrNames: their outputs are unchanged."
+ },
+ {
+  "next": "a change to check (Ultramarines round 2, 21 Dec 2026)",
+  "where": "verify/import-test.js",
+  "change": "7b’’’’’’’’’ rewritten: the fixture recognised in full and refused naming Deathwatch Support; with one Deathwatch Terminator Squad refused only at values a rule changes and Dainal Kornelius; Roboute Guilliman not the Warlord refused (no names written in by hand any more)."
+ },
+ {
+  "next": "a change to check (Ultramarines round 2, 21 Dec 2026)",
+  "where": "verify/deviations-numbers.json",
+  "change": "4 entries: the Ultramarines’ Assault Intercessors with Jump Packs profile and Bladeguard Master-crafted power weapon (wahaName), the Dark Angels’ Land Raider Crusader D and Outrider BS (GW over the 13 Dec page)."
  }
 ]

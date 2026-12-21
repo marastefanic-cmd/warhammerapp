@@ -1054,5 +1054,233 @@
     }
    }
   }
+ },
+ "nrNames": {
+  "_about": "New Recruit’s names of a weapon or a model’s profile GW’s datasheet names otherwise (verify/from-waha.js nrNames): the row’s values stay GW’s; each entry’s New Recruit profile checked against GW’s newest one (verify/review/todo-ultramarines.json, round 2).",
+  "ultramarines/roboute-guilliman": {
+   "weapons": [
+    {
+     "kind": "melee",
+     "gw": "Emperor’s Sword",
+     "nr": {
+      "name": "The Emperor's Sword"
+     }
+    }
+   ],
+   "why": "New Recruit’s “The Emperor's Sword” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A10 WS2+ S10 AP-3 D2, Cleave 2, Devastating Wounds), GW’s Emperor’s Sword with the same values and keywords"
+  },
+  "ultramarines/librarian-in-phobos-armour": {
+   "weapons": [
+    {
+     "kind": "melee",
+     "gw": "Force Weapon",
+     "nr": {
+      "name": "Force weapon [Psychic]"
+     }
+    }
+   ],
+   "profiles": [
+    {
+     "gw": "Librarian in Phobos Armour",
+     "nr": "Librarian in Phobos Armor"
+    }
+   ],
+   "why": "New Recruit’s “Force weapon [Psychic]” and profile “Librarian in Phobos Armor” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A4 WS3+ S6 AP-2 D2, Psychic; M8\" T4 Sv3+ W4 Ld6+ OC1), GW’s Force Weapon and Librarian in Phobos Armour profiles with the same values and keywords"
+  },
+  "ultramarines/marneus-calgar": {
+   "weapons": [
+    {
+     "kind": "melee",
+     "gw": "Gauntlets of Ultramar",
+     "nr": {
+      "group": "Gauntlets of Ultramar",
+      "name": "Gauntlets of Ultramar"
+     }
+    },
+    {
+     "kind": "melee",
+     "gw": "Gauntlets of Ultramar - Overhead Smash",
+     "nr": {
+      "group": "Gauntlets of Ultramar",
+      "name": "Gauntlets of Ultramar (Overhead Smash)"
+     }
+    }
+   ],
+   "why": "New Recruit’s “➤ Gauntlets of Ultramar” and “➤ Gauntlets of Ultramar (Overhead Smash)”, one pick-one weapon (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A6 WS2+ S10 AP-3 D3 and A1 WS2+ S14 AP-3 D3+3, Twin-linked (and Extra Attacks), with Sustained Hits 1: non-Monster/Vehicle, which is the list’s Furious Assault on the attached Bladeguard Veteran Squad, not the weapon’s), GW’s Gauntlets of Ultramar melee profiles with the same values and keywords"
+  },
+  "ultramarines/bladeguard-veteran-squad": {
+   "weapons": [
+    {
+     "kind": "melee",
+     "gw": "Master-crafted Power Sword",
+     "nr": {
+      "name": "Master-crafted power weapon"
+     }
+    }
+   ],
+   "why": "New Recruit’s “Master-crafted power weapon” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A4 WS3+ S5 AP-2 D2, with Sustained Hits 1: non-Monster/Vehicle, the list’s Furious Assault on this unit), GW’s Master-crafted Power Sword with the same values and no keyword: the Bladeguard’s one melee weapon, which GW names otherwise"
+  },
+  "ultramarines/eradicator-squad-with-melta-rifles": {
+   "weapons": [
+    {
+     "kind": "ranged",
+     "gw": "Bolt Pistol",
+     "nr": {
+      "name": "Bolt pistol"
+     }
+    },
+    {
+     "kind": "ranged",
+     "gw": "Melta Rifle - Melta Rifle",
+     "nr": {
+      "group": "Melta rifle",
+      "name": "Melta Rifle"
+     }
+    },
+    {
+     "kind": "ranged",
+     "gw": "Melta Rifle - Hunter",
+     "nr": {
+      "group": "Melta rifle",
+      "name": "Melta Rifle HUNTER:Monster/Vehicle"
+     }
+    },
+    {
+     "kind": "ranged",
+     "gw": "Multi-melta - Hunter",
+     "nr": {
+      "group": "Multi-melta",
+      "name": "Multi-melta HUNTER:Monster/Vehicle"
+     }
+    }
+   ],
+   "profiles": [
+    {
+     "gw": "Eradicator",
+     "nr": "Eradicator Squad"
+    }
+   ],
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/eradicator-squad-with-melta-rifles, from The Risen’s export) and the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026) (Melta Rifle HUNTER:Monster/Vehicle 18\" A1 BS2+ S12 AP-3 D3+2 Melta 2; Multi-melta HUNTER:Monster/Vehicle A2 BS2+ S12 AP-3 D3+2 Melta 3; profile Eradicator Squad M5\" T6 Sv3+ W3 Ld6+ OC1): GW’s values and keywords"
+  },
+  "ultramarines/deathwatch-terminator-squad": {
+   "weapons": [
+    {
+     "kind": "melee",
+     "gw": "Chainfist - Hunter",
+     "nr": {
+      "group": "Chainfist",
+      "name": "Hunter: Monster/Vehicle"
+     }
+    }
+   ],
+   "why": "New Recruit’s “➤ Chainfist - Hunter: Monster/Vehicle” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A3 WS3+ S12 AP-2 D3), GW’s Chainfist Hunter profile with the same values"
+  },
+  "ultramarines/heavy-intercessor-squad": {
+   "profiles": [
+    {
+     "gw": "Heavy Intercessor",
+     "nr": "Heavy intercessor Squad"
+    }
+   ],
+   "why": "New Recruit’s profile “Heavy intercessor Squad” of the Heavy Intercessors (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): M5\" T6 Sv3+ W3 Ld6+ OC2), GW’s Heavy Intercessor profile with the same values"
+  },
+  "ultramarines/reiver-squad": {
+   "profiles": [
+    {
+     "gw": "Reiver",
+     "nr": "Reiver Squad"
+    }
+   ],
+   "why": "New Recruit’s profile “Reiver Squad” of the Reivers (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): M8\" T4 Sv3+ W2 Ld6+ OC1), GW’s Reiver profile with the same values"
+  },
+  "ultramarines/intercessor-squad": {
+   "weapons": [
+    {
+     "kind": "ranged",
+     "gw": "Bolt Pistol",
+     "nr": {
+      "name": "Bolt pistol"
+     }
+    },
+    {
+     "kind": "melee",
+     "gw": "Power Fist",
+     "nr": {
+      "name": "Power fist"
+     }
+    }
+   ],
+   "profiles": [
+    {
+     "gw": "Intercessor",
+     "nr": "Intercessor Squad"
+    }
+   ],
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/intercessor-squad, from The Risen’s export): GW’s values"
+  },
+  "ultramarines/assault-intercessors-with-jump-packs": {
+   "weapons": [
+    {
+     "kind": "ranged",
+     "gw": "Plasma Pistol - Standard",
+     "nr": {
+      "group": "Plasma pistol",
+      "name": "Plasma pistol (Standard)"
+     }
+    },
+    {
+     "kind": "ranged",
+     "gw": "Plasma Pistol - Supercharge",
+     "nr": {
+      "group": "Plasma pistol",
+      "name": "Plasma pistol (Supercharge)"
+     }
+    },
+    {
+     "kind": "melee",
+     "gw": "Power Fist",
+     "nr": {
+      "name": "Power fist"
+     }
+    }
+   ],
+   "profiles": [
+    {
+     "gw": "Assault Intercessor with Jump Pack",
+     "nr": "Assault Intercessors with Jump Packs"
+    }
+   ],
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/assault-intercessors-with-jump-packs, from The Risen’s export): GW’s values"
+  },
+  "ultramarines/apothecary": {
+   "weapons": [
+    {
+     "kind": "ranged",
+     "gw": "Absolvor Bolt Pistol",
+     "nr": {
+      "name": "Absolvor bolt pistol"
+     }
+    }
+   ],
+   "why": "New Recruit’s name, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/apothecary, from The Risen’s export): GW’s values"
+  },
+  "ultramarines/scout-squad": {
+   "weapons": [
+    {
+     "kind": "ranged",
+     "gw": "Bolt Pistol",
+     "nr": {
+      "name": "Bolt pistol"
+     }
+    }
+   ],
+   "profiles": [
+    {
+     "gw": "Scout",
+     "nr": "Scout Squad"
+    }
+   ],
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/scout-squad, from The Risen’s export): GW’s values"
+  }
  }
 }

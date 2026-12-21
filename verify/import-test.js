@@ -1853,30 +1853,31 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
 }
 
 /* 7b'''''''''. Ultramarines back with their 9 Dec 2026 catalogue (21 Dec 2026): their fixture export (the owner's Nerf when of 11 Dec, 2140 pts at
-   GW's points, so no built-in list) recognised unit by unit, and refused, each unit named with what GW's datasheet does not have: New Recruit's
-   names of 11 Dec that GW's datasheets (Wahapedia, 21 Dec) print otherwise ("The Emperor's Sword", GW's "Emperor’s Sword"; "Force weapon
-   [Psychic]"; the Gauntlets of Ultramar's two "➤" profiles; "Master-crafted power weapon", GW's Bladeguard "Master-crafted Power Sword";
-   the Eradicators' and the Chainfist's "HUNTER:Monster/Vehicle" profiles), never guessed (verify/review/todo-ultramarines.json); and, on that
-   export with GW's names written in by hand, Roboute Guilliman not the Warlord refused (Supreme Commander) */
-{ const FXU = () => FXEXP('nerf-when'), ren = (s, from, to) => { if(s.name === from) s.name = to; for(const p of s.profiles || []) if(p.name === from) p.name = to; for(const c of s.selections || []) ren(c, from, to); };
-  const r0 = impOn(DL, FXU()), heads = ['unit Roboute Guilliman not imported: Roboute Guilliman with Hand of Dominion and The Emperor\'s Sword is not what GW’s datasheet Roboute Guilliman allows',
-    'unit Librarian in Phobos Armour not imported: Librarian in Phobos Armour with Bolt Pistol, Force weapon [Psychic] and Smite is not what GW’s datasheet Librarian in Phobos Armour allows',
-    'unit Marneus Calgar + Wardens of Ultramar + Bladeguard Veteran Squad not imported: Marneus Calgar with Gauntlets of Ultramar, ➤ Gauntlets of Ultramar and ➤ Gauntlets of Ultramar (Overhead Smash) is not what GW’s datasheet Marneus Calgar allows',
-    'unit Marneus Calgar + Wardens of Ultramar + Bladeguard Veteran Squad not imported: Bladeguard Veteran Sergeant with Master-crafted power weapon and Neo-volkite Pistol and 5× Bladeguard Veterans with Heavy Bolt Pistol and Master-crafted power weapon is not what GW’s datasheet Bladeguard Veteran Squad allows',
-    'unit Eradicator Squad with Melta Rifles not imported: Eradicator with Bolt Pistol, Ceramite Fists, ➤ Melta Rifle HUNTER:Monster/Vehicle and Melta Rifle',
-    'unit Deathwatch Terminator Squad not imported: 3× Deathwatch Terminator w/ Heavy Weapon with Plasma Cannon, Chainfist and ➤ Chainfist - Hunter: Monster/Vehicle is not what GW’s datasheet Deathwatch Terminator Squad allows'];
-  ok(!r0.ok && r0.errors.length === heads.length && heads.every((h, i) => r0.errors[i].startsWith(h)),
-    'catalogue import: nerf-when refused at New Recruit’s names GW’s datasheets do not print, each unit named: ' + JSON.stringify(r0.ok ? 'imported' : r0.errors));
-  report.push('catalogue import (Ultramarines, 9 Dec): nerf-when → ' + (r0.ok ? r0.army.units.length + ' units, ' + r0.army.pointsUsed + ' pts' : r0.errors.length + ' refusals: ' + r0.errors.map(e => e.split(' not imported')[0]).join('; ')));
+   GW's points, so no built-in list) recognised unit by unit and model by model, New Recruit's names learned from it where GW's datasheet names
+   a weapon or profile otherwise with the same values (verify/sources/hand/catalog-ultramarines.json nrNames: "The Emperor's Sword", "Force
+   weapon [Psychic]", the Gauntlets of Ultramar's "➤ … (Overhead Smash)", the Bladeguard's "Master-crafted power weapon", the Eradicators'
+   and the Chainfist's HUNTER profiles, "Heavy intercessor Squad", "Reiver Squad", "Librarian in Phobos Armor"); refused naming Deathwatch
+   Support's words (two DEATHWATCH KILL TEAM units); with one of them, refused only at values a rule changes that the app cannot name yet and
+   at "Dainal Kornelius", the profile GW prints "Dainal Komelius" (both kept as GW prints them); and, by hand, Roboute Guilliman not the
+   Warlord refused (Supreme Commander) */
+{ const FXU = () => FXEXP('nerf-when'), other = e => !/ is changed by a rule the app cannot name: not imported$/.test(e);
+  const KOR = 'model Dainal Kornelius on unit Marneus Calgar + Wardens of Ultramar + Bladeguard Veteran Squad not recognized (no profile of the datasheet Wardens of Ultramar has this name)';
+  const r0 = impOn(DL, FXU());
+  ok(!r0.ok && JSON.stringify(r0.errors) === JSON.stringify(['detachment Deathwatch Support not imported: GW’s rule says “You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.”: the list has 2 DEATHWATCH KILL TEAM units (Deathwatch Terminator Squad and Deathwatch Terminator Squad), over Strike Force’s 1']),
+    'catalogue import: nerf-when recognised in full, refused naming Deathwatch Support: ' + JSON.stringify(r0.ok ? 'imported' : r0.errors));
+  const j1 = FXU(), F1 = j1.roster.forces[0]; F1.selections.splice(F1.selections.findIndex(s => s.name === 'Deathwatch Terminator Squad'), 1);
+  const r1 = impOn(DL, j1);
+  ok(!r1.ok && JSON.stringify(r1.errors.filter(other)) === JSON.stringify([KOR]),
+    'catalogue import: nerf-when with one Deathwatch Terminator Squad refused only at values a rule changes and Dainal Kornelius: ' + JSON.stringify(r1.ok ? 'imported' : r1.errors.filter(other)));
+  report.push('catalogue import (Ultramarines, 9 Dec): nerf-when → ' + (r0.ok ? 'IMPORTED' : r0.errors.join('; ')) + ' | one Deathwatch Terminator Squad → ' + (r1.ok ? 'IMPORTED' : r1.errors.length + ' refusals'));
   const j = FXU(), F0 = j.roster.forces[0];
   F0.selections = F0.selections.filter(x => x.type === 'upgrade' || ['Roboute Guilliman', 'Impulsor', 'Librarian in Phobos Armour'].includes(x.name));
-  for(const s of F0.selections){ ren(s, 'The Emperor\'s Sword', 'Emperor’s Sword'); ren(s, 'Force weapon [Psychic]', 'Force Weapon'); }
   const rg = F0.selections.find(s => s.name === 'Roboute Guilliman'), wl = rg.selections.find(s => s.name === 'Warlord');
   rg.selections.splice(rg.selections.indexOf(wl), 1); F0.selections.find(s => s.name === 'Librarian in Phobos Armour').selections.push(wl);
-  const r1 = impOn(DL, j);
-  ok(!r1.ok && r1.errors.includes('unit Roboute Guilliman not imported: GW’s datasheet Roboute Guilliman says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Librarian in Phobos Armour'),
-    'Ultramarines: Roboute Guilliman not the Warlord refused, quoting Supreme Commander: ' + JSON.stringify(r1.ok ? 'imported' : r1.errors));
-  report.push('Ultramarines by hand: ' + (r1.ok ? 'IMPORTED' : r1.errors.join('; ')));
+  const r2 = impOn(DL, j);
+  ok(!r2.ok && r2.errors.includes('unit Roboute Guilliman not imported: GW’s datasheet Roboute Guilliman says “Supreme Commander: If this model is in your army, it must be your WARLORD.”, and the list’s Warlord is Librarian in Phobos Armour'),
+    'Ultramarines: Roboute Guilliman not the Warlord refused, quoting Supreme Commander: ' + JSON.stringify(r2.ok ? 'imported' : r2.errors));
+  report.push('Ultramarines by hand: ' + (r2.ok ? 'IMPORTED' : r2.errors.join('; ')));
 }
 
 /* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of

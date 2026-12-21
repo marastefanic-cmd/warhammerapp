@@ -1567,6 +1567,70 @@
    }
   },
   {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/land-raider-crusader",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Multi-melta",
+   "values": {
+    "D": "D3+2"
+   },
+   "gw": {
+    "file": "gw-site/space-marines-updates.txt",
+    "lines": "31-32",
+    "quote": "Land Raider Crusader, Multi-melta Change D to 'D3+2'."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/outrider-squad",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Twin Bolt Rifle",
+   "values": {
+    "BS": "3+"
+   },
+   "gw": {
+    "file": "gw-site/space-marines-updates.txt",
+    "lines": "33-34",
+    "quote": "Outrider Squad, Twin Bolt Rifle Change BS to '3+'."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/aggressor-squad",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Auto Boltstorm Gauntlets",
+   "values": {},
+   "kw": [
+    "TWIN-LINKED"
+   ],
+   "gw": {
+    "file": "gw-site/space-marines-updates.txt",
+    "lines": "19-21",
+    "quote": "Auto Boltstorm Gauntlets Ranged Weapons, Auto Boltstorm Gauntlets Remove [CLOSE-QUARTERS]."
+   }
+  },
+  {
+   "faction": "dark-angels",
+   "datasheet": "dark-angels/chaplain-on-bike",
+   "op": "weapon",
+   "kind": "ranged",
+   "name": "Twin Bolt Rifle",
+   "values": {},
+   "kw": [
+    "TWIN-LINKED",
+    "ASSAULT",
+    "RAPID FIRE 2"
+   ],
+   "gw": {
+    "file": "gw-site/space-marines-updates.txt",
+    "lines": "22-23",
+    "quote": "Chaplain on Bike, Twin Bolt Rifle Add [Assault]."
+   }
+  },
+  {
    "faction": "ultramarines",
    "datasheet": "ultramarines/chaplain-on-bike",
    "op": "weapon",
