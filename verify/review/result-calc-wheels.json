@@ -1,0 +1,62 @@
+[
+ {
+  "key": "wheels back, one weapon",
+  "where": "app.html whHtml/whInit/whSet/whSync/mhMorph, mhWeaponLine, mhGroupLine, mhFresh",
+  "verdict": "fix",
+  "why": "The wheel markup, 36px rows, scroll-snap, tap-a-row and the turning-wheel-survives-a-redraw behaviour are the old component (diffed against 19e1ac6^:app.html whHtml/whInit/whSet/whSync; render.js calc-wheel passes in the gate at 390 and 320). Fresh state is one weapon and one group (mhFresh; first-open.png, first-open-320.png). One undisclosed change to the old wheels: the arrow keys are reversed. Old whInit: { ArrowUp:1, ArrowRight:1, ArrowDown:-1, ArrowLeft:-1, PageUp:5, PageDown:-5 }. New (app.html:2446): { ArrowUp:-1, ArrowLeft:-1, ArrowDown:1, ArrowRight:1, PageUp:-5, PageDown:5 }. Failure case: focus the target's T wheel at 4 and press ArrowUp. T becomes 3 (the old wheel gave 5). The element is role=spinbutton with aria-valuenow = the index, and ARIA's spinbutton contract is that Up Arrow increases the value, so screen-reader and keyboard users now get the opposite. render.js was rewritten to expect the new direction (ArrowDown → T 5). The owner called the old wheels “perfect” and asked to keep them, so restore the old key map, or disclose the change and say why."
+ },
+ {
+  "key": "what is folded",
+  "where": "app.html mhWeaponLine, mhInputsHtml, mhFold, mhWeaponOn",
+  "verdict": "ok",
+  "why": "Every ability is in the weapon's “Abilities” fold, and the fold's line lists what is on (mhWeaponOn; for example “Sustained 1 · Crit hits 5+” in after-3-weapons-2-groups.png), else “none”. The unit's rolls and the target's rules are each in a fold with the same kind of line. A single target has no header. At 390×844 and 320×844, fresh, both wheel lines and all three folds sit above the answer's bar (screenshots; render.js calc-first-screen checks the group line's bottom against the dock and passes at both widths in the gate). Minor: the fold line's “BS +1” means improved (3+ → 2+, calc2 skill − skillMod). That matches the control's label “improved (+)”, but read alone it could be taken as 4+."
+ },
+ {
+  "key": "Anti- chip",
+  "where": "app.html mhWeaponLine (anti), MH_PICK.anti; calc2.js build() critWound",
+  "verdict": "ok",
+  "why": "No keyword types: Off or 2+…6+. The picker's text quotes 24.03 (“an unmodified wound roll of Y+ is a critical wound”, core-rules.txt:2146). The engine uses min(critWoundSet, anti). My own checks: Anti 3+ with crit wound 5+ gives 3+, and Anti 5+ with crit wound 4+ gives 4+. Both are exact against my hand enumeration (dev crits 8/9 with non-crit re-rolls, and 1/2). Anti 0 or 1 gives 6."
+ },
+ {
+  "key": "critical thresholds; non-crit re-rolls",
+  "where": "calc2.js faceOf, dieProbs ('crit'), RR_RANK, build() critHit/critWound",
+  "verdict": "ok",
+  "why": "faceOf checks an unmodified 1 first (fail), then an unmodified ≥ threshold (critical, whatever the BS or modifier), as 05.01/05.02 and the 05.01.01 FAQ say (“Does a 4+ hit? Yes”). Checked independently with my own per-die enumeration against evaluate(): crit 5+ at BS 6+ with Sustained 1 (hits 2/3, with and without −1); crit 2+ at −1 (5/6: the 1 still fails); 'crit' re-roll of hits with crit 5+ and Lethal (hits 7/9, crits 5/9). In 'crit' mode R = 0, so one-die re-rolls have nothing left: oneHit 'first'/'auto' changes nothing, and a Command Re-roll forced on the hit step changes nothing (2.6667 both), while on the wound step it does help (2.8545). Twin-linked with unit 'crit' stays 'crit' (dev crits 11/36 = 1/6 + 5/6·1/6, exact), and Twin-linked with '1s' becomes 'all' (1/4). Whole-pipeline Monte Carlo (3M trials, Math.random): BS 4+ worsened 1 plus cover → 6+, hit +2 capped to +1, crit hits 5+, Sustained 1, Lethal, non-crit re-rolls of hits and wounds, crit wounds 5+, Dev D2, Sv 4+, FNP 6+, W2×6. Engine 2.73355, simulation 2.73288 ± 0.00087. node verify/calc2-test.js: 233/233."
+ },
+ {
+  "key": "the 02.02.01 modifier cap; BS/WS stacking",
+  "where": "calc2.js build() capMod, skillMod; app.html MH_CAP_NOTE, mhWorkHtml",
+  "verdict": "ok",
+  "why": "core-rules.txt:334-337: “Hit rolls and wound rolls can never be modified by more than -1 or +1 … -2 or worse, it is changed to -1. +2 or better, it is changed to +1.” Engine: unit + weapon added up, then clamp(−1, 1). Checked: +1+1 → +1, −1−2 → −1, +1−1 → 0 (hits); wound +1+2 → +1. BS/WS: lines 309-310 “WS/BS cannot be 1+ (or better) or 7+ (or worse)”, and cover worsens BS by 1 (13.08, line 1475). Engine: skill − skillMod + cover, clamped 2..6. Checked: 4+ improved 3 → 2+; 2+ improved 1 with cover → 2+; 5+ worsened 2 with cover → 6+. Cover is ranged only. The notes quote GW's sentences verbatim."
+ },
+ {
+  "key": "save modifiers uncapped",
+  "where": "calc2.js failsAt; app.html the Target rules note (mhInputsHtml)",
+  "verdict": "fix",
+  "why": "The engine is right. 02.02.01 (core-rules.txt:327-337) caps only hit and wound roll modifiers and charge rolls (“Charge rolls cannot be greater than 12”), and gives no cap for save rolls. “Sv cannot be 1+ or better” is a characteristic. Checked: Sv 3+ with −3 gives 25/36 through (only a 6 saves), and Sv 6+ with +3 lets 2/6 through (the 1 and the 2). The note on screen is not accurate to GW, though: “Save roll modifiers are added up with no cap: Core Rules 02.02.01 caps hit and wound rolls only.” 02.02.01 also caps charge rolls (line 336), so “only” misstates the rule. Owner's rule: quote, don't interpret. Suggested: “Core Rules 02.02.01 caps hit and wound roll modifiers (“Hit rolls and wound rolls can never be modified by more than -1 or +1”); it gives no cap for save rolls.”"
+ },
+ {
+  "key": "kept state migration",
+  "where": "app.html mhMigrate; verify/render.js calc-migrate",
+  "verdict": "ok",
+  "why": "Every field is clamped to what the screen offers. Hit and wound modifiers go to −1..1 per field, so an old +2 becomes +1, the same as the engine's cap. Non-objects, missing weapons, groups or attacker, and any throw give mhFresh(). crOk drops a Command Re-roll on a weapon index that is gone. Old field shapes (eac604e mhWeapon/mhGroup: Sv 7 = none, InSv/fnp 0) map correctly through thr(). calc-migrate passes in the gate. Note for the owner: the old screen saved on any interaction (mhRedraw → mhSave), so anyone who used it keeps the old two-weapon default until they press Reset. That is disclosed in the todo and is a defensible choice, but the owner may see two weapons on first open after the update."
+ },
+ {
+  "key": "wheel values",
+  "where": "app.html MH_WH, mhWhVals, whSet",
+  "verdict": "ok",
+  "why": "The value lists match the claim (MH_WH: Models 1-30, 40, 50, 60; A 1-10, 12, 15, 20 plus dice plus “…”; D the same without 15/20; S 1-24; AP 0…−6; and so on, also visible in the snapshot). The “…” row opens the picker and scrolls back to the set value; render.js checks that 2X4 is refused. A value off the list is inserted (mhWhVals)."
+ },
+ {
+  "key": "compact answer and working",
+  "where": "app.html mhResultHtml, mhBarsSvg, mhFunnelHtml, mhWorkHtml, mhPlanHtml",
+  "verdict": "ok",
+  "why": "after.png and after-3-weapons-2-groups.png: the answer comes straight after the inputs; How it's worked out is one fold per weapon, and Choices made is folded. The working text in the snapshot is consistent with GW: “05.01: an unmodified 1 fails, an unmodified 6 is a critical hit”, “05.04 Resolve Damage” (GW's step name, core-rules.txt:772), and the cover line names 13.08. The rewritten snapshots differ from the committed ones only in the “damage · BASES Damage” section (compared section by section, all four lists)."
+ },
+ {
+  "key": "the gate",
+  "where": "verify/calc2-test.js, verify/render.js; node verify/run.js",
+  "verdict": "ok",
+  "why": "calc2-test: 233/233. Full run of node verify/run.js (no --accept): 30 PASS, 1 FAIL. The one failure is the snapshots step (healybois, norns-go-choo-choo, solar-dreads, u-w0t-m8 changed, the Damage section only). screens (390) and small phone (320) pass: 558 screens, 0 failures. The old no-cap tests now expect the cap, which is correct per 02.02.01. The generated files were restored afterwards."
+ }
+]
