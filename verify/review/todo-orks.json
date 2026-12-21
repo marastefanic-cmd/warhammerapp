@@ -831,13 +831,13 @@
   "kind": "enhancement-sumAtk",
   "where": "Shoota Boyz · Targetin’ Squigs",
   "judgement": {
-   "sumAtk": "The bearer’s unit: ranged attacks (not [TORRENT] attacks) +3\" Range"
+   "sumAtk": "The bearer’s unit: ranged attacks (not [TORRENT] attacks) +3\" range"
   },
   "source": {
    "enhancement": "Targetin’ Squigs",
    "text": "**BIG MEK**/**BIGBOSS**/**WARBOSS** model only. This unit’s ranged attacks (excluding **[TORRENT]** attacks) have +3\" **R**."
   },
-  "key": "27185574efc74875"
+  "key": "e6504c329d1adaa1"
  },
  {
   "next": "helper: an AI-written text to check (Orks catalogue read, 21 Dec 2026)",
@@ -1610,6 +1610,18 @@
   "decision": "verify/.cache/waha/orks.html (the faction page) is of 13 Dec 2026, with 24 Orks datasheet pages; the other 31 the catalogue needs were fetched on 21 Dec 2026 as verify/fetch.sh does (wahapedia.ru, listed in verify/sources/waha-datasheets.txt). Wahapedia's index marks 12 Warhammer Legends (left out) and the Gargantuan Squiggoth “App. Orks (Forge World)”, which GW's rules site prices (“GARGANTUAN SQUIGGOTH”): kept, as the Necrons' Seraptek Heavy Construct."
  },
  {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|brutal-but-kunnin-dice",
+  "where": "Round 2 · Brutal But Kunnin’ on a random Damage (builder.js; import-test 7b'''''''')",
+  "decision": "GW: “WARBOSS model only. This model’s melee attacks have +1 D.” (Brutal But Kunnin’, Brute Bosses; verify/.cache/waha/orks.txt lines 580-581). The Beastboss on Squigosaur's Beastchoppa – Hunter has D “D6” (Wahapedia's datasheet); Simple but effective's export prints “D6+1”. GW's Core Rules say how a number is added to a random characteristic: “D6+1, 2D6+3, and so on: Roll the stated number of dice and add the stated value to the result.” and, for [MELTA], “… add X to that weapon’s D characteristic. Example: … a [MELTA 2] weapon with a D characteristic of D6. While resolving those attacks, that weapon has a D characteristic of D6+2.” (verify/.cache/gw/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.txt lines 205-206 and 3855-3864). The box is confirmed (AGREE a|l8edc b:[A]), so refusing (“the app cannot work out what Brutal But Kunnin’ makes it”) was the builder not knowing that arithmetic, not a doubt about GW's words: builder.js now adds a number to a dice value of A or D (“D6” +1 → “D6+1”, “D3+3” +1 → “D3+4”), only adding, so the export's D6+1 is GW's and is built. After it, Simple but effective is refused only at the Scavenged Shivs' A, WS and S (Super Runts: not counted, the Gretchin's weapons of the unit Zodgrod leads) and Me shooty yer' booty only at the Big Mek Dakkarig's M (Cybork Boosta: an enhancement's Move, not counted under the profile), the Big Mek in Mega Armour's [SUPA-HAZARDOUS] (Supa-glowy Fing's own term, read by no catalogue effect) and the Flash Gitz' Snazzgun [RAPID FIRE 1] (Supa-snazz Dakka, not counted): each a value a rule changes that the app does not count, refused, never guessed; the import-test expectation (refused only at values a rule changes) holds for both."
+ },
+ {
+  "next": "a decision to check (Orks catalogue, 21 Dec 2026; the owner: “use your judgement”, decided by the order given: an owner ruling, else the literal newest GW text, else say so / refuse with GW’s words)",
+  "key": "orks-1221|grants",
+  "where": "Round 2 · GRANTS rows: Unpredictable Genius's Lifted and Powers of da Waaagh!'s Fights First (verify/derive.js)",
+  "decision": "verify/derive.js wrote two Orks GRANTS rows that misread GW: “**Lifted:** The target unit has **FLY**, and cannot have the **benefit of cover**, until your unit has shot.” gave FLY with to:null (the FLY is the enemy target unit's, no unit of the army's), and “**Visions of Violence (psychic level 1):** At the start of the Fight phase, if this unit is not battle-shocked, you can make a psychic roll … If you do: - On a 1, this unit is battle-shocked. - This unit has **Fights First**.” gave Fights First to ‘this unit / model’ with no condition (while:null). Neither reached a sheet (builder.js ruleAbilities takes only grants whose to is keywords or the rule's units; app.html resGrants only Deep Strike; dmGrantOf only keyword reaches), but both were wrong data: the Lifted row is gone (a sentence opening “The target unit has” gives no grant), and Fights First is now Visions of Violence's (option and while “Visions of Violence (psychic level 1) active”: a bullet after an option whose words end “If you do:” is that option's). The same reading moves one other faction's row: Chaos Knights' Malefic Surge, “- Models in this unit have the Feel No Pain 6+ ability.”, a bullet of its Unnatural Fortitude (“select one of the following to apply until the end of the phase:”), had no option or condition; it is now Unnatural Fortitude's. No BOXES, AGREE, RULE_OPTIONS or CHECKLIST row of any faction changed."
+ },
+ {
   "next": "a change to check (Orks catalogue, 21 Dec 2026)",
   "where": "verify/from-waha.js",
   "change": "New Recruit's names from a fixture export: a line's own GW model name is kept where an export shows it (no rename to its profile's name: Deffkopta, Killa Kan), and a weapon's profile name without a trailing rule in brackets (“Twin Killsaw (Displays of Savagery)”). The other twelve catalogues' rows: identical with and without the change (from-waha.js run for each, outputs compared byte for byte)."
@@ -1683,5 +1695,20 @@
   "next": "a change to check (Orks catalogue, 21 Dec 2026)",
   "where": "verify/readings-gaps.json",
   "change": "Blitzboss's “A TRANSPORT unit (excluding WALKER units) this unit is embarked within has: 5+ InSv.” recorded as a known gap (verify/readings.js --record): the defence is the TRANSPORT's, which no box of the bearer's counts (listed not counted)."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "builder.js (round 2)",
+  "change": "A number added to a dice value of A or D, “+1 D” to “D6”, is “D6+1” (GW's Core Rules: “D6+1 … add the stated value to the result”, [MELTA]'s example “D6” → “D6+2”); before, such a value was refused. Only A and D, only adding. import-test and build-parity: no other list changes."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "verify/derive.js (round 2)",
+  "change": "GRANTS: no grant from “The target unit has …” (an enemy's); a bullet after an option whose words end with “:” is that option's (option, while “<option> active”). Rows changed: Orks' Lifted (removed), Powers of da Waaagh!'s Fights First and Chaos Knights' Malefic Surge Feel No Pain 6+ (each its option's)."
+ },
+ {
+  "next": "a change to check (Orks catalogue, 21 Dec 2026)",
+  "where": "data.js (round 2)",
+  "change": "Targetin’ Squigs' sumAtk says “+3\" range” as its counted label does (lines LN), as Adeptus Mechanicus' “+6\" range”; its fingerprint unchanged (the text the same)."
  }
 ]

@@ -1566,7 +1566,7 @@ function ruleTables(D){
       grantRows(s.where, o.name, o.text, byKw(o) ? null : o.name + ' active');
     }
     const rest = opts.reduce((s2, o) => s2.replace(o.text, ''), t);
-    grantRows(s.where, undefined, rest, null, opts.filter(o => /^heading/.test(o.how)));
+    grantRows(s.where, undefined, rest, null, opts.filter(o => /^heading/.test(o.how)), { full:t, opts });
     // the headed abilities given by keyword: each its grant, to the units its line names (unread: the gate fails, never a guess)
     for(const o of opts.filter(byKw)) headedKw.push({ s, o, at:grants.length });
     // an ability of the rule's table active from the start of the battle ("The Deathly Terror ability is active for your army from the start
@@ -1577,9 +1577,18 @@ function ruleTables(D){
       const cond = /^(If your Army Faction is \*\*([^*]+)\*\*)/.exec(norm(s.text));
       if(row) grants.push({ rule:s.where, grants:String(row[0]).split(' · ')[0], type:'ability', to:'units from your army with this ability', while:cond ? 'If your Army Faction is ' + cond[2] : null, text:act[0] + '.' }); }
   }
-  function grantRows(rule, option, text, whileOpt, headed){
+  function grantRows(rule, option0, text, whileOpt0, headed, ctx){
     const SS = sentences(norm(text));
     for(let si = 0; si < SS.length; si++){ const sent = SS[si];
+      // (the effect of an enemy unit this unit's attacks target, "**Lifted:** The target unit has **FLY** …" (the Orks' Unpredictable Genius): no
+      // grant to a unit of the army)
+      if(/^(?:\*\*[^*]{1,40}:\*\*\s+)?the target unit has\b/i.test(sent)) continue;
+      // (a bullet of an option whose words end in its bullets, "**Visions of Violence (psychic level 1):** At the start of the Fight phase, …
+      // If you do: - On a 1, … - This unit has **Fights First**." (the Orks' Powers of da Waaagh!): that option's, under its condition)
+      let option = option0, whileOpt = whileOpt0;
+      if(option === undefined && ctx && /^-\s/.test(sent)){ const F = norm(ctx.full), at = F.indexOf(sent);
+        const own = at < 0 ? null : (ctx.opts || []).map(o => ({ o, i:F.indexOf(norm(o.text)) })).filter(x => x.i >= 0 && x.i < at && /:\s*$/.test(norm(x.o.text)) && !/\n(?!- )/.test(F.slice(x.i + norm(x.o.text).length, at).replace(/\s+$/, ''))).sort((a, b) => b.i - a.i)[0];
+        if(own){ option = own.o.name; whileOpt = own.o.name + ' active'; } }
       let m, name;
       for(const x of sent.matchAll(GRANT_RE)){
         const n = (x[3] || x[4] || (x[2] ? ((/\*\*([^*]+?):?\*\*:?/.exec(norm(text).slice(norm(text).indexOf(sent) + sent.length)) || [])[1] || 'the following ability') : '')).replace(/:$/, '').trim();

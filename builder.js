@@ -1811,6 +1811,9 @@ function marksOf(B, army, u, parts, P, rows, abil){
     if(op.set !== undefined) return op.set;
     if(op.ranged !== undefined) return (base === '–' ? '' : base + ', ') + op.ranged + '+*';
     const sk = (f === 'WS' || f === 'BS') && /^(\d)\+$/.exec(String(base)); if(sk) return (+sk[1] - op.add) + '+';
+    // (a random value with a number added, "+1 D" to GW's D6 (Brutal But Kunnin' on a Beastboss on Squigosaur's Beastchoppa – Hunter): the
+    // roll plus that number, "D6+1", as New Recruit prints it; only A and D, only adding)
+    const dv = (f === 'A' || f === 'D') && op.add > 0 && /^(\d*)D(3|6)(?:\+(\d+))?$/.exec(String(base)); if(dv) return dv[1] + 'D' + dv[2] + '+' + ((+dv[3] || 0) + op.add);
     const m = /^(-?\d+)("?)$/.exec(String(base)); return m ? (+m[1] + op.add) + m[2] : null;
   };
   for(const kind of ['stats', 'ranged', 'melee']) for(const x of rows[kind]){
