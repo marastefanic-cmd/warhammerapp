@@ -1,0 +1,419 @@
+[
+ {
+  "key": "d62ebeeb8bc381b7",
+  "where": "ability-sumAtk · catalog · ultramarines/captain-titus · Press the Attack",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Captain-Titus.html, word for word after markup): “This unit’s melee attacks have: [Sustained Hits 1: non-Monster/vehicle]. Or: If the assault doctrine is active for this unit, [Sustained Hits 1].” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Same pick-one form as Laurels of Triumph’s approved “(+2 S and +2 AP with the assault doctrine)”. Box a|utx6b4 is a pick, AGREE b[0]: drawn as GW’s words, nothing counted.",
+  "text": {
+   "sumAtk": "Melee attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] ([SUSTAINED HITS 1] with the assault doctrine)"
+  }
+ },
+ {
+  "key": "31d94fce3252dcd9",
+  "where": "ability-sumAtk · catalog · ultramarines/captain-titus · Righteous Fury",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Captain-Titus.html, word for word after markup): “Righteous Fury (Once per battle, per army): In the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 S, and when this unit has fought: …” This is GW’s v1.6 “Change to:” text (space-marines-updates.txt), which Wahapedia now prints. Faithful: every condition, number and keyword of GW’s words kept, nothing added. Attack half only (the heals are in its sumOv). Box a|1rsn7p0 +1 S melee, oncePerBattle/used, AGREE b[0] (GW’s words).",
+  "text": {
+   "sumAtk": "Once per battle (per army), if used in the Fight phase: +1 S in melee"
+  }
+ },
+ {
+  "key": "f40b10a71c7031c4",
+  "where": "ability-sumOv · catalog · ultramarines/captain-titus · Righteous Fury",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Captain-Titus.html, word for word after markup): “In the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 S, and when this unit has fought: This model heals D3 wounds. Or: If this model destroyed an enemy model this phase, this model heals 2D3 wounds.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. The heading’s “(Once per battle, per army)” kept (rule 49); no “if used”, as the approved Bladeguard Ancient’s Overview line “Once per battle (per army), when this unit is selected to fight: …”.",
+  "text": {
+   "sumOv": "Once per battle (per army), in the Fight phase: +1 S in melee; when this unit has fought, this model heals D3 wounds (2D3 if it destroyed an enemy model this phase)"
+  }
+ },
+ {
+  "key": "ac5c658dff41816e",
+  "where": "ability-sumDef · catalog · ultramarines/captain-titus · Honour of Ultramar",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Captain-Titus.html, word for word after markup): “In the fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6: On a 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Rule 47’s “not been selected to fight” as written; same form as the approved A Worthy Death gist. Box a|7vrvzy dnc/ox only (nothing counted).",
+  "text": {
+   "sumDef": "In the Fight phase, if this unit has not been selected to fight: when this model is destroyed, it stays on a 2+ until this unit has fought or the phase ends"
+  }
+ },
+ {
+  "key": "177ae2d0340fc8d4",
+  "where": "ability-sumSt · catalog · ultramarines/chief-librarian-tigurius · Prescience",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Chief-Librarian-Tigurius.html, word for word after markup): “In your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked. This unit has +1 Sv until the start of your next turn.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Both bullets happen on any roll, and the summary says so. Box a|1f55d5b is snc (Sv not counted from a datasheet ability), so no number is drawn as counted.",
+  "text": {
+   "sumSt": "In your Movement phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): +1 Sv until the start of your next turn"
+  }
+ },
+ {
+  "key": "bf4b320a60d38a9c",
+  "where": "ability-sumDef · catalog · ultramarines/chief-librarian-tigurius · Hood of Hellfire",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Chief-Librarian-Tigurius.html, word for word after markup): “This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Box a|1jpc2by fnpPsyMortal 4, AGREE d[A], same number.",
+  "text": {
+   "sumDef": "Feel No Pain 4+ vs Psychic Attacks and mortal wounds"
+  }
+ },
+ {
+  "key": "4ae55d9d2f3027a8",
+  "where": "ability-sumDef · catalog · ultramarines/kaius-konorius · Veteran Bodyguard",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Kaius-Konorius.html, word for word after markup): “While this model is attached to a unit, other CHARACTER models in this unit have Feel No Pain 4+.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Box a|v5xmlt has no model scope, but AGREE d[0], so it is drawn as GW’s words, never counted for the whole unit.",
+  "text": {
+   "sumDef": "While attached: other CHARACTER models in this unit have Feel No Pain 4+"
+  }
+ },
+ {
+  "key": "f398a2c22c7dd02c",
+  "where": "ability-sumAtk · catalog · ultramarines/kaius-konorius · Calgar’s Champion",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Kaius-Konorius.html, word for word after markup): “This model’s attacks that target a CHARACTER unit can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Box a|jr282i rrHit1/rrWound1, targetKw Character, scope model, AGREE b[A]: it matches GW’s words.",
+  "text": {
+   "sumAtk": "This model vs CHARACTER units: re-roll Hit rolls of 1 and Wound rolls of 1"
+  }
+ },
+ {
+  "key": "fccf744129023ac5",
+  "where": "ability-sumDef · catalog · ultramarines/victrix-honour-guard · Honour Guard of Macragge",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Victrix-Honour-Guard.html, word for word after markup): “Attacks that target this unit have -1 to wound rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Box a|1tw6egy woundMinus 1, AGREE d[A].",
+  "text": {
+   "sumDef": "−1 to Wound rolls vs attacks on this unit"
+  }
+ },
+ {
+  "key": "52584a022e76711c",
+  "where": "ability-sumAtk · catalog · ultramarines/victrix-honour-guard · Banner of Macragge",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Victrix-Honour-Guard.html, word for word after markup): “(Once per battle, per army) When this unit is selected to fight, you can use this ability. If you do, this unit’s melee attacks have +1 A and S.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Rule 38 “if used”. Box a|ucm1ed a+1 s+1 melee, oncePerBattle/used, AGREE b[0] (GW’s words). The objective-secured bullet has no attack effect.",
+  "text": {
+   "sumAtk": "Once per battle (per army), if used, when this unit is selected to fight: +1 A and +1 S in melee"
+  }
+ },
+ {
+  "key": "4bee6b8ac3b1e1be",
+  "where": "ability-sumOv · catalog · ultramarines/victrix-honour-guard · Banner of Macragge",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Victrix-Honour-Guard.html, word for word after markup): “(Once per battle, per army) When this unit is selected to fight, you can use this ability. If you do, this unit’s melee attacks have +1 A and S.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Same Overview form as the approved Standard of the Emperor Ascendant’s “Once per battle (per army), when this unit is selected to fight: Ancient Exhortation, +1 A in melee”.",
+  "text": {
+   "sumOv": "Once per battle (per army), when this unit is selected to fight: +1 A and +1 S in melee"
+  }
+ },
+ {
+  "key": "e9d80980ca9a0936",
+  "where": "strat-gist · Ultramarines · Blade of Ultramar · Exemplary Vigilance",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “EFFECT: Your unit’s ranged attacks have [IGNORES COVER].” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Word for word the Dark Angels’ approved Storm of Devastation gist for the same EFFECT. Box s|17y9sru ignoresCover, AGREE b[A].",
+  "text": {
+   "gist": "ranged attacks gain [IGNORES COVER]"
+  }
+ },
+ {
+  "key": "f4b68e416f2ac93a",
+  "where": "strat-gist · Ultramarines · Blade of Ultramar · Ultramarian Adaptivity",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “TARGET: One friendly ADEPTUS ASTARTES unit. EFFECT: Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Word for word the approved Adaptive Strategy gist for the identical TARGET and EFFECT (data.js dark-angels gladius-task-force).",
+  "text": {
+   "gist": "one ADEPTUS ASTARTES unit gets one combat doctrine active until your next Command phase"
+  }
+ },
+ {
+  "key": "ae274c8a8276012f",
+  "where": "strat-gist · Ultramarines · Blade of Ultramar · Courage and Honour!",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “EFFECT: Your unit’s melee attacks have [Lance].” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Word for word the approved Might of Angels gist. Box s|1hacx2t lance, AGREE b[A].",
+  "text": {
+   "gist": "melee attacks gain [LANCE]"
+  }
+ },
+ {
+  "key": "1ef09b444eaab4a8",
+  "where": "strat-gist · Ultramarines · Blade of Ultramar · Practical Tactics",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit. … EFFECT: Your unit can make a normal move of up to D3+3\".” Faithful: every condition, number and keyword of GW’s words kept, nothing added. GW’s “up to” kept (rule 47). Same form as the owner-approved Swift as the Eagle example and the approved Responsive Tactics gist.",
+  "text": {
+   "gist": "an enemy unit ends a move within 8\": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3\""
+  }
+ },
+ {
+  "key": "43fa6b4ee1f04810",
+  "where": "strat-gist · Ultramarines · Blade of Ultramar · Tactical Foresight",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “EFFECT: Attacks that target your unit with a S greater than this unit’s T have -1 to wound rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Box s|1z0kolr woundMinus 1 with sOverT, AGREE d[A]. Wording nit, not a fault: house examples read “vs attacks with S greater than this unit’s T: −1 to Wound rolls”, and “its T” uses “it”. The approved Hardy Bioniks sumDef has the same form (“Attacks against this unit with S greater than its T: …”), so it is accepted.",
+  "text": {
+   "gist": "attacks against this unit with S greater than its T get −1 to Wound rolls"
+  }
+ },
+ {
+  "key": "0a696e442bd55c60",
+  "where": "enhancement-sumDef · Blade of Ultramar · Armour of Antoninus",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “ADEPTUS ASTARTES model only. This model has: 2+ Sv. Feel No Pain 5+.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Word for word the approved Artificer Armour sumDef, whose GW text is identical. Box a|1cwmjmb fnp 5 with no model scope, but AGREE d[0], so it is GW’s words and not counted for the unit.",
+  "text": {
+   "sumDef": "This model: 2+ Sv; Feel No Pain 5+"
+  }
+ },
+ {
+  "key": "2d507a94c1fa66c5",
+  "where": "enhancement-sumAtk · Blade of Ultramar · Oath of Macragge",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “ADEPTUS ASTARTES model only. This model’s melee attacks have: +1 S and AP. Or: If the assault doctrine is active for this unit, +2 S and AP.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Word for word the approved Laurels of Triumph sumAtk, whose GW text is identical. Box a|5vxgez pick, scope model, AGREE b[0].",
+  "text": {
+   "sumAtk": "This model: +1 S and +1 AP in melee (+2 S and +2 AP with the assault doctrine)"
+  }
+ },
+ {
+  "key": "257f7736e97e9d60",
+  "where": "enhancement-sumAtk · Blade of Ultramar · Veteran of Behemoth",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “ADEPTUS ASTARTES model only. This unit’s ranged attacks have [Sustained Hits 1].” Faithful: every condition, number and keyword of GW’s words kept, nothing added. The unit’s, as GW says (no model scope). Box a|zed9d4 sus 1 ranged, AGREE b[A].",
+  "text": {
+   "sumAtk": "Ranged attacks gain [SUSTAINED HITS 1]"
+  }
+ },
+ {
+  "key": "ultramarines-1221|scope",
+  "where": "verify/sources/factions.json ultramarines; verify/sources/catalog/ultramarines.json",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Checked against Wahapedia ultramarines.html’s datasheet index (sLegendary class / “App. Space Marines (Warhammer Legends) (11th edition)” title). It lists 116 Space Marines datasheet links besides Azrael (a DARK ANGELS page linked from rule text): 28 are Legends and the other 88 are exactly the catalogue’s 88 rows. The Legends are Razorback … Whirlwind, the same 28 as catalog/ultramarines.json excluded. The ten Deathwatch datasheets are faction DEATHWATCH and priced on gw-site/deathwatch.txt (gwSitePage). Thunderhawk Gunship and Astraeus are sForgeWorld on the page and priced on gw-site/space-marines.txt (850 and 550 pts). The 17 detachments are the page’s headings. Boarding Actions (Boarding Strike, Pilum Strike Team, Shield of the Void, Terminator Assault) is not read; nothing Crusade or Crucible is on the page."
+ },
+ {
+  "key": "ultramarines-1221|sources",
+  "where": "verify/.cache/waha/ultramarines.html, verify/.cache/waha/ds/ultramarines_*.html",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The cache holds 88 ultramarines_*.html pages and gw-site space-marines(-updates), deathwatch(-updates). The 21 Dec pages have the v1.7 errata the builder names: Land Raider Crusader Multi-melta D3+2, Outrider Twin Bolt Rifle BS 3+, Aggressor gauntlets without [CLOSE-QUARTERS]. They also have the three keyword errata the decision does not name: Tigurius and Kaius Konorius gain IMPERIUM (both rows have Imperium); Company Heroes’ Ancient has no CHARACTER (row kw has no Character). Titus’ Righteous Fury is GW’s v1.6 “Change to:” text word for word."
+ },
+ {
+  "key": "ultramarines-1221|gw-errata-not-on-waha",
+  "where": "verify/sources/gw-dec9-datasheets.json (ultramarines)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW space-marines-updates.txt “Chaplain on Bike, Twin Bolt Rifle / Add [Assault].”: the row has TWIN-LINKED, ASSAULT, RAPID FIRE 2 and its Rules line Assault. deathwatch-updates.txt Unit Composition: the Talonstrike row has Kill Team Intercessor with Jump Pack 4 and Heavy 5, against Wahapedia’s 4 Heavy and 5 Intercessors; this is declared in deviations-catalog. The other Deathwatch errata are already Wahapedia’s: Damnatus [MELTA 2], Purgatus none, Plasma Cannon S 7/8, TACTICUS/GRAVIS. The Indomitor scope is reviewed under ultramarines-1221-r2|indomitor."
+ },
+ {
+  "key": "ultramarines-1221|reuse-dark-angels",
+  "where": "verify/sources/hand/catalog-ultramarines.json ai",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "Mostly right. rv-um/reuse.js over data.js: every Ultramarines datasheet ability summary that has a Dark Angels row of the same id and ability name has byte-identical GW text and an identical summary. That is 95 summaries on 64 rows; the decision says 90, a count slip. All 16 shared detachments (rule, enhancements, stratagems: text, gists, summaries, cp, phases, needs) and the five army rules are identical JSON, apart from the stratagem ids. What is wrong is one of the Nerf when reuses. Leader of Astartes (Roboute Guilliman), GW: “While this unit is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative.” The reused sumDef “Within 3\" of an ADEPTUS ASTARTES INFANTRY unit: Lone Operative” drops “friendly”, a deciding condition. In a Space Marines mirror, an enemy Intercessor squad within 3\" reads as giving Guilliman Lone Operative; the box (nearFriendly) is right. The same GW sentence on Lion El’Jonson’s Dark Angels Bodyguard already has the summary “Within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative”. The Orks review fixed Support Shokka for the same missing “friendly”. Fix: use that text for Leader of Astartes (and correct 90 to 95).",
+  "fix": {
+   "sumDef": "Within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative"
+  }
+ },
+ {
+  "key": "ultramarines-1221|army-rules",
+  "where": "data.js FACTIONS ultramarines armyRules",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "FACTIONS ultramarines armyRules is five entries: Combat Doctrines, Transhuman Strategist, Librarius, Space Marine Chapters, Special Move Types. Each is JSON-identical to the Dark Angels’ first five, and those five are the Ultramarines page’s Army Rules headings. No allies field; the Deathwatch rows are catalogue rows let in by Deathwatch Support’s restrictions entries."
+ },
+ {
+  "key": "ultramarines-1221|restrictions",
+  "where": "verify/sources/restrictions.json",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "The Blade of Ultramar exclude entry is right in itself (builder.js restrictionErrors exclude: a part with ADEPTUS ASTARTES and another Faction keyword). Deathwatch Support’s three entries and the Chapters entry are the Dark Angels’ with the 9 Dec words. What is wrong is “Deathwatch Support is no exception to it (the owner’s “Refuse (strict)” for Wrath of the Rock)”. That ruling (8 Dec 2026, todo-restrictions.json) read the old words “This is an exception to the Space Marine Chapters Army Rules.” (docs/catalog.md still quotes them). GW’s Deathwatch update of 9 Dec (deathwatch-updates.txt, Mission Tactics, Deathwatch Allies Section, “Change to:”) now says: “This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.” That is the newest GW text, followed literally, and the owner’s ruling predates it. The entry restrictions.json ultramarines/blade-of-ultramar has no except, so a list with Blade of Ultramar and Deathwatch Support and one Deathwatch Veterans unit is refused (builder.js restrictionErrors on this data.js, parts Intercessor Squad, Deathwatch Veterans, Captain, detachments blade-of-ultramar + deathwatch-support, Strike Force): “detachment Blade of Ultramar not imported: GW’s rule says “Restrictions: Your army can include ULTRAMARINES units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.”: the list includes Deathwatch Veterans (DEATHWATCH)”. GW allows it. The UM notRestrictions line even describes the sentence as an exception to “the detachments’ Chapter restrictions”, but nothing applies it. Fix: give the exclude entry an except for ultramarines/deathwatch-support on DEATHWATCH units (up to the count entry’s one KILL TEAM and one CHARACTER), or ask the owner whether the 8 Dec ruling stands against the 9 Dec words. The Dark Angels’ Wrath of the Rock, Darkflight Pursuit and Inner Circle Task Force have the same gap."
+ },
+ {
+  "key": "ultramarines-1221|summaries-new",
+  "where": "verify/sources/hand/catalog-ultramarines.json ai (19 helper items)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Every new summary is checked under its helper key (all ok). The ten abilities left without a summary have no counted box: BOXES a|1wqim1g Codex Adept and a|1o0wzfv Captain of the Honour Guard are n only; a|xoco9k, a|f6bsku, a|1ar64tc, a|ukeeyc, a|5zy8qh, a|7co81n are ox; Mastered Doctrines r|1q58vrj and Student of the Codex a|15ihnkl are n only. So no line is placed, as for the Dark Angels’ Adept of the Codex (no summary) and Masterful Tactician."
+ },
+ {
+  "key": "ultramarines-1221|names",
+  "where": "verify/sources/catalog/ultramarines.json",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Round 1 left this unresolved; round 2 resolved it (ultramarines-1221-r2|nr-names), so this is right as a record. The six names it lists are New Recruit’s in nerf-when.json: The Emperor's Sword, Force weapon [Psychic], ➤ Gauntlets of Ultramar (Overhead Smash), Master-crafted power weapon, ➤ Melta Rifle HUNTER:Monster/Vehicle, ➤ Chainfist - Hunter: Monster/Vehicle."
+ },
+ {
+  "key": "ultramarines-1221|wardens-name",
+  "where": "verify/deviations-bases.json ultramarines/wardens-of-ultramar",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Base half right: GW’s page prints “Aemelia Minervas, Dainal Komelius, Lucia Vestha(⌀28.5mm)”, and the guide’s Wardens row (Dainal Kornelius) is 28.5mm, declared. The name half is left “Not resolved” here. Round 2 decides it in ultramarines-1221-r2|dainal, which is a fix (see there)."
+ },
+ {
+  "key": "ultramarines-1221|bases",
+  "where": "verify/deviations-bases.json",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "deviations-bases.json has 15 ultramarines entries: Captain on Bike, Decimus 4, Damned Legionnaires 2, Spectrus 4, Talonstrike, Marneus Calgar (guide “Marneus Calgar in Armour of Antilochus”), Wardens Dainal, Kaius Konorius (no guide row, Wahapedia 40mm). They are the Dark Angels’ declarations for the same datasheets plus the three named. The gate’s bases step passes."
+ },
+ {
+  "key": "ultramarines-1221|name-keywords",
+  "where": "verify/deviations-keywords.json",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "28 rows lack a name keyword (rv-um check: roboute-guilliman … invictor-tactical-warsuit), and 28 deviations-keywords entries declare them. Wahapedia’s KEYWORDS lines print none (Guilliman: “MONSTER; CHARACTER; EPIC HERO; IMPERIUM; MOBILE; PRIMARCH”). This is the Dark Angels’ and Orks’ rule: name keywords come from links and lists only."
+ },
+ {
+  "key": "ultramarines-1221|stratagem-ids",
+  "where": "verify/from-waha.js, verify/tables.js",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Checked on data.js: none of the 662 stratagem ids at 0db9f2c changes; 58 are added; no id is duplicated. Seven Ultramarines ids take “-ultramarines”: AoC Gladius/Tactical/Devastator, Relentless Assault Tacticus Firestorm, Strike from the Shadows Phobos Shock, Annihilating Force Gravis Siege, Aggressive Disembarkation Gauntlet. Each one’s detachment-suffixed id is the Dark Angels’. FACTIONS order puts dark-angels before ultramarines, so tables.js stratIds and from-waha.js agree. The Dark Angels’ ids, saved state and links are unchanged. The pre-ee70581 Ultramarines ids (armour-of-contempt etc. under the Nerf when list) left with that list on 11 Dec, so no saved state of a current list refers to them."
+ },
+ {
+  "key": "ultramarines-1221|victrix-costs",
+  "where": "verify/waha-catalog.js sheet",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW points (gw-site/space-marines.txt lines 690-703): “VICTRIX HONOUR GUARD … WARGEAR OPTIONS / per Banner of Macragge / 15 pts”. Wahapedia’s page has the same lines and no WARGEAR OPTIONS sentences; the Chapter Ancient’s Banner is default wargear (“The Chapter Ancient is equipped with: Banner of Macragge; …”). Read as points.wargear Banner of Macragge 15, which builder.js wargearOf prices per selection, as the Praesidium Shield’s “per … 25”."
+ },
+ {
+  "key": "ultramarines-1221|built-in-list",
+  "where": "verify/import-test.js 7b’’’’’’’’’",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "nerf-when.json: Battle Size Strike Force (2000), detachments Assault Brethren, Deathwatch Support, Terminator Storm Force, two Deathwatch Terminator Squads (KILL TEAM). GW (deathwatch-updates.txt): “up to one DEATHWATCH KILL TEAM unit”. It is not a legal list, so no built-in list; it stays a fixture."
+ },
+ {
+  "key": "ultramarines-1221|dark-angels-stale",
+  "where": "verify/sources/catalog/dark-angels.json (not changed)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "A finding, and acted on in round 2 (ultramarines-1221-r2|dark-angels-errata)."
+ },
+ {
+  "key": "ultramarines-1221|agree-reader2",
+  "where": "verify/agree.js",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "116540b (operator run) adds exactly 15 AGREE rows, one per new BOXES key with a counted entry; the other 16 new boxes are n/ox/snc/dnc only. No existing BOXES or AGREE row changes (31 BOXES added, 0 modified, 0 removed against 0db9f2c). Round 2 changes no ability text, so readings stay current; the gate’s agree and readings steps pass."
+ },
+ {
+  "key": "ultramarines-1221|waha-catalog",
+  "where": "verify/waha-catalog.js",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The diff makes W empty only when every WARGEAR OPTIONS line alternates “per <item>” / a number. The gate’s catalog step holds all rows to their pages and passes, and only the Victrix Honour Guard row has such a page."
+ },
+ {
+  "key": "ultramarines-1221|from-waha-strat-ids",
+  "where": "verify/from-waha.js, verify/tables.js",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Verified as under ultramarines-1221|stratagem-ids: no existing faction’s id changes, the second suffix is applied only when the first is still taken, and tables.js stratIds computes the same id (gate tables passes)."
+ },
+ {
+  "key": "ultramarines-1221|anti-non",
+  "where": "verify/from-waha.js (weapon keywords)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW page (ultramarines_Captain-Titus.html): “ANTI-<span class=\"kwnon\">non-</span>MONSTER/VEHICLE 2+”. The row has kw [“ANTI-non-MONSTER/VEHICLE 2+”], as GW writes Hellfire Rounds’ [ANTI-non-VEHICLE 4+]. effects.js anti reads it as non:true, kw [MONSTER, VEHICLE], v 2, the right meaning (critical wound on 2+ against a target that is neither). ruleAliases /^anti-/i gives the chip and Rules line entry “Anti” (Titus’ Rules line has Anti). The damage calculator is set by hand: no weapon keyword is read into it, and its Anti- chip is picked by the user, so nothing there reads the keyword wrongly. No other weapon kw in data.js changed."
+ },
+ {
+  "key": "ultramarines-1221|import-test-r1",
+  "where": "verify/import-test.js",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Section 7’s IN_APP gains Ultramarines and the “not in the app yet” loop is now empty. The unplaced filter excludes ultramarines from the general check and adds its own check (every read detachment’s enhancement placed; passes). Superseded by round 2’s 7b’’’’’’’’’."
+ },
+ {
+  "key": "ultramarines-1221|data-js",
+  "where": "data.js",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "FACTIONS, DATASHEETS, BOXES, CHECKLIST and BUILD_INDEX are as described; non-Ultramarines tables are unchanged apart from the four Dark Angels errata rows. One owner rule is not met: “A unit’s Rules line lists every weapon ability it carries, including ones a rule or wargear gives.” (docs/tables.md: “Every one it carries … a weapon ability a rule or a piece of wargear gives its weapons is an entry too”). Captain Titus’ Press the Attack, GW: “This unit’s melee attacks have: [Sustained Hits 1: non-Monster/vehicle].” This is unconditional (the assault doctrine only swaps it), yet the Rules line is [Feel No Pain 5+, Leader, Transhuman Strategist, Combat Doctrines, Close-quarters, Assault, Rapid Fire, Heavy, Anti], with no Sustained Hits. The same happens on Watch Captain Artemis (Tactical Instinct “This unit’s attacks have [SUSTAINED HITS 1]”: no Sustained Hits), Apothecary Biologis (Vivispectral Analysis Targeting “[LETHAL HITS: non-VEHICLE]”: no Lethal Hits) and Watch Master (Strategic Knowledge “This unit’s ranged attacks have [ASSAULT]”: no Assault). Only builder.js markRules adds such entries, for imported list units; tables.js weaponRules for catalogue rows reads GW’s weapon profiles only. The Dark Angels’ identical rows and others (Orks’ Nazdreg) share the gap, so the fix belongs in tables.js weaponRules for every catalogue, at least for unconditional grants, with the ability as why."
+ },
+ {
+  "key": "ultramarines-1221|sources-files",
+  "where": "verify/sources/*",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "factions.json ultramarines (catalogFactions, wahaDs, wahaChapter UL, gwSitePage for the ten Deathwatch datasheets, the 14 Oct pack, baseGuide SPACE MARINES/DEATHWATCH); waha-datasheets.txt 88; gw-dec9 two; restrictions.json entries (the Blade/Deathwatch Support exception is the fix under ultramarines-1221|restrictions); deviations bases 15, catalog 3, keywords 28. The gate’s catalog, keywords, bases, points and texts steps pass on them."
+ },
+ {
+  "key": "ultramarines-1221-r2|nr-names",
+  "where": "verify/sources/hand/catalog-ultramarines.json nrNames; verify/from-waha.js",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Each learned name’s profile was checked against GW’s 21 Dec page and nerf-when.json. Emperor’s Sword A10 WS2+ S10 AP-3 D2 [DEVASTATING WOUNDS, CLEAVE 2] = NR. Force Weapon A4 WS3+ S6 AP-2 D2 PSYCHIC = NR’s “Force weapon [Psychic]”. Librarian in Phobos M8\" T4 Sv3+ W4 Ld6+ OC1 = NR “Librarian in Phobos Armor”. Chainfist - Hunter A3 WS3+ S12 AP-2 D3 = NR. Melta Rifle - Hunter 18\" A1 BS2+ S12 AP-3 D3+2 Melta 2 and Multi-melta Hunter A2 BS2+ S12 Melta 3 = NR. Gauntlets of Ultramar A6 WS2+ S10 AP-3 D3 Twin-linked and Overhead Smash A1 WS2+ S14 AP-3 D3+3 Extra Attacks, Twin-linked = NR but for Sustained Hits. Master-crafted Power Sword A4 WS3+ S5 AP-2 D2 = NR but for Sustained Hits. Heavy intercessor Squad, Reiver Squad and Eradicator Squad profiles equal GW’s. NR’s extra [Sustained Hits 1: non-Monster/Vehicle] is on every melee weapon of the Calgar + Wardens + Bladeguard unit (Ceramite Fists, Force Stave, Power Weapon, Ultramarian Combat Weapons too, but not the Heavy Intercessor Sergeant’s Ceramite Fists). The list’s Assault Brethren Furious Assault (Upgrade) is “This unit’s melee attacks have [Sustained Hits 1: non-Monster/Vehicle]”, so rows keeping GW’s profiles is right."
+ },
+ {
+  "key": "ultramarines-1221-r2|nr-names-dark-angels",
+  "where": "verify/sources/hand/catalog-ultramarines.json nrNames",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Each renamed item equals the Dark Angels’ row of the same datasheet (from The Risen) with GW’s values: Absolvor bolt pistol, Bolt pistol, Power fist, Plasma pistol (Standard)/(Supercharge), Intercessor Squad, Assault Intercessors with Jump Packs, Scout Squad. The Terminator Assault Squad is left as GW’s, which is right: the Dark Angels’ “(Sergeant) w/ Storm Shield” profiles are a list’s wargear choice."
+ },
+ {
+  "key": "ultramarines-1221-r2|nr-names-conflicts",
+  "where": "verify/import-test.js 7b’’’’’’’’’",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Run myself (rv-um/imp.js, I.make on data.js). r0 is refused only by “detachment Deathwatch Support not imported: GW’s rule says “You can include up to one DEATHWATCH KILL TEAM unit …”: the list has 2 DEATHWATCH KILL TEAM units …”. That is right per deathwatch-updates.txt, and the Deathwatch Terminator Squad’s KEYWORDS include KILL TEAM. r1 is refused at Dainal Kornelius and 12 “is changed by a rule the app cannot name” refusals: seven Sustained Hits (Furious Assault), the Deathwatch Terminators’ W (Storm Shield “+1 W”), Plasma cannon S 9/10 (GW 7/8), Thunder Hammer D 2 (GW 3). GW’s values are kept and nothing is imported silently. Nit: for the Plasma cannon and Thunder Hammer the refusal says a rule changed the value, but it is New Recruit’s stale data; the generic builder.js message predates this work. The Dainal refusal goes away with the fix under ultramarines-1221-r2|dainal."
+ },
+ {
+  "key": "ultramarines-1221-r2|dark-angels-errata",
+  "where": "verify/sources/gw-dec9-datasheets.json (dark-angels); verify/deviations-numbers.json",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "dark-angels.json and data.js: Land Raider Crusader Multi-melta D D3+2, Outrider Twin Bolt Rifle BS 3+, Aggressor Auto Boltstorm Gauntlets [TWIN-LINKED] (CLOSE-QUARTERS removed; the Rules line keeps Close-quarters for the Flamestorm Gauntlets’ Close Quarters profile), Chaplain on Bike Twin Bolt Rifle with ASSAULT and Rules line Assault. Each is GW’s quoted line of space-marines-updates.txt. dark-angels-updates.txt v1.7 changes only Belial’s Leader options, Dark Angels Bodyguard/Primarch of the First Legion/Icon of Old Caliban keywords, Lion El’Jonson’s InSv, The Emperor’s Shield and The Watchers, and The Deathwing’s first bullet, so it overrides none of the four. The three keyword errata (Tigurius, Kaius, Company Heroes) do not touch the Dark Angels’ rows: Company Heroes there has no Character. The two numbers are declared in deviations-numbers."
+ },
+ {
+  "key": "ultramarines-1221-r2|indomitor",
+  "where": "verify/sources/catalog/ultramarines.json, dark-angels.json (indomitor-kill-team)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (space-marines-updates.txt lines 17-21) puts the erratum under “Codex: Space Marines”. The Indomitor Kill Team is a Codex Supplement: Deathwatch datasheet, and GW’s Deathwatch update (deathwatch-updates.txt) lists its own errata without the gauntlets. Wahapedia (GW) still prints the Indomitor’s Auto Boltstorm Gauntlets with CLOSE-QUARTERS on 21 Dec, with the Aggressors’ removed. Literal scope plus the newest GW page agree, so keeping it is right; the Dark Angels’ row is the same."
+ },
+ {
+  "key": "ultramarines-1221-r2|dainal",
+  "where": "verify/sources/catalog/ultramarines.json wardens-of-ultramar; verify/deviations-bases.json",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "GW’s Wardens of Ultramar page prints “Dainal Kornelius” in UNIT COMPOSITION (“1 Dainal Kornelius model”) and the wargear line (“Dainal Kornelius is equipped with: 1 Astropathic Blast; 1 Force Stave.”). Only the profile header, the base line and “Dainal Komelius: PSYKER” print Komelius. GW’s base guide and New Recruit say Kornelius. The owner’s rule is that names follow New Recruit, and this round’s own nrNames renames a profile to New Recruit’s name wherever the values match (Librarian in Phobos Armor, Heavy intercessor Squad, Reiver Squad). New Recruit’s Dainal Kornelius (M6\" T3 Sv4+ W3 Ld6+ OC1) equals GW’s Komelius profile. Keeping “Komelius” is the one exception, for a spelling GW itself contradicts on the same page. Failure: every New Recruit export with the Wardens is refused, “model Dainal Kornelius on unit Marneus Calgar + Wardens of Ultramar + Bladeguard Veteran Squad not recognized (no profile of the datasheet Wardens of Ultramar has this name)”, and in the app the row’s profile (Komelius) and its composition/loadout model (Kornelius) are spelled differently. Fix: add the profile to nrNames (gw “Dainal Komelius”, nr “Dainal Kornelius”), keep the base declaration, and update 7b’’’’’’’’’’s KOR expectation."
+ },
+ {
+  "key": "ultramarines-1221-r2|from-waha-nrnames",
+  "where": "verify/from-waha.js",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Read the diff: weapons are found by group - name, renamed with values kept, and loadout/options items are renamed only when no weapon row keeps the old name. Profiles are renamed by exact GW name; a missing row or weapon throws. It is listed in weaponNames and handApplied (catalog/ultramarines.json holds 17 weaponNames and 26 handApplied). No other hand file has nrNames, and data.js outside the Ultramarines and the four Dark Angels errata rows is unchanged."
+ },
+ {
+  "key": "ultramarines-1221-r2|import-test",
+  "where": "verify/import-test.js",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Expectations hold on GW’s words (run myself, see ultramarines-1221-r2|nr-names-conflicts). The Supreme Commander case quotes GW’s page (“SUPREME COMMANDER / If this model is in your army, it must be your WARLORD.”). The r1 case only compares the non-rule refusals, so the Dainal expectation changes with the ultramarines-1221-r2|dainal fix."
+ },
+ {
+  "key": "ultramarines-1221-r2|deviations-numbers",
+  "where": "verify/deviations-numbers.json",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Four entries: the Ultramarines’ Assault Intercessors profile (wahaName) and the Bladeguard’s Master-crafted power weapon (wahaName Master-crafted Power Sword), plus the Dark Angels’ Land Raider Crusader D D3+2 (13 Dec page D3+3) and Outrider BS 3+ (13 Dec page 2+), each quoting GW’s lines 31-32 and 33-34. The gate’s numbers step passes."
+ },
+ {
+  "key": "ultramarines-1221|gate",
+  "where": "Gate",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "node verify/run.js at df1b5d3 (no --accept): every step PASS but snapshots and helpers. PASS steps: data, tables, fingerprints 1912/1912, readings, evidence, lines, defence, agree (1118 compared / 404 fall back / 7 V / 16 core), invariants, derive, choice, marks, dispositions, gw-site, points, bases, catalog (ultramarines 88 datasheets, 17 detachments, 28 left out), nr, texts, numbers, keywords, words, calc 234, import (17 of 17 lists, 491 checks, 0 failures), reimport, derived, screens 390px and 320px (558 screens), build-parity (15 byte for byte). snapshots: healybois.txt changed by counts only: FACTIONS 13→14, DATASHEETS 558→646, BOXES 2167→2198, the AI-layer counts, and the catalogued-factions line gaining Ultramarines. sha256 of verify/out/snapshots/healybois.txt e4e80dcbaaf7d724e770a49537373f8bc79af6301ccf2d86d72abf14d18cd5c5; the other snapshots are identical. helpers: 19 to check, this review. Against 0db9f2c: BOXES 31 added, 0 changed; AGREE 15 added, 0 changed; GRANTS and RULE_OPTIONS additions only (Ultramarines); no stratagem id of another faction changed. Generated files restored."
+ }
+]
