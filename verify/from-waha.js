@@ -59,9 +59,11 @@ function shown(D, WW) {
   const out = new Map();
   // (the owner's lists' exports, and the faction's fixture exports (verify/sources/fixtures/nr-json: the lists of 11 Dec, test-only) by
   // their catalogue's name: New Recruit's model names, "Rubric Marine w/ soulreaper cannon", "Divining spear Enlightened")
-  const FX = path.join(ROOT, 'verify/sources/fixtures/nr-json');
+  // (and a friend's exports, verify/sources/import-friend, test-only, by the same catalogue name: "Chosen w/ boltgun", 21 Dec 2026)
+  const FX = path.join(ROOT, 'verify/sources/fixtures/nr-json'), FR = path.join(ROOT, 'verify/sources/import-friend');
+  const ofFaction = dir => fs.existsSync(dir) ? fs.readdirSync(dir).filter(n => n.endsWith('.json')).map(n => path.join(dir, n)).filter(f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')).roster.forces[0].catalogueName === FJ[faction].bsdata; } catch (e) { return false; } }) : [];
   const files = D.armies.filter(x => x.faction === faction).map(a => path.join(ROOT, 'verify/sources/nr-json', a.id + '.json'))
-    .concat(fs.existsSync(FX) ? fs.readdirSync(FX).filter(n => n.endsWith('.json')).map(n => path.join(FX, n)).filter(f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')).roster.forces[0].catalogueName === FJ[faction].bsdata; } catch (e) { return false; } }) : []);
+    .concat(ofFaction(FX), ofFaction(FR));
   for (const f of files) {
     if (!fs.existsSync(f)) continue;
     const F = JSON.parse(fs.readFileSync(f, 'utf8')).roster.forces[0];

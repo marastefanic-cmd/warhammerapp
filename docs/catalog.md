@@ -59,7 +59,14 @@ fifteen's gists and summaries, and the rows', in the hand file's `ai`. The Facti
 Corsairs Reave-Captain's LEADER boxes) and its words where they differ from Wahapedia's (Raid Leader, Sorrowscent Vulture, Pact of
 Cursed Pinions) are followed, each declared; its "Scrambled Coordinates Stratagem, Effect Section" is read as GW's rules site's When
 Section. New Recruit's "<model> w/ <wargear>" names whose model ends GW's line ("Cultist w/ …" of GW's Chaos Cultists) are learned from the
-fixture export. Pactbound Zealots' Marks of Chaos (14 Dec 2026): the mark an export notes for a unit (a selection named KHORNE, TZEENTCH,
+fixture export, and from a friend's export (verify/sources/import-friend/fellhammer-task-force.json, 21 Dec 2026: "Chosen w/ boltgun",
+"Biker w/ meltagun", and the Chaos Terminator Squad's "Heavy weapon", "Paired accursed weapons", "Power fist and combi-bolter", declared in
+deviations-catalog as the World Eaters Chaos Terminators' are); the Chosen's "1 model equipped with a boltgun can have its accursed weapon
+replaced with 1 power fist. That model’s boltgun cannot be replaced." (need, keep) and the Chaos Bikers' "Up to 2 Chaos Bikers can each have
+their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following:" (a swap and an addition sharing the two, pool,
+one of them a model, or) are read (verify/waha-loadout.js); the Raptors' and Red Corsairs Raiders' sentences stay unread. The Heretic
+Astartes Daemon Prince's "Mark of Nurgle" (group "Mark of Chaos") whose god is the one the export notes for its Daemonic Allegiance (its
+category) notes that Allegiance, not a Mark of Chaos (builder.js `algNote`). Pactbound Zealots' Marks of Chaos (14 Dec 2026): the mark an export notes for a unit (a selection named KHORNE, TZEENTCH,
 NURGLE, SLAANESH or CHAOS UNDIVIDED, or "Mark of …", in a group of marks: builder.js `markSels`) is its keyword; a unit with none, a KHORNE
 PSYKER and a leader whose mark is not its bodyguard's are refused, GW's words quoted (restrictions.json mark, markNot, markAttached); the
 TRANSPORT bullet is a rule of play the app shows and does not check. Murdertalon Raiders' "CHAOS LORD WITH JUMP PACK model only." is the Chaos

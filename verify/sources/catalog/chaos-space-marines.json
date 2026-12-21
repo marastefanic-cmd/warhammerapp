@@ -6868,8 +6868,35 @@
     },
     {
      "model": "Chaos Terminator",
-     "min": 4,
-     "max": 9
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Chaos Terminators",
+     "groupMin": 4,
+     "groupMax": 9
+    },
+    {
+     "model": "Heavy weapon",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Chaos Terminators",
+     "groupMin": 4,
+     "groupMax": 9
+    },
+    {
+     "model": "Paired accursed weapons",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Chaos Terminators",
+     "groupMin": 4,
+     "groupMax": 9
+    },
+    {
+     "model": "Power fist and combi-bolter",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Chaos Terminators",
+     "groupMin": 4,
+     "groupMax": 9
     }
    ],
    "options": [
@@ -6924,6 +6951,93 @@
        "name": "Chainfist"
       }
      ]
+    },
+    {
+     "on": "Heavy weapon",
+     "choices": [
+      {
+       "name": "Combi-bolter"
+      },
+      {
+       "name": "Accursed weapon"
+      },
+      {
+       "name": "Heavy flamer"
+      },
+      {
+       "name": "Reaper autocannon"
+      },
+      {
+       "name": "Combi-weapon"
+      },
+      {
+       "name": "Paired accursed weapons"
+      },
+      {
+       "name": "Power fist"
+      },
+      {
+       "name": "Chainfist"
+      }
+     ]
+    },
+    {
+     "on": "Paired accursed weapons",
+     "choices": [
+      {
+       "name": "Combi-bolter"
+      },
+      {
+       "name": "Accursed weapon"
+      },
+      {
+       "name": "Heavy flamer"
+      },
+      {
+       "name": "Reaper autocannon"
+      },
+      {
+       "name": "Combi-weapon"
+      },
+      {
+       "name": "Paired accursed weapons"
+      },
+      {
+       "name": "Power fist"
+      },
+      {
+       "name": "Chainfist"
+      }
+     ]
+    },
+    {
+     "on": "Power fist and combi-bolter",
+     "choices": [
+      {
+       "name": "Combi-bolter"
+      },
+      {
+       "name": "Accursed weapon"
+      },
+      {
+       "name": "Heavy flamer"
+      },
+      {
+       "name": "Reaper autocannon"
+      },
+      {
+       "name": "Combi-weapon"
+      },
+      {
+       "name": "Paired accursed weapons"
+      },
+      {
+       "name": "Power fist"
+      },
+      {
+       "name": "Chainfist"
+      }
+     ]
     }
    ],
    "loadout": {
@@ -6941,7 +7055,10 @@
      {
       "model": "Chaos Terminator",
       "names": [
-       "Chaos Terminator"
+       "Chaos Terminator",
+       "Heavy weapon",
+       "Paired accursed weapons",
+       "Power fist and combi-bolter"
       ],
       "default": [
        "Combi-bolter",
@@ -7237,8 +7354,35 @@
     },
     {
      "model": "Chosen",
-     "min": 4,
-     "max": 9
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Chosen",
+     "groupMin": 4,
+     "groupMax": 9
+    },
+    {
+     "model": "Chosen w/ boltgun",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Chosen",
+     "groupMin": 4,
+     "groupMax": 9
+    },
+    {
+     "model": "Chosen w/ paired accursed weapons and plasma pistol",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Chosen",
+     "groupMin": 4,
+     "groupMax": 9
+    },
+    {
+     "model": "Chosen w/ power fist and bolt pistol",
+     "min": 0,
+     "max": 9,
+     "group": "4-9 Chosen",
+     "groupMin": 4,
+     "groupMax": 9
     }
    ],
    "options": [
@@ -7262,6 +7406,9 @@
       },
       {
        "name": "Paired accursed weapons"
+      },
+      {
+       "name": "Power fist"
       },
       {
        "name": "Chaos icon"
@@ -7288,6 +7435,96 @@
       },
       {
        "name": "Paired accursed weapons"
+      },
+      {
+       "name": "Power fist"
+      },
+      {
+       "name": "Chaos icon"
+      }
+     ]
+    },
+    {
+     "on": "Chosen w/ boltgun",
+     "choices": [
+      {
+       "name": "Boltgun"
+      },
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Accursed weapon"
+      },
+      {
+       "name": "Plasma pistol"
+      },
+      {
+       "name": "Combi-weapon"
+      },
+      {
+       "name": "Paired accursed weapons"
+      },
+      {
+       "name": "Power fist"
+      },
+      {
+       "name": "Chaos icon"
+      }
+     ]
+    },
+    {
+     "on": "Chosen w/ paired accursed weapons and plasma pistol",
+     "choices": [
+      {
+       "name": "Boltgun"
+      },
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Accursed weapon"
+      },
+      {
+       "name": "Plasma pistol"
+      },
+      {
+       "name": "Combi-weapon"
+      },
+      {
+       "name": "Paired accursed weapons"
+      },
+      {
+       "name": "Power fist"
+      },
+      {
+       "name": "Chaos icon"
+      }
+     ]
+    },
+    {
+     "on": "Chosen w/ power fist and bolt pistol",
+     "choices": [
+      {
+       "name": "Boltgun"
+      },
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Accursed weapon"
+      },
+      {
+       "name": "Plasma pistol"
+      },
+      {
+       "name": "Combi-weapon"
+      },
+      {
+       "name": "Paired accursed weapons"
+      },
+      {
+       "name": "Power fist"
       },
       {
        "name": "Chaos icon"
@@ -7319,7 +7556,10 @@
      {
       "model": "Chosen",
       "names": [
-       "Chosen"
+       "Chosen",
+       "Chosen w/ boltgun",
+       "Chosen w/ paired accursed weapons and plasma pistol",
+       "Chosen w/ power fist and bolt pistol"
       ],
       "default": [
        "Boltgun",
@@ -7389,6 +7629,32 @@
        "n": 1
       },
       "text": "For every 5 models in this unit, 1 model’s boltgun and accursed weapon can be replaced with 1 paired accursed weapons."
+     },
+     {
+      "lines": [
+       "Chosen Champion",
+       "Chosen"
+      ],
+      "from": [
+       "Accursed weapon"
+      ],
+      "to": [
+       [
+        "Power fist"
+       ]
+      ],
+      "limit": {
+       "kind": "per",
+       "every": 5,
+       "n": 1
+      },
+      "text": "For every 5 models in this unit, 1 model equipped with a boltgun can have its accursed weapon replaced with 1 power fist. That model’s boltgun cannot be replaced.",
+      "need": [
+       "Boltgun"
+      ],
+      "keep": [
+       "Boltgun"
+      ]
      }
     ],
     "adds": [
@@ -7408,9 +7674,6 @@
       },
       "text": "1 model can be equipped with 1 Chaos icon."
      }
-    ],
-    "unread": [
-     "For every 5 models in this unit, 1 model equipped with a boltgun can have its accursed weapon replaced with 1 power fist. That model’s boltgun cannot be replaced."
     ]
    }
   },
@@ -10253,8 +10516,19 @@
     },
     {
      "model": "Chaos Biker",
-     "min": 2,
-     "max": 5
+     "min": 0,
+     "max": 5,
+     "group": "2-5 Chaos Bikers",
+     "groupMin": 2,
+     "groupMax": 5
+    },
+    {
+     "model": "Biker w/ meltagun",
+     "min": 0,
+     "max": 5,
+     "group": "2-5 Chaos Bikers",
+     "groupMin": 2,
+     "groupMax": 5
     }
    ],
    "options": [
@@ -10303,6 +10577,50 @@
        "name": "Astartes chainsword"
       },
       {
+       "name": "Combi-weapon"
+      },
+      {
+       "name": "Flamer"
+      },
+      {
+       "name": "Meltagun"
+      },
+      {
+       "name": "Plasma gun"
+      },
+      {
+       "name": "Chaos icon"
+      }
+     ]
+    },
+    {
+     "on": "Biker w/ meltagun",
+     "choices": [
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Combi-bolter"
+      },
+      {
+       "name": "Close combat weapon"
+      },
+      {
+       "name": "Astartes chainsword"
+      },
+      {
+       "name": "Combi-weapon"
+      },
+      {
+       "name": "Flamer"
+      },
+      {
+       "name": "Meltagun"
+      },
+      {
+       "name": "Plasma gun"
+      },
+      {
        "name": "Chaos icon"
       }
      ]
@@ -10332,7 +10650,8 @@
      {
       "model": "Chaos Biker",
       "names": [
-       "Chaos Biker"
+       "Chaos Biker",
+       "Biker w/ meltagun"
       ],
       "default": [
        "Bolt pistol",
@@ -10385,9 +10704,58 @@
        "kind": "each"
       },
       "text": "Any number of Chaos Bikers can each have their bolt pistol replaced with 1 Astartes chainsword."
+     },
+     {
+      "lines": [
+       "Chaos Biker"
+      ],
+      "from": [
+       "Combi-bolter"
+      ],
+      "to": [
+       [
+        "Combi-weapon"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 2
+      },
+      "text": "Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following:",
+      "pool": {
+       "text": "Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following:",
+       "n": 2
+      },
+      "or": "Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following:"
      }
     ],
     "adds": [
+     {
+      "lines": [
+       "Chaos Biker"
+      ],
+      "to": [
+       [
+        "Flamer"
+       ],
+       [
+        "Meltagun"
+       ],
+       [
+        "Plasma gun"
+       ]
+      ],
+      "limit": {
+       "kind": "unit",
+       "n": 2
+      },
+      "text": "Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following:",
+      "pool": {
+       "text": "Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following:",
+       "n": 2
+      },
+      "or": "Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following:"
+     },
      {
       "lines": [
        "Biker Champion",
@@ -10404,9 +10772,6 @@
       },
       "text": "1 model can be equipped with 1 Chaos icon."
      }
-    ],
-    "unread": [
-     "Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following: 1 flamer; 1 meltagun; 1 plasma gun"
     ]
    }
   },
@@ -15264,12 +15629,6 @@
  "modelNames": [],
  "unread": [
   {
-   "id": "chaos-space-marines/chosen",
-   "sentences": [
-    "For every 5 models in this unit, 1 model equipped with a boltgun can have its accursed weapon replaced with 1 power fist. That model’s boltgun cannot be replaced."
-   ]
-  },
-  {
    "id": "chaos-space-marines/raptors",
    "sentences": [
     "For every 5 models in this unit, up to 2 Raptors can each have their bolt pistol replaced with 1 plasma pistol (these models’ Astartes chainswords cannot be replaced).",
@@ -15287,12 +15646,6 @@
    "id": "chaos-space-marines/red-corsairs-raiders",
    "sentences": [
     "For every 5 models in this unit:"
-   ]
-  },
-  {
-   "id": "chaos-space-marines/chaos-bikers",
-   "sentences": [
-    "Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following: 1 flamer; 1 meltagun; 1 plasma gun"
    ]
   }
  ],

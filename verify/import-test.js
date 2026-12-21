@@ -1847,6 +1847,81 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   report.push('Orks by hand: ' + [r1, r2, r3, r4, r5, r6, r7, r8].map(r => r.ok ? 'IMPORTED' : (r.errors.find(other) || 'only values a rule changes')).join(' | '));
 }
 
+/* 7b-friend. a friend's four New Recruit exports of 21 Dec 2026 (verify/sources/import-friend, byte for byte, test-only; none a list of the
+   app), imported on this data.js as the phone does (WH_IMPORT.make on the export's slim copy): the expected success, or the exact refusal.
+   Decisions: verify/review/todo-import-friend.json */
+{ const FRX = id => JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/import-friend', id + '.json'), 'utf8'));
+  const phone = j => { try { return I.make(I.slim(j), DL, { id:'local-test', date:DATE }); } catch(e){ return { ok:false, errors:['crashed: ' + e.message] }; } };
+  const topF = (j, n, k) => j.roster.forces[0].selections.filter(s => s.name === n)[k || 0], kidF = (s, n) => s.selections.find(c => c.name === n);
+  const U = (r, id) => r.ok && r.army.units.find(u => u.id === id), st = (u, n) => (u && (u.stats || []).find(s => s.name === n || s.name.startsWith(n + ' ×'))) || {}, wpn = (u, n) => u && (u.ranged || []).concat(u.melee || []).find(w => w.name === n);
+  const got = r => JSON.stringify(r.ok ? 'imported, ' + r.army.pointsUsed + ' pts' : r.errors);
+  // (Blade of the Triarchy, Necrons in Awakened Dynasty: built at the export's 1995 pts, GW's, its 11 units, the Overlord the Warlord, Veil of
+  // Darkness on the Lokhust Lord leading the Lokhust Destroyers)
+  { const r = phone(FRX('blade-of-the-triarchy')), ll = U(r, 'lokhust-lord-lokhust-destroyers');
+    ok(r.ok && r.army.pointsUsed === 1995 && !(r.army.gwPoints || []).length && r.army.units.length === 11 && JSON.stringify(r.army.detachments) === JSON.stringify(['awakened-dynasty'])
+      && (U(r, 'overlord-immortals') || {}).warlord && ll && ll.enhancement === 'Veil of Darkness' && ll.pts === 290 && (U(r, 'plasmancer-royal-warden-immortals') || {}).pts === 230,
+      'the friend’s Blade of the Triarchy: built at 1995 pts, 11 units, the Overlord the Warlord, Veil of Darkness on the Lokhust Lord: ' + got(r));
+    report.push('accepted (a friend’s export): Blade of the Triarchy → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
+  // (Templars of Titan, Grey Knights: no catalogue yet, refused with the one message that names the faction)
+  { const r = phone(FRX('templars-of-titan')), want = ['faction Grey Knights is not in the app yet: the app imports ' + and(Object.values(DL.factions).map(f => f.name).sort()) + ' lists'];
+    ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'the friend’s Templars of Titan (Grey Knights) refused, named: want ' + JSON.stringify(want) + ', got ' + got(r));
+    report.push('not in the app yet (a friend’s export): Templars of Titan → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
+  // (The Exiled Legion, Chaos Daemons in Blood Legion and Warptide: the export's Ld 6+ on the Bloodletters and Bloodcrushers with their
+  // Daemonic Icon and on the leader in their unit is GW's "Daemonic Icon: Models in the bearer’s unit have a Leadership characteristic of
+  // 6+.", which the app does not count: GW's 7+ kept, Daemonic Icon's line under the profile (as Vexilla's +1 OC). Built at 1995 pts)
+  { const r = phone(FRX('the-exiled-legion')), sk = U(r, 'skulltaker-bloodletters'), cr = U(r, 'skullmaster-bloodcrushers'), fh = U(r, 'flesh-hounds');
+    const icon = u => !!u && (u.abilities || []).some(a => a.name === 'Daemonic Icon');
+    ok(r.ok && r.army.pointsUsed === 1995 && !(r.army.gwPoints || []).length && JSON.stringify(r.army.detachments) === JSON.stringify(['blood-legion', 'warptide'])
+      && st(sk, 'Skulltaker').Ld === '7+' && st(sk, 'Bloodletters').Ld === '7+' && st(cr, 'Skullmaster').Ld === '7+' && icon(sk) && icon(cr) && icon(U(r, 'bloodmaster-bloodletters')) && !icon(fh),
+      'the friend’s The Exiled Legion: built at 1995 pts, Ld GW’s 7+ with Daemonic Icon’s line on the three units whose export takes it: ' + got(r));
+    report.push('accepted (a friend’s export): The Exiled Legion → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+    // (its first Bloodletters without their Daemonic Icon, the Ld 6+ left: no rule of the list gives it, refused as before)
+    const j1 = FRX('the-exiled-legion'), b1 = topF(j1, 'Bloodletters'); b1.selections = b1.selections.filter(c => c.name !== 'Daemonic Icon');
+    const r1 = phone(j1), w1 = ['unit Skulltaker + Bloodletters: Skulltaker Ld is changed by a rule the app cannot name: not imported', 'unit Skulltaker + Bloodletters: Bloodletters Ld is changed by a rule the app cannot name: not imported'];
+    ok(!r1.ok && JSON.stringify(r1.errors) === JSON.stringify(w1), 'The Exiled Legion, its Bloodletters without the Daemonic Icon at Ld 6+, refused: ' + got(r1));
+    // (and with it at Ld 5+: not Daemonic Icon's 6+, refused)
+    const j2 = FRX('the-exiled-legion'); for(const p of topF(j2, 'Bloodletters').profiles) if(p.typeName === 'Unit') p.characteristics.find(c => c.name === 'LD').$text = '5+';
+    const r2 = phone(j2);
+    ok(!r2.ok && JSON.stringify(r2.errors) === JSON.stringify(['unit Skulltaker + Bloodletters: Bloodletters Ld is changed by a rule the app cannot name: not imported']), 'The Exiled Legion, its Bloodletters with the Daemonic Icon at Ld 5+, refused: ' + got(r2));
+    report.push('negative (a friend’s export changed): The Exiled Legion’s Bloodletters without the icon at Ld 6+ / with it at Ld 5+ → ' + [r1, r2].map(x => x.ok ? 'IMPORTED' : x.errors.join('; ')).join(' | ')); }
+  // (Fellhammer Task Force, Chaos Space Marines in Cabal of Chaos and Fellhammer Siege-host: built at 2000 pts. The Heretic Astartes Daemon
+  // Prince's "Mark of Nurgle" (with its category NURGLE) notes GW's Daemonic Allegiance, "you must select one of the keywords below": NURGLE,
+  // T 11 from Daemonic Allegiance; New Recruit's "Chosen w/ …", "Biker w/ meltagun" and the Terminators' "Heavy weapon", "Paired accursed
+  // weapons", "Power fist and combi-bolter" are GW's lines; the Chosen's power fist and the Bikers' meltaguns within GW's WARGEAR OPTIONS)
+  { const r = phone(FRX('fellhammer-task-force')), dp = U(r, 'heretic-astartes-daemon-prince'), ch = U(r, 'abaddon-the-despoiler-chosen'), bk = U(r, 'chaos-bikers'), tm = U(r, 'sorcerer-in-terminator-armour-chaos-terminator-squad');
+    const dps = st(dp, 'Heretic Astartes Daemon Prince');
+    ok(r.ok && r.army.pointsUsed === 2000 && !(r.army.gwPoints || []).length && JSON.stringify(r.army.detachments) === JSON.stringify(['cabal-of-chaos', 'fellhammer-siege-host'])
+      && ((dp || {}).kw || []).includes('Nurgle') && dps.T === '11' && (dps.from || {}).T === 'Daemonic Allegiance' && (ch || {}).pts === 560 && !!wpn(ch, 'Power fist') && (bk || {}).copies === 2 && !!wpn(bk, 'Meltagun') && (tm || {}).pts === 485 && !!wpn(tm, 'Reaper autocannon'),
+      'the friend’s Fellhammer Task Force: built at 2000 pts, its Daemon Prince NURGLE (T 11 from Daemonic Allegiance), Chosen, Bikers and Terminators by GW’s WARGEAR OPTIONS: ' + got(r));
+    report.push('accepted (a friend’s export): Fellhammer Task Force → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+    const neg = (what, change, want) => { const j = FRX('fellhammer-task-force'); change(j); const x = phone(j);
+      ok(!x.ok && JSON.stringify(x.errors) === JSON.stringify(want), 'Fellhammer Task Force, ' + what + ', refused: want ' + JSON.stringify(want) + ', got ' + got(x));
+      report.push('negative (a friend’s export changed): Fellhammer Task Force, ' + what + ' → ' + (x.ok ? 'IMPORTED' : x.errors.join('; '))); };
+    // (a mark that is not the prince's noted god, "Mark of Khorne" with the category NURGLE: a Mark of Chaos outside Pactbound Zealots, as before)
+    neg('its Daemon Prince’s Mark of Khorne (its category NURGLE)', j => { kidF(topF(j, 'Heretic Astartes Daemon Prince'), 'Mark of Nurgle').name = 'Mark of Khorne'; },
+      ['option Mark of Khorne on unit Heretic Astartes Daemon Prince not imported: a Mark of Chaos, which only Pactbound Zealots’ Marks of Chaos has a unit select (“When mustering your army, when you select a HERETIC ASTARTES unit to include in your army, if that unit is not an EPIC HERO and does not already have one of the following keywords, you must select one for that unit and note it on your Army Roster: KHORNE, TZEENTCH, NURGLE, SLAANESH, CHAOS UNDIVIDED.”), and the list’s detachments are not Pactbound Zealots']);
+    // (the power fist on a Chosen whose boltgun is gone: GW's "1 model equipped with a boltgun can …. That model’s boltgun cannot be replaced.")
+    neg('a Chosen with a power fist and no boltgun', j => { const m = kidF(topF(j, 'Chosen'), 'Chosen w/ power fist and bolt pistol'); m.selections = m.selections.filter(x => x.name !== 'Boltgun'); },
+      ['unit Abaddon the Despoiler + Chosen not imported: Chosen w/ power fist and bolt pistol with Bolt pistol and Power fist is not what GW’s datasheet Chosen allows (its UNIT COMPOSITION and WARGEAR OPTIONS: no mix of its WARGEAR OPTIONS gives all of it at once)']);
+    // (a third power fist in a unit of 10: GW's 1 for every 5 models, the Champion's and one Chosen's)
+    neg('three power fists among 10 Chosen', j => { const c = topF(j, 'Chosen'), m = kidF(c, 'Chosen w/ boltgun'), pf = clone(kidF(kidF(c, 'Chosen w/ power fist and bolt pistol'), 'Power fist')); m.number = 5;
+        const n = clone(m); n.id = 'friend-test-pf'; n.number = 1; n.name = 'Chosen w/ power fist and bolt pistol'; n.selections = n.selections.filter(x => x.name !== 'Accursed weapon').map(x => Object.assign(x, { number:1 })); n.selections.push(Object.assign(pf, { number:1 })); c.selections.push(n); },
+      ['unit Abaddon the Despoiler + Chosen not imported: its wargear (Chosen Champion with Bolt pistol, Power fist and Boltgun; 5× Chosen w/ boltgun with Accursed weapon, Bolt pistol and Boltgun; 2× Chosen w/ paired accursed weapons and plasma pistol with Paired accursed weapons and Plasma pistol; Chosen w/ power fist and bolt pistol with Bolt pistol, Boltgun and Power fist; Chosen w/ power fist and bolt pistol with Bolt pistol, Boltgun and Power fist; Chaos icon) is more than GW’s datasheet Chosen allows a unit of 10 models (“For every 5 models in this unit, up to 2 models can each have their bolt pistol replaced with 1 plasma pistol.” “For every 5 models in this unit, up to 2 models can each have their boltgun replaced with 1 combi-weapon.” “For every 5 models in this unit, 1 model’s boltgun and accursed weapon can be replaced with 1 paired accursed weapons.” “For every 5 models in this unit, 1 model equipped with a boltgun can have its accursed weapon replaced with 1 power fist. That model’s boltgun cannot be replaced.” “1 model can be equipped with 1 Chaos icon.”)']);
+    // (a Biker with a combi-weapon and a meltagun: GW's "… replaced with 1 combi-weapon, or can be equipped with one of the following", one or the other)
+    const combiW = j => { const cb = kidF(kidF(topF(j, 'Chaos Bikers'), 'Biker w/ meltagun'), 'Combi-bolter'); cb.name = 'Combi-weapon';
+      for(const p of cb.profiles || []){ p.name = 'Combi-weapon'; const v = { Range:'24"', A:'1', BS:'4+', S:'5', AP:'-1', D:'1', Keywords:'Anti-infantry 4+, Devastating Wounds, Rapid Fire 1' }; for(const c of p.characteristics) if(c.name in v) c.$text = v[c.name]; } return cb; };
+    neg('two Bikers each with a combi-weapon and a meltagun', combiW,
+      ['unit Chaos Bikers not imported: 2× Biker w/ meltagun with Close combat weapon, Combi-weapon, Meltagun and Astartes chainsword is not what GW’s datasheet Chaos Bikers allows (its UNIT COMPOSITION and WARGEAR OPTIONS: no mix of its WARGEAR OPTIONS gives all of it at once)']);
+    // (three Bikers with a meltagun: GW's "Up to 2 Chaos Bikers")
+    neg('three Bikers with a meltagun', j => { const m = kidF(topF(j, 'Chaos Bikers'), 'Biker w/ meltagun'); m.number = 3; for(const x of m.selections) x.number = 3; },
+      ['unit Chaos Bikers not imported: its wargear (Biker Champion with Close combat weapon, Combi-bolter and Power fist; 3× Biker w/ meltagun with Close combat weapon, Combi-bolter, Meltagun and Astartes chainsword; Chaos icon) is more than GW’s datasheet Chaos Bikers allows a unit of 4 models (“The Biker Champion’s bolt pistol can be replaced with one of the following:” “Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following:” “1 model can be equipped with 1 Chaos icon.”)']);
+    // (and one Biker with the combi-weapon, the other with the meltagun: each one choice of the sentence, two in all: built)
+    { const j = FRX('fellhammer-task-force'), b = topF(j, 'Chaos Bikers'), m = kidF(b, 'Biker w/ meltagun'); m.number = 1; for(const x of m.selections) x.number = 1;
+      const n = clone(m); n.id = 'friend-test-cw'; n.selections = n.selections.filter(x => x.name !== 'Meltagun'); b.selections.push(n); combiW({ roster:{ forces:[{ selections:[{ name:'Chaos Bikers', selections:[n] }] }] } });
+      n.name = 'Chaos Biker'; const x = phone(j), bk2 = x.ok && x.army.units.find(u => u.id === 'chaos-bikers');
+      ok(x.ok && x.army.pointsUsed === 2000 && !!wpn(bk2, 'Combi-weapon') && !!wpn(bk2, 'Meltagun'), 'Fellhammer Task Force, a Biker with a combi-weapon and one with a meltagun: built: ' + got(x));
+      report.push('accepted (a friend’s export changed): Fellhammer Task Force, a Biker with a combi-weapon and one with a meltagun → ' + (x.ok ? x.army.pointsUsed + ' pts' : x.errors.join('; '))); } } }
+
 /* 7c. ids are the catalogue's, not the lists' (the owner's decision of 13 Dec 2026, "each unit should have an ID permanently regardless of
    lists"): every fixture export of a faction the app imports (World Eaters, Chaos Daemons, Adeptus Custodes, Imperial Knights, Dark Angels,
    Tyranids), imported on this data.js with no built-in list at all (ARMIES emptied), (a) has no selection "not recognized", and (b) gives

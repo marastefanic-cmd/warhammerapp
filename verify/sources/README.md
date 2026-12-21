@@ -189,6 +189,12 @@ copy keeps the case of a phone import of an export that is not the owner's: veri
 and holds every value to GW's datasheet with the list's rules, and the one value New Recruit prints otherwise (Lord Invocatus's Bolt pistol
 at BS 2+, GW's 4+; declared New Recruit's own in nr-values.json) to GW's, said in the list's note; and, with that declaration taken out,
 the "‡" path: GW's value, the row marked (gwx) and the note.
+A friend's four New Recruit exports of 21 Dec 2026, byte for byte, test-only (none a list of the app; verify/import-test.js section
+7b-friend holds each to its result, decisions in verify/review/todo-import-friend.json): blade-of-the-triarchy.json (Necrons, sha256
+2291c440354e541b647d70f6ed030e53e98ca6ecb9b1342a5c641d22fd05264e), the-exiled-legion.json (Chaos Daemons; not the owner's The Exiled Legion
+of fixtures/nr-json; sha256 0e8f55e83968d1277371d3d8db4c976eb39f2dc9a491972fcca108a0d0208c9d), fellhammer-task-force.json (Chaos Space Marines;
+sha256 ed4e036b238c8c23e58414fecbc185ad053995e0d07ecb56b93d7ecbb5f278ac; its model names are learned by verify/from-waha.js) and
+templars-of-titan.json (Grey Knights, not in the app yet; sha256 da5b21d0ff9ed7201cd697369b56b3e6de490d4cf1e319ff71ba73dcc0a73a29).
 
 ## restrictions.json
 A detachment's Restrictions: GW's words in its rule on which units (or detachments) an army in it may or may not include, each with the
