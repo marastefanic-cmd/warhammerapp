@@ -1,0 +1,38 @@
+[
+ {
+  "key": "paired dice and number wheels for A and D",
+  "where": "app.html whV, whCol, whPair, mhSplit, mhJoin, mhOdd, whSet, mhWeaponWheels",
+  "verdict": "ok",
+  "why": "The popup is gone; I checked with a Playwright probe on the index.html that run.js built, at 390 and 320. Fresh A is 2, D is 1, and each step below gives the right value and label:\n- A dice — → D6: D6 (the number becomes +0)\n- number +3: D6+3\n- dice 2D6: 2D6+3 (dice to dice keeps the number)\n- dice —: 3 (the number added becomes the value)\n- D: — → D3 gives D3; D3 → — gives 1 (at least 1)\nIn every case the label equals mhS. Each half is a role=spinbutton with its own aria-label. ArrowUp on A's number turned 3 into 4, and focus stayed on that wheel. Tab goes from A's number to BS. No page errors and no sideways scroll.\nAll 258 values the wheels make were checked independently in calc2.js: 9 dice × +0…+10 and flat A 1-40 / D 1-20. Each parses back to itself and gives the exact mean: attacks for A; for D, wounds ÷ 5/6 against a W60 model.\nNote, not counted as a fix: the two wheels of a pair can race. Turn the dice from — to D6 and, within 50 ms, flick the number wheel (still showing the flat list) to 12. A becomes D6+12. The label shows it and the off-list line appears, so it is not silent. But that line says “kept as it is”, which is wrong for a value the user just made. whSet could read a number stopped on a stale list against the dice it was drawn for, or the line could drop “kept”."
+ },
+ {
+  "key": "one row, A and D twice as wide",
+  "where": "app.html .dws.ad, mhWeaponWheels; calc-shots/dice2-one-*.png, dice2-two-*.png, dice2-first-open-320.png",
+  "verdict": "ok",
+  "why": "Measured in the probe, each half of a pair is 33px wide at 320 and 40px at 390. Rows stay 36px tall, so each row target is about 33×36 at 320. That is above WCAG 2.5.8's 24px minimum, below Apple's 44pt guideline. The wheels are turned by vertical swipes over the whole box, so the width mostly matters for taps on a single row, and the two halves are told apart by a divider. Usable; worth watching for complaints. “2D6”, “+10” and “5D3” fit without clipping (dice2-one-320.png, dice2-legacy-390.png). At 320, fresh, both wheel lines and all three folds are above the answer bar (dice2-first-open-320.png), and calc-first-screen passes in the gate at 390 and 320. The one row keeps the datasheet's order; the two-row mock-up pushes the target under the bar at 320, so it was rightly rejected."
+ },
+ {
+  "key": "survey of GW's A and D values",
+  "where": "verify/sources/catalog/*.json, data.js, verify/.cache/waha/*",
+  "verdict": "ok",
+  "why": "I collected every A and D value myself. In the 13 catalogues and data.js:\n- A: 1-10, 12, 14, 15, 16, 18, 20, 30, D3, D3+1, D3+3, D3+6, D6, D6+1…+4, D6+6, 2D3, 2D6, 2D6+2, 3D3, 3D6, 3D6+3\n- D: 1-6, 8, 9, 10, 12, D3, D3+1…+3, D6, D6+1…+4, D6+6, D6+8, 2D3\nThis is exactly the builder's list, and every one maps onto the wheels with nothing missing. Other dice expressions in the rule texts (data.js and the waha caches) are all on the wheels, except two that are not A or D values: 8D6 in data.js (a roll to activate Blessings) and a “4D3” in tyranids.txt (a Crusade table broken up by the scraper: “3 → 1, 4 → 3, 5+ → 3”). The waha HTML's 2D6+3 is in the generic dice explanation. No minus values, and no forms parseDice cannot read."
+ },
+ {
+  "key": "values the wheels lack",
+  "where": "app.html whPair, mhOdd, .mh-odd; mhMigrate",
+  "verdict": "ok",
+  "why": "In the probe a saved state with A 5D3 / D D6-1 and A 50 / D D3+12 loads unchanged in mhS and in the labels. The values are put on the wheels as they are (5D3 after 6D6, −1 before +0, 50 among the numbers, +12 after +10; dice2-legacy-390.png). Under each weapon a line reads, for example, “A 5D3 and D D6-1: kept as they are (not on the wheels’ list; turning a wheel changes it).” Turning the D6-1 dice wheel to D3 gives D3-1 (the number kept), and the line updates to say so, so nothing is changed silently."
+ },
+ {
+  "key": "the gate",
+  "where": "verify/calc2-test.js 1c, verify/render.js calc-dice/calc-wheel/calc-first-screen; node verify/run.js",
+  "verdict": "ok",
+  "why": "calc2-test: 240/240. node verify/run.js (no --accept): 30 steps pass and 1 fails. The one failure is the snapshots step (all four lists). Screens at 390 and 320: 558 screens each, 0 failures. Comparing section by section, the snapshots differ from the committed ones only in “damage · BASES Damage”. sha256: healybois 1d5278db…, norns-go-choo-choo 590b4c4a…, solar-dreads 2d7935fc…, u-w0t-m8 3abd4f75…. Generated files restored."
+ },
+ {
+  "key": "a random A can roll 0 (calc2.js)",
+  "where": "calc2.js build(): nDist = powDist(diceDist(aD, 0), count)",
+  "verdict": "fix",
+  "why": "GW Core Rules 02.02.01, under “After all modifiers have been applied:” (core-rules.txt:308): “A cannot be less than 1.” (and line 313: “D cannot be less than 1.”). D is clamped: dmg[Math.max(1, v + melta − dMinus)]; checked with D D6-1, mean wounds 2.2222 = 5/6 × 8/3. A is not clamped: diceDist(aD, 0) lets D6-1 roll 0. Failure case: one model, A D6-1, torrent, wounding on 2+, against W1 models. Engine attacks = 2.5 (= (0+1+2+3+4+5)/6) and P(0 models) = 0.2000. GW's floor gives attacks (1+1+2+3+4+5)/6 = 2.6667. That is silently wrong for any saved value with a minus A (the wheels cannot make one, but kept values such as D6-1 load and are used). Fix: diceDist(aD, 1) or the same max(1, …) as D, and a calc2-test case."
+ }
+]
