@@ -1727,16 +1727,24 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
 
 /* 7b'''''''. Adeptus Mechanicus back with its 9 Dec 2026 catalogue (20 Dec 2026): its fixture export (the owner's Purge goes the Foe of 11 Dec,
    Cohort Cybernetica and Eradication Cohort; not a built-in list: 2145 pts at GW's points of 9 Dec, over its Strike Force's 2000, decision
-   admech|purge-not-built-in) recognised unit by unit and model by model (New Recruit's "Skitarii Ranger w/ arc rifle", "Ironstrider Ballistarius
-   (Twin cognis lascannon)"), refused only for values a rule changes that the app cannot name yet (boxes the two-reader rule does not confirm:
-   Omnispex's [IGNORES COVER], Cyber-psalm Programming's +2" M); and lists built by hand from GW's datasheets on that export: the DATA-PSALM tag
+   admech|purge-not-built-in) built unit by unit and model by model (New Recruit's "Skitarii Ranger w/ arc rifle", "Ironstrider Ballistarius
+   (Twin cognis lascannon)"), said to be over its points, its values a rule changes marked by that rule (Omnispex's [IGNORES COVER],
+   Cyber-psalm Programming's +2" M; agreed since 7479450); and lists built by hand from GW's datasheets on that export: the DATA-PSALM tag
    (Data-Psalm Conclave by GW's points page, Luminen Auto-choir by its rule), both refused quoting GW; Belisarius Cawl and Thulia Ghuld with a
    Tech-Priest Enginseer the Warlord (Supreme Commander, Core Rules 25.04); a Cybernetica Datasmith attached to nothing (a Support unit must be,
    Core Rules 25.04); Skitarii Rangers with two arc rifles refused (“1 Skitarii Ranger’s galvanic rifle can be replaced with 1 arc rifle.”), with
-   an omnispex on a model with a galvanic rifle recognised, on a model with an arc rifle refused (“1 Skitarii Ranger equipped with a galvanic
+   an omnispex on a model with a galvanic rifle built, on a model with an arc rifle refused (“1 Skitarii Ranger equipped with a galvanic
    rifle can be equipped with one of the following: … 1 omnispex*”, “* That model’s galvanic rifle cannot be replaced.”) */
-{ { const r = impOn(DL, FXEXP('purge-goes-the-foe'));
-    ok(!r.ok && r.errors.length && r.errors.every(e => / is changed by a rule the app cannot name: not imported$/.test(e)), 'catalogue import: purge-goes-the-foe recognised in full, refused only at values a rule changes: ' + JSON.stringify(r.ok ? 'imported' : r.errors.filter(e => !/ is changed by a rule the app cannot name: not imported$/.test(e))));
+{ { const r = impOn(DL, FXEXP('purge-goes-the-foe')), U = id => r.ok ? r.army.units.find(u => u.id === id) : null;
+    // (built since reader 2 and agree (7479450): at GW's points of 9 Dec, 2145 pts, over its Strike Force's 2000, said so (illegal); its
+    // Cybernetica Datasmith and Kastelan Robots' M 8" from Cyber-psalm Programming, its Skitarii Rangers' [IGNORES COVER] from Omnispex; its
+    // enhancements Necromechanic (40 pts) and Martial Signatum Amplificator (15 pts) on their bearers; Belisarius Cawl its Warlord)
+    const dk = U('cybernetica-datasmith-kastelan-robots'), rg = U('skitarii-rangers'), en = U('tech-priest-enginseer'), cw = U('belisarius-cawl');
+    ok(r.ok && r.army.pointsUsed === 2145 && JSON.stringify(r.army.detachments) === JSON.stringify(['cohort-cybernetica', 'eradication-cohort']) && (r.army.illegal || []).some(x => x.kind === 'points' && /2145 pts/.test(x.text))
+      && dk && dk.pts === 355 && dk.enhancement === 'Martial Signatum Amplificator' && (dk.stats || []).length === 2 && dk.stats.every(st => st.M === '8"' && (st.from || {}).M === 'Cyber-psalm Programming')
+      && rg && (rg.ranged || []).length === 5 && rg.ranged.every(w => (w.kw || []).includes('IGNORES COVER') && (w.from || {})['IGNORES COVER'] === 'Omnispex')
+      && en && en.pts === 105 && en.enhancement === 'Necromechanic' && cw && cw.pts === 245 && cw.warlord,
+      'catalogue import: purge-goes-the-foe builds at 2145 pts (over 2000, said so), its Cyber-psalm Programming M 8" and Omnispex [IGNORES COVER] marked, its enhancements on their bearers: ' + JSON.stringify(r.ok ? [r.army.pointsUsed, r.army.illegal, dk && [dk.pts, dk.enhancement, dk.stats], rg && (rg.ranged || []).map(w => [w.name, w.kw, w.from]), en && [en.pts, en.enhancement], cw && [cw.pts, cw.warlord]] : r.errors));
     report.push('catalogue import (Adeptus Mechanicus, 9 Dec): purge-goes-the-foe → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.length + ' refusals: ' + r.errors.slice(0, 3).join('; '))); }
   let n = 0; const nid = () => 'am' + (++n), sl = x => String(x).toLowerCase().replace(/\W+/g, '-');
   const wpn = (name, k) => ({ id:nid(), name, type:'upgrade', number:k || 1, entryId:'test::' + sl(name) });
@@ -1764,7 +1772,12 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   ok(!r4.ok && r4.errors.some(e => /^unit Skitarii Rangers not imported: its wargear \(.*2× Skitarii Ranger w\/ arc rifle with Arc rifle and Close combat weapon.*\) is more than GW’s datasheet Skitarii Rangers allows a unit of 10 models \(.*“1 Skitarii Ranger’s galvanic rifle can be replaced with 1 arc rifle\.”/.test(e)),
     'Adeptus Mechanicus: Skitarii Rangers with two arc rifles refused, quoting the option: ' + JSON.stringify(r4.ok ? 'imported' : r4.errors.filter(other)));
   const r5 = adm(['Cohort Cybernetica'], 'Take and Hold', ['Skitarii Rangers'], F0 => F0.selections.push(unit('Skitarii Rangers', 85, [model('Skitarii Ranger Alpha', 1, gal), model('Skitarii Ranger w/ omnispex', 1, ['Galvanic rifle', 'Omnispex', 'Close combat weapon']), model('Skitarii Ranger', 8, gal)])));
-  ok(!r5.ok && !r5.errors.filter(other).length, 'Adeptus Mechanicus: Skitarii Rangers with an omnispex on a model with a galvanic rifle recognised (refused only at values a rule changes): ' + JSON.stringify(r5.ok ? 'imported' : r5.errors.filter(other)));
+  // (built: the export's enhancements taken off and its two Skitarii Rangers units replaced by this one, 2005 pts; the omnispex model's Omnispex
+  // ability given, the Enhanced data-tether no model of it has not)
+  const rg5 = r5.ok && r5.army.units.find(u => u.id === 'skitarii-rangers');
+  ok(r5.ok && r5.army.pointsUsed === 2005 && rg5 && rg5.pts === 85 && JSON.stringify(rg5.models) === JSON.stringify(['1× Skitarii Ranger Alpha (Galvanic rifle, Close combat weapon)', '1× Skitarii Ranger w/ omnispex (Galvanic rifle, Omnispex, Close combat weapon)', '8× Skitarii Ranger (Galvanic rifle, Close combat weapon)'])
+    && JSON.stringify((rg5.abilities || []).map(a => a.name)) === JSON.stringify(['Objective Scouted', 'Omnispex']),
+    'Adeptus Mechanicus: Skitarii Rangers with an omnispex on a model with a galvanic rifle built, with Omnispex: ' + JSON.stringify(r5.ok ? [r5.army.pointsUsed, rg5 && rg5.models, rg5 && (rg5.abilities || []).map(a => a.name)] : r5.errors.filter(other)));
   const r6 = adm(['Cohort Cybernetica'], 'Take and Hold', ['Skitarii Rangers'], F0 => F0.selections.push(unit('Skitarii Rangers', 85, [model('Skitarii Ranger Alpha', 1, gal), model('Skitarii Ranger w/ omnispex', 1, ['Arc rifle', 'Omnispex', 'Close combat weapon']), model('Skitarii Ranger', 8, gal)])));
   ok(!r6.ok && r6.errors.includes('unit Skitarii Rangers not imported: Skitarii Ranger w/ omnispex with Arc rifle, Omnispex and Close combat weapon is not what GW’s datasheet Skitarii Rangers allows (its UNIT COMPOSITION and WARGEAR OPTIONS: no mix of its WARGEAR OPTIONS gives all of it at once)'),
     'Adeptus Mechanicus: an omnispex on a Skitarii Ranger with an arc rifle refused (“* That model’s galvanic rifle cannot be replaced.”): ' + JSON.stringify(r6.ok ? 'imported' : r6.errors.filter(other)));

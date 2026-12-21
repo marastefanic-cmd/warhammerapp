@@ -44,6 +44,20 @@
  {
   "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
   "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · adeptus-mechanicus/cybernetica-datasmith · Battle Protocols",
+  "judgement": {
+   "sumDef": "If Aegis Protocol: KASTELAN ROBOTS +1 T"
+  },
+  "source": {
+   "ability": "Battle Protocols",
+   "text": "At the start of the battle, if this model is leading a **KASTELAN ROBOTS** unit, that unit enters Aegis Protocols (see below). In your Command phase, if this model is leading a **KASTELAN ROBOTS** unit, you can select one protocol from those listed below for that unit to enter. Once a unit enters a protocol, it remains in that protocol until it enters a different one.\n- **Protector Protocol:** Add 2 to the Attacks characteristic of ranged weapons equipped by **KASTELAN ROBOT** models in that unit.\n- **Conqueror Protocol:** Add 2 to the Attacks characteristic of melee weapons equipped by **KASTELAN ROBOT** models in that unit.\n- **Aegis Protocol:** Add 1 to the Toughness characteristic of **KASTELAN ROBOT** models in that unit."
+  },
+  "key": "daa6d3b7d4ade440"
+ },
+ {
+  "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
+  "army": "catalog",
   "kind": "ability-sumAtk",
   "where": "catalog · adeptus-mechanicus/skitarii-marshal · Control Edict",
   "judgement": {
@@ -355,13 +369,13 @@
   "kind": "enhancement-sumAtk",
   "where": "Eradication Cohort · Belicosa-class Capacitor Vanes",
   "judgement": {
-   "sumAtk": "Ranged weapons of the bearer’s unit: +6\" Range and +1 S"
+   "sumAtk": "Ranged weapons of the bearer’s unit: +6\" range and +1 S"
   },
   "source": {
    "enhancement": "Belicosa-class Capacitor Vanes",
    "text": "**ADEPTUS MECHANICUS** model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit, and add 1 to the Strength characteristic of those weapons."
   },
-  "key": "791388bb15e47bd6"
+  "key": "cd72a88fb3bf8e63"
  },
  {
   "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
@@ -943,13 +957,13 @@
   "kind": "rule-sumDef",
   "where": "Adeptus Mechanicus · Haloscreed Battle Clade rule · Noospheric Transference",
   "judgement": {
-   "sumDef": "Microactuator Bracing ⇒ If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T\nMuted Servomotors ⇒ If this unit has HALO OVERRIDE and Muted Servomotors is picked: Stealth"
+   "sumDef": "If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T; if it has HALO OVERRIDE and Muted Servomotors is picked: Stealth"
   },
   "source": {
    "rule": "Noospheric Transference",
    "text": "In your Command phase, select one or more **ADEPTUS MECHANICUS** units from your army (including units that are embarked within **TRANSPORTS**). The maximum number of units you can select depends on the battle size, as follows:\n- **INCURSION:** 1 UNIT\n- **STRIKE FORCE:** 2 UNITS\n- **ONSLAUGHT:** 3 UNITS\nUntil the start of your next Command phase, those units gain the **HALO OVERRIDE** keyword. Then, select one of the Override abilities below. Until the start of your next Command phase, units from your army with the **HALO OVERRIDE** keyword have the selected Override ability:\nElectromotive Energisation\nAdd 2\" to the Move characteristic of models in this unit.\nMicroactuator Bracing\nAdd 1 to the Toughness characteristic of models in this unit.\nPredation Protocols\nThis unit is eligible to declare a charge in a turn in which it Advanced.\nMuted Servomotors\nModels in this unit have the **Stealth** ability."
   },
-  "key": "fcd136d290590f44"
+  "key": "367eaea567cefd2d"
  },
  {
   "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
@@ -1055,13 +1069,13 @@
   "kind": "enhancement-sumAtk",
   "where": "Haloscreed Battle Clade · Sanctified Ordnance",
   "judgement": {
-   "sumAtk": "Ranged weapons of the bearer’s unit: +6\" Range; re-roll Hazardous tests"
+   "sumAtk": "Ranged weapons of the bearer’s unit: +6\" range; re-roll Hazardous tests"
   },
   "source": {
    "enhancement": "Sanctified Ordnance",
    "text": "**ADEPTUS MECHANICUS** model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit and, each time a Hazardous test is taken for that unit, you can re-roll the result."
   },
-  "key": "e9a82236c6f4d5ac"
+  "key": "70469f70d68f7034"
  },
  {
   "next": "helper: an AI-written text to check (Adeptus Mechanicus catalogue read, 20 Dec 2026)",
@@ -1419,7 +1433,7 @@
  },
  {
   "next": "a change to check (Adeptus Mechanicus catalogue, 20 Dec 2026)",
-  "where": "pending: reader 2 and agree",
-  "change": "The 161 new BOXES sources of the catalogue have no AGREE entry, so every box of them is drawn as not counted until reader2 and agree.js --write run: lines LM then fails at the option lines of Doctrina Imperatives (its approved summary of before ee70581), Noospheric Transference, Battle Protocols and the weapon lines of Blistering Salvoes and Achillan Eye (drawn without their options while unconfirmed), the fixture purge-goes-the-foe is refused at Omnispex’s [IGNORES COVER] and Cyber-psalm Programming’s +2\" M, and the step agree fails. To re-check after the re-run."
+  "where": "round 2, after reader 2 and agree (7479450)",
+  "change": "The boxes reader 2 does not confirm (agree class B, “not counted here: see the rule”) are drawn as one line with no options: Doctrina Imperatives’ two attack boxes (its defence box is agreed, its option line Protector Imperative kept), Battle Protocols’ defence box, Noospheric Transference’s two defence boxes. Their summaries for those placements are now one plain line each (LM): Doctrina Imperatives sumAtk “If Protector Imperative is active: [HEAVY] and +1 BS; if Conqueror Imperative is active: [ASSAULT] and +1 WS, and if BATTLELINE or within 6\" of one: +1 AP” (was the approved two option lines; the same words but the option names and “and”), Battle Protocols sumDef “If Aegis Protocol: KASTELAN ROBOTS +1 T” (the approved option line’s text without “Aegis Protocol ⇒”), Noospheric Transference sumDef “If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T; if it has HALO OVERRIDE and Muted Servomotors is picked: Stealth”. LN: Belicosa-class Capacitor Vanes and Sanctified Ordnance say “+6\" range” as the counted label does (was “Range”). import-test 7b': purge-goes-the-foe built and held to what it builds (2145 pts said over 2000, the Datasmith and Kastelan Robots M 8\" from Cyber-psalm Programming, the Rangers’ five ranged weapons [IGNORES COVER] from Omnispex, Necromechanic and Martial Signatum Amplificator on their bearers, Belisarius Cawl the Warlord); the Rangers with an omnispex built (2005 pts, the omnispex model’s Omnispex given, no Enhanced data-tether)."
  }
 ]

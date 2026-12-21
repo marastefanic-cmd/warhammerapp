@@ -423,7 +423,7 @@
     {
      "name": "Battle Protocols",
      "text": "At the start of the battle, if this model is leading a **KASTELAN ROBOTS** unit, that unit enters Aegis Protocols (see below). In your Command phase, if this model is leading a **KASTELAN ROBOTS** unit, you can select one protocol from those listed below for that unit to enter. Once a unit enters a protocol, it remains in that protocol until it enters a different one.\n- **Protector Protocol:** Add 2 to the Attacks characteristic of ranged weapons equipped by **KASTELAN ROBOT** models in that unit.\n- **Conqueror Protocol:** Add 2 to the Attacks characteristic of melee weapons equipped by **KASTELAN ROBOT** models in that unit.\n- **Aegis Protocol:** Add 1 to the Toughness characteristic of **KASTELAN ROBOT** models in that unit.",
-     "sumDef": "Aegis Protocol ⇒ If Aegis Protocol: KASTELAN ROBOTS +1 T",
+     "sumDef": "If Aegis Protocol: KASTELAN ROBOTS +1 T",
      "sumDefOf": "3aa72642",
      "sumOv": "Leading KASTELAN ROBOTS: they start the battle in Aegis Protocol (+1 T)",
      "sumOvOf": "3aa72642"
@@ -7418,7 +7418,7 @@
    "rule": {
     "name": "Noospheric Transference",
     "text": "In your Command phase, select one or more **ADEPTUS MECHANICUS** units from your army (including units that are embarked within **TRANSPORTS**). The maximum number of units you can select depends on the battle size, as follows:\n- **INCURSION:** 1 UNIT\n- **STRIKE FORCE:** 2 UNITS\n- **ONSLAUGHT:** 3 UNITS\nUntil the start of your next Command phase, those units gain the **HALO OVERRIDE** keyword. Then, select one of the Override abilities below. Until the start of your next Command phase, units from your army with the **HALO OVERRIDE** keyword have the selected Override ability:\nElectromotive Energisation\nAdd 2\" to the Move characteristic of models in this unit.\nMicroactuator Bracing\nAdd 1 to the Toughness characteristic of models in this unit.\nPredation Protocols\nThis unit is eligible to declare a charge in a turn in which it Advanced.\nMuted Servomotors\nModels in this unit have the **Stealth** ability.",
-    "sumDef": "Microactuator Bracing ⇒ If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T\nMuted Servomotors ⇒ If this unit has HALO OVERRIDE and Muted Servomotors is picked: Stealth",
+    "sumDef": "If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T; if it has HALO OVERRIDE and Muted Servomotors is picked: Stealth",
     "sumDefOf": "6ab4eb1b",
     "sumSt": "If this unit has HALO OVERRIDE and Electromotive Energisation is picked: +2\" Move",
     "sumStOf": "6ab4eb1b"
@@ -7438,7 +7438,7 @@
      "name": "Sanctified Ordnance",
      "pts": 10,
      "text": "**ADEPTUS MECHANICUS** model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit and, each time a Hazardous test is taken for that unit, you can re-roll the result.",
-     "sumAtk": "Ranged weapons of the bearer’s unit: +6\" Range; re-roll Hazardous tests",
+     "sumAtk": "Ranged weapons of the bearer’s unit: +6\" range; re-roll Hazardous tests",
      "sumAtkOf": "9526af35"
     },
     {

@@ -107,7 +107,7 @@
    },
    "adeptus-mechanicus/cybernetica-datasmith": {
     "Battle Protocols": {
-     "sumDef": "Aegis Protocol ⇒ If Aegis Protocol: KASTELAN ROBOTS +1 T",
+     "sumDef": "If Aegis Protocol: KASTELAN ROBOTS +1 T",
      "sumDefOf": "3aa72642",
      "sumOv": "Leading KASTELAN ROBOTS: they start the battle in Aegis Protocol (+1 T)",
      "sumOvOf": "3aa72642"
@@ -454,7 +454,7 @@
    "haloscreed-battle-clade": {
     "rules": {
      "Noospheric Transference": {
-      "sumDef": "Microactuator Bracing ⇒ If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T\nMuted Servomotors ⇒ If this unit has HALO OVERRIDE and Muted Servomotors is picked: Stealth",
+      "sumDef": "If this unit has HALO OVERRIDE and Microactuator Bracing is picked: +1 T; if it has HALO OVERRIDE and Muted Servomotors is picked: Stealth",
       "sumDefOf": "6ab4eb1b",
       "sumSt": "If this unit has HALO OVERRIDE and Electromotive Energisation is picked: +2\" Move",
       "sumStOf": "6ab4eb1b"
@@ -462,7 +462,7 @@
     },
     "enhancements": {
      "Sanctified Ordnance": {
-      "sumAtk": "Ranged weapons of the bearer’s unit: +6\" Range; re-roll Hazardous tests",
+      "sumAtk": "Ranged weapons of the bearer’s unit: +6\" range; re-roll Hazardous tests",
       "sumAtkOf": "9526af35"
      },
      "Inloaded Lethality": {
