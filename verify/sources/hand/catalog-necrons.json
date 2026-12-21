@@ -752,8 +752,8 @@
     },
     "enhancements": {
      "Animus Damper": {
-      "sumAtk": "Once per turn, start of your opponent’s Shooting phase: one visible enemy VEHICLE takes a Leadership test; its attacks get −1 to Hit rolls this phase (also −1 to Wound rolls if failed)",
-      "sumAtkOf": "641fa0b2"
+      "sumDef": "Once per turn, start of your opponent’s Shooting phase: one visible enemy VEHICLE takes a Leadership test; its attacks get −1 to Hit rolls this phase (also −1 to Wound rolls if failed)",
+      "sumDefOf": "641fa0b2"
      }
     },
     "stratagems": {

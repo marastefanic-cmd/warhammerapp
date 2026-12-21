@@ -795,7 +795,12 @@ function defenceOf(src, us, V, ctx){
     // (and a sentence that opens with the test the enemy unit an earlier sentence selects must take, "select one enemy **VEHICLE** unit within 12"
     // … That unit must take a Leadership test: if that test is passed, until the end of the phase, each time a model in that unit makes an attack,
     // subtract 1 from the Hit roll; …" (Lord of Machines): that enemy unit's attacks, the defence side's (foe), not this unit's)
-    const enemyTest = /^that unit must take a leadership test: if that test is passed,[^.]*?\beach time a model in that unit makes an attack\b/.test(n) && /\bselect one (?:visible )?enemy\b[^.]*?\bunit\b/.test(norm(u.prevS || ''));
+    // (or, the test a sentence of its own, "select one enemy **VEHICLE** unit **visible** to the bearer. That unit must take a Leadership test. Until
+    // the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll and, if that Leadership test was failed, …"
+    // (the Necrons' Animus Damper): the same, the sentence before it the test and the one before that the enemy unit's selection)
+    const testFirst = (() => { const t = norm(String(src.text || '')), at = t.indexOf(n.slice(0, 40)); return at > 0 && /\bselect one (?:visible )?enemy\b[^.]*?\bunit\b[^.]*\.\s*that unit must take a leadership test\.\s*$/.test(t.slice(0, at)); })();
+    const enemyTest = (/^that unit must take a leadership test: if that test is passed,[^.]*?\beach time a model in that unit makes an attack\b/.test(n) && /\bselect one (?:visible )?enemy\b[^.]*?\bunit\b/.test(norm(u.prevS || '')))
+      || (/^until the end of the phase, each time a model in that unit makes an attack\b/.test(n) && /^that unit must take a leadership test\.$/.test(norm(u.prevS || '')) && testFirst);
     const enemyThat = /\bselect one (?:visible )?enemy unit\b/.test(norm(u.prevS || '') + ' ' + n) && /\b(?:models in that unit|that unit's)\b/.test(n) && !/\btargets? that (?:enemy )?unit\b/.test(n) || enemyLeadThat(u, n) || enemyTest;
     let inCtx = DEF_OF(u, n) || defenceLead(u) || DEF_CTX.some(re => re.test(n)) || enemyThat || (u.bullet && !!u.lead && DEFENCE.concat(DEF_CTX).some(re => re.test(norm(u.lead))))
       || (src.type === 'strat' && DEF_CTX.slice(6, 8).some(re => re.test(norm(src.when || ''))))
