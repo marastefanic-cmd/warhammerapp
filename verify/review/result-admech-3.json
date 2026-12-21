@@ -1,0 +1,33 @@
+[
+ {
+  "key": "6799db6cc9bef3c8",
+  "where": "enhancement-sumDef · Pantheon of Woe · Animus Damper",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (Animus Damper): “C’TAN SHARD OF THE VOID DRAGON model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit visible to the bearer. That unit must take a Leadership test. Until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll and, if that Leadership test was failed, subtract 1 from the Wound roll as well.” Faithful: every condition and number of GW’s words kept (once per turn, the start of your opponent’s Shooting phase, one visible enemy VEHICLE, the Leadership test, −1 to Hit rolls, −1 to Wound rolls if failed), nothing added, no flavour nouns. The words are the approved sumAtk’s; the placement is now right: the program draws it as “Granted by: C’tan Shard of the Void Dragon (enhancement) - … AI (Animus Damper)” under When targeted on every unit of catalog:necrons:pantheon-of-woe (app code run in node: all 40+ units, the C’tan’s own sheet included) and under no unit’s weapons — the enemy VEHICLE’s attacks are made worse whichever of your units it shoots, as for Lord of Machines.",
+  "text": {
+   "sumDef": "Once per turn, start of your opponent’s Shooting phase: one visible enemy VEHICLE takes a Leadership test; its attacks get −1 to Hit rolls this phase (also −1 to Wound rolls if failed)"
+  }
+ },
+ {
+  "key": "admech-1221|round5-animus-damper",
+  "where": "round 5 (5055818, fc4ff09): verify/effects-extract.js, BOXES a|1bp1g6n, Animus Damper’s summary",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "BOXES 9c48d14 → fc4ff09: 0 added, 0 removed, one changed (a|1bp1g6n); AGREE.boxes only a|1bp1g6n added (d:[0,0], not counted); DATASHEETS, ARMIES, NR_IDS, BUILD_INDEX, CHECKLIST identical; FACTIONS differ only in Animus Damper’s sumAtk → sumDef (same words, same fingerprint 641fa0b2). The box: d[0] hitMinus 1 on [], d[1] woundMinus 1 on [q “if that Leadership test was failed”], both foe, quote GW’s whole sentence — GW’s two effects with their own conditions. The widened rule is narrow: it needs the sentence to open “until the end of the phase, each time a model in that unit makes an attack”, the sentence before it to be exactly “that unit must take a leadership test.”, and the text before that to end with a sentence selecting an enemy … unit; only Animus Damper matches (the one changed box). Note only, not a fix: unlike Lord of Machines’ box (on oncePerTurn), the Animus Damper boxes carry no oncePerTurn, though GW’s first sentence says “Once per turn”; the boxes are not counted and the summary keeps “Once per turn”, so nothing shown is wrong, but if reader 2 ever confirms them the box should carry the limit."
+ },
+ {
+  "key": "admech-1221|animus-damper-resolved",
+  "where": "result-admech-2 admech-1221|animus-damper",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Resolved as asked: a|1bp1g6n on the defence side (foe d boxes, the failed test’s −1 Wound its own box), its summary a sumDef in the same words, no sumAtk; drawn under When targeted on every unit and under no weapons (checked in node on catalog:necrons:pantheon-of-woe, both C’tan Shard of the Void Dragon rows). Not counted (AGREE d:[0,0])."
+ },
+ {
+  "key": "admech-1221|gate-3",
+  "where": "Gate at fc4ff09",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "node verify/run.js at fc4ff09 (no --accept): 29 of 31 steps PASS (evidence, lines, defence 309 boxes, agree 1011 compared, invariants, derive, marks, catalog, texts, keywords, words, import 472 checks 0 failures, reimport, derived, screens 390px and 320px, build-parity 15 built byte for byte, 0 differ, and the rest); FAIL snapshots (healybois.txt changed, u-w0t-m8.txt new: this worktree's verify/snapshots predate the release branch) and FAIL helpers (243 to check: todo-necrons-2's 139, todo-admech's 96, todo-army-rules' 8). Snapshot sha256 (verify/out/snapshots, VERSION 2026-12-20.1): healybois 648021ccf6ee16d3655c39eddaa5a00a5bdaaf66e270b5b1f57a3a6f09383af9, norns-go-choo-choo 86df8d78b2dc158e9bdc27809fe7d2c89b656f81f233e17de3a2559859ff8388, solar-dreads dc0458a1af27e42a583bcdf11b93a5e3392c21b8a90aa0e34f2ee88003f475dd, u-w0t-m8 28a75d6407b1c98febfde291af680c78893707fb8fbdd8fa8d7892a6dec4bc46. healybois differs from the builder's 231a25db…: its snapshot carries the gate's own counts (the How page: \"1026 boxes from 1960 rules … 635 both readers agree … 369 not counted\"), which change with AGREE, so a run made before fc4ff09's agree --write gives another hash; mine is from fc4ff09 exactly. The other three match. Generated files restored after the run."
+ }
+]
