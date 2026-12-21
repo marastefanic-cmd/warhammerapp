@@ -895,6 +895,7 @@ details.mh-box2 > summary h3{margin:0; flex:1}
 .mh-dprev{text-align:center; font:700 44px/1.1 var(--f-head); font-variant-numeric:tabular-nums; letter-spacing:.02em; color:var(--accent); margin:2px 0 8px}
 .dws.three{grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px}
 .mh-db .dwb{background:var(--surface2)}
+.mh-dnote{margin:8px 0 0; padding:6px 9px; border-radius:8px; background:var(--surface2); font-size:12.5px; line-height:1.35; color:var(--fg)}
 .mh-dbtns{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px}
 .mh-btn.pri{background:var(--accent); color:var(--accent-ink); box-shadow:none}
 @media (max-width:359px){
@@ -2448,19 +2449,29 @@ function mhDiceOpen(wh){
   if(!o || !['A', 'D'].includes(key)) return;
   const d = Calc2.parseDice(o[key]), dice = d && d.n;
   mhDiceB = { wh, key, n:dice ? Math.max(1, Math.min(4, d.n)) : 1, f:dice ? d.f : 6, k:dice ? Math.max(0, Math.min(6, d.k)) : 0 };
+  // (dice the builder cannot make, kept from an earlier screen: D6-1, 5D3: said, so Done is not a surprise)
+  const cant = dice && Calc2.diceText(d) !== mhDiceTxt(mhDiceB) ? Calc2.diceText(d) : '';
   const col = (p, label, texts) => whCol('dice:' + p, '<span class="dwl" aria-hidden="true">' + label + '</span>', MH_DB[p], texts, MH_DB[p].indexOf(mhDiceB[p]), label);
   openSheet('Damage calculator', (key === 'A' ? 'Attacks' : 'Damage') + ': dice', '<div class="mh-db">' +
     '<div class="mh-dprev" id="mhDPrev" aria-live="polite">' + esc(mhDiceTxt(mhDiceB)) + '</div>' +
     '<div class="dws three" role="group" aria-label="Dice">' + col('n', 'Dice', MH_DB.n.map(String)) + col('f', 'Die', ['D3', 'D6']) + col('k', 'Plus', MH_DB.k.map(v => '+' + v)) + '</div>' +
+    (cant ? '<p class="mh-dnote">' + esc(cant) + ' can’t be built here; Done replaces it, Cancel keeps it.</p>' : '') +
     '<p class="mh-psub">D3: a D6 halved, rounding up (1-2, 3-4, 5-6). A plain number: on the weapon’s wheel.</p>' +
     '<div class="mh-dbtns"><button class="mh-btn" data-close>Cancel</button><button class="mh-btn pri" data-mh="diceDone">Done</button></div></div>');
+  // (one way to discard: Cancel, not also the popup's Close; Escape and a swipe down close it too. openSheet and hideSheet show Close again)
+  const ft = $('#sheet .sh-foot'); if(ft) ft.hidden = true;
   whInit($('#sheetIn'));
 }
+// Done: what the builder's wheels show now, each its nearest row (one still turning included: the row in the middle, as the preview);
+// then focus back on the weapon's A or D wheel (drawn again with the new value)
 function mhDiceDone(){
   const b = mhDiceB; mhDiceB = null; if(!b) return closeSheet();
+  for(const p of ['n', 'f', 'k']){ const el = document.querySelector('#sheetIn .dwv[data-wh="dice:' + p + '"]'); if(!el) continue;
+    const vals = MH_DB[p], i = Math.max(0, Math.min(vals.length - 1, Math.round(el.scrollTop / WH_ROW))); b[p] = vals[i]; }
   const [, id, key] = b.wh.split(':'), o = mhS.weapons.find(x => x.id === id);
   if(o) o[key] = mhDiceTxt(b);
   closeSheet(); mhRedraw();
+  const w = document.querySelector('#mhIn .dwv[data-k="' + CSS.escape(b.wh) + '"]'); if(w) w.focus({ preventScroll:true });
 }
 function whInit(root){
   for(const el of (root || document).querySelectorAll('.dwv[data-wh]')){
@@ -2469,7 +2480,8 @@ function whInit(root){
     el.scrollTop = (+el.dataset.i) * WH_ROW;
     let t = null, held = false, shown = +el.dataset.i;
     const mark = () => { const i = at(); if(i === shown) return; rows[shown] && rows[shown].classList.remove('cur'); rows[i].classList.add('cur'); shown = i;
-      el.setAttribute('aria-valuenow', i); el.setAttribute('aria-valuetext', rows[i].textContent); };
+      el.setAttribute('aria-valuenow', i); el.setAttribute('aria-valuetext', rows[i].textContent);
+      if(mhDiceB && el.dataset.wh.startsWith('dice:')){ mhDiceB[el.dataset.wh.slice(5)] = JSON.parse(el.dataset.vals)[i]; mhDicePreview(); } };   // (the dice builder's preview: the row in the middle, while it turns)
     // (a wheel no longer on the screen, drawn away while its column was still settling, changes nothing)
     const settle = () => { el._moving = false; if(held || !el.isConnected) return; const i = at(); if(Math.abs(el.scrollTop - i * WH_ROW) > 1){ el.scrollTo({ top:i * WH_ROW, behavior:'smooth' }); return; }
       if(i !== +el.dataset.i) whSet(el, i); };
@@ -4975,6 +4987,7 @@ function openSheet(label, title, html, popped){
   if(!nested){ sheetReturn = document.activeElement; sheetStack.length = 0; }
   else if(!popped && sheetNow) sheetStack.push(sheetNow);
   sheetNow = [label, title, html];
+  { const ft = $('#sheet .sh-foot'); if(ft) ft.hidden = false; }
   const prev = sheetStack[sheetStack.length - 1];
   $('#sheetIn').innerHTML = '<div class="grab" aria-hidden="true"></div>' + (prev ? '<button class="sback" data-sback>‹ ' + esc(prev[1]) + '</button>' : '') +
     (label ? '<p class="lbl">' + label + '</p>' : '') + '<h2 id="sheetTitle">' + esc(title) + '</h2>' + html;
@@ -4990,6 +5003,7 @@ function openSheet(label, title, html, popped){
 }
 function hideSheet(){
   if($('#sheetHost').hidden) return;
+  { const ft = $('#sheet .sh-foot'); if(ft) ft.hidden = false; }   // (a popup that hid its Close: the dice builder's)
   sheetStack.length = 0; sheetNow = null;
   $('#sheetHost').hidden = true;
   $('#sheet').style.removeProperty('--drag');

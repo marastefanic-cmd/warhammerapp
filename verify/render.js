@@ -784,7 +784,9 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
   //   element, and its value taken
   // - calc-dice: the A wheel's dice button opens the dice builder (three wheels: dice, die, plus; the value they make, large); 2 · D6 · +1
   //   and Done: the weapon's A is 2D6+1, the engine's input too, the A wheel shows it, the answer is calc2.js's; opened again (by tapping
-  //   the value set) and Cancel: nothing changed; the popup fits without sideways scroll; its wheels take the arrow keys as the others
+  //   the value set) and Cancel: nothing changed; the popup fits without sideways scroll; its wheels take the arrow keys as the others; a flick
+  //   then Done at once saves what the wheels and the preview show then, and focus is back on the A wheel; the popup's Close is hidden while
+  //   the builder is open (Cancel discards), back for the next popup; opened on D6-1 it says it can't build it, and Cancel keeps it
   // - calc-migrate: a state kept by the earlier screen (two weapons, a +2 hit modifier, no critical thresholds) loads with its weapons, the
   //   modifier within −1…+1 and criticals on 6+; one that is not a state this screen wrote loads the fresh one
   // - calc-chip: an ability chip tapped is pressed (aria-pressed), and the answer changes; tapped again, the answer is back; the −1 Damage chip
@@ -875,7 +877,30 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       await page.evaluate(() => { navAt = -1e9; document.querySelector('#sheetIn [data-close]').click(); }); await settle();
       const c = await page.evaluate(() => ({ shut:$('#sheetHost').hidden, A:mhS.weapons[0].A }));
       if(o2 !== '2D6+1' || p3 !== '3D6+1' || !c.shut || c.A !== '2D6+1') fail('calc-dice', A, 'Cancel', JSON.stringify({ o2, p3, c }));
-      await page.evaluate(() => { mhS.weapons[0].A = '2'; mhRedraw(); }); await settle(); await still(wheel('A')); }
+      // a flick, then Done at once (120 ms): what is saved is what the wheels and the preview show at that moment; focus back on the A wheel;
+      // the popup's own Close hidden (Cancel is the way to discard), shown again for the next popup
+      await page.evaluate(s => { navAt = -1e9; document.querySelector(s).focus(); document.querySelector(s).dispatchEvent(new KeyboardEvent('keydown', { key:'Enter', bubbles:true })); }, wheel('A'));
+      await page.waitForFunction(() => !!document.querySelector('#sheetIn #mhDPrev'), null, { timeout:10000, polling:50 }).catch(() => {});
+      const foot = await page.evaluate(() => { const f = document.querySelector('#sheet .sh-foot'); return !!f && !f.getClientRects().length; });
+      await page.evaluate(s => document.querySelector(s).scrollTo({ top:5 * WH_ROW, behavior:'smooth' }), sw('k'));
+      await page.waitForTimeout(120);
+      const fl = await page.evaluate(s => { const el = document.querySelector(s), rows = el.querySelectorAll('.dwi'), mid = rows[Math.round(el.scrollTop / WH_ROW)].textContent, prev = $('#mhDPrev').textContent;
+        navAt = -1e9; document.querySelector('#sheetIn [data-mh="diceDone"]').click(); return { mid, prev, A:mhS.weapons[0].A, focus:(document.activeElement && document.activeElement.dataset || {}).wh || document.activeElement.tagName }; }, sw('k'));
+      if(!foot || fl.A !== fl.prev || fl.A !== '2D6' + (fl.mid === '+0' ? '' : fl.mid) || !/^w:.*:A$/.test(fl.focus)) fail('calc-dice', A, 'a flick, then Done', JSON.stringify({ foot, fl }));
+      await settle();
+      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="pickAb"][data-i="0"][data-key="sustained"]').click(); });
+      const foot2 = await page.evaluate(() => { const f = document.querySelector('#sheet .sh-foot'); return !!f && !!f.getClientRects().length; });
+      await page.evaluate(() => closeSheet());
+      if(!foot2) fail('calc-dice', A, 'Close after the builder', 'the next popup has no Close');
+      // opened on dice it cannot make (D6-1): it says so; Cancel keeps it
+      await page.evaluate(() => { mhS.weapons[0].D = 'D6-1'; mhRedraw(); }); await settle();
+      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="dice"][data-wh^="w:"][data-wh$=":D"]').click(); });
+      await page.waitForFunction(() => !!document.querySelector('#sheetIn #mhDPrev'), null, { timeout:10000, polling:50 }).catch(() => {});
+      const note = await page.evaluate(() => (document.querySelector('#sheetIn .mh-dnote') || {}).textContent || '');
+      await page.evaluate(() => { navAt = -1e9; document.querySelector('#sheetIn [data-close]').click(); });
+      const kd = await page.evaluate(() => mhS.weapons[0].D);
+      if(!/^D6-1 can’t be built here; Done replaces it, Cancel keeps it\.$/.test(note) || kd !== 'D6-1') fail('calc-dice', A, 'opened on D6-1', JSON.stringify({ note, kd }));
+      await page.evaluate(() => { mhS.weapons[0].A = '2'; mhS.weapons[0].D = '1'; mhRedraw(); }); await settle(); await still(wheel('A')); }
     // a chip
     { const b0 = (await answer()).big;
       await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="flag"][data-i="0"][data-key="lethal"]').click(); }); await settle();

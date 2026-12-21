@@ -34,5 +34,11 @@
   "kind": "change",
   "where": "app.html mhInputsHtml (the Target rules note), mhPlanHtml (Choices made)",
   "change": "“Core Rules 02.02.01 caps hit and wound rolls only” was wrong: 02.02.01 also caps charge rolls (core-rules.txt:336). The Target rules note now reads: Core Rules 02.02.01: “Hit rolls and wound rolls can never be modified by more than -1 or +1.” GW gives no such cap for save rolls: the save roll modifiers are added up as they are. Choices made says the same (“GW gives no such cap for save rolls”). Checked README, docs and the other notes: no other such wording."
+ },
+ {
+  "next": "a fix to check (review result-calc-dice at 94fb4a0: the dice builder, three parts and a note)",
+  "kind": "change",
+  "where": "app.html mhDiceDone, whInit mark(), mhDiceOpen, openSheet/hideSheet (the popup's Close shown again), .mh-dnote; verify/render.js calc-dice",
+  "change": "(1) Done takes what the wheels show at that moment: each builder wheel's nearest row (Math.round(scrollTop / WH_ROW)), a wheel still turning included; and the preview follows the row in the middle while a wheel turns (mark()), so the preview, the middle rows and the value saved agree when Done is tapped. render.js: a smooth flick of Plus toward +5, Done 120 ms later: A equals the preview and 2D6 + the middle row. (2) After Done, focus goes to the weapon's A or D wheel drawn again (#mhIn .dwv[data-k=…]); render.js checks document.activeElement after Done opened from the keyboard (Enter). (3) While the builder is open the popup's own Close is hidden: Cancel is the one button that discards (Escape and a swipe down still close it). openSheet and hideSheet show Close again, so the next popup has it (render.js: the Sustained Hits picker after the builder). Note: opened on dice it cannot make (D6-1, 5D3), the builder says “D6-1 can’t be built here; Done replaces it, Cancel keeps it.” (render.js: opened on D6-1, the line, then Cancel keeps D6-1)."
  }
 ]
