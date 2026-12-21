@@ -778,8 +778,13 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
   // - calc-list-free: its screen's text is the same on every list (it reads no list, unit or rule), and its code names no table of data.js
   // - calc-answer: the answer is calc2.js's for the inputs shown (the big number and the bar at the bottom: its average models destroyed),
   //   worked out in a Web Worker (calc2.js), drawn without sideways scroll and with every button at least 32px high
-  // - calc-pick: a characteristic tapped opens its picker; a value picked closes it, is shown, kept, and changes the answer; a value typed
-  //   that is no dice expression is refused with a message, and nothing changes
+  // - calc-first-screen: fresh, the weapon's line of wheels and the target's are both on the screen as the tab opens, above the answer's bar
+  // - calc-wheel: a row of a wheel tapped (S 8) is the value set, shown in the middle row, kept, and changes the answer; the arrow keys turn a
+  //   wheel (role spinbutton); a wheel still turning is not interrupted when the screen is drawn again (a chip tapped meanwhile): the same
+  //   element, and its value taken; the A wheel's last row (…) opens the picker to type a value, and one that is no dice expression is
+  //   refused with a message, and nothing changes
+  // - calc-migrate: a state kept by the earlier screen (two weapons, a +2 hit modifier, no critical thresholds) loads with its weapons, the
+  //   modifier within −1…+1 and criticals on 6+; one that is not a state this screen wrote loads the fresh one
   // - calc-chip: an ability chip tapped is pressed (aria-pressed), and the answer changes; tapped again, the answer is back; the −1 Damage chip
   //   likewise, its answer calc2.js's with −1 Damage on and not the one without
   // - calc-kept: the inputs are kept on the phone over a reload; Reset puts the fresh inputs back, Undo the ones before
@@ -797,7 +802,7 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       want:(Math.round(Calc2.evaluate(mhInput()).mean.models * 10) / 10).toFixed(1), worker:!!mhWorker, wide:document.documentElement.scrollWidth - innerWidth,
       small:[...document.querySelectorAll('#mh button, #mh select')].filter(e => e.getClientRects().length && e.getBoundingClientRect().height < 32 && !e.closest('.mh-dock')).map(e => (e.dataset.mh || e.className) + ':' + Math.round(e.getBoundingClientRect().height)).slice(0, 5) }));
     for(const theme of ['gunmetal', 'paper']){
-      await page.evaluate(([A, theme]) => { store.set('wh-theme', theme); applyTheme(); hideSheet(); mhS = mhFresh(); mhSave(); go({ s:'damage', army:A }); scrollTo(0, 0); }, [A, theme]);
+      await page.evaluate(([A, theme]) => { store.set('wh-theme', theme); applyTheme(); hideSheet(); mhS = mhFresh(); mhSave(); mhOpen.clear(); go({ s:'damage', army:A }); scrollTo(0, 0); }, [A, theme]);   // (mhOpen: the folds as on a fresh page, closed)
       await settle();
       const r = await answer();
       if(r.big !== r.want || r.dock !== r.want) fail('calc-answer', A, theme, 'shown ' + r.big + ' (bar ' + r.dock + '), calc2.js gives ' + r.want);
@@ -805,22 +810,47 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       if(r.wide > 0) fail('no-sideways-scroll', A, 'damage ' + theme, 'the page is ' + r.wide + 'px wider than the phone');
       if(r.small.length) fail('calc-answer', A, theme, 'buttons under 32px: ' + r.small.join(', '));
       if(theme === 'paper' && !(await page.evaluate(() => document.documentElement.classList.contains('lt')))) fail('calc-answer', A, theme, 'the light scheme is not on');
+      const fs1 = await page.evaluate(() => { const b = q => { const e = document.querySelector(q); return e ? e.getBoundingClientRect() : null; }, w = b('#mh [data-wline="0"] .dws'), g = b('#mh [data-gline="0"] .dws'), d = b('#mhDock button');
+        return { lines:document.querySelectorAll('#mh [data-wline]').length, w:w && Math.round(w.bottom), g:g && Math.round(g.bottom), top:w && Math.round(w.top), dock:d ? Math.round(d.top) : innerHeight, scrolled:scrollY }; });
+      if(fs1.lines !== 1 || !fs1.w || !fs1.g || fs1.scrolled || fs1.top < 0 || fs1.g > fs1.dock) fail('calc-first-screen', A, theme, JSON.stringify(fs1));
     }
     await page.evaluate(() => { store.set('wh-theme', 'gunmetal'); applyTheme(); });
-    // a characteristic picked
+    // a wheel: a row tapped, the arrow keys, a redraw while it turns, the "…" row
+    const wheel = k => '#mh .dwv[data-wh^="w:"][data-wh$=":' + k + '"]';
+    const still = sel => page.waitForFunction(s => { const el = document.querySelector(s); return el && !el._moving && Math.abs(el.scrollTop - +el.dataset.i * WH_ROW) < 2; }, sel, { timeout:10000, polling:50 }).catch(() => {});
     { const before = (await answer()).big;
-      await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="pick"][data-path="w0"][data-key="S"]').click(); });
-      const open = await page.evaluate(() => !$('#sheetHost').hidden && !!document.querySelector('#sheetIn .mh-grid'));
-      await page.evaluate(() => { navAt = -1e9; [...document.querySelectorAll('#sheetIn .mh-grid button')].find(b => b.dataset.val === '8').click(); });
-      await settle(); await page.waitForTimeout(100);
-      const r = await page.evaluate(() => ({ shut:$('#sheetHost').hidden, S:mhS.weapons[0].S, shown:(document.querySelector('#mh [data-path="w0"][data-key="S"] .v') || {}).textContent, kept:(JSON.parse(localStorage.getItem('wh-calc') || 'null') || { weapons:[{}] }).weapons[0].S }));
+      await page.evaluate(s => { navAt = -1e9; [...document.querySelector(s).querySelectorAll('.dwi')].find(r => r.textContent === '8').click(); }, wheel('S'));
+      await page.waitForFunction(() => mhS.weapons[0].S === 8, null, { timeout:10000, polling:50 }).catch(() => {});
+      await settle(); await still(wheel('S'));
+      const r = await page.evaluate(s => { const el = document.querySelector(s); return { S:mhS.weapons[0].S, shown:(el.querySelector('.dwi.cur') || {}).textContent, mid:el.querySelectorAll('.dwi')[Math.round(el.scrollTop / WH_ROW)].textContent,
+        aria:el.getAttribute('aria-valuetext'), kept:(JSON.parse(localStorage.getItem('wh-calc') || 'null') || { weapons:[{}] }).weapons[0].S }; }, wheel('S'));
       const after = (await answer()).big;
-      if(!open || !r.shut || r.S !== 8 || r.shown !== '8' || r.kept !== 8 || after === before) fail('calc-pick', A, 'S 8', JSON.stringify({ open, r, before, after }));
-      // a value typed that is no dice expression: refused, nothing changed
-      const t = await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="pick"][data-path="w0"][data-key="A"]').click();
-        const i = $('#mhIn1'); i.value = '2X4'; document.querySelector('#sheetIn form.mh-custom').requestSubmit();
+      if(r.S !== 8 || r.shown !== '8' || r.mid !== '8' || r.aria !== '8' || r.kept !== 8 || after === before) fail('calc-wheel', A, 'S 8 tapped', JSON.stringify({ r, before, after }));
+      // the arrow keys: T 4 → 5 (the target's wheel)
+      await page.evaluate(() => { const el = document.querySelector('#mh .dwv[data-wh^="g:"][data-wh$=":T"]'); el.focus(); el.dispatchEvent(new KeyboardEvent('keydown', { key:'ArrowDown', bubbles:true })); });
+      await page.waitForFunction(() => mhS.defender.groups[0].T === 5, null, { timeout:10000, polling:50 }).catch(() => {});
+      const T = await page.evaluate(() => mhS.defender.groups[0].T); await settle();
+      if(T !== 5) fail('calc-wheel', A, 'T arrow down', 'T is ' + T);
+      await page.evaluate(() => { const el = document.querySelector('#mh .dwv[data-wh^="g:"][data-wh$=":T"]'); el.dispatchEvent(new KeyboardEvent('keydown', { key:'ArrowUp', bubbles:true })); });
+      await page.waitForFunction(() => mhS.defender.groups[0].T === 4, null, { timeout:10000, polling:50 }).catch(() => {}); await settle();
+      // a redraw while the A wheel turns (Lethal Hits tapped): the same wheel, still turning, and its value taken once it stops
+      const turn = await page.evaluate(s => { const el = document.querySelector(s); el.__probe = 1; const i = [...el.querySelectorAll('.dwi')].findIndex(r => r.textContent === '3');
+        el.scrollTo({ top:i * WH_ROW, behavior:'smooth' }); navAt = -1e9; document.querySelector('#mh [data-mh="flag"][data-i="0"][data-key="lethal"]').click();
+        return { same:document.querySelector(s) === el, lethal:mhS.weapons[0].lethal }; }, wheel('A'));
+      await page.waitForFunction(() => mhS.weapons[0].A === '3', null, { timeout:10000, polling:50 }).catch(() => {}); await settle();
+      const t2 = await page.evaluate(s => ({ probe:document.querySelector(s).__probe, A:mhS.weapons[0].A }), wheel('A'));
+      if(!turn.same || !turn.lethal || t2.probe !== 1 || t2.A !== '3') fail('calc-wheel', A, 'a redraw while A turns', JSON.stringify({ turn, t2 }));
+      await page.evaluate(() => { navAt = -1e9; mhS.weapons[0].lethal = false; mhS.weapons[0].A = '2'; mhRedraw(); }); await settle(); await still(wheel('A'));
+      // the "…" row of A: the picker, a value typed that is no dice expression refused, nothing changed
+      await page.evaluate(s => { navAt = -1e9; [...document.querySelector(s).querySelectorAll('.dwi')].find(r => r.textContent === '…').click(); }, wheel('A'));
+      await page.waitForFunction(() => !!document.querySelector('#sheetIn form.mh-custom'), null, { timeout:10000, polling:50 }).catch(() => {});
+      const t = await page.evaluate(() => { const i = $('#mhIn1'); if(!i) return { open:false };
+        i.value = '2X4'; document.querySelector('#sheetIn form.mh-custom').requestSubmit();
         const r = { err:$('#mhErr').textContent, open:!$('#sheetHost').hidden, A:mhS.weapons[0].A }; closeSheet(); return r; });
-      if(!/D6/.test(t.err) || !t.open || t.A !== '2') fail('calc-pick', A, 'A typed 2X4', JSON.stringify(t)); }
+      if(!/D6/.test(t.err) || !t.open || t.A !== '2') fail('calc-wheel', A, 'A typed 2X4', JSON.stringify(t));
+      await still(wheel('A'));
+      const back = await page.evaluate(s => document.querySelector(s).querySelector('.dwi.cur').textContent, wheel('A'));
+      if(back !== '2') fail('calc-wheel', A, 'A after the picker closed', 'the wheel shows ' + back); }
     // a chip
     { const b0 = (await answer()).big;
       await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="flag"][data-i="0"][data-key="lethal"]').click(); }); await settle();
@@ -829,15 +859,17 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       const b2 = (await answer()).big;
       if(on !== 'true' || b1 === b0 || b2 !== b0) fail('calc-chip', A, 'Lethal Hits', JSON.stringify({ on, b0, b1, b2 })); }
     // the −1 Damage chip through the screen (review calc-1219|dminus-ignored: it once counted for nothing): pressed, the answer is calc2.js's
-    // with −1 Damage (1) and not the one without; tapped again, back
-    { const b0 = (await answer()).big;
+    // with −1 Damage (1) and not the one without; tapped again, back (the weapon's D 2 for it, 1 after)
+    { await page.evaluate(() => { mhS.weapons[0].D = '2'; mhRedraw(); }); await settle();
+      const b0 = (await answer()).big;
       await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="dFlag"][data-key="dMinus"]').click(); }); await settle();
       const r = await page.evaluate(() => { const i = mhInput(), on = JSON.parse(JSON.stringify(i)), off = JSON.parse(JSON.stringify(i)); on.defender.dMinus = 1; off.defender.dMinus = 0;
         const f = x => (Math.round(Calc2.evaluate(x).mean.models * 10) / 10).toFixed(1);
         return { pressed:document.querySelector('#mh [data-mh="dFlag"][data-key="dMinus"]').getAttribute('aria-pressed'), big:document.querySelector('#mhResult .mh-hero .big b').textContent, on:f(on), off:f(off) }; });
       await page.evaluate(() => { navAt = -1e9; document.querySelector('#mh [data-mh="dFlag"][data-key="dMinus"]').click(); }); await settle();
       const b2 = (await answer()).big;
-      if(r.pressed !== 'true' || r.big !== r.on || r.on === r.off || r.big === b0 || b2 !== b0) fail('calc-chip', A, '−1 Damage', JSON.stringify({ b0, r, b2 })); }
+      if(r.pressed !== 'true' || r.big !== r.on || r.on === r.off || r.big === b0 || b2 !== b0) fail('calc-chip', A, '−1 Damage', JSON.stringify({ b0, r, b2 }));
+      await page.evaluate(() => { mhS.weapons[0].D = '1'; mhRedraw(); }); await settle(); }
     // kept over a reload; Reset and Undo
     { await page.reload(); await page.evaluate(() => document.fonts.ready);
       await page.evaluate(A => { hideSheet(); go({ s:'damage', army:A }); }, A); await settle();
@@ -847,6 +879,20 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       await page.evaluate(() => { document.querySelector('#toast [data-undo]').click(); }); await settle();
       const back = await page.evaluate(() => mhS.weapons[0].S);
       if(k !== 8 || !fresh || back !== 8) fail('calc-kept', A, 'reload, Reset, Undo', JSON.stringify({ k, fresh, back })); }
+    // a state the earlier screen kept: loaded, brought to this screen's fields; one that is not a state: the fresh one
+    { const old = { weapons:[{ id:'a1', name:'Bolters', melee:false, count:10, A:'2', skill:3, S:4, AP:-1, D:'1', lethal:false, sustained:'', dev:false, twin:false, torrent:false, blast:0, melta:0, anti:0, precision:false, ignoresCover:false, hitMod:2, woundMod:0, rrHit:'unit', rrWound:'unit' },
+        { id:'a2', name:'', count:2, A:'3', skill:3, S:5, AP:-1, D:'2', sustained:'1', hitMod:0, woundMod:-2, rrHit:'all', rrWound:'unit' }],
+        attacker:{ hitMod:-2, woundMod:0, rrHit:'1s', rrWound:'none', oneHit:false, oneWound:false, cr:'1:hit' }, defender:{ groups:[{ id:'g1', name:'', n:10, T:4, Sv:3, InSv:0, W:2, fnp:0, fnpM:0, char:false }], cover:false, stealth:false, dMinus:false, saveMod:0, cr:'off', order:'auto' }, view:{ dist:'models' } };
+      const load = async st => { await page.evaluate(st => localStorage.setItem('wh-calc', st), st); await page.reload(); await page.evaluate(() => document.fonts.ready);
+        await page.evaluate(A => { hideSheet(); go({ s:'damage', army:A }); }, A); await settle();
+        return page.evaluate(() => ({ n:mhS.weapons.length, name:mhS.weapons[0].name, hit:mhS.weapons[0].hitMod, wound:mhS.weapons[1] && mhS.weapons[1].woundMod, ah:mhS.attacker.hitMod, cr:mhS.attacker.cr, ch:mhS.weapons[0].critHit, cw:mhS.weapons[0].critWound, sk:mhS.attacker.skillMod,
+          lines:document.querySelectorAll('#mh [data-wline]').length, big:(document.querySelector('#mhResult .mh-hero .big b') || {}).textContent, want:(Math.round(Calc2.evaluate(mhInput()).mean.models * 10) / 10).toFixed(1), fresh:JSON.stringify(mhInput()) === JSON.stringify((s => { const x = mhS; mhS = s; const i = mhInput(); mhS = x; return i; })(mhFresh())) })); };
+      const m = await load(JSON.stringify(old));
+      if(m.n !== 2 || m.lines !== 2 || m.name !== 'Bolters' || m.hit !== 1 || m.wound !== -1 || m.ah !== -1 || m.cr !== '1:hit' || m.ch !== 6 || m.cw !== 6 || m.sk !== 0 || m.big !== m.want) fail('calc-migrate', A, 'an earlier state', JSON.stringify(m));
+      for(const bad of ['{"weapons":[null],"attacker":{},"defender":{"groups":[]}}', '"text"', '{"weapons":[{"A":"2X4","S":"x","skill":9,"rrHit":"often"}],"attacker":{},"defender":{"groups":[{"n":-3,"Sv":"no"}]}}']){
+        const f = await load(bad);
+        if(!(f.fresh || (f.n === 1 && f.big === f.want))) fail('calc-migrate', A, bad, JSON.stringify(f)); }
+      await page.evaluate(() => { mhS = mhFresh(); mhSave(); mhRedraw(); }); await settle(); }
     // -1 Damage and [DEVASTATING WOUNDS]: the note under its Damage step
     { await page.evaluate(() => { mhS.weapons[0].dev = true; mhS.defender.dMinus = true; mhRedraw(); }); await settle();
       const n = await page.evaluate(() => [...document.querySelectorAll('#mhResult .mh-dmnote')].map(x => x.textContent));

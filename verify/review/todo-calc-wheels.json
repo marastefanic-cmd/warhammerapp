@@ -1,0 +1,68 @@
+[
+ {
+  "next": "a change to check (the owner, 21 Dec 2026: “the spinning wheels we had before were perfect, can we just keep those and easily add lines for new weapons if needed? same for the target. Also default should be just 1 weapon … a lot of the damage calculator takes more screenspace than it feels like it needs to”; addendum: “hide all the options for lethal hits, sustains, anti, etc. in an unfurlable part of the page … the attacking weapon and the target would be compact enough to be on the same screen immediately after opening the calculator tab”)",
+  "kind": "change",
+  "where": "app.html screenDamage and the mh* functions (between “/* ---------- screen: damage (the calculator) ----------” and “/* ---------- the sources of a unit's lines ----------”), whHtml/whInit/whSet/whSync/mhMorph, the .mh*/.dw* CSS",
+  "change": "The wheel component of the Damage tab before 19e1ac6 is back (scroll-snap columns, 36px rows, the value in the middle row; swipe with momentum, a tap on a row, the mouse wheel, the arrow keys, role spinbutton; the value taken once the column stops). Each weapon is one line: a small header (colour dot, optional name, Ranged/Melee, earlier, duplicate, remove) and six wheels Models, A, BS/WS, S, AP, D. Each target group is one line of six wheels Models, T, Sv, InSv, W, FNP (a CHARACTER group's Models is a fixed 1). “+ Weapon” and “+ Group” sit in the Attacker and Target bands. The inputs are drawn again around the wheels (mhMorph: what holds no wheel is swapped whole, lines and wheels are matched by data-k), so a wheel still turning keeps turning when a chip is tapped or another wheel stops. Fresh: one weapon (mhFresh), one group."
+ },
+ {
+  "next": "a decision to check (what is folded)",
+  "kind": "decision",
+  "where": "app.html mhWeaponLine, mhInputsHtml, mhFold",
+  "judgement": {
+   "weapon": "one fold per weapon line, “Abilities”, its line listing what is on (e.g. “Lethal · Anti-4+ · Crit hits 5+ · +1 hit · re-roll hits: non-crits”, else “none”): Lethal Hits, Sustained Hits, Dev. Wounds, Anti-, Twin-linked, Torrent, Blast, Melta, Precision (with a CHARACTER group), Ignores Cover (ranged), critical hit on 2+…6+, critical wound on 2+…6+, the weapon's hit and wound modifier, BS/WS improved/worsened, re-roll hits and wounds (Unit, —, 1s, Fails, Non-crits)",
+   "unit": "one fold “Unit rolls” under the weapons: hit and wound modifier (−1, 0, +1), BS/WS improved/worsened (−3…+3), re-roll hits and wounds (—, 1s, Fails, Non-crits), re-roll one hit roll, one wound roll, the Command Re-roll, and the note quoting 02.02.01",
+   "target": "one fold “Target rules” under the groups: Benefit of Cover, Stealth, −1 Damage, the save roll modifier (−3…+3), Feel No Pain vs mortal wounds per group (moved here from the group's line), the allocation order (more than one group), the defender's Command Re-roll",
+   "group header": "only with more than one group: name, Character, earlier, remove (a single target has no header: nothing to name, order or mark)",
+   "first screen": "fresh, at 390×844 and 320×844: the weapon's wheels and the target's are on screen as the tab opens, above the answer's bar (render.js calc-first-screen); the answer's headline is the bar over the tab bar"
+  }
+ },
+ {
+  "next": "a decision to check (the owner's point 6 overruled by the addendum)",
+  "kind": "decision",
+  "where": "app.html mhWeaponLine (data-mh=\"anti\"), mhClick",
+  "judgement": "The chip reads “Anti-” (off) or “Anti- 4+” (on), fourth in the weapon's Abilities fold, and the fold's line shows “Anti-Y+” when on: the addendum asks for every ability in the fold. Tapped off, it is on at 4+; tapped on, the picker gives Off and 2+…6+. No keyword types. The critical wound used is the lower of Anti-'s Y+ and the weapon's “critical wound on X+” (24.03: “an unmodified wound roll of Y+ is a critical wound”)."
+ },
+ {
+  "next": "a change to check (critical thresholds; re-roll every non-critical)",
+  "kind": "change",
+  "where": "calc2.js build() (critHit, critWound, critOf), dieProbs ('crit'), RR_RANK; app.html mhWeaponLine, mhWorkHtml; verify/calc2-test.js 1a",
+  "change": "Per weapon “Critical hit on X+” and “Critical wound on X+” (2+…6+, 6+ when not set). A critical counts the unmodified roll and an unmodified 1 always fails (05.01, 05.02); a critical is a hit or a wound whatever the BS or the roll needed (05.01.01 FAQ: “My attack has a rule that means it results in a critical hit on a hit roll of 4+, and I would otherwise need a 5+ to hit. Does a 4+ hit? Yes”). Lethal Hits, Sustained Hits and Devastating Wounds trigger on them as on a 6. Re-roll mode “Non-crits” for hit and wound rolls (the unit's and a weapon's own): every result that is not a critical is re-rolled, normal successes too, once (01.05.02), exact as the other modes. With Twin-linked, “Non-crits” asked for stands (Twin-linked re-rolls the wound roll, any of it). The one-die re-rolls (one hit roll, one wound roll, the Command Re-roll) keep their policy (a failed die not yet re-rolled): after “Non-crits” no such die is left."
+ },
+ {
+  "next": "a fix to check (a real bug: the note said “Modifiers are added up with no cap”)",
+  "kind": "change",
+  "where": "calc2.js build() (capMod, skillMod), the header comment; app.html MH_CAP_NOTE, mhWorkHtml, mhPlanHtml; verify/calc2-test.js",
+  "change": "GW Core Rules 02.02.01 (verify/.cache/gw-site/core-rules.txt line 335): “Hit rolls and wound rolls can never be modified by more than -1 or +1. After all the cumulative modifiers to such a roll have been calculated, if the total modifier would be: -2 or worse, it is changed to -1. +2 or better, it is changed to +1.” calc2.js now adds the unit's and the weapon's hit modifiers and keeps the total within −1…+1, the same for wound rolls; the controls offer −1, 0, +1. New: BS/WS improved (+) or worsened (−) by any amount (−3…+3 on the screen, the unit's and the weapon's added up), cover's worsening by 1 (13.08) added to it, then kept within 2+…6+ (“BS cannot be 1+ (or better) or 7+ (or worse)”, “WS cannot be 1+ (or better) or 7+ (or worse)”, lines 309-310). The old tests that expected no cap (wound +2, hit ±3, +2 to hit on 3+) now expect the cap. The notes under Unit rolls and in Choices made quote GW; How it's worked out says e.g. “+2 to the hit roll, +1 after the cap”."
+ },
+ {
+  "next": "a finding to check (save-roll modifiers)",
+  "kind": "decision",
+  "where": "verify/.cache/gw-site/core-rules.txt 02.02.01 (lines 327-337), 05.04; calc2.js failsAt; app.html the Target rules note",
+  "judgement": "GW caps hit rolls and wound rolls (“Hit rolls and wound rolls can never be modified by more than -1 or +1”) and charge rolls (“Charge rolls cannot be greater than 12”); it gives no cap for save rolls. Its other points: “A result that would be less than 1 is changed to a result of 1” and “Sv cannot be 1+ or better. InSv cannot be 1+ or better” (characteristics, not rolls). So the save modifier is added up with no cap, as before; an unmodified 1 always fails (05.04), so a result changed to 1 changes nothing. The screen offers −3…+3 (was −2…+2) and its note says “Save roll modifiers are added up with no cap: Core Rules 02.02.01 caps hit and wound rolls only.” Unchanged and still said in Choices made: the save modifier applies to the invulnerable save too (the earlier reviewed reading)."
+ },
+ {
+  "next": "a decision to check (a kept state from the earlier screen)",
+  "kind": "decision",
+  "where": "app.html mhMigrate; verify/render.js calc-migrate",
+  "judgement": "wh-calc is read through mhMigrate: every field checked and kept within what the screen offers (count 1-100, A/D through Calc2.parseDice, skill 2-6, S 1-30, AP 0…−6, Blast 0-3, Melta 0-6, Anti 0 or 2-6, critical thresholds 2-6 else 6, re-roll modes among the known ones, a Command Re-roll on a weapon that is no longer there: off). Hit and wound modifiers of the earlier screen (−2…+2) are kept within −1…+1: calc2.js caps the total anyway, and the controls offer no ±2. Weapons up to 12, groups up to 6 (the engine's limit). A state that is not one this screen wrote (no weapon or group object), or any error: the fresh one. The two weapons of an older default state stay two: only a fresh state has one."
+ },
+ {
+  "next": "a decision to check (the wheels' values)",
+  "kind": "decision",
+  "where": "app.html MH_WH, mhWhVals, whSet",
+  "judgement": "Models 1-30, 40, 50, 60; A and D 1-10, 12 (A also 15, 20), then D3, D3+1, D3+2, D3+3, D6, D6+1, D6+2, D6+3, 2D3, 2D6, 3D3, 3D6, then “…” (stopping there opens the picker with a box to type any dice expression; the wheel goes back to the value set); BS/WS 2+-6+; S 1-24; AP 0…−6; T 1-20; Sv 2+-6+, –; InSv and FNP –, 2+-6+; W 1-30, 36, 40, 50, 60. A value a wheel lacks (typed, or kept) is put in its place on that wheel. The 36px rows and 108px columns are the old wheels' as they were (the owner: “perfect”)."
+ },
+ {
+  "next": "a change to check (the answer, compact)",
+  "kind": "change",
+  "where": "app.html mhResultHtml, mhBarsSvg (H 120), mhFunnelHtml (bars 18, gaps 40), mhWorkHtml, mhPlanHtml, CSS",
+  "change": "Tighter bands (34px, 10px apart), panels, hero (48px number), tiles, chart and funnel. How it's worked out: one fold per weapon, its line the weapon's profile and its models destroyed; Choices made folded. The working names the new options: BS/WS improved/worsened and cover (“BS worsened by 1 for cover (13.08): 4+”), the hit/wound modifier before and after the cap, critical hit/wound on X+ (and when the lower of Anti- and the set threshold), re-roll “every roll that is not a critical”, the dice faces it re-rolls marked. Screens: before.png 5256px tall at 390 (result at 1950px), after.png 2061px (result at 655px)."
+ },
+ {
+  "next": "a change to check (the gate)",
+  "kind": "change",
+  "where": "verify/calc2-test.js, verify/render.js",
+  "change": "calc2-test: 233 checks (166 before). New section 1a (BS/WS modifiers clamped at 2+/6+ with cover; critical hits on 5+ with Sustained Hits 1 and Lethal Hits; at BS 6+ and at −1; critical wounds on 5+ with Dev. Wounds; Anti- with the critical-wound threshold, the lower of the two; non-crit re-rolls of hits and wounds, the weapon's and the unit's, with Twin-linked, with crits on 5+, and with one hit roll), the cap cases in section 1 (wound +2 → +1, hit ±3 → ±1, the unit's and the weapon's added then capped), the page contract (critHit, critWound, skillMod as text, re-roll 'crit', an unknown mode), and two dice-simulation cross-checks with the new options (the simulation now has crit thresholds, the cap, BS/WS modifiers and the 'crit' mode). render.js: calc-pick becomes calc-wheel (a row tapped, the arrow keys, a redraw while a wheel turns keeps the same element and takes its value, the “…” row's picker refusing 2X4); new calc-first-screen and calc-migrate; calc-chip, calc-kept and calc-dev-note as before (the chips in a closed fold are tapped by script)."
+ }
+]

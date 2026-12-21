@@ -9,15 +9,21 @@
                           one wounded model and its remaining wounds (0..n*W) say exactly how many models are left and
                           how hurt the front one is. Models destroyed and wounds lost both follow from that state.
      per weapon (a pool)  attack dice (02.02.03, [BLAST] 24.05) → hit rolls (05.01; [TORRENT] 24.37, [SUSTAINED HITS] 24.36,
-                          [LETHAL HITS] 24.23) → wound rolls against the unit's T at that moment (05.02, 05.02.01, 19.02;
-                          [ANTI] 24.03, [TWIN-LINKED] 24.38, [DEVASTATING WOUNDS] 24.10) → all save rolls made together
+                          [LETHAL HITS] 24.23; a critical hit on an unmodified X+ when a rule says so, 05.01.01) → wound
+                          rolls against the unit's T at that moment (05.02, 05.02.01, 19.02; [ANTI] 24.03, a critical wound
+                          on an unmodified X+, [TWIN-LINKED] 24.38, [DEVASTATING WOUNDS] 24.10) → all save rolls made together
                           and resolved from the lowest result to the highest against the current allocation group (05.03,
                           05.04), each failed save's damage to one model, excess lost; Feel No Pain per wound (24.12) →
                           [DEVASTATING WOUNDS] mortal wounds after the normal damage, one model each (24.10, 06.02).
      weapons              one after another in the order given (the attacker's choice, 04.03).
 
+   Modifiers (02.02.01): the hit roll's and the wound roll's total modifier is kept within -1..+1 ("Hit rolls and wound
+   rolls can never be modified by more than -1 or +1"); BS/WS improved or worsened by any amount (cover's worsening among
+   them), then kept within 2+..6+ ("BS cannot be 1+ (or better) or 7+ (or worse)", WS the same); save rolls: no cap.
+
    Re-rolls (01.05.02: never more than once per die, before modifiers):
-     re-roll 1s / re-roll failed rolls  per die, exact.
+     re-roll 1s / re-roll failed rolls / re-roll every result that is not a critical ('crit': fails and normal
+     successes, to fish for critical hits or wounds)  per die, exact.
      re-roll ONE hit roll / ONE wound roll (a unit ability) and the Command Re-roll (15.02: one hit, wound or damage roll;
      the defender's: one save roll) are single dice. Each is a token in the state. A token is spent by a fixed, stated
      policy (see POLICY below) at the roll its plan allows; plan 'auto' tries every plan and keeps the one that is best
@@ -87,13 +93,15 @@ const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 const int = (v, d) => { if(typeof v === 'boolean') return v ? 1 : 0; const x = parseInt(v, 10); return isNaN(x) ? d : x; };
 
 // one D6 of a hit or wound roll → 'F' fail, 'S' success, 'C' critical (05.01, 05.02):
-// unmodified 1 fails; unmodified critThr+ is critical (6, or Y+ with [ANTI-X Y+]); else modified roll ≥ need succeeds
+// unmodified 1 fails; unmodified critThr+ is critical (6, or X+ by a rule, or Y+ with [ANTI-X Y+]: a critical is a hit or
+// wound whatever the BS or the roll needed, 05.01.01 FAQ); else the modified roll ≥ need succeeds
 function faceOf(x, need, mod, critThr){
   if(x === 1) return 'F';
   if(x >= critThr) return 'C';
   return x + mod >= need ? 'S' : 'F';
 }
-// per-die probabilities with a re-roll mode ('none' | '1s' | 'all': all failed rolls):
+// per-die probabilities with a re-roll mode ('none' | '1s' | 'all': all failed rolls | 'crit': every roll that is not a
+// critical, successes too):
 // S, C success / critical; R failed and still re-rollable (by a one-die re-roll); F failed for good. fresh: a die re-rolled
 // by a one-die re-roll (S, C, F: it can never be re-rolled again, 01.05.02)
 function dieProbs(need, mod, critThr, rr){
@@ -102,10 +110,10 @@ function dieProbs(need, mod, critThr, rr){
   const p = { S:0, C:0, R:0, F:0, faces, fresh, rr };
   for(let x = 1; x <= 6; x++){
     const o = faces[x - 1];
-    if(o !== 'F'){ p[o] += 1/6; continue; }
-    const again = rr === 'all' || (rr === '1s' && x === 1);
+    const again = o === 'F' ? (rr === 'all' || rr === 'crit' || (rr === '1s' && x === 1)) : (o === 'S' && rr === 'crit');
     if(again){ p.S += fresh.S / 6; p.C += fresh.C / 6; p.F += fresh.F / 6; }
-    else p.R += 1/6;
+    else if(o === 'F') p.R += 1/6;
+    else p[o] += 1/6;
   }
   return p;
 }
@@ -152,7 +160,13 @@ function rollMany(nDist, p, nTok, collapse){
 }
 
 /* ---------- input → model ---------- */
-const RR_RANK = { none:0, '1s':1, all:2 };
+// (Twin-linked lets every wound roll be re-rolled: 'all' unless 'crit' was asked for, which re-rolls successes too)
+const RR_RANK = { none:0, '1s':1, all:2, crit:3 };
+const RR_OK = x => x in RR_RANK ? x : 'none';
+// 02.02.01: "Hit rolls and wound rolls can never be modified by more than -1 or +1"
+const capMod = v => clamp(v, -1, 1);
+// a critical threshold X+ (2..6; anything else 6, the Core Rules' unmodified 6)
+const critOf = v => { const x = int(v, 6); return x >= 2 && x <= 6 ? x : 6; };
 const rrBest = (...xs) => xs.reduce((b, x) => (RR_RANK[x] || 0) > (RR_RANK[b] || 0) ? x : b, 'none');
 
 function build(input){
@@ -185,10 +199,15 @@ function build(input){
     // 9 Dec 2026) takes it away unless the target has Stealth
     const cover = ranged && (!!D.cover || !!D.stealth) && !(w.ignoresCover && !D.stealth);
     const skill = clamp(int(w.skill, 3), 2, 6);
-    const bs = clamp(skill + (cover ? 1 : 0), 2, 6);   // BS/WS 2+..6+ after modifiers (02.02.01)
-    const hitMod = int(A.hitMod, 0) + int(w.hitMod, 0), woundMod = int(A.woundMod, 0) + int(w.woundMod, 0);
-    const rrHit = w.rrHit && w.rrHit !== 'unit' ? w.rrHit : (A.rrHit || 'none');
-    const rrWound = rrBest(w.rrWound && w.rrWound !== 'unit' ? w.rrWound : (A.rrWound || 'none'), w.twin ? 'all' : 'none');
+    // BS/WS improved (+) or worsened (-) by the unit's and the weapon's modifiers and by cover, then 2+..6+ (02.02.01: after
+    // all modifiers have been applied)
+    const skillMod = int(A.skillMod, 0) + int(w.skillMod, 0);
+    const bs = clamp(skill - skillMod + (cover ? 1 : 0), 2, 6);
+    // the roll modifiers: added up, then the total kept within -1..+1 (02.02.01)
+    const hitModRaw = int(A.hitMod, 0) + int(w.hitMod, 0), woundModRaw = int(A.woundMod, 0) + int(w.woundMod, 0);
+    const hitMod = capMod(hitModRaw), woundMod = capMod(woundModRaw);
+    const rrHit = RR_OK(w.rrHit && w.rrHit !== 'unit' ? w.rrHit : (A.rrHit || 'none'));
+    const rrWound = rrBest(RR_OK(w.rrWound && w.rrWound !== 'unit' ? w.rrWound : (A.rrWound || 'none')), w.twin ? 'all' : 'none');
     let AP = int(w.AP, 0); if(AP > 0) AP = -AP;
     const melta = clamp(int(w.melta, 0), 0, 12);
     // D: the damage roll plus [MELTA X] (24.25, the target taken to be within half range when ticked), then the defender's
@@ -200,11 +219,14 @@ function build(input){
     const dmgDist = dmg.slice(0, dmgTrim);
     const susD = w.sustained ? parseDice(w.sustained === true ? '1' : w.sustained) : null;
     const anti = clamp(int(w.anti, 0), 0, 6);
+    // critical hits and wounds on an unmodified X+ (a rule that says so; 6 otherwise); [ANTI] Y+ its own: the lower of the two
+    const critHit = critOf(w.critHit), critWoundSet = critOf(w.critWound);
+    const critWound = Math.min(critWoundSet, anti >= 2 ? anti : 6);
     const prec = !!w.precision && hasChar;
     return {
-      k, name:w.name || 'Weapon ' + (k + 1), ranged, count, aD, dD, nDist, blastX, blastAdd, cover, skill, bs, hitMod, woundMod, rrHit, rrWound,
+      k, name:w.name || 'Weapon ' + (k + 1), ranged, count, aD, dD, nDist, blastX, blastAdd, cover, skill, skillMod, bs, hitMod, woundMod, hitModRaw, woundModRaw, rrHit, rrWound,
       S:clamp(int(w.S, 4), 1, 30), AP, melta, dmgDist, dmgRandom:dD.n > 0, torrent:!!w.torrent, lethal:!!w.lethal,
-      sus:susD && (susD.n || susD.k) ? diceDist(susD, 0) : null, susD, dev:!!w.dev, twin:!!w.twin, anti, critWound:anti ? Math.min(6, anti) : 6,
+      sus:susD && (susD.n || susD.k) ? diceDist(susD, 0) : null, susD, dev:!!w.dev, twin:!!w.twin, anti, critHit, critWoundSet, critWound,
       precision:prec, ignoresCover:!!w.ignoresCover
     };
   });
@@ -261,7 +283,7 @@ function run(M, plan){
     const collapseHit = !wp.lethal && !wp.sus;
     const collapseWound = !wp.dev;
     // per-die probabilities (shown in the working too)
-    const hp = wp.torrent ? null : dieProbs(wp.bs, wp.hitMod, 6, wp.rrHit);
+    const hp = wp.torrent ? null : dieProbs(wp.bs, wp.hitMod, wp.critHit, wp.rrHit);
     const woundP = new Map();   // T → die probabilities
     const wpOf = T => { let p = woundP.get(T); if(!p){ p = dieProbs(woundNeed(wp.S, T), wp.woundMod, wp.critWound, wp.rrWound); p.need = woundNeed(wp.S, T); woundP.set(T, p); } return p; };
 
@@ -616,8 +638,8 @@ function summarize(r){
     models:fx(r.models), wounds:fx(r.wounds), mean:r.mean, wipe:r.wipe, total:r.total, totalModels:M.totalModels, totalW:M.totalW,
     groups:M.groups.map((g, i) => Object.assign({}, g, r.groups[i])), plan:r.plan, auto:r.auto, ms:r.ms, runs:r.runs, states:r.states,
     weapons:M.weapons.map((w, k) => { const p = r.pools[k];
-      return { name:w.name, ranged:w.ranged, count:w.count, A:diceText(w.aD), blastAdd:w.blastAdd, cover:w.cover, skill:w.skill, bs:w.bs, hitMod:w.hitMod,
-        woundMod:w.woundMod, rrHit:w.rrHit, rrWound:w.rrWound, S:w.S, AP:w.AP, D:diceText(w.dD), melta:w.melta, dmg:fx(w.dmgDist), dmgMean:mean(w.dmgDist),
+      return { name:w.name, ranged:w.ranged, count:w.count, A:diceText(w.aD), blastAdd:w.blastAdd, cover:w.cover, skill:w.skill, skillMod:w.skillMod, bs:w.bs, hitMod:w.hitMod,
+        woundMod:w.woundMod, hitModRaw:w.hitModRaw, woundModRaw:w.woundModRaw, critHit:w.critHit, critWound:w.critWound, critWoundSet:w.critWoundSet, rrHit:w.rrHit, rrWound:w.rrWound, S:w.S, AP:w.AP, D:diceText(w.dD), melta:w.melta, dmg:fx(w.dmgDist), dmgMean:mean(w.dmgDist),
         torrent:w.torrent, lethal:w.lethal, sus:w.susD ? diceText(w.susD) : '', dev:w.dev, twin:w.twin, anti:w.anti, precision:w.precision,
         attacks:p.attacks, attacksMin:w.nDist.findIndex(x => x > 0), attacksMax:w.nDist.length - 1,
         hits:p.hits, crits:p.crits, woundRolls:p.woundRolls, wounds:p.wounds, dev:p.dev, unsaved:p.unsaved, mortalsTo:p.mortalsTo,
