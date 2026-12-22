@@ -214,5 +214,17 @@
    "file": "eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.txt",
    "quote": "friendly NECRONS unit is within 6\" of this unit’s Szarekh model, add 2\""
   }
+ },
+ {
+  "page": "grey-knights_Grey-Knights-Thunderhawk-Gunship.html",
+  "ability": "Aerial Assault",
+  "app": "Each time a unit with the **Deep Strike** ability disembarks from this model after it has made a **Normal move**, that unit is still eligible to declare a charge this turn.",
+  "waha": "Each time a unit with the **Deep Strike** ability disembarks from this model after it has made a **Normal move**, that unit makes an **assault disembark move** (Core Rules, 18.06) for that disembarkation.",
+  "reason": "GW’s Faction Pack Grey Knights 1.3 (9 Dec 2026) prints the Grey Knights Thunderhawk Gunship’s datasheet in full (Imperial Armour Datasheets) with “that unit is still eligible to declare a charge this turn.”; Wahapedia writes GW’s older Core and Key Universal Rules Updates into it. The pack’s own page followed, as Adeptus Mechanicus’ Aggressive Impulse (decision admech|aggressive-impulse): verify/sources/hand/catalog-grey-knights.json texts; verify/texts.js packDatasheet checks it against the pack.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt lines 286-289: “Aerial Assault: Each time a unit with the Deep Strike ability / disembarks from this model after it has made a Normal move, / that unit is still eligible to declare a charge this turn.”; verify/.cache/waha/ds/grey-knights_Grey-Knights-Thunderhawk-Gunship.html (Aerial Assault).",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt",
+   "quote": "that unit is still eligible to declare a charge this turn."
+  }
  }
 ]

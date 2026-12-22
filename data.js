@@ -17096,7 +17096,7 @@ const DATASHEETS = {
     { name:'Armoured hull', range:'Melee', A:'6', WS:'4+', S:'8', AP:'0', D:'1', kw:[] }
   ],
   abilities:[
-    { name:'Aerial Assault', text:'Each time a unit with the **Deep Strike** ability disembarks from this model after it has made a **Normal move**, that unit makes an **assault disembark move** (Core Rules, 18.06) for that disembarkation.' },
+    { name:'Aerial Assault', text:'Each time a unit with the **Deep Strike** ability disembarks from this model after it has made a **Normal move**, that unit is still eligible to declare a charge this turn.' },
     { name:'Thunderhawk Cluster Bombs', text:'Each time the bearer ends a **Normal move**, you can select one enemy unit it moved over during that move and roll six D6: for each 3+, that unit suffers 1 **mortal wound**.' },
     { name:'Transport', tag:'Capacity', text:'This model has a transport capacity of 30 **GREY KNIGHTS INFANTRY** models. Each **TERMINATOR** model takes up the space of 2 models.' },
     { name:'Damaged: 1-10 wounds remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.' }
@@ -24216,6 +24216,7 @@ const BOXES = {
   "a|g5vy6u":{"b":[{"quote":"Each time this unit makes a **Dark Pact**, until the end of the phase, each time this model makes an attack, re-roll a **Wound roll** of 1.","fx":[["rrWound1",true]],"on":[["q","Each time this unit makes a Dark Pact"]],"kind":"all","scope":{"models":"model"}}],"n":"Daemonforge"},
   "a|g66xrn":{"ox":[{"quote":"Each time an enemy unit within 6\" of this model is selected to Fall Back, that unit must take a Leadership test.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Overwhelming Wrath"},
   "a|gax0mz":{"b":[{"quote":"Have +2 **S**.\nHave +1 **AP**.","fx":[["s",2],["ap",1]],"on":[],"kind":"melee","lead":"**ADEPTUS ASTARTES** model only. This model’s melee attacks:","scope":{"models":"model"}}],"n":"Ancient Weapons"},
+  "a|gcpuim":{"n":"Aerial Assault"},
   "a|gfy4ds":{"snc":[{"quote":"This unit has +1 to **charge rolls**.","stat":"Charge","why":"it changes Charge rolls, which the lines under a profile count only from army and detachment rules"}],"n":"Waaagh! Banner"},
   "a|ggorm6":{"b":[{"quote":"While this model is leading a unit, melee weapons equipped by models in that unit have the **[DEVASTATING WOUNDS]** ability.","fx":[["dev",true]],"on":[["leading",true]],"kind":"melee"}],"n":"Lord of Decapitations"},
   "a|glpu0s":{"snc":[{"quote":"This model has +2\" **M**.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Cybork Boosta"},
@@ -24513,7 +24514,6 @@ const BOXES = {
   "a|v8qyre":{"snc":[{"quote":"While an enemy unit is within **Engagement Range** of the bearer’s unit, subtract 1 from the Objective Control characteristic of models in that enemy unit.","stat":"OC","why":"it changes an enemy unit's OC, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Mantle of Gloom (Aura)"},
   "a|v9g10a":{"n":"Karnivore"},
   "a|vaick5":{"b":[{"quote":"This unit’s attacks have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]** if any of the following apply:","fx":[["sus","1"]],"on":[["objective",true],["targetKw",{"none":["Monster","Vehicle"]}]],"kind":"all"}],"n":"Impenetrable Defence"},
-  "a|vd9szh":{"ox":[{"quote":"Each time a unit with the **Deep Strike** ability disembarks from this model after it has made a **Normal move**, that unit makes an **assault disembark move** (Core Rules, 18.06) for that disembarkation.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Aerial Assault"},
   "a|vffgt":{"snc":[{"quote":"This model has +1 **W**.","stat":"W","why":"it changes W, which the lines under a profile count only from army and detachment rules"}],"n":"Relic Shield"},
   "a|vgfbzz":{"b":[{"quote":"Ranged weapons equipped by the bearer have the **[IGNORES COVER]** ability.","fx":[["ignoresCover",true]],"on":[],"kind":"ranged","scope":{"models":"model"}}],"n":"Nebuloscope"},
   "a|vhe1qx":{"b":[{"quote":"This unit’s attacks have **[SUSTAINED HITS 1]**.","fx":[["sus","1"]],"on":[],"kind":"all","lead":"**EMPEROR’S CHILDREN TERMINATOR SQUAD** unit only."}],"n":"Frenzied Ferocity"},

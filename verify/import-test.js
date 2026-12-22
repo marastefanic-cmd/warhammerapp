@@ -1890,14 +1890,26 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
     const DA = Object.assign({}, DL, { agree:Object.assign({}, DL.agree, { boxes:Object.assign({}, (DL.agree || {}).boxes, key ? { [key]:{ b:['A'] } } : {}) }) });
     const ra = (() => { try { return I.make(I.slim(FRX('templars-of-titan')), DA, { id:'local-test', date:DATE }); } catch(e){ return { ok:false, errors:['crashed: ' + e.message] }; } })();
     ok(ra.ok && ra.army.pointsUsed === 2000 && pf(ra.army.units.find(u => u.id === 'castellan-crowe-purifier-squad')).A === '4', 'Templars of Titan with Champion of the Order of Purifiers’ box confirmed: built at 2000 pts: ' + got(ra));
-    // (a third heavy weapon among the 8 Paladins of the Grand Master's squad: GW's "For every 5 models in this unit, up to 2 Paladins can each
+    // (an unconfirmed reading is named only for a unit it reaches: with Sanctic Spearhead for its detachments (Mailed Fist: “Each time a
+    // GREY KNIGHTS VEHICLE unit from your army Advances, … add 6" to the Move characteristic …”, a box not agreed) and a Strike Squad (INFANTRY)
+    // at M 12" (GW's 6"), the generic refusal, never “with Mailed Fist” (the review's case, rv-gk/wrongrule.js))
+    { const jw = FRX('templars-of-titan'), Fw = jw.roster.forces[0], dw = Fw.selections.find(s => s.name === 'Detachment');
+      dw.selections = dw.selections.filter(s => s.name !== 'Argent Assault'); const bw = dw.selections.find(s => s.name === 'Banishers'); bw.name = 'Sanctic Spearhead'; bw.rules = [];
+      const strip = s => { s.selections = (s.selections || []).filter(c => !/Sixty-sixth|Pyresoul|Psychic Celerity/.test(c.name)); s.selections.forEach(strip); }; Fw.selections.forEach(strip);
+      const setM = s => { for(const pr of s.profiles || []) if(pr.typeName === 'Unit') for(const c of pr.characteristics) if(c.name === 'M') c.$text = '12"'; (s.selections || []).forEach(setM); }; setM(topF(jw, 'Strike Squad'));
+      const rw = (() => { try { return I.make(I.slim(jw), DA, { id:'local-test', date:DATE }); } catch(e){ return { ok:false, errors:['crashed: ' + e.message] }; } })();
+      ok(!rw.ok && JSON.stringify(rw.errors) === JSON.stringify(['unit Strike Squad: Strike Squad M is changed by a rule the app cannot name: not imported']),
+        'Templars of Titan in Sanctic Spearhead, a Strike Squad at M 12": refused, no rule named (Mailed Fist reaches GREY KNIGHTS VEHICLE units only): ' + got(rw));
+      report.push('negative (a friend’s export changed): Templars of Titan in Sanctic Spearhead, a Strike Squad at M 12" → ' + (rw.ok ? 'IMPORTED' : rw.errors.join('; '))); }
+    // (a third Paladin with a heavy weapon by the "up to 2" swap among the 8 of the Grand Master's squad, four heavy weapons with the banner
+    // Paladin's incinerator: GW's "For every 5 models in this unit, up to 2 Paladins can each
     // have their storm bolter replaced with one of the following:", 2 in a unit of 8)
     const j3 = FRX('templars-of-titan'), pal = topF(j3, 'Paladin Squad'), m3 = kidF(pal, 'Paladin'); m3.number = 2; for(const x of m3.selections) x.number = 2;
     const hv = clone(kidF(pal, 'Paladin with Heavy Weapon')); hv.id = 'friend-test-hv'; hv.number = 1; for(const x of hv.selections) x.number = 1; pal.selections.push(hv);
     const r3 = (() => { try { return I.make(I.slim(j3), DA, { id:'local-test', date:DATE }); } catch(e){ return { ok:false, errors:['crashed: ' + e.message] }; } })();
     ok(!r3.ok && r3.errors.length === 1 && /^unit Grand Master \+ Paladin Squad not imported: its wargear \(.*\) is more than GW’s datasheet Paladin Squad allows a unit of 8 models \(“For every 5 models in this unit, up to 2 Paladins can each have their storm bolter replaced with one of the following:”/.test(r3.errors[0]),
-      'Templars of Titan, three heavy weapons among 8 Paladins: refused, quoting GW’s options: ' + got(r3));
-    report.push('negative (a friend’s export changed): Templars of Titan, three heavy weapons among 8 Paladins → ' + (r3.ok ? 'IMPORTED' : r3.errors.join('; '))); }
+      'Templars of Titan, three Paladins with a heavy weapon by the “up to 2” swap (four heavy weapons with the banner’s) among 8: refused, quoting GW’s options: ' + got(r3));
+    report.push('negative (a friend’s export changed): Templars of Titan, four heavy weapons among 8 Paladins (three by the “up to 2” swap) → ' + (r3.ok ? 'IMPORTED' : r3.errors.join('; '))); }
   // (The Exiled Legion, Chaos Daemons in Blood Legion and Warptide: the export's Ld 6+ on the Bloodletters and Bloodcrushers with their
   // Daemonic Icon and on the leader in their unit is GW's "Daemonic Icon: Models in the bearer’s unit have a Leadership characteristic of
   // 6+.", which the app does not count: GW's 7+ kept, Daemonic Icon's line under the profile (as Vexilla's +1 OC). Built at 1995 pts)

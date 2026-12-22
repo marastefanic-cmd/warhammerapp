@@ -90,7 +90,7 @@
  {
   "key": "gk-1221|friend-legality",
   "where": "verify/sources/import-friend/templars-of-titan.json",
-  "decision": "Legal under GW's rules: Strike Force 2000 pts at GW's points (Wahapedia's costs: Crowe 105 + 10 Purifiers 290; Chaplain 60 + The Sixty-sixth Seal 25 + 8 Paladins 370 with 2 psycannons 10; Grand Master 100 + Psychic Celerity 15 + 8 Paladins 370; Librarian 85 + Pyresoul 20; 5 Brotherhood Terminators 185; 2 × 5 Strike Squad 125; 5 Purgation Squad 115 = 2000, the export's total); Argent Assault (1 DP) and Banishers (2 DP), 3 DP; Force Disposition Priority Assets (Argent Assault's); the Grand Master (TERMINATOR, Psychic Celerity's “TERMINATOR model only”) the Warlord; leaders as their LEADER sections allow; every unit's wargear within GW's WARGEAR OPTIONS (8 Paladins: 2 heavy weapons, a banner, a narthecium; 5 Terminators: 1 heavy weapon, a banner, a narthecium; 4 incinerators among 10 Purifiers; 4 among the Purgators). Before: refused, “faction Grey Knights is not in the app yet”. After: refused at the Purifying Flame A alone until reader 2 agrees (gk-1221|champion-agree), then built.",
+  "decision": "Legal under GW's rules: Strike Force 2000 pts at GW's points (Wahapedia's costs: Crowe 105 + 10 Purifiers 290; Chaplain 60 + The Sixty-sixth Seal 25 + 8 Paladins 370 with 2 psycannons 10; Grand Master 100 + Psychic Celerity 15 + 8 Paladins 370; Librarian 85 + Pyresoul 20; 5 Brotherhood Terminators 185; 2 × 5 Strike Squad 125; 5 Purgation Squad 115 = 2000, the export's total); Argent Assault (1 DP) and Banishers (2 DP), 3 DP; Force Disposition Priority Assets (Argent Assault's); the Grand Master (TERMINATOR, Psychic Celerity's “TERMINATOR model only”) the Warlord; leaders as their LEADER sections allow; every unit's wargear within GW's WARGEAR OPTIONS (8 Paladins: three heavy weapons, two by the “up to 2” swap and the banner Paladin’s incinerator, and a narthecium; 5 Terminators: 1 heavy weapon, a banner, a narthecium; 4 incinerators among 10 Purifiers; 4 among the Purgators). Before: refused, “faction Grey Knights is not in the app yet”. After: refused at the Purifying Flame A alone until reader 2 agrees (gk-1221|champion-agree), then built.",
   "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
  },
  {
@@ -120,6 +120,45 @@
    "gw": "Champion of the Order of Purifiers: While this model is leading a unit, add 1 to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit.",
    "where": "verify/.cache/waha/ds/grey-knights_Castellan-Crowe.html"
   }
+ },
+ {
+  "next": "a decision to check (Grey Knights round 3, 22 Dec 2026, after review 49aa5d4)",
+  "key": "gk-1222|aerial-assault",
+  "where": "grey-knights/grey-knights-thunderhawk-gunship · Aerial Assault (hand file texts); verify/deviations-words.json",
+  "decision": "Precedent admech|aggressive-impulse: the Faction Pack 1.3 prints the Thunderhawk Gunship's whole datasheet (Imperial Armour Datasheets) with “Aerial Assault: Each time a unit with the Deep Strike ability disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.”; Wahapedia writes GW's older Core and Key Universal Rules Updates in (“… makes an assault disembark move (Core Rules, 18.06) for that disembarkation.”). The pack's own page followed literally; Wahapedia's words declared in deviations-words. Box change: the ability's source key changed (its old not-counted ‘move’ sentence, ox); the new words have no box: reader 2 to be re-run.",
+  "source": {
+   "gw": "Aerial Assault: Each time a unit with the Deep Strike ability disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+   "where": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt lines 286-289"
+  }
+ },
+ {
+  "next": "a decision to check (Grey Knights round 3, 22 Dec 2026, after review 49aa5d4)",
+  "key": "gk-1222|thunderhawk-frame",
+  "where": "verify/sources/hand/catalog-grey-knights.json rows (kwRemove Frame); verify/deviations-keywords.json; verify/gw-order.js",
+  "decision": "The pack's KEYWORDS list (Vehicle, Titanic, Fly, Transport, Imperium, Thunderhawk Gunship; lines 308-309, 334-335) has no FRAME; Wahapedia's page prints “VEHICLE; TITANIC; FLY; TRANSPORT; IMPERIUM; THUNDERHAWK GUNSHIP; FRAME”, and the pack's Rules Updates add FRAME to the Land Raiders, Razorback and Rhino only. FRAME left out (the catalogue JSON now agrees with data.js); the declaration quotes the page's line exactly and says so, and verify/gw-order.js holds a pack datasheet's declaration to the page's own line (wahaKeywords)."
+ },
+ {
+  "next": "a decision to check (Grey Knights round 3, 22 Dec 2026, after review 49aa5d4)",
+  "key": "gk-1222|pack-datasheets",
+  "where": "verify/texts.js packDatasheet; verify/deviations-texts.json",
+  "decision": "A datasheet the pack prints under a contents heading that names no datasheet (“Imperial Armour Datasheets 7”) was skipped in silence: now found by the page its name opens, within that heading's pages (Legends Datasheets and Rules Updates pages are none of them), and one printed under a datasheets heading that no contents entry leads to is a failure, never skipped. The Thunderhawk passes. The check also reached three Imperial Armour datasheets of other factions, unchecked before: the Imperial Knights' and Chaos Knights' Cerastus Knight Lancer, whose Shock Charge the pack prints with “the Tank Shock Stratagem” (no 11th edition Core Rules stratagem: CRUSHING IMPACT, 15.06; the app keeps Wahapedia's “Crushing Impact”), and the Questoris Knight Styrix's Damaged box (the pack's extraction runs “has1-9” together). Declared in deviations-texts; the Tank Shock wording is a question for the owner (literal pack text names a stratagem the Core Rules do not have), not decided here."
+ },
+ {
+  "next": "a decision to check (Grey Knights round 3, 22 Dec 2026, after review 49aa5d4)",
+  "key": "gk-1222|unconfirmed-reach",
+  "where": "builder.js marksOf (the unconfirmed-reading refusal); verify/import-test.js 7b-friend",
+  "decision": "The review's case: an unconfirmed reading is named only where its box reaches the part (its reach's keywords met by the part's, meetsTo; a box with no reach only for the unit's own ability or enhancement). Sanctic Spearhead with a Strike Squad at M 12\" now gets the generic refusal, not “with Mailed Fist” (reach GREY KNIGHTS VEHICLE); Crowe's Champion of the Order of Purifiers (his own ability, leading) still named and quoted. New import-test negative."
+ },
+ {
+  "next": "a decision to check (Grey Knights round 3, 22 Dec 2026, after review 49aa5d4)",
+  "key": "gk-1222|wording",
+  "where": "verify/import-test.js; gk-1221|friend-legality",
+  "decision": "Wording corrected: each 8-Paladin squad has three heavy weapons (two by the “up to 2” swap and the banner Paladin's incinerator) and a narthecium; the negative case has four heavy weapons (three by the swap)."
+ },
+ {
+  "next": "a change to check (Grey Knights round 3, 22 Dec 2026)",
+  "where": "builder.js, verify/texts.js, verify/gw-order.js",
+  "change": "builder.js: the unconfirmed reading named only where its box reaches the part. texts.js packDatasheet: a datasheets heading with no entries leads to its pages; an unreached printed datasheet fails. gw-order.js: a pack datasheet's keyword declaration quotes the page's own KEYWORDS line."
  },
  {
   "next": "a change to check (Grey Knights round 2, 22 Dec 2026)",
@@ -158,7 +197,7 @@
  },
  {
   "where": "verify/import-test.js",
-  "change": "Section 7: IN_APP has Grey Knights; 7b-friend: Templars of Titan's new expectation (refused at the Purifying Flame A while the box is unconfirmed, built once agreed, built with it confirmed in a copy), and a negative (three heavy weapons among 8 Paladins).",
+  "change": "Section 7: IN_APP has Grey Knights; 7b-friend: Templars of Titan's new expectation (refused at the Purifying Flame A while the box is unconfirmed, built once agreed, built with it confirmed in a copy), and a negative (four heavy weapons among 8 Paladins, three by the “up to 2” swap).",
   "next": "a change to check (Grey Knights catalogue, 21 Dec 2026)"
  },
  {

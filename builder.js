@@ -1909,7 +1909,11 @@ function marksOf(B, army, u, parts, P, rows, abil){
       // (no rule of the list counted, but exactly one whose reading of GW's words, not yet confirmed by the second reader (the two-reader
       // rule), gives exactly the export's value: refused naming it and quoting GW's words, never silently counted (Castellan Crowe's Champion of
       // the Order of Purifiers, 22 Dec 2026))
-      if(!names.length && how !== 'kw'){ const un = src.filter(s => s.raw && s.raw !== s.box).map(s => ({ s, ops:opOf(s, kind, f, x, true) })).filter(y => y.ops && y.ops.length === 1 && y.ops[0] !== 'kw' && apply(x.row[f], y.ops[0], f) === changed[f]);
+      // (only its boxes that reach this part: a box with a reach, its keywords met by the part's (meetsTo, as a rule's needs); one with none,
+      // only the unit's own ability's or enhancement's (Mailed Fist reaches GREY KNIGHTS VEHICLE units, never a Strike Squad))
+      const reaching = s => { const kw = kwOf(x.part), ok = y => y.reach && typeof y.reach === 'object' && !Array.isArray(y.reach) ? meetsTo(y.reach, kw, (P[x.part] || {}).rules || []) : !y.reach && !!s.own;
+        const r = {}; for(const k of Object.keys(s.raw || {})) r[k] = ['b', 'd', 'st'].includes(k) ? (s.raw[k] || []).filter(ok) : s.raw[k]; return Object.assign({}, s, { raw:r }); };
+      if(!names.length && how !== 'kw'){ const un = src.filter(s => s.raw && s.raw !== s.box).map(s => ({ s, ops:opOf(reaching(s), kind, f, x, true) })).filter(y => y.ops && y.ops.length === 1 && y.ops[0] !== 'kw' && apply(x.row[f], y.ops[0], f) === changed[f]);
         if(un.length === 1){ B.err(label(f, how) + ' is ' + changed[f] + ' in the export: GW’s ' + x.row[f] + ' with ' + un[0].s.name + ' (“' + String(un[0].s.text || '').replace(/\*\*/g, '').replace(/\s*\n\s*/g, ' ').trim() + '”), whose reading the app does not count yet (not confirmed by a second reading of GW’s words): not imported'); continue; } }
       if(names.length !== 1 && !(allAdd && apply(x.row[f], { add:by.flatMap(y => y.ops).reduce((t, o) => t + o.add, 0) }, f) === changed[f])){ B.err(label(f, how) + ' is changed by ' + (names.length ? 'more than one rule of the list (' + and(names) + ')' : 'a rule the app cannot name') + ': not imported'); continue; }
       const ops = by.filter(y => names.length > 1 || y.s.name === names[0]).flatMap(y => y.ops);

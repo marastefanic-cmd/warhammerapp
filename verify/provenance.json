@@ -29141,6 +29141,55 @@
    "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
   },
   {
+   "item": "catalog / tyranids/harridan / ability:Frenzied Metabolism",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p15-16 (Harridan datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / tyranids/harridan / ability:Transport",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p15-16 (Harridan datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / tyranids/harridan / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p15-16 (Harridan datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / tyranids/hierophant / ability:Apex-beast",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p17-18 (Hierophant datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / tyranids/hierophant / ability:Stalking Forward",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p17-18 (Hierophant datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / tyranids/hierophant / ability:Transport",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p17-18 (Hierophant datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
+   "item": "catalog / tyranids/hierophant / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:tyranids",
+   "where": "GW Faction Pack Tyranids PDF p17-18 (Hierophant datasheet)",
+   "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+  },
+  {
    "item": "catalog / necrons/nekrosor-ammentar / ability:Protective Disciples",
    "field": "text",
    "doc": "pack:necrons",
@@ -29285,6 +29334,20 @@
    "field": "text",
    "doc": "pack:necrons",
    "where": "GW Faction Pack Necrons PDF p25-26 (Transcendent C’tan datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/seraptek-heavy-construct / ability:Terrifying Monstrosity",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p32-33 (Seraptek Heavy Construct datasheet)",
+   "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+  },
+  {
+   "item": "catalog / necrons/seraptek-heavy-construct / ability:Damaged: 1-9 wounds remaining",
+   "field": "text",
+   "doc": "pack:necrons",
+   "where": "GW Faction Pack Necrons PDF p32-33 (Seraptek Heavy Construct datasheet)",
    "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
   },
   {
@@ -30436,6 +30499,188 @@
    "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
+   "item": "catalog / chaos-knights/chaos-questoris-knight-magaera / ability:Huntmaster",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p19-20 (Chaos Questoris Knight Magaera datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-questoris-knight-magaera / ability:Repair Auto-simulacra",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p19-20 (Chaos Questoris Knight Magaera datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-questoris-knight-magaera / ability:Damaged: 1-9 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p19-20 (Chaos Questoris Knight Magaera datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-questoris-knight-styrix / ability:Preysight",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p21-22 (Chaos Questoris Knight Styrix datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-questoris-knight-styrix / ability:Grav-pinned",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p21-22 (Chaos Questoris Knight Styrix datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-questoris-knight-styrix / ability:Damaged: 1-9 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p21-22 (Chaos Questoris Knight Styrix datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-acastus-knight-asterius / ability:Sunderer of Fortresses",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p7-8 (Chaos Acastus Knight Asterius datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-acastus-knight-asterius / ability:A Class of Their Own",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p7-8 (Chaos Acastus Knight Asterius datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-acastus-knight-asterius / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p7-8 (Chaos Acastus Knight Asterius datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-acastus-knight-porphyrion / ability:Bastion of Firepower",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p9-10 (Chaos Acastus Knight Porphyrion datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-acastus-knight-porphyrion / ability:A Class of Their Own",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p9-10 (Chaos Acastus Knight Porphyrion datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-acastus-knight-porphyrion / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p9-10 (Chaos Acastus Knight Porphyrion datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-acheron / ability:Searing Flames",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p15-16 (Chaos Cerastus Knight Acheron datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-acheron / ability:Unrestrained Terror",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p15-16 (Chaos Cerastus Knight Acheron datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-acheron / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p15-16 (Chaos Cerastus Knight Acheron datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-atrapos / ability:Macro-extinction Protocols",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p17-18 (Chaos Cerastus Knight Atrapos datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-atrapos / ability:Consumed with Hunger",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p17-18 (Chaos Cerastus Knight Atrapos datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-atrapos / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p17-18 (Chaos Cerastus Knight Atrapos datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-castigator / ability:Storm of Bolts",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p13-14 (Chaos Cerastus Knight Castigator datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-castigator / ability:Offerings for the Dark Gods",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p13-14 (Chaos Cerastus Knight Castigator datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-castigator / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p13-14 (Chaos Cerastus Knight Castigator datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-lancer / ability:Shock Charge",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p11-12 (Chaos Cerastus Knight Lancer datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-lancer / ability:Dark Fervour",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p11-12 (Chaos Cerastus Knight Lancer datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-lancer / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p11-12 (Chaos Cerastus Knight Lancer datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/war-dog-moirax / ability:Protection Protocols",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p23-24 (War Dog Moirax datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
+   "item": "catalog / chaos-knights/war-dog-moirax / ability:Damaged: 1-5 wounds remaining",
+   "field": "text",
+   "doc": "pack:chaos-knights",
+   "where": "GW Faction Pack Chaos Knights PDF p23-24 (War Dog Moirax datasheet)",
+   "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+  },
+  {
    "item": "catalog / chaos-space-marines/huron-blackheart / ability:Lord of Badab",
    "field": "text",
    "doc": "pack:chaos-space-marines",
@@ -30632,6 +30877,160 @@
    "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
   },
   {
+   "item": "catalog / grey-knights/grey-knights-thunderhawk-gunship / ability:Aerial Assault",
+   "field": "text",
+   "doc": "pack:grey-knights",
+   "where": "GW Faction Pack Grey Knights PDF p7-8 (Grey Knights Thunderhawk Gunship datasheet)",
+   "sha256": "d3584de55ab768457de87b261fd8f9d963426bad0fe0a1b5a1eed53c4ebff08f"
+  },
+  {
+   "item": "catalog / grey-knights/grey-knights-thunderhawk-gunship / ability:Thunderhawk Cluster Bombs",
+   "field": "text",
+   "doc": "pack:grey-knights",
+   "where": "GW Faction Pack Grey Knights PDF p7-8 (Grey Knights Thunderhawk Gunship datasheet)",
+   "sha256": "d3584de55ab768457de87b261fd8f9d963426bad0fe0a1b5a1eed53c4ebff08f"
+  },
+  {
+   "item": "catalog / grey-knights/grey-knights-thunderhawk-gunship / ability:Transport",
+   "field": "text",
+   "doc": "pack:grey-knights",
+   "where": "GW Faction Pack Grey Knights PDF p7-8 (Grey Knights Thunderhawk Gunship datasheet)",
+   "sha256": "d3584de55ab768457de87b261fd8f9d963426bad0fe0a1b5a1eed53c4ebff08f"
+  },
+  {
+   "item": "catalog / grey-knights/grey-knights-thunderhawk-gunship / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:grey-knights",
+   "where": "GW Faction Pack Grey Knights PDF p7-8 (Grey Knights Thunderhawk Gunship datasheet)",
+   "sha256": "d3584de55ab768457de87b261fd8f9d963426bad0fe0a1b5a1eed53c4ebff08f"
+  },
+  {
+   "item": "catalog / imperial-knights/acastus-knight-asterius / ability:Sunderer of Fortresses",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p9-10 (Acastus Knight Asterius datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/acastus-knight-asterius / ability:A Class of Their Own",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p9-10 (Acastus Knight Asterius datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/acastus-knight-asterius / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p9-10 (Acastus Knight Asterius datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/acastus-knight-porphyrion / ability:Bastion of Firepower",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p11-12 (Acastus Knight Porphyrion datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/acastus-knight-porphyrion / ability:A Class of Their Own",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p11-12 (Acastus Knight Porphyrion datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/acastus-knight-porphyrion / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p11-12 (Acastus Knight Porphyrion datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-acheron / ability:Acheron’s Duty",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p17-18 (Cerastus Knight Acheron datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-acheron / ability:Searing Flames",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p17-18 (Cerastus Knight Acheron datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-acheron / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p17-18 (Cerastus Knight Acheron datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-atrapos / ability:Atrapos’ Duty",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p19-20 (Cerastus Knight Atrapos datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-atrapos / ability:Macro-extinction Protocols",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p19-20 (Cerastus Knight Atrapos datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-atrapos / ability:Damaged: 1-10 Wounds Remaining",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p19-20 (Cerastus Knight Atrapos datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-castigator / ability:Castigator’s Duty",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p15-16 (Cerastus Knight Castigator datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-castigator / ability:Storm of Bolts",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p15-16 (Cerastus Knight Castigator datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-castigator / ability:Damaged: 1-10 wounds remaining",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p15-16 (Cerastus Knight Castigator datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-lancer / ability:Lancer’s Duty",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p13-14 (Cerastus Knight Lancer datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-lancer / ability:Shock Charge",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p13-14 (Cerastus Knight Lancer datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-lancer / ability:Damaged: 1-10 Wounds Remaining",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p13-14 (Cerastus Knight Lancer datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
    "item": "catalog / imperial-knights/knight-destrier / ability:Ram Jets",
    "field": "text",
    "doc": "pack:imperial-knights",
@@ -30657,6 +31056,62 @@
    "field": "text",
    "doc": "pack:imperial-knights",
    "where": "GW Faction Pack Imperial Knights PDF p7-8 (Knight Destrier datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/questoris-knight-magaera / ability:Magaera’s Duty",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p21-22 (Questoris Knight Magaera datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/questoris-knight-magaera / ability:Repair Auto-simulacra",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p21-22 (Questoris Knight Magaera datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/questoris-knight-magaera / ability:Damaged: 1-9 wounds remaining",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p21-22 (Questoris Knight Magaera datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/questoris-knight-styrix / ability:Styrix’s Duty",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p23-24 (Questoris Knight Styrix datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/questoris-knight-styrix / ability:Grav-pinned",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p23-24 (Questoris Knight Styrix datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/questoris-knight-styrix / ability:Damaged: 1-9 wounds remaining",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p23-24 (Questoris Knight Styrix datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/armiger-moirax / ability:Protection Protocols",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p25-26 (Armiger Moirax datasheet)",
+   "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+  },
+  {
+   "item": "catalog / imperial-knights/armiger-moirax / ability:Damaged: 1-5 wounds remaining",
+   "field": "text",
+   "doc": "pack:imperial-knights",
+   "where": "GW Faction Pack Imperial Knights PDF p25-26 (Armiger Moirax datasheet)",
    "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
   },
   {

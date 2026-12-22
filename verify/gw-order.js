@@ -547,7 +547,10 @@ module.exports = function make(ROOT) {
       const ev = String(dec.evidence || ''), line = (/KEYWORDS "([^"]*)"/.exec(ev) || [])[1], bad = [];
       if (!head || !same(head.k, dec.nameKeyword)) bad.push('the declared ' + dec.nameKeyword + ' is not the head match the rule finds (' + (head ? head.k : 'none') + ')');
       if (!ev.includes('verify/.cache/waha/ds/' + p.page.file)) bad.push('its evidence does not cite the page verify/.cache/waha/ds/' + p.page.file);
-      if (line === undefined || line !== uk.join('; ')) bad.push('its evidence does not quote the page\'s KEYWORDS line ("' + uk.join('; ') + '")');
+      // (a datasheet whose keywords are its Faction Pack's list (packKeywords): the page's own line as it prints it, wahaKeywords, the
+      // Grey Knights Thunderhawk Gunship's “…; THUNDERHAWK GUNSHIP; FRAME”)
+      const pageLine = (p.page.pack && p.page.wahaKeywords ? p.page.wahaKeywords : uk).join('; ');
+      if (line === undefined || line !== pageLine) bad.push('its evidence does not quote the page\'s KEYWORDS line ("' + pageLine + '")');
       const where = head && head.from;
       if (where === 'page' && line !== undefined && !line.split('; ').some(k => same(k, dec.nameKeyword))) bad.push('the KEYWORDS line it quotes has no ' + dec.nameKeyword);
       if (where === 'newrecruit' && !(ev.includes('"' + dec.nameKeyword + '"') && bc.some(c => same(c, dec.nameKeyword)))) bad.push('its evidence does not quote New Recruit\'s category "' + dec.nameKeyword + '", or New Recruit has none');

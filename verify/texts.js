@@ -1520,9 +1520,18 @@ for (const fk of FACTIONS) for (const e of UPD[fk]) {
 for (const a of D.armies.concat(CATALOG)) {
   const d = DOCS['pack:' + a.faction]; if (!d) continue;
   const all = packContents(d), toc = all.filter(e => e.group === 'Datasheets' || e.group === 'Imperial Armour Datasheets'), index = all.find(e => e.index);
+  // (a contents heading that names no datasheet under it, "Imperial Armour Datasheets 7" (the Grey Knights pack, its Thunderhawk Gunship):
+  // its datasheets are found by the page their name opens, as an index's)
+  // (each a page range: from its page to the next heading's; a page outside them, Legends Datasheets or Rules Updates, is none of them)
+  const tops = all.filter(x => x.group === 'top').sort((x, y) => x.page - y.page), rangeOf = h => { const nx = tops.find(x => x.page > h.page); return [h.page - 1, nx ? nx.page - 1 : d.pages.length]; };
+  const inR = (h, pi) => { const [r0, r1] = rangeOf(h); return pi >= r0 && pi < r1; };
+  const heads = all.filter(x => x.group === 'top' && /^(?:Datasheets|Imperial Armour Datasheets)$/.test(x.name) && !all.some(y => y.group === x.name));
+  const dsHeads = all.filter(x => x.group === 'top' && (/^(?:Datasheets|Imperial Armour Datasheets)$/.test(x.name) || x.index));
   for (const u of a.units) {
-    const e = toc.find(x => norm(x.name) === norm(u.name)) || index; if (!e) continue;
     const p0 = d.pages.findIndex((p, pi) => pi > 0 && squash(p.lines.find(l => l.trim()) || '') === squash(u.name));
+    const e = toc.find(x => norm(x.name) === norm(u.name)) || index || (p0 >= 0 ? heads.find(h => inR(h, p0)) : null);
+    // (a datasheet the pack prints under a datasheets heading that no contents entry leads to: said, never skipped in silence)
+    if (!e) { if (p0 >= 0 && dsHeads.some(h => inR(h, p0))) fail('packDatasheet', a.id, u.id, 'datasheet', u.name, 'the Faction Pack prints this datasheet (PDF p' + (p0 + 1) + ') but its contents lead to it under no heading texts.js reads: not checked', d.label); continue; }
     if (p0 < 0) continue;
     const [s0, s1] = pageRange(d, p0, p0 + 1);
     const wh = d.label + ' PDF p' + (p0 + 1) + '-' + (p0 + 2) + ' (' + u.name + ' datasheet)';

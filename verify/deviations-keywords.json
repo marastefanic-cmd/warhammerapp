@@ -479,8 +479,8 @@
   "datasheet": "grey-knights/Grey Knights Thunderhawk Gunship",
   "nameKeyword": "Thunderhawk Gunship",
   "from": "page",
-  "reason": "A head match (the name less its faction's “Grey Knights”, THUNDERHAWK GUNSHIP), accepted: the page prints THUNDERHAWK GUNSHIP, as GW's Faction Pack 1.3 prints the datasheet (“KEYWORDS: Vehicle, Titanic, Fly, Transport, Imperium, Thunderhawk Gunship”); no keyword of its whole name.",
-  "evidence": "verify/.cache/waha/ds/grey-knights_Grey-Knights-Thunderhawk-Gunship.html: KEYWORDS \"VEHICLE; TITANIC; FLY; TRANSPORT; IMPERIUM; THUNDERHAWK GUNSHIP\"; verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt lines 308-309.",
+  "reason": "A head match (the name less its faction's “Grey Knights”, THUNDERHAWK GUNSHIP), accepted: the page prints THUNDERHAWK GUNSHIP, as GW's Faction Pack 1.3 prints the datasheet (“KEYWORDS: Vehicle, Titanic, Fly, Transport, Imperium, Thunderhawk Gunship”); no keyword of its whole name. The page's FRAME is left out: the row's keywords are the pack's list, which has no FRAME (verify/gw-order.js packKeywords; verify/sources/hand/catalog-grey-knights.json rows, kwRemove).",
+  "evidence": "verify/.cache/waha/ds/grey-knights_Grey-Knights-Thunderhawk-Gunship.html line 1654: KEYWORDS \"VEHICLE; TITANIC; FLY; TRANSPORT; IMPERIUM; THUNDERHAWK GUNSHIP; FRAME\" (verify/gw-order.js reads it with the pack's list, FRAME left out: \"VEHICLE; TITANIC; FLY; TRANSPORT; IMPERIUM; THUNDERHAWK GUNSHIP\"); verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt lines 308-309 and 334-335 (“KEYWORDS: Vehicle, Titanic, Fly, Transport, Imperium, / Thunderhawk Gunship”).",
   "by": "wt-gk (to review: verify/review/todo-grey-knights.json)"
  }
 ]

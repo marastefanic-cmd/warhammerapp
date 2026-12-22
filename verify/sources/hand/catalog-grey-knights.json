@@ -7,6 +7,13 @@
     "to": "have -1 to",
     "why": "GW’s Faction Pack 1.3 Rules Updates (Grand Master Voldus, Sanctuary Ability, Change to:) print “Melee attacks that target this unit have ‑1 to hit rolls.”, a minus; Wahapedia types it as a hyphen (U+2010), which the readers do not read as a number: the minus as the app writes GW’s minus elsewhere (\"-1\")."
    }
+  },
+  "grey-knights/grey-knights-thunderhawk-gunship": {
+   "Aerial Assault": {
+    "from": "that unit makes an **assault disembark move** (Core Rules, 18.06) for that disembarkation.",
+    "to": "that unit is still eligible to declare a charge this turn.",
+    "why": "GW’s Faction Pack 1.3 (9 Dec 2026) prints the Grey Knights Thunderhawk Gunship datasheet in full (Imperial Armour Datasheets): “Aerial Assault: Each time a unit with the Deep Strike ability disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.” (lines 286-289). Wahapedia writes GW’s older Core and Key Universal Rules Updates (“that unit makes an assault disembark move (18.06) for that disembarkation”) into it. The pack’s own page, the newest GW text that prints it, followed literally, as Adeptus Mechanicus’ Aggressive Impulse (decision admech|aggressive-impulse)."
+   }
   }
  },
  "detachmentTexts": {
@@ -481,6 +488,14 @@
      }
     }
    }
+  }
+ },
+ "rows": {
+  "grey-knights/grey-knights-thunderhawk-gunship": {
+   "kwRemove": [
+    "Frame"
+   ],
+   "why": "GW’s Faction Pack 1.3 prints the datasheet’s KEYWORDS “Vehicle, Titanic, Fly, Transport, Imperium, Thunderhawk Gunship” (lines 308-309 and 334-335), no FRAME; Wahapedia’s page prints “VEHICLE; TITANIC; FLY; TRANSPORT; IMPERIUM; THUNDERHAWK GUNSHIP; FRAME”, and the pack’s Rules Updates add FRAME only to the Land Raiders, Razorback and Rhino. The pack’s keyword list followed (verify/gw-order.js packKeywords, as data.js already has it): FRAME left out of the catalogue row."
   }
  }
 }
