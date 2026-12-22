@@ -1,0 +1,30 @@
+[
+ {
+  "key": "gk-1223|agree-pin",
+  "where": "f6dfc41 verify/sources/agree-pins.json",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "The new pins are the sha256 of exactly the reader2 files I reviewed at ff77934 (README.md 774582e7…, reader2.js d16a48ae…, test.js 1b6d8737…). sources.js and the fixture are unchanged, and verify/reader2/ has had no code change since. The gate step agree now passes."
+ },
+ {
+  "key": "gk-1222|pack-datasheets",
+  "where": "df0d748 Cerastus Knight Lancer · Shock Charge (IK and CK): text, note, hand files, catalogues, deviations-words, texts.js NOTE_LABELS",
+  "verdict": "fix",
+  "status": "to fix",
+  "why": "The text now follows both packs literally (IK lines 500-502, CK lines 431-433: “…with the Tank Shock Stratagem for 0CP…”). The old deviations-texts entries are gone and Wahapedia’s wording is declared in deviations-words. Shock Charge has no counting box: a|xwv6yr is an ox for a CP rule, and reader 2 leaves it unread (outside-vocabulary: command points). (2) Never silently wrong: the note is shown wherever Shock Charge is. app.html abilityNote() renders ab.note on the unit sheet’s ability details (line 3957) and on the ability sheet (lines 5053-5054). Imported IK/CK units take their abilities objects from DATASHEETS (builder.js), so the note goes with them; no summary line or chip shows Shock Charge elsewhere. (1) Clarity: not good enough, and there is a better GW quote. GW’s own rules site says exactly what links the two names: verify/.cache/gw-site/update-log.txt lines 115-116, “Tank Shock Stratagem / The Tank Shock Stratagem is the same as the Crushing Impact stratagem.”, and Wahapedia’s core rules errata says the same (verify/.cache/waha/core.html; data.js already quotes it on the crushing-impact core stratagem, “Wahapedia errata: “The Tank Shock Stratagem is the same as the Crushing Impact stratagem.””). The current note quotes Wahapedia’s datasheet sentence and the heading “CRUSHING IMPACT 15.06”. It shows two different names, but it does not say they are the same stratagem. A player can read the heading as a second, unrelated stratagem, or think Tank Shock is something to look for elsewhere. Fix: put GW’s sentence in the note under a fixed label, e.g. “GW’s rules site, update log: “The Tank Shock Stratagem is the same as the Crushing Impact stratagem.””, ahead of or in place of the 15.06 heading (Wahapedia’s datasheet quote can stay). That is GW’s words, no interpretation, and it tells the player exactly which stratagem to use. Correction to my round-3 verdict: I called Wahapedia’s “Crushing Impact” an interpretation. GW’s update log shows it is GW’s own equivalence. Following the pack literally with this note is still the right reading of the owner’s rules, but “Crushing Impact” was not unfounded. Minor: the two quotes run together with no separator in one note line; a “ · ” between them would read better. The hand files and catalogues are fine: dry runs of from-waha.js imperial-knights and chaos-knights at bf7b30f and at 3b72dfd differ only in Shock Charge (its text, its note and the two handApplied entries). The other differences between a dry run and the committed catalogues (the gw-dec9-rows.js entries) are identical before and after, so nothing else was hidden or changed. data.js and the catalogue rows match."
+ },
+ {
+  "key": "gk-1223|reader2-rerun",
+  "where": "3b72dfd readings2.json",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Only the two Shock Charge readings’ text changed (Crushing Impact → Tank Shock), both still unread (outside-vocabulary: command points). data.js AGREE is unchanged and the BOXES key moved a|1jsf0qa → a|xwv6yr (an ox, not counted)."
+ },
+ {
+  "key": "gk-1223|gate",
+  "where": "Gate (node verify/run.js, no --accept, 3b72dfd, KODEX_APP/KODEX_CACHE = wt-gk)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Run once on an idle machine, from 08:30 UTC. 29 steps pass: agree now passes (1175 boxes, 422 fall back, 7 by verdict, 16 core), and so do derived, texts (0 failures in 10008 facts), words (18 declared), fingerprints, import and reimport. FAIL only snapshots and helpers. Snapshots: healybois.txt, counts only plus Grey Knights in the catalogued-factions list; sha256 ea714ffadfdbc084c6f10d98c3df371a92bc2459eab749b40e1dd9c6784a2926, the same as the builder’s ea714ffa…. Helpers: the 89, my verdicts in result-grey-knights-2.json. Build outputs restored afterwards; worktree clean."
+ }
+]
