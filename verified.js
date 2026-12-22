@@ -1,8 +1,8 @@
 // written by verify/run.js: the last verification of this app.html + data.js
 window.WH_VERIFIED = {
  "ok": true,
- "build": "ddb2949318",
- "data": "2026-12-22.2",
+ "build": "0901f085c2",
+ "data": "2026-12-22.3",
  "date": "22 Dec 2026",
  "checks": [
   {
@@ -11,7 +11,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop’s datasheets,",
-   "detail": "as Wahapedia transcribes them: every stat and weapon number (23425 numbers), every keyword and every ability text."
+   "detail": "as Wahapedia transcribes them: every stat and weapon number (24535 numbers), every keyword and every ability text."
   },
   {
    "label": "Granted values:",
@@ -19,7 +19,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop’s rules text:",
-   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (9362 texts)."
+   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (10008 texts)."
   },
   {
    "label": "Rules logic:",
@@ -27,7 +27,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "The app’s own notes:",
-   "detail": "1831 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
+   "detail": "1920 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
   },
   {
    "label": "Every screen:",
@@ -41,11 +41,11 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop:",
-   "detail": "warhammer40k new40k core rules; warhammer40k event companion; warhammer 40000 faction pack adeptus mechanicus; warhammer 40000 faction pack chaos daemons; warhammer 40000 faction pack chaos knights; warhammer 40000 faction pack chaos space marines; warhammer 40000 faction pack emperor s children; warhammer 40000 faction pack imperial knights; warhammer 40000 faction pack necrons; warhammer 40000 faction pack thousand sons; warhammer 40000 faction pack tyranids; warhammer 40000 faction pack world eaters; wh40k event companion; wh40k printed product updates adeptus custodes updates; wh40k printed product updates space marines updates; wh40k coreandkey universal rules updates."
+   "detail": "warhammer40k new40k core rules; warhammer40k event companion; warhammer 40000 faction pack adeptus mechanicus; warhammer 40000 faction pack chaos daemons; warhammer 40000 faction pack chaos knights; warhammer 40000 faction pack chaos space marines; warhammer 40000 faction pack emperor s children; warhammer 40000 faction pack grey knights; warhammer 40000 faction pack imperial knights; warhammer 40000 faction pack necrons; warhammer 40000 faction pack thousand sons; warhammer 40000 faction pack tyranids; warhammer 40000 faction pack world eaters; wh40k event companion; wh40k printed product updates adeptus custodes updates; wh40k printed product updates space marines updates; wh40k coreandkey universal rules updates."
   },
   {
    "label": "Wahapedia:",
-   "detail": "faction pages for World Eaters, Tyranids, Adeptus Custodes, Chaos Daemons, Dark Angels, Imperial Knights, Chaos Knights, Thousand Sons, Chaos Space Marines, Emperor’s Children, Necrons, Adeptus Mechanicus, Orks, Ultramarines and the errata and FAQs they list (the only source for Orks: no GW Faction Pack yet)."
+   "detail": "faction pages for World Eaters, Tyranids, Adeptus Custodes, Chaos Daemons, Dark Angels, Imperial Knights, Chaos Knights, Thousand Sons, Chaos Space Marines, Emperor’s Children, Necrons, Adeptus Mechanicus, Orks, Grey Knights, Ultramarines and the errata and FAQs they list (the only source for Orks: no GW Faction Pack yet)."
   }
  ],
  "tables": {

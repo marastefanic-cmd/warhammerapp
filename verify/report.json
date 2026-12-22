@@ -1,6 +1,6 @@
 {
- "hash": "ddb29493181f1439dd945e31c0cca023cbd7092afe20ad82cff7eb0c89cb967c",
- "at": "2026-12-22T04:31:34.494Z",
+ "hash": "0901f085c283f4c0c1bb5122ada18a2a3b5389c66164346f57a21d484148007e",
+ "at": "2026-12-22T11:46:33.188Z",
  "ok": true,
  "steps": {
   "data": {
@@ -9,11 +9,11 @@
   },
   "tables": {
    "ok": true,
-   "summary": "tables: 42 unit entries in 4 lists over 646 datasheets, 129 rule options, 86 grants; 0 datasheet facts kept per list (verify/out/tables.md); every column has a source (verify/columns.json)"
+   "summary": "tables: 42 unit entries in 4 lists over 672 datasheets, 129 rule options, 86 grants; 0 datasheet facts kept per list (verify/out/tables.md); every column has a source (verify/columns.json)"
   },
   "fingerprints": {
    "ok": true,
-   "summary": "fingerprints: 1912 of 1912 AI-written values (gist 730, sumAtk 578, sumDef 281, sumSt 117, sumFoe 27, sumOv 179) and 67 of 67 readings (0 derived) match the text they were written or read from"
+   "summary": "fingerprints: 2003 of 2003 AI-written values (gist 775, sumAtk 604, sumDef 288, sumSt 122, sumFoe 28, sumOv 186) and 67 of 67 readings (0 derived) match the text they were written or read from"
   },
   "readings": {
    "ok": true,
@@ -21,19 +21,19 @@
   },
   "evidence": {
    "ok": true,
-   "summary": "evidence: 2198 sources, 750 boxes and 80 picks made by script from GW’s words (G1-G9; 5 of 5 G9 bites); the army, unit and other-units groups of 42 units as the database gives them; 730 stratagems read from their TARGET, shown for 42 units exactly as their keywords meet it (a broken tag on Broodguard Impulse is caught); 5 of 5 fixed TARGET cases of alternatives with an exclusion"
+   "summary": "evidence: 2325 sources, 790 boxes and 80 picks made by script from GW’s words (G1-G9; 5 of 5 G9 bites); the army, unit and other-units groups of 42 units as the database gives them; 775 stratagems read from their TARGET, shown for 42 units exactly as their keywords meet it (a broken tag on Broodguard Impulse is caught); 5 of 5 fixed TARGET cases of alternatives with an exclusion"
   },
   "lines": {
    "ok": true,
-   "summary": "lines: 1166 Damaged ranges, 4 once-per-battle chips, 2 extra-CP chips and 457 \"does nothing here\" chips as their words give them; 6390 lines under a profile from stat boxes; 44404 footnotes (38 in a weapon row) under the weapons of every list unit, each a box of BOXES said in its effects' and conditions' labels, 17326 \"see the rule\" lines; 133 catalogue labels with their values; 783 boxes with every condition of their words (154 reach boxes and models scopes checked against GW’s phrase, 0 unchecked, said “If (see the rule)”); 1062 Damaged bands as their boxes; 54171 drawn lines, one source each; 2198 sources the lists use, every sentence of the numbers counted or listed not counted; 20 fixed cases; 57161 counted boxes drawn as a summary, each summary with their numbers (LN); 78165 placed lines, each with its summary, every summary used (LM); 1 leader lines for its own model, each \"<model> only:\", and every one of the 1 \"<model> only:\" marks drawn on such a line, none on a line mixed with the unit's (LO)"
+   "summary": "lines: 1237 Damaged ranges, 4 once-per-battle chips, 2 extra-CP chips and 536 \"does nothing here\" chips as their words give them; 6445 lines under a profile from stat boxes; 45438 footnotes (47 in a weapon row) under the weapons of every list unit, each a box of BOXES said in its effects' and conditions' labels, 17525 \"see the rule\" lines; 134 catalogue labels with their values; 823 boxes with every condition of their words (159 reach boxes and models scopes checked against GW’s phrase, 0 unchecked, said “If (see the rule)”); 1126 Damaged bands as their boxes; 55072 drawn lines, one source each; 2325 sources the lists use, every sentence of the numbers counted or listed not counted; 20 fixed cases; 58516 counted boxes drawn as a summary, each summary with their numbers (LN); 79483 placed lines, each with its summary, every summary used (LM); 1 leader lines for its own model, each \"<model> only:\", and every one of the 1 \"<model> only:\" marks drawn on such a line, none on a line mixed with the unit's (LO)"
   },
   "defence": {
    "ok": true,
-   "summary": "defence: 335 defence boxes and 74 sentences not counted, from GW's words (363 sentences of the defence side, each a box or listed; 335 boxes with every condition of their words; 12 \", and, if\" clauses with their own conditions only (and the Encephalic Diffusion fixed case); 50 reach boxes and models scopes checked against GW’s phrase, 0 unchecked (said “If (see the rule)”)); 59 catalogue labels with their values; 86 \"When targeted\" lines of every list unit, each a box said in its labels, 20 \"see the rule\" lines"
+   "summary": "defence: 351 defence boxes and 77 sentences not counted, from GW's words (382 sentences of the defence side, each a box or listed; 351 boxes with every condition of their words; 12 \", and, if\" clauses with their own conditions only (and the Encephalic Diffusion fixed case); 51 reach boxes and models scopes checked against GW’s phrase, 0 unchecked (said “If (see the rule)”)); 59 catalogue labels with their values; 86 \"When targeted\" lines of every list unit, each a box said in its labels, 20 \"see the rule\" lines"
   },
   "agree": {
    "ok": true,
-   "summary": "agree: 1118 boxes compared (and 0 not Core Rules, outside it), 404 fall back (289 change a number), 7 confirmed by a verdict, 16 core"
+   "summary": "agree: 1175 boxes compared (and 0 not Core Rules, outside it), 422 fall back (302 change a number), 7 confirmed by a verdict, 16 core"
   },
   "invariants": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "derive": {
    "ok": true,
-   "summary": "derive: 1070 agreed labels hold; 4 differ, 99 not derivable (verify/out/derive.md); 584 agreed items no longer exist"
+   "summary": "derive: 1070 agreed labels hold; 4 differ, 101 not derivable (verify/out/derive.md); 584 agreed items no longer exist"
   },
   "choice": {
    "ok": true,
@@ -53,7 +53,7 @@
   },
   "dispositions": {
    "ok": true,
-   "summary": "dispositions: 165 detachments have the Force Dispositions GW prints for them (GW’s rules site for 14 factions, 0 Wahapedia headings behind it declared; Wahapedia’s faction pages for the others); every list’s disposition is one its detachments allow, or the list says it is not"
+   "summary": "dispositions: 174 detachments have the Force Dispositions GW prints for them (GW’s rules site for 14 factions, 0 Wahapedia headings behind it declared; Wahapedia’s faction pages for the others); every list’s disposition is one its detachments allow, or the list says it is not"
   },
   "gw-site": {
    "ok": true,
@@ -65,11 +65,11 @@
   },
   "bases": {
    "ok": true,
-   "summary": "bases: 48 model rows in 4 lists and 740 of catalogue datasheets no list has have GW’s base as its guide prints it (eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt; 41 by a declaration in verify/deviations-bases.json, 11 of them Wahapedia’s where the guide has none, 0 where the guide’s row is taken to be GW’s error); GW’s rows for some models of a unit: 0 models lines on their base (wargear: baseWith), 0 declared absent"
+   "summary": "bases: 48 model rows in 4 lists and 766 of catalogue datasheets no list has have GW’s base as its guide prints it (eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.txt; 41 by a declaration in verify/deviations-bases.json, 11 of them Wahapedia’s where the guide has none, 0 where the guide’s row is taken to be GW’s error); GW’s rows for some models of a unit: 0 models lines on their base (wargear: baseWith), 0 declared absent"
   },
   "catalog": {
    "ok": true,
-   "summary": "catalog: adeptus-custodes 29 datasheets, 13 detachments, 93 left out; adeptus-mechanicus 34 datasheets, 10 detachments, 6 left out; chaos-daemons 56 datasheets, 9 detachments, 73 left out; chaos-knights 20 datasheets, 8 detachments, 17 left out; chaos-space-marines 54 datasheets, 17 detachments, 35 left out; dark-angels 96 datasheets, 19 detachments, 29 left out; emperors-children 23 datasheets, 10 detachments, 209 left out; imperial-knights 22 datasheets, 8 detachments, 8 left out; necrons 52 datasheets, 12 detachments, 12 left out; orks 55 datasheets, 15 detachments, 12 left out; thousand-sons 34 datasheets, 9 detachments, 4 left out; tyranids 52 datasheets, 10 detachments, 42 left out; ultramarines 88 datasheets, 17 detachments, 28 left out; world-eaters 30 datasheets, 8 detachments, 54 left out; checked {\"filter\":645,\"complete\":807,\"tables\":645,\"nr\":263,\"composition\":830,\"options\":4443,\"texts\":2223,\"reach\":691}; 40 declared differences used; dark-angels: 259 keywords named by 131 rules, enhancements and stratagems each reach a datasheet (3 listed as no datasheet’s: verify/reach.js); ultramarines: 210 keywords named by 117 rules, enhancements and stratagems each reach a datasheet (2 listed as no datasheet’s: verify/reach.js); orks: 222 keywords named by 98 rules, enhancements and stratagems each reach a datasheet (2 listed as no datasheet’s: verify/reach.js)"
+   "summary": "catalog: adeptus-custodes 29 datasheets, 13 detachments, 93 left out; adeptus-mechanicus 34 datasheets, 10 detachments, 6 left out; chaos-daemons 56 datasheets, 9 detachments, 73 left out; chaos-knights 20 datasheets, 8 detachments, 17 left out; chaos-space-marines 54 datasheets, 17 detachments, 35 left out; dark-angels 96 datasheets, 19 detachments, 29 left out; emperors-children 23 datasheets, 10 detachments, 209 left out; grey-knights 26 datasheets, 9 detachments, 9 left out; imperial-knights 22 datasheets, 8 detachments, 8 left out; necrons 52 datasheets, 12 detachments, 12 left out; orks 55 datasheets, 15 detachments, 12 left out; thousand-sons 34 datasheets, 9 detachments, 4 left out; tyranids 52 datasheets, 10 detachments, 42 left out; ultramarines 88 datasheets, 17 detachments, 28 left out; world-eaters 30 datasheets, 8 detachments, 54 left out; checked {\"filter\":671,\"complete\":842,\"tables\":671,\"nr\":263,\"composition\":862,\"options\":4654,\"texts\":2312,\"reach\":691}; 48 declared differences used; dark-angels: 259 keywords named by 131 rules, enhancements and stratagems each reach a datasheet (3 listed as no datasheet’s: verify/reach.js); ultramarines: 210 keywords named by 117 rules, enhancements and stratagems each reach a datasheet (2 listed as no datasheet’s: verify/reach.js); orks: 222 keywords named by 98 rules, enhancements and stratagems each reach a datasheet (2 listed as no datasheet’s: verify/reach.js)"
   },
   "nr": {
    "ok": true,
@@ -77,19 +77,19 @@
   },
   "texts": {
    "ok": true,
-   "summary": "0 failure(s) in 9362 checked facts, 109 deviation(s) used; verify/out/texts.json, verify/provenance.json"
+   "summary": "0 failure(s) in 10008 checked facts, 112 deviation(s) used; verify/out/texts.json, verify/provenance.json"
   },
   "numbers": {
    "ok": true,
-   "summary": "numbers: (576 catalogue rows with the lists' units) 5271 stats, 17058 weapon numbers and 1088 keyword numbers checked against the Wahapedia datasheets (8 granted values compared as the datasheet has them); 24 declared deviations used"
+   "summary": "numbers: (602 catalogue rows with the lists' units) 5453 stats, 17934 weapon numbers and 1140 keyword numbers checked against the Wahapedia datasheets (8 granted values compared as the datasheet has them); 24 declared deviations used"
   },
   "keywords": {
    "ok": true,
-   "summary": "keywords: 4448 keywords of 651 units (609 of them catalogue rows) are GW's datasheets' (and the list's own by its rules); 52 keywords and 9 rules only some models have, each on GW's pages (KO, PR); 166 keywords GW's words name a datasheet by, each on it (links to its page); 94 declared"
+   "summary": "keywords: 4637 keywords of 677 units (635 of them catalogue rows) are GW's datasheets' (and the list's own by its rules); 52 keywords and 9 rules only some models have, each on GW's pages (KO, PR); 166 keywords GW's words name a datasheet by, each on it (links to its page); 95 declared"
   },
   "words": {
    "ok": true,
-   "summary": "words: 1669 ability texts of 646 datasheets and 42 list units checked against their Wahapedia datasheet pages: 1649 equal (164 Leader lines as unit lists); 15 declared differences (verify/deviations-words.json)"
+   "summary": "words: 1732 ability texts of 672 datasheets and 42 list units checked against their Wahapedia datasheet pages: 1709 equal (172 Leader lines as unit lists); 18 declared differences (verify/deviations-words.json)"
   },
   "calc": {
    "ok": true,
@@ -97,7 +97,7 @@
   },
   "import": {
    "ok": true,
-   "summary": "import: 17 of 17 exported lists import identically (0 exports differ from the app’s list), 0 without a list refused, 46 changed exports refused; 507 checks, 0 failures"
+   "summary": "import: 17 of 17 exported lists import identically (0 exports differ from the app’s list), 0 without a list refused, 46 changed exports refused; 510 checks, 0 failures"
   },
   "reimport": {
    "ok": true,
@@ -125,7 +125,7 @@
   },
   "helpers": {
    "ok": true,
-   "summary": "helpers: 1831 judgements, 1831 approved, 0 to check, 3172 stale approvals"
+   "summary": "helpers: 1920 judgements, 1920 approved, 0 to check, 3173 stale approvals"
   }
  }
 }
