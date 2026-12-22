@@ -146,6 +146,23 @@ function bracketFx(word){
 const num = x => /^d\d$/i.test(x) ? x.toUpperCase() : +x;
 const ROLL = { hit:'hit', wound:'wound' };
 const CHAR = { attacks:'a', strength:'s', 'armour penetration':'ap', damage:'d', ap:'ap', a:'a', s:'s', d:'d' };
+// round 6: a weapon named by its name before "equipped by" ("Purifying Flame weapons equipped by models in that unit", "storm bolters
+// equipped by models in your unit"). Returns the name as GW writes it, without a trailing "weapon(s)" (GW: "Purifying Flame weapons" are
+// the weapons named Purifying Flame; "close combat weapons" are those named "Close combat weapon": the words kept are the ones both
+// readings of the plural share), or null when the words are not one weapon's name:
+//  - a class of weapons ("ranged", "melee", "psychic", "ranged psychic": read elsewhere, or not at all);
+//  - a weapon ability written as a class ("Rapid Fire weapons", "Torrent weapons": the weapons with that ability, not a name);
+//  - a referent or a count ("those weapons", "its", "two", "other");
+//  - two names joined by "and" / "or" (one weapon "Slaughter and Carnage", or two weapons? the words can't tell);
+//  - a keyword (an upper-case token: "PRIME TEST SUBJECT melee weapons") never matches [a-z].
+const WEAPON_ABILITY_WORDS = /^(?:assault|rapid fire|ignores cover|twin-linked|pistol|torrent|lethal hits|lance|indirect fire|precision|blast|melta|heavy|hazardous|devastating wounds|sustained hits|extra attacks|one shot|anti-[a-z]+|conversion|psychic|linked fire)$/;
+const NOT_A_NAME = /(?<![\w'-])(?:ranged|melee|psychic|weapons?|those|these|such|that|this|its|their|his|her|all|each|every|any|other|both|one|two|three|models?|units?|bearer|bearer's|and|or|it|they)(?![\w'-])/;
+function weaponName(words){
+  const name = String(words).replace(/ weapons?$/, '').trim();
+  if(!name || !/^[a-z][a-z'-]*(?: [a-z][a-z'-]*){0,4}$/.test(name)) return null;
+  if(WEAPON_ABILITY_WORDS.test(name) || NOT_A_NAME.test(name)) return null;
+  return name;
+}
 
 /* ------------------------------------------------------------------ the reading object -------------------------------- */
 
@@ -822,7 +839,10 @@ function core(s, r, ctx){
     return len + fxs.len;
   }
   // ---- D2 (round 5). <named weapon> equipped by <S> have [X] ("Juggernaut's bladed horns equipped by models in that unit have …")
-  if((m = /^((?:[a-z][a-z'-]* ){0,3}[a-z][a-z'-]*) equipped by /.exec(s)) && !/\b(?:weapons?|models?|units?|it|they)$/.test(m[1])){
+  //     round 6: also "<Name> weapons equipped by <S> have [X]" ("Purifying Flame weapons …"), the name being weaponName's
+  if((m = /^((?:[a-z][a-z'-]* ){0,3}[a-z][a-z'-]*) equipped by /.exec(s))
+     && (!/\b(?:weapons?|models?|units?|it|they)$/.test(m[1]) || (/ weapons?$/.test(m[1]) && weaponName(m[1])))){
+    if(/ weapons?$/.test(m[1])) m = [m[0], weaponName(m[1])];
     let t = s.slice(m[0].length), len = m[0].length;
     sub = subject(t, ctx);
     if(sub){
@@ -853,6 +873,14 @@ function core(s, r, ctx){
       if(wm[2]) cond(r, 'weaponExcluding', wm[2], 'own');
       sub = subject(t, ctx); if(!sub) return 0; reach = sub.reach; t = t.slice(sub.len); len += sub.len;
       ctx.lastWeapons = { reach, kind };
+    } else if((wm = /^((?:the )?[a-z][a-z'-]*(?: [a-z][a-z'-]*){0,5}) equipped by /.exec(t)) && weaponName(wm[1].replace(/^the /, ''))){
+      // round 6: <name> (weapons) equipped by <S> ("Purifying Flame weapons equipped by models in that unit"): the weapons of that name
+      // that S's models are equipped with; who S is, and the conditions, are read as for a class of weapons
+      const name = weaponName(wm[1].replace(/^the /, ''));
+      sub = subject(t.slice(wm[0].length), ctx); if(!sub) return 0;
+      reach = sub.reach; cond(r, 'weapon', name, 'own');
+      t = t.slice(wm[0].length + sub.len); len += wm[0].length + sub.len;
+      ctx.lastWeapons = { reach, kind, name };
     } else {
       const sp = possessive(t, ctx);
       let nm;
@@ -1820,7 +1848,7 @@ function runAll(){
   return { result, counts };
 }
 
-module.exports = { readSentence, readSource, sentencesOf, tokenise, plain, kwExpr, prepare };
+module.exports = { readSentence, readSource, sentencesOf, tokenise, plain, kwExpr, prepare, weaponName };
 
 if(require.main === module){
   const arg = process.argv[2];
