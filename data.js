@@ -3526,6 +3526,271 @@ const FACTIONS = {
         ]
       }
     }
+  },
+  'ultramarines': {
+    name: 'Ultramarines',
+    // army rules: Wahapedia, Ultramarines, Army Rules (Combat Doctrines, Transhuman Strategist, Librarius, Space Marine Chapters, Special Move
+    // Types: the Dark Angels' five, word for word, with their summaries; the Dark Angels' Ravenwing and Deathwing are not on the Ultramarines'
+    // page); the 17 detachments the catalogue adds (verify/from-waha.js ultramarines, 21 Dec 2026), their gists and summaries the Dark
+    // Angels' where GW's words are the same (hand file catalog-ultramarines.json)
+    armyRules: [
+      { name:'Combat Doctrines', sumOv:'At the start of your Command phase: pick one combat doctrine, active until your next Command phase; each once per battle', sumOvOf:'4119d27b', sumAtk:'DEVASTATOR DOCTRINE ⇒ If the devastator doctrine is active: ranged [ASSAULT]', sumAtkOf:'4119d27b', at:'Start of your Command phase', ph:['command','movement','shooting','charge'], turn:'your', text:'At the start of your Command phase, you can select one **combat doctrine** listed below. If you do, that **combat doctrine** is active for friendly **ADEPTUS ASTARTES** units with this ability until the start of your next Command phase.\nASSAULT DOCTRINE\nWhen this unit is selected to make an **advance move**, that **advance move** does not prevent this unit from being **eligible to declare a charge**.\nDEVASTATOR DOCTRINE\nThis unit’s ranged attacks have **[ASSAULT]**.\nTACTICAL DOCTRINE\nWhen this unit is selected to make a **fall-back move**, that **fall-back move** does not prevent this unit from being **eligible to shoot** and **eligible to declare a charge**.\nUnless otherwise stated:\n- You can only select each **combat doctrine** once per battle.\n- Only one **combat doctrine** can be active for each unit. If a rule makes a **combat doctrine** active for a unit, any **combat doctrine** previously active for that unit is no longer active for that unit.' },
+      { name:'Transhuman Strategist', sumOv:'Start of each round, if a model with this ability is your WARLORD: +1CP', sumOvOf:'9613eb94', at:'Start of the battle round', ph:['command'], turn:'either', text:'At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.' },
+      { name:'Librarius', text:'**ADEPTUS ASTARTES PSYKER** units with this ability have a **psyker level** of 1 or higher, specified in that unit’s abilities. Each **psychic ability** has a **psychic level** of 1 or higher, specified in that ability’s name.\nIn a battle round, a friendly **ADEPTUS ASTARTES PSYKER** unit can use a number of **psychic abilities** whose total **psychic level** does not exceed that **PSYKER** unit’s **psyker level**.\n**Example:** In a battle round, a **psyker level 3 PSYKER** unit could use three **psychic level 1** abilities, or one **psychic level 1** ability and one **psychic level 2** ability, or one **psychic level 3** ability.' },
+      { name:'Space Marine Chapters', text:'If an **ADEPTUS ASTARTES** unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the **ADEPTUS ASTARTES** and **ULTRAMARINES** Faction keywords,and is therefore from the Ultramarines Chapter.\nYou cannot include units from more than one Chapter in your army.' },
+      { name:'Special Move Types', ph:['movement','charge'], turn:'your', text:'The following are special **move types** that certain or all of your units are eligible to make.\nSHOCK DISEMBARK MOVE18.07\n**SET-UP DISTANCE:** 3"\n**ELIGIBLE IF:**\n- Embarked within a **TRANSPORT** on the battlefield\n- Did not embark within that **TRANSPORT** this phase\n**EFFECT:** Set up as described in Set Up (03.02).\n**WHILE MOVING:** Set up each model wholly within the **set-up distance** of that **TRANSPORT**.\n**AFTER MOVING:** Your unit is not **eligible to declare a charge** until the end of the turn.\nASSAULT DISEMBARK MOVE18.06\n**SET-UP DISTANCE:** 3"\n**ELIGIBLE IF:**\n- Embarked within a **TRANSPORT** on the battlefield\n- Did not embark within that **TRANSPORT** this phase\n- That **TRANSPORT** has not made an **advance**/**fall-back move** this phase\n**EFFECT:** Set up as described in Set Up (03.02).\n**WHILE MOVING:** Set up each model wholly within the **set-up distance** of that **TRANSPORT**.' },
+    ],
+    detachments: {
+      // (every detachment is the catalogue's: verify/catalog-write.js writes them after this line, which it needs to find the object's end),
+      // Gladius Task Force: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'gladius-task-force': {
+        name:'Gladius Task Force', dispositions:['Priority Assets','Take and Hold'], dp:3,
+        rule:{ name:'Codex Discipline', text:'You can select one **combat doctrine** one additional time per battle.' },
+        enhancements:[
+          { name:'Standard of the Emperor Ascendant', pts:25, text:'**ANCIENT** model only. This model has:\n- +1 **OC** and **Ld**.\n- **Feel No Pain 5+**.\n- The following ability:\nAncient Exhortation (Once per battle, per army): When this unit is **selected to fight**, you can use this ability. If you do, this unit’s melee attacks have +1 A until the end of the phase.', sumAtk:'Once per battle (per army), if used, when this unit is selected to fight: +1 A in melee', sumAtkOf:'c4f0a4de', sumDef:'This model: Feel No Pain 5+', sumDefOf:'c4f0a4de', sumOv:'Once per battle (per army), when this unit is selected to fight: Ancient Exhortation, +1 A in melee', sumOvOf:'c4f0a4de' },
+          { name:'Laurels of Triumph', pts:20, text:'**ADEPTUS ASTARTES** model only. This model’s melee attacks have:\n- +1 **S** and **AP**.\n- Or: If the **assault doctrine** is active for this unit, +2 **S** and **AP**.', sumAtk:'This model: +1 S and +1 AP in melee (+2 S and +2 AP with the assault doctrine)', sumAtkOf:'1358fce0' },
+          { name:'Adept of the Codex', pts:20, text:'**CAPTAIN** model only. The **tactical doctrine** is active for this unit in addition to any other **combat doctrine**.' },
+          { name:'Artificer Armour', pts:15, text:'**ADEPTUS ASTARTES** model only. This model has:\n- 2+ **Sv**.\n- **Feel No Pain 5+**.', sumDef:'This model: 2+ Sv; Feel No Pain 5+', sumDefOf:'eed55f77' }
+        ],
+        stratagems:[
+          { id:'armour-of-contempt-gladius-task-force-ultramarines', name:'Armour of Contempt', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Attacks that target your unit have -1 **AP** until that enemy unit has attacked.', gist:'attacks against this unit get −1 AP', gistOf:'d40ab81e' },
+          { id:'a-worthy-death-gladius-task-force', name:'A Worthy Death', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.', target:'That **ADEPTUS ASTARTES** unit.', effect:'When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.', gist:'when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ until this unit has fought or the phase ends', gistOf:'fb162376' },
+          { id:'might-of-angels-gladius-task-force', name:'Might of Angels', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Fight phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to fight**.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Your unit’s melee attacks have **[Lance]**.', gist:'melee attacks gain [LANCE]', gistOf:'e30ea25c' },
+          { id:'adaptive-strategy-gladius-task-force', name:'Adaptive Strategy', cp:1, phases:['command'], turn:'your', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your Command phase.', target:'One friendly **ADEPTUS ASTARTES** unit.', effect:'Select one **combat doctrine**. That **combat doctrine** is active for your unit until the start of your next Command phase.', gist:'one ADEPTUS ASTARTES unit gets one combat doctrine active until your next Command phase', gistOf:'a4399b58' },
+          { id:'storm-of-devastation-gladius-task-force', name:'Storm of Devastation', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to shoot**.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Your unit’s ranged attacks have **[IGNORES COVER]**.', gist:'ranged attacks gain [IGNORES COVER]', gistOf:'b56e46ab' },
+          { id:'responsive-tactics-gladius-task-force', name:'Responsive Tactics', cp:1, phases:['movement'], turn:'opp', needs:{ all:['Faction: Adeptus Astartes'], any:['Infantry','Mounted'] }, when:'Your opponent’s Movement phase, when an enemy unit ends a move within 8" of a friendly **unengaged ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.', target:'That **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.', effect:'Your unit can make a **normal move** of up to D6".', gist:'an enemy ends a move within 8": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D6"', gistOf:'bf2ec6c7' }
+        ]
+      },
+      // Assault Brethren: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'assault-brethren': {
+        name:'Assault Brethren', dispositions:['Take and Hold'], dp:1,
+        rule:{ name:'Assault Mastery', text:'You can select the **assault doctrine** one additional time per battle.' },
+        enhancements:[
+          { name:'Imperium’s Sword', pts:30, text:'**ADEPTUS ASTARTES** model only. This model has the following weapon:\nImperium’s Sword: Melee A6 WS2+ S7 AP-3 D3 []' },
+          { name:'Furious Assault', pts:15, upgrade:true, text:'**ADEPTUS ASTARTES INFANTRY** unit only. This unit’s melee attacks have **[Sustained Hits 1: non-Monster/Vehicle]**.', sumAtk:'Melee vs non-MONSTER/VEHICLE: [SUSTAINED HITS 1]', sumAtkOf:'26e2ebaf' }
+        ],
+        stratagems:[
+          { id:'armour-of-contempt-assault-brethren', name:'Armour of Contempt', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Attacks that target your unit have -1 **AP** until that enemy unit has attacked.', gist:'attacks against this unit get −1 AP', gistOf:'d40ab81e' },
+          { id:'gene-wrought-might-assault-brethren', name:'Gene-Wrought Might', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Fight phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to fight**.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Your unit’s melee attacks have:\n- **[Lance]**.\n- Or: If the **assault doctrine** is active for your unit, **[Lance]** and +1 **AP**.', gist:'melee attacks gain [LANCE] (and +1 AP with the assault doctrine)', gistOf:'f8229239' },
+          { id:'duty-in-death-assault-brethren', name:'Duty in Death', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.', target:'That **ADEPTUS ASTARTES** unit.', effect:'When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6, with +1 to that roll if the **assault doctrine** is active for your unit:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.', gist:'when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+1 with the assault doctrine) until this unit has fought or the phase ends', gistOf:'aaca68f5' }
+        ]
+      },
+      // Tactical Brethren: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'tactical-brethren': {
+        name:'Tactical Brethren', dispositions:['Priority Assets'], dp:1,
+        rule:{ name:'Tactical Mastery', text:'You can select the **tactical doctrine** one additional time per battle.' },
+        enhancements:[
+          { name:'Laurels of Vigilance', pts:10, text:'**ADEPTUS ASTARTES** model only.(Once per battle round, per army) When you use the **Fire Overwatch**/**Heroic Intervention stratagem**, if you target a friendly **ADEPTUS ASTARTES BATTLELINE** unit within 12" of this model with that **stratagem**, that use is -1 CP.' },
+          { name:'Tactical Insight', pts:15, text:'**CAPTAIN** model only. The **tactical doctrine** is active for this unit in addition to any other **combat doctrine**.' }
+        ],
+        stratagems:[
+          { id:'armour-of-contempt-tactical-brethren-ultramarines', name:'Armour of Contempt', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Attacks that target your unit have -1 **AP** until that enemy unit has attacked.', gist:'attacks against this unit get −1 AP', gistOf:'d40ab81e' },
+          { id:'domination-fire-tactical-brethren', name:'Domination Fire', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit has shot.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next turn:\n- While a unit is **suppressed**, that unit’s attacks have -1 to **hit rolls**.', gist:'after this unit has shot: one enemy unit it hit is suppressed until the start of your next turn, its attacks −1 to Hit rolls', gistOf:'1f079687' },
+          { id:'masterful-tactics-tactical-brethren', name:'Masterful Tactics', cp:1, phases:['movement'], turn:'opp', needs:{ all:['Faction: Adeptus Astartes'], any:['Infantry','Mounted'] }, when:'Your opponent’s Movement phase, when an enemy unit ends a move within 8" of a friendly **unengaged ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.', target:'That **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.', effect:'Your unit can make a **normal move** of:\n- Up to D6".\n- Or: If the **tactical doctrine** is active for your unit, up to 6".', gist:'an enemy ends a move within 8": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D6" (up to 6" with the tactical doctrine)', gistOf:'d2a2db8a' }
+        ]
+      },
+      // Devastator Brethren: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'devastator-brethren': {
+        name:'Devastator Brethren', dispositions:['Purge the Foe'], dp:1,
+        rule:{ name:'Devastator Mastery', text:'You can select the **devastator doctrine** one additional time per battle.' },
+        enhancements:[
+          { name:'Master-forged Firearms', pts:15, text:'**ADEPTUS ASTARTES INFANTRY**/**MOUNTED** model only. This model’s ranged attacks (excluding **[Psychic]** attacks) have +1 **A**, **S**, **AP** and **D**.', sumAtk:'This model’s ranged attacks (not [PSYCHIC]): +1 A, +1 S, +1 AP and +1 D', sumAtkOf:'a6d4ff8d' },
+          { name:'Honour of Vigilance', pts:20, text:'**ADEPTUS ASTARTES** model only.\n- This unit’s ranged attacks have **[Lethal Hits]**.\n- If the **devastator doctrine** is active for this unit, this unit can re-roll **advance rolls**.', sumAtk:'Ranged attacks gain [LETHAL HITS]', sumAtkOf:'b6bf147d' }
+        ],
+        stratagems:[
+          { id:'armour-of-contempt-devastator-brethren-ultramarines', name:'Armour of Contempt', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Attacks that target your unit have -1 **AP** until that enemy unit has attacked.', gist:'attacks against this unit get −1 AP', gistOf:'d40ab81e' },
+          { id:'storm-of-fire-devastator-brethren', name:'Storm of Fire', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to shoot**.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Your unit’s ranged attacks have:\n- **[Ignores Cover]**.\n- Or: If the **devastator doctrine** is active for your unit, **[Ignores Cover]** and +1 **AP**.', gist:'ranged attacks gain [IGNORES COVER] (and +1 AP with the devastator doctrine)', gistOf:'b9e6103e' },
+          { id:'hail-of-vengeance-devastator-brethren', name:'Hail of Vengeance', cp:2, phases:['shooting'], turn:'opp', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your opponent’s Shooting phase, when an enemy unit has shot, if those attacks **destroyed** a model in a friendly **ADEPTUS ASTARTES** unit.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Your unit shoots using **normal shooting**, but while doing so your unit can only target that enemy unit.', gist:'after an enemy unit’s attacks destroyed a model of this unit: this unit shoots, only at that enemy unit', gistOf:'ee3e1b1b' }
+        ]
+      },
+      // Terminator Storm Force: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'terminator-storm-force': {
+        name:'Terminator Storm Force', dispositions:['Priority Assets'], dp:1,
+        rule:{ name:'Death Blow', ph:['charge'], turn:'either', needs:{ all:['Faction: Adeptus Astartes','Terminator'] }, text:'Friendly **ADEPTUS ASTARTES TERMINATOR** units have +1 to **charge rolls**.', sumSt:'ADEPTUS ASTARTES TERMINATOR units: +1 to Charge rolls', sumStOf:'2cad976b' },
+        enhancements:[
+          { name:'Champion of the First Company', pts:20, text:'**ADEPTUS ASTARTES TERMINATOR** model only. This unit’s melee attacks have **[Lethal Hits]**.', sumAtk:'Melee attacks gain [LETHAL HITS]', sumAtkOf:'4ed58237' },
+          { name:'Corporeum Reliquary', pts:25, text:'**ADEPTUS ASTARTES TERMINATOR** model only. In your first Movement phase, this unit can make an **ingress move**.' }
+        ],
+        stratagems:[
+          { id:'tactical-dreadnought-fortitude-terminator-storm-force', name:'Tactical Dreadnought Fortitude', cp:2, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Adeptus Astartes','Terminator'] }, when:'Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES TERMINATOR** unit.', target:'That **ADEPTUS ASTARTES TERMINATOR** unit.', effect:'Attacks that target your unit have -1 **D** until that enemy unit has attacked.', gist:'attacks against this TERMINATOR unit get −1 Damage', gistOf:'45bccdf8' },
+          { id:'merciless-veterans-terminator-storm-force', name:'Merciless Veterans', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Astartes','Terminator'] }, when:'Your Shooting phase, when a friendly **ADEPTUS ASTARTES TERMINATOR** unit is **selected to shoot**.', target:'That **ADEPTUS ASTARTES TERMINATOR** unit.', effect:'Your unit’s ranged attacks have:\n- **[Lethal Hits]**.\n- **[Sustained Hits 1]**.', gist:'a TERMINATOR unit’s ranged attacks gain [LETHAL HITS] and [SUSTAINED HITS 1]', gistOf:'f957f56d' },
+          { id:'gunship-extraction-terminator-storm-force', name:'Gunship Extraction', cp:1, phases:['fight'], turn:'opp', needs:{ all:['Faction: Adeptus Astartes','Terminator'] }, when:'End of your opponent’s Fight phase.', target:'One friendly **unengaged ADEPTUS ASTARTES TERMINATOR** unit.', effect:'Place your unit in **strategic reserves**.', gist:'an unengaged ADEPTUS ASTARTES TERMINATOR unit is placed in Strategic Reserves', gistOf:'ec24cfb9' }
+        ]
+      },
+      // Tacticus Attack Force: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'tacticus-attack-force': {
+        name:'Tacticus Attack Force', dispositions:['Take and Hold'], dp:1,
+        rule:{ name:'Wrath of the Chapter', ph:['movement'], turn:'your', needs:{ all:['Tacticus'] }, text:'Friendly **TACTICUS** units can re-roll **advance rolls**.' },
+        enhancements:[
+          { name:'Martial Paragon', pts:10, text:'**TACTICUS** model only. This unit’s attacks can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**.', sumAtk:'Re-roll one Hit roll and one Wound roll', sumAtkOf:'27703b3d' },
+          { name:'Spearpoint War Leader', pts:15, text:'**TACTICUS** model only. This unit has **Scouts 6"**.' }
+        ],
+        stratagems:[
+          { id:'relentless-assault-tacticus-attack-force', name:'Relentless Assault', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'your' }, needs:{ all:['Tacticus'] }, when:'Your Shooting phase or the Fight phase, when a friendly **TACTICUS** unit is **selected to attack**.', target:'That **TACTICUS** unit.', effect:'Your unit’s attacks have:\n- **[Sustained Hits 1: non-Monster/Vehicle]**.\n- Or: **[Lethal Hits: Monster/Vehicle]**.', gist:'a TACTICUS unit’s attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] or [LETHAL HITS: MONSTER/VEHICLE] (pick one)', gistOf:'f40fd8c9' },
+          { id:'transhuman-swiftness-tacticus-attack-force', name:'Transhuman Swiftness', cp:1, phases:['fight'], turn:'either', needs:{ all:['Tacticus'] }, when:'Fight phase, when an enemy unit has fought.', target:'One friendly **TACTICUS** unit that is within range of an **objective** and is **eligible to fight**.', effect:'Your unit has **Fights First** and must be the next unit you **select to fight**.', gist:'after an enemy unit has fought: a TACTICUS unit within range of an objective has Fights First and fights next', gistOf:'16850238' },
+          { id:'tactical-focus-tacticus-attack-force', name:'Tactical Focus', cp:1, phases:['fight'], turn:'either', needs:{ all:['Tacticus'] }, when:'Fight phase, when a friendly **TACTICUS** unit is selected to make a **consolidation move**.', target:'That **TACTICUS** unit.', effect:'When making that **consolidation move**, your unit can move up to D3+3".', gist:'a TACTICUS unit’s consolidation move can be up to D3+3"', gistOf:'fd0e04ce' }
+        ]
+      },
+      // Tacticus Firestorm Force: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'tacticus-firestorm-force': {
+        name:'Tacticus Firestorm Force', dispositions:['Priority Assets'], dp:1,
+        rule:{ name:'Codex Fire-patterns', ph:['movement','shooting'], turn:'opp', turns:{ shooting:'your' }, needs:{ all:['Tacticus'] }, text:'Friendly **TACTICUS** units’ **[Rapid Fire]** attacks benefit from **[Rapid Fire]** when targeting units up to that attack’s maximum range.', sumAtk:'TACTICUS [RAPID FIRE] attacks get the [RAPID FIRE] bonus up to their maximum range', sumAtkOf:'2571a91b' },
+        enhancements:[
+          { name:'Cyber-familiar', pts:15, text:'**TACTICUS** model only. When both players have deployed their armies, you can redeploy up to three friendly **ADEPTUS ASTARTES INFANTRY** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in **strategic reserves**.', sumOv:'After deployment: redeploy up to three ADEPTUS ASTARTES INFANTRY units, Strategic Reserves allowed whatever their number', sumOvOf:'3015fbab' },
+          { name:'Tempered in Battle (Aura)', pts:10, text:'**TACTICUS** model only. Friendly **ADEPTUS ASTARTES** units within 6" of this model can re-roll **leadership rolls**.' }
+        ],
+        stratagems:[
+          { id:'for-the-emperor-tacticus-firestorm-force', name:'For the Emperor!', cp:1, phases:['command'], turn:'either', needs:{ all:['Tacticus'] }, when:'Command phase.', target:'One friendly **TACTICUS** unit that is within range of an **objective**.', effect:'Your unit has +1 **OC** until the end of the turn.', gist:'a TACTICUS unit within range of an objective gets +1 OC', gistOf:'7101b253' },
+          { id:'relentless-assault-tacticus-firestorm-force-ultramarines', name:'Relentless Assault', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'your' }, needs:{ all:['Tacticus'] }, when:'Your Shooting phase or the Fight phase, when a friendly **TACTICUS** unit is **selected to attack**.', target:'That **TACTICUS** unit.', effect:'Your unit’s attacks have:\n- **[Sustained Hits 1: non-Monster/Vehicle]**.\n- Or: **[Lethal Hits: Monster/Vehicle]**.', gist:'a TACTICUS unit’s attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] or [LETHAL HITS: MONSTER/VEHICLE] (pick one)', gistOf:'f40fd8c9' },
+          { id:'point-blank-brutality-tacticus-firestorm-force', name:'Point-Blank Brutality', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Tacticus'] }, when:'Your Shooting phase, when a friendly **engaged TACTICUS** unit is **selected to shoot**.', target:'That **TACTICUS** unit.', effect:'Your unit’s ranged attacks (excluding **[Blast]** attacks) have:\n- **[Close-Quarters]**.\n- **[Ignores Cover]**.', gist:'an engaged TACTICUS unit’s ranged attacks (not [BLAST]) gain [CLOSE-QUARTERS] and [IGNORES COVER]', gistOf:'0c9c05ac' }
+        ]
+      },
+      // Phobos Shadow Force: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'phobos-shadow-force': {
+        name:'Phobos Shadow Force', dispositions:['Disruption'], dp:1,
+        rule:{ name:'Shadow Masters', ph:['movement','shooting','charge'], turn:'your', needs:{ any:['Phobos','Scout Squad'] }, text:'When a friendly **PHOBOS** or **SCOUT SQUAD** unit has shot:\n- Those attacks do not prevent that unit from being **hidden**.\n- Or: That unit can make a **normal move** of up to D6". That unit is not **eligible to declare a charge** until the end of the turn.' },
+        enhancements:[
+          { name:'Venator Omni-auspex', pts:15, text:'**PHOBOS** model only. This unit’s attacks that target a **hidden** unit can:\n- Re-roll **wound rolls** of 1.\n- Or: If the **assault doctrine** is active for this unit, re-roll **wound rolls** of 1 and 2.', sumAtk:'vs hidden units: re-roll Wound rolls of 1 (1 and 2 with the assault doctrine)', sumAtkOf:'b7da9983' },
+          { name:'Execute and Redeploy', pts:25, text:'**PHOBOS** model only. In your Shooting phase, after this unit has shot, if this unit is **unengaged**, this unit can make a **normal move** of up to 6". If it does, this unit is not **eligible to declare a charge** until the end of the turn.' }
+        ],
+        stratagems:[
+          { id:'strike-from-the-shadows-phobos-shadow-force', name:'Strike from the Shadows', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'your' }, needs:{ all:['Phobos'] }, when:'Your Shooting phase or the Fight phase, when a friendly **hidden PHOBOS** unit is **selected to attack**.', target:'That **PHOBOS** unit.', effect:'Your unit’s attacks have:\n- +1 **S**.\n- **[Lethal Hits]**.', gist:'a hidden PHOBOS unit’s attacks get +1 S and [LETHAL HITS]', gistOf:'11c150fc' },
+          { id:'mortis-snares-phobos-shadow-force', name:'Mortis Snares', cp:1, phases:['movement'], turn:'your', needs:{ any:['Phobos','Scout Squad'] }, when:'End of your Movement phase.', target:'One friendly **unengaged PHOBOS**/**SCOUT SQUAD** unit.', effect:'If your unit is controlling an **objective**, that **objective** is **snared**. While an **objective** is **snared**, when an enemy unit ends a move within range of that **objective**, roll one D6:\n- On a 2+, that enemy unit suffers D6 **mortal wounds**.\n- That **objective** is no longer **snared**.', gist:'an unengaged PHOBOS/SCOUT SQUAD unit controlling an objective snares it: when an enemy unit ends a move within range of it, on a 2+ that unit suffers D6 mortal wounds; the objective is then no longer snared', gistOf:'54e07e1f' },
+          { id:'tactical-withdrawal-phobos-shadow-force', name:'Tactical Withdrawal', cp:1, phases:['fight'], turn:'opp', needs:{ any:['Phobos','Scout Squad'] }, when:'End of your opponent’s Fight phase.', target:'One friendly **unengaged PHOBOS**/**SCOUT SQUAD** unit.', effect:'Place your unit in **strategic reserves**.', gist:'an unengaged PHOBOS/SCOUT SQUAD unit is placed in Strategic Reserves', gistOf:'7655599e' }
+        ]
+      },
+      // Phobos Shock Force: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'phobos-shock-force': {
+        name:'Phobos Shock Force', dispositions:['Disruption'], dp:1,
+        rule:{ name:'Vanguard Ambushers', ph:['movement','shooting','fight'], turn:'your', needs:{ all:['Phobos'] }, text:'At the end of your Movement phase, if a friendly **PHOBOS** unit is **hidden**, that unit’s attacks can re-roll **wound rolls** of 1 until the end of the turn.', sumAtk:'If this PHOBOS unit is hidden at the end of your Movement phase: re-roll Wound rolls of 1', sumAtkOf:'ee136d6d' },
+        enhancements:[
+          { name:'Seal of Shrouding', pts:15, text:'**PHOBOS** model only. Enemy units cannot target this unit with **snap shooting** attacks.', sumDef:'Enemy units cannot target this unit with snap shooting attacks', sumDefOf:'cae01914' },
+          { name:'Venator Omni-auspex', pts:15, text:'**PHOBOS** model only. This unit’s attacks that target a **hidden** unit can:\n- Re-roll **wound rolls** of 1.\n- Or: If the **assault doctrine** is active for this unit, re-roll **wound rolls** of 1-2.', sumAtk:'vs hidden units: re-roll Wound rolls of 1 (1-2 with the assault doctrine)', sumAtkOf:'c38ff125' }
+        ],
+        stratagems:[
+          { id:'strike-from-the-shadows-phobos-shock-force-ultramarines', name:'Strike from the Shadows', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'your' }, needs:{ all:['Phobos'] }, when:'Your Shooting phase or the Fight phase, when a friendly **hidden PHOBOS** unit is **selected to attack**.', target:'That **PHOBOS** unit.', effect:'Your unit’s attacks have:\n- +1 **S**.\n- **[Lethal Hits]**.', gist:'a hidden PHOBOS unit’s attacks get +1 S and [LETHAL HITS]', gistOf:'11c150fc' },
+          { id:'transhuman-reactions-phobos-shock-force', name:'Transhuman Reactions', cp:1, phases:['movement'], turn:'opp', needs:{ all:['Phobos'] }, when:'Your opponent’s Movement phase, when an enemy unit ends a move within 8" of a friendly **unengaged PHOBOS** unit.', target:'That **PHOBOS** unit.', effect:'Your unit can make a **normal move** of:\n- Up to D6".\n- Or: If the **tactical doctrine** is active for your unit, up to 6".', gist:'an enemy ends a move within 8": an unengaged PHOBOS unit makes a Normal move of up to D6" (up to 6" with the tactical doctrine)', gistOf:'e801c100' },
+          { id:'umbral-evasion-phobos-shock-force', name:'Umbral Evasion', cp:1, phases:['shooting'], turn:'opp', needs:{ all:['Phobos'] }, when:'Your opponent’s Shooting phase, when an enemy unit targets a friendly **PHOBOS** unit.', target:'That **PHOBOS** unit.', effect:'Ranged attacks that target your unit have -1 to **hit rolls**.', gist:'ranged attacks against this PHOBOS unit get −1 to Hit rolls', gistOf:'c7c70b50' }
+        ]
+      },
+      // Gravis Linebreaker Force: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'gravis-linebreaker-force': {
+        name:'Gravis Linebreaker Force', dispositions:['Take and Hold'], dp:1,
+        rule:{ name:'Walking Fortress', ph:['movement','shooting'], turn:'either', turns:{ shooting:'your' }, needs:{ all:['Gravis'] }, text:'In a turn a friendly **GRAVIS** unit made a **normal move**, that unit’s ranged attacks:\n- Do not have **[Heavy]**.\n- Have +1 to **hit rolls**.', sumAtk:'In a turn this GRAVIS unit made a Normal move: ranged attacks lose [HEAVY] and get +1 to Hit rolls', sumAtkOf:'aa9bd168' },
+        enhancements:[
+          { name:'Indefatigable Fortitude', pts:20, text:'**GRAVIS** model only. Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'49f7499d' },
+          { name:'Relentless Advance', pts:20, text:'**GRAVIS** model only. This unit has **Scouts 5"**.' }
+        ],
+        stratagems:[
+          { id:'annihilating-force-gravis-linebreaker-force', name:'Annihilating Force', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'your' }, needs:{ all:['Gravis'] }, when:'Your Shooting phase or the Fight phase, when a friendly **GRAVIS** unit is **selected to attack**.', target:'That **GRAVIS** unit.', effect:'Your unit’s attacks have **[Lethal Hits]**.', gist:'a GRAVIS unit’s attacks gain [LETHAL HITS]', gistOf:'64abc314' },
+          { id:'purgation-push-gravis-linebreaker-force', name:'Purgation Push', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Gravis'] }, when:'Your Shooting phase, when a friendly **GRAVIS** unit has shot.', target:'That **GRAVIS** unit.', effect:'- If your unit is **unengaged**, your unit can make a **normal move** of up to 5", and must end that move within range of an **objective**.\n- Your unit is not **eligible to declare a charge** or embark within a **TRANSPORT** until the end of the turn.', gist:'after a GRAVIS unit has shot: if unengaged, a Normal move of up to 5" ending within range of an objective; no charge or embarking this turn', gistOf:'6c378c59' },
+          { id:'armoured-impact-gravis-linebreaker-force', name:'Armoured Impact', cp:1, phases:['charge'], turn:'your', needs:{ all:['Gravis'] }, when:'Your Charge phase, when a friendly **GRAVIS** unit ends a **charge move**.', target:'That **GRAVIS** unit.', effect:'When your unit ends a **charge move**, you can select one enemy unit **engaged** with your unit. If you do, roll one D6 for each model in your unit **engaged** with that enemy unit:\n- For each 3+, that enemy unit suffers 1 **mortal wound**.', gist:'after a GRAVIS unit ends a charge move: pick one engaged enemy unit, a D6 per engaged model, 1 mortal wound per 3+', gistOf:'605b62df' }
+        ]
+      },
+      // Gravis Siege Force: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'gravis-siege-force': {
+        name:'Gravis Siege Force', dispositions:['Take and Hold'], dp:1,
+        rule:{ name:'Indomitable Defence', needs:{ all:['Gravis'] }, text:'While a friendly **GRAVIS** unit is within range of an **objective**, attacks that target that unit with a **S** greater than that unit’s **T** have -1 to **wound rolls**.', sumDef:'GRAVIS within range of an objective, vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'41e8c38e' },
+        enhancements:[
+          { name:'Immovable Conquerors', pts:15, upgrade:true, text:'**GRAVIS** unit only. This unit has +1 **OC**.', sumSt:'+1 OC', sumStOf:'71ce0d13' },
+          { name:'Narthecis Gauntlet', pts:20, text:'**APOTHECARY BIOLOGIS** model only. in your Command phase, this unit **heals** D3+1 wounds.' }
+        ],
+        stratagems:[
+          { id:'annihilating-force-gravis-siege-force-ultramarines', name:'Annihilating Force', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'your' }, needs:{ all:['Gravis'] }, when:'Your Shooting phase or the Fight phase, when a friendly **GRAVIS** unit is **selected to attack**.', target:'That **GRAVIS** unit.', effect:'Your unit’s attacks have **[Lethal Hits]**.', gist:'a GRAVIS unit’s attacks gain [LETHAL HITS]', gistOf:'64abc314' },
+          { id:'stand-unyielding-gravis-siege-force', name:'Stand Unyielding', cp:1, phases:['movement'], turn:'your', needs:{ all:['Gravis'] }, when:'End of your Movement phase.', target:'One friendly **GRAVIS** unit.', effect:'Select one **objective** your unit is controlling. That **objective** is **secured**.', gist:'a GRAVIS unit secures one objective it controls', gistOf:'5c3bc94b' },
+          { id:'suppression-volleys-gravis-siege-force', name:'Suppression Volleys', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Gravis'] }, when:'Your Shooting phase, when a friendly **GRAVIS** unit has shot.', target:'That **GRAVIS** unit.', effect:'Select one enemy unit hit by those attacks. That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**.', gist:'after a GRAVIS unit has shot: one enemy unit it hit makes a Battle-shock roll at −1', gistOf:'26ce3a45' }
+        ]
+      },
+      // Stormlance Task Force: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'stormlance-task-force': {
+        name:'Stormlance Task Force', dispositions:['Reconnaissance'], dp:1,
+        rule:{ name:'Lightning-fast Strike', ph:['movement'], turn:'your', needs:{ all:['Faction: Adeptus Astartes'], any:['Mounted','Speeder'] }, text:'Friendly **ADEPTUS ASTARTES MOUNTED**/**SPEEDER** units have +2" **M**.', sumSt:'ADEPTUS ASTARTES MOUNTED/SPEEDER units: +2" Move', sumStOf:'3239b89e' },
+        enhancements:[
+          { name:'Supercharged Engines', pts:10, upgrade:true, text:'**ADEPTUS ASTARTES MOUNTED** unit only. This unit can re-roll **advance rolls**.' },
+          { name:'Auspex Triangulation Shrines', pts:10, upgrade:true, text:'**ADEPTUS ASTARTES SPEEDER** unit only. At the start of your Shooting phase, select one **visible** enemy unit within 12" of this unit. That enemy unit is **spotted**:\n- While a unit is **spotted**, that unit has +3" **detection range**.' }
+        ],
+        stratagems:[
+          { id:'wind-swift-evasion-stormlance-task-force', name:'Wind-Swift Evasion', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Adeptus Astartes','Mounted'] }, when:'End of the Fight phase.', target:'One friendly **ADEPTUS ASTARTES MOUNTED** unit that was **eligible to fight** this phase.', effect:'- If your unit is **unengaged**, your unit can make a **normal move**.\n- Or: If your unit is engaged, your unit can make a **fall-back move**.', gist:'end of the Fight phase: an ADEPTUS ASTARTES MOUNTED unit that was eligible to fight makes a Normal move if unengaged, or a Fall Back move if engaged', gistOf:'357f1690' },
+          { id:'sudden-onslaught-stormlance-task-force', name:'Sudden Onslaught', cp:1, phases:['movement'], turn:'your', needs:{ all:['Faction: Adeptus Astartes'], any:['Mounted','Speeder'] }, when:'Your Movement phase, when a friendly **ADEPTUS ASTARTES MOUNTED**/**SPEEDER** unit is selected to make an **advance move**.', target:'That **ADEPTUS ASTARTES MOUNTED**/**SPEEDER** unit.', effect:'Your unit can change its **advance rolls** to a 6.', gist:'an ADEPTUS ASTARTES MOUNTED/SPEEDER unit making an Advance move can change its Advance rolls to a 6', gistOf:'0646acc6' },
+          { id:'hurtling-targets-stormlance-task-force', name:'Hurtling Targets', cp:1, phases:['shooting'], turn:'opp', needs:{ all:['Faction: Adeptus Astartes'], any:['Mounted','Speeder'] }, when:'Your opponent’s Shooting phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES MOUNTED**/**SPEEDER** unit.', target:'That **ADEPTUS ASTARTES MOUNTED**/**SPEEDER** unit.', effect:'Ranged attacks that target your unit have -1 to **hit rolls**.', gist:'ranged attacks against this MOUNTED/SPEEDER unit get −1 to Hit rolls', gistOf:'bbcb76ac' }
+        ]
+      },
+      // Ironclad Champions: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'ironclad-champions': {
+        name:'Ironclad Champions', dispositions:['Priority Assets'], dp:1,
+        rule:{ name:'Enduring Vengeance', needs:{ all:['Faction: Adeptus Astartes','Dreadnought'] }, text:'Friendly **ADEPTUS ASTARTES DREADNOUGHT** units can re-roll **hit rolls** of 1.', sumAtk:'ADEPTUS ASTARTES DREADNOUGHT units: re-roll Hit rolls of 1', sumAtkOf:'f056ee21' },
+        enhancements:[
+          { name:'Artificer Sarcophagus', pts:40, upgrade:true, text:'**DREADNOUGHT** unit only. Attacks that target this unit have -1 **D**.', sumDef:'−1 Damage to attacks on this unit', sumDefOf:'659664bd' },
+          { name:'Venerable Champion (Aura)', pts:30, upgrade:true, text:'**DREADNOUGHT** unit only. While a friendly **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit is within 6" of this unit, that unit’s attacks can re-roll **hit rolls** of 1.', sumAtk:'ADEPTUS ASTARTES INFANTRY/MOUNTED within 6" of the bearer: re-roll Hit rolls of 1', sumAtkOf:'cfd7bae4' }
+        ],
+        stratagems:[
+          { id:'adamantine-terror-ironclad-champions', name:'Adamantine Terror', cp:1, phases:['fight'], turn:'either', needs:{ all:['Dreadnought'] }, when:'Start of the Fight phase.', target:'One friendly **DREADNOUGHT** unit.', effect:'Each enemy unit **engaged** with your unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**.', gist:'start of the Fight phase: each enemy unit engaged with a DREADNOUGHT makes a Battle-shock roll at −1', gistOf:'55544c2e' },
+          { id:'mercy-is-weakness-ironclad-champions', name:'Mercy Is Weakness', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'your' }, needs:{ all:['Dreadnought'] }, when:'Your Shooting phase or the Fight phase, when a friendly **DREADNOUGHT** unit is **selected to attack**.', target:'That **DREADNOUGHT** unit.', effect:'Your unit’s attacks have:\n- **[lethal hits]**.\n- Or: **[Sustained Hits 1]**.', gist:'a DREADNOUGHT’s attacks gain [LETHAL HITS] or [SUSTAINED HITS 1] (pick one)', gistOf:'db8dd719' },
+          { id:'upstoppable-advance-ironclad-champions', name:'Upstoppable Advance', cp:1, phases:['movement','charge'], turn:'your', needs:{ all:['Dreadnought'] }, when:'Your Movement/Charge phase, when a friendly **DREADNOUGHT** unit is **selected to move** or **declares a charge**.', target:'That **DREADNOUGHT** unit.', effect:'Your unit has **MOBILE**.', gist:'a DREADNOUGHT selected to move or charge has MOBILE', gistOf:'ef912f4f' }
+        ]
+      },
+      // Gauntlet Task Force: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'gauntlet-task-force': {
+        name:'Gauntlet Task Force', dispositions:['Reconnaissance'], dp:1,
+        rule:{ name:'Combined Deployment', ph:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Astartes','Transport'] }, text:'In your Shooting phase, when a friendly **ADEPTUS ASTARTES TRANSPORT** unit has shot, you can select one enemy unit hit by those attacks. That enemy unit is **assailed** until the end of the turn:\n- While a unit is **assailed**, when an **ADEPTUS ASTARTES** unit that disembarked this turn targets that unit, those attacks have **[Sustained Hits 1]**.', sumAtk:'vs an assailed enemy unit (one hit by a friendly ADEPTUS ASTARTES TRANSPORT in your Shooting phase), if this unit disembarked this turn: [SUSTAINED HITS 1]', sumAtkOf:'62e14ff0' },
+        enhancements:[
+          { name:'Linebreaker Onslaught', pts:20, text:'**ADEPTUS ASTARTES INFANTRY** model only. If this unit disembarked this turn:\n- This unit can re-roll **charge rolls**.\n- Enemy units cannot target this unit with **snap shooting** attacks.', sumDef:'If this unit disembarked this turn: enemy units cannot target this unit with snap shooting attacks', sumDefOf:'25fe5d36' },
+          { name:'Damocles-class Uplink', pts:15, text:'**CAPTAIN** model only. In your Movement phase, if this unit is embarked within a **TRANSPORT** unit, you can select one friendly **ADEPTUS ASTARTES INFANTRY** unit within 6" of that **TRANSPORT** unit and select one **combat doctrine**. That combat doctrine is active for that **INFANTRY** unit.' }
+        ],
+        stratagems:[
+          { id:'aggressive-disembarkation-gauntlet-task-force-ultramarines', name:'Aggressive Disembarkation', cp:1, phases:['command','movement','shooting','charge','fight'], turn:'either', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Any phase, when a friendly **ADEPTUS ASTARTES** unit embarked within a **TRANSPORT** is **selected to move**.', target:'That **ADEPTUS ASTARTES** unit.', effect:'While making that move, each model in your unit can be set up within the **set-up distance** of that **TRANSPORT**.\nThis allows you to set up your unit within the **set-up distance** of your **TRANSPORT**, instead of wholly within that distance.', gist:'a unit disembarking from a TRANSPORT can set up each model within the set-up distance, not wholly within it', gistOf:'0fb94d90' },
+          { id:'duty-is-never-done-gauntlet-task-force', name:'Duty Is Never Done', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Adeptus Astartes','Infantry'] }, when:'End of the Fight phase.', target:'One friendly **unengaged ADEPTUS ASTARTES INFANTRY** unit that was **eligible to fight** this phase, is wholly within 6" of a friendly **TRANSPORT** unit, and is eligible to embark within that **TRANSPORT** unit.', effect:'Your unit embarks within that **TRANSPORT** unit.', gist:'end of the Fight phase: an unengaged ADEPTUS ASTARTES INFANTRY unit that was eligible to fight, wholly within 6" of a TRANSPORT it can embark in, embarks', gistOf:'4a402fbf' },
+          { id:'storm-and-secure-gauntlet-task-force', name:'Storm and Secure', cp:1, phases:['movement'], turn:'your', needs:{ all:['Faction: Adeptus Astartes','Transport'] }, when:'End of your Movement phase.', target:'One friendly **ADEPTUS ASTARTES TRANSPORT** unit that has an **ADEPTUS ASTARTES BATTLELINE** unit embarked within it.', effect:'Select one **objective** your unit is controlling. That **objective** is **secured**.', gist:'an ADEPTUS ASTARTES TRANSPORT with an ADEPTUS ASTARTES BATTLELINE unit embarked secures one objective it controls', gistOf:'cc1a4faf' }
+        ]
+      },
+      // Ironstorm Spearhead: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'ironstorm-spearhead': {
+        name:'Ironstorm Spearhead', dispositions:['Purge the Foe'], dp:1,
+        rule:{ name:'Ironstorm Auto-targeters', ph:['movement','shooting'], turn:'opp', turns:{ shooting:'your' }, needs:{ all:['Faction: Adeptus Astartes','Vehicle'], none:['Walker'] }, text:'Friendly **ADEPTUS ASTARTES VEHICLE** units’ (excluding **WALKER** units) ranged attacks can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**.', sumAtk:'ADEPTUS ASTARTES VEHICLE (not WALKER) ranged attacks: re-roll one Hit roll and one Wound roll', sumAtkOf:'4e768952' },
+        enhancements:[
+          { name:'Redoubtable Machine Spirit', pts:25, upgrade:true, text:'**ADEPTUS ASTARTES VEHICLE** unit only (excluding **DEDICATED TRANSPORT**/**FLY**/**WALKER** units). This unit:\n- Has 5+ **InSv**.\n- At the end of your Command phase, **heals** 1 wound.', sumDef:'5+ invulnerable save', sumDefOf:'b92b059a' },
+          { name:'Gunnery Honours', pts:15, upgrade:true, text:'**ADEPTUS ASTARTES VEHICLE** unit only (excluding **DEDICATED TRANSPORT**/**FLY**/**WALKER** units). This unit’s ranged attacks have **[Heavy]**.', sumAtk:'Ranged attacks gain [HEAVY]', sumAtkOf:'7c092084' }
+        ],
+        stratagems:[
+          { id:'layered-ceramite-ironstorm-spearhead', name:'Layered Ceramite', cp:1, phases:['command','movement','shooting','charge','fight'], turn:'either', needs:{ all:['Faction: Adeptus Astartes','Vehicle'] }, when:'Any phase, when a friendly **ADEPTUS ASTARTES VEHICLE** unit suffers a **mortal wound**.', target:'That **ADEPTUS ASTARTES VEHICLE** unit.', effect:'Your unit has **Feel No Pain 5+** against **mortal wounds**.', gist:'when an ADEPTUS ASTARTES VEHICLE suffers a mortal wound: Feel No Pain 5+ vs mortal wounds', gistOf:'3ecfffb3' },
+          { id:'might-of-the-machine-spirit-ironstorm-spearhead', name:'Might of the Machine Spirit', cp:1, phases:['command'], turn:'your', needs:{ all:['Faction: Adeptus Astartes','Vehicle'], none:['Dedicated Transport','Fly','Walker'] }, when:'Your Command phase.', target:'One friendly **ADEPTUS ASTARTES VEHICLE** unit (excluding **DEDICATED TRANSPORT**/**FLY**/**WALKER** units).', effect:'Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:\n- **M**.\n- **BS**.\n- **Hit rolls** and **wound rolls**.', gist:'an ADEPTUS ASTARTES VEHICLE (not DEDICATED TRANSPORT/FLY/WALKER) ignores modifiers to M, BS, Hit rolls and Wound rolls until your next Command phase', gistOf:'c64a36e5' },
+          { id:'headhunter-doctrine-ironstorm-spearhead', name:'Headhunter Doctrine', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Astartes','Vehicle'], none:['Dedicated Transport','Fly','Walker'] }, when:'Your Shooting phase, when a friendly **ADEPTUS ASTARTES VEHICLE** unit (excluding **DEDICATED TRANSPORT**/**FLY**/**WALKER** units) is **selected to shoot**.', target:'That **ADEPTUS ASTARTES VEHICLE** unit.', effect:'Your unit’s ranged attacks have **[Lethal Hits: Monster/Vehicle]**.', gist:'an ADEPTUS ASTARTES VEHICLE’s ranged attacks gain [LETHAL HITS: MONSTER/VEHICLE]', gistOf:'551857e3' }
+        ]
+      },
+      // Blade of Ultramar: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'blade-of-ultramar': {
+        name:'Blade of Ultramar', dispositions:['Priority Assets','Take and Hold'], dp:3,
+        rule:{ name:'Mastered Doctrines', text:'If your army includes a **MARNEUS CALGAR** unit, you can select the **assault doctrine**/**devastator doctrine**/**tactical doctrine** each one additional time per battle.\n**Restrictions:** Your army can include **ULTRAMARINES** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.' },
+        enhancements:[
+          { name:'Student of the Codex', pts:20, text:'**CAPTAIN** model only. The **tactical doctrine** is active for this unit in addition to any other **combat doctrine**.' },
+          { name:'Armour of Antoninus', pts:15, text:'**ADEPTUS ASTARTES** model only. This model has:\n- 2+ **Sv**.\n- **Feel No Pain 5+**.', sumDef:'This model: 2+ Sv; Feel No Pain 5+', sumDefOf:'eed55f77' },
+          { name:'Oath of Macragge', pts:20, text:'**ADEPTUS ASTARTES** model only. This model’s melee attacks have:\n- +1 **S** and **AP**.\n- Or: If the **assault doctrine** is active for this unit, +2 **S** and **AP**.', sumAtk:'This model: +1 S and +1 AP in melee (+2 S and +2 AP with the assault doctrine)', sumAtkOf:'1358fce0' },
+          { name:'Veteran of Behemoth', pts:20, text:'**ADEPTUS ASTARTES** model only. This unit’s ranged attacks have **[Sustained Hits 1]**.', sumAtk:'Ranged attacks gain [SUSTAINED HITS 1]', sumAtkOf:'a4c73c85' }
+        ],
+        stratagems:[
+          { id:'armour-of-contempt-blade-of-ultramar', name:'Armour of Contempt', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Attacks that target your unit have -1 **AP** until that enemy unit has attacked.', gist:'attacks against this unit get −1 AP', gistOf:'d40ab81e' },
+          { id:'exemplary-vigilance', name:'Exemplary Vigilance', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to shoot**.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Your unit’s ranged attacks have **[IGNORES COVER]**.', gist:'ranged attacks gain [IGNORES COVER]', gistOf:'b56e46ab' },
+          { id:'ultramarian-adaptivity', name:'Ultramarian Adaptivity', cp:1, phases:['command'], turn:'your', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your Command phase.', target:'One friendly **ADEPTUS ASTARTES** unit.', effect:'Select one **combat doctrine**. That **combat doctrine** is active for your unit until the start of your next Command phase.', gist:'one ADEPTUS ASTARTES unit gets one combat doctrine active until your next Command phase', gistOf:'a4399b58' },
+          { id:'courage-and-honour', name:'Courage and Honour!', cp:1, phases:['fight'], turn:'either', needs:{ all:['Faction: Adeptus Astartes'] }, when:'Fight phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to fight**.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Your unit’s melee attacks have **[Lance]**.', gist:'melee attacks gain [LANCE]', gistOf:'e30ea25c' },
+          { id:'practical-tactics', name:'Practical Tactics', cp:1, phases:['movement'], turn:'opp', needs:{ all:['Faction: Adeptus Astartes'], any:['Infantry','Mounted'] }, when:'Your opponent’s Movement phase, when an enemy unit ends a move within 8" of a friendly **unengaged ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.', target:'That **ADEPTUS ASTARTES INFANTRY**/**MOUNTED** unit.', effect:'Your unit can make a **normal move** of up to D3+3".', gist:'an enemy unit ends a move within 8": a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3"', gistOf:'ecf012f6' },
+          { id:'tactical-foresight', name:'Tactical Foresight', cp:1, phases:['shooting','fight'], turn:'either', turns:{ shooting:'opp' }, needs:{ all:['Faction: Adeptus Astartes'] }, when:'Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly **ADEPTUS ASTARTES** unit.', target:'That **ADEPTUS ASTARTES** unit.', effect:'Attacks that target your unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', gist:'attacks against this unit with S greater than its T get −1 to Wound rolls', gistOf:'b077bdf2' }
+        ]
+      },
+      // Deathwatch Support: Wahapedia (the codex), from the catalogue (verify/from-waha.js ultramarines); its gists and summaries from the hand file catalog-ultramarines.json (aiRead)
+      'deathwatch-support': {
+        name:'Deathwatch Support', dispositions:['Disruption'], dp:1,
+        rule:{ name:'Mission Tactics', ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' }, needs:{ all:['Kill Team'] }, text:'Friendly **KILL TEAM** units with this ability have the following abilities:\n**Furor Tactics**\nIf the **devastator doctrine** is active for your unit, your unit’s attacks have **[SUSTAINED HITS 1]**.\n**Malleus Tactics**\nIf the **tactical doctrine** is active for your unit, your unit’s attacks have **[LETHAL HITS]**.\n**Purgatus Tactics**\nIf the **assault doctrine** is active for your unit, your unit’s attacks that target an enemy unit within 9" of this unit have **[PRECISION]**.\nDEATHWATCH ALLIES\nYou can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.\nWhen mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**. In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.\nThis is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.', sumAtk:'Furor Tactics ⇒ If the devastator doctrine is active: [SUSTAINED HITS 1]\nMalleus Tactics ⇒ If the tactical doctrine is active: [LETHAL HITS]\nPurgatus Tactics ⇒ If the assault doctrine is active, vs enemy units within 9" of this unit: [PRECISION]', sumAtkOf:'0027c777' },
+        enhancements:[
+          { name:'Beacon Angelis', pts:25, text:'**ADEPTUS ASTARTES** model only. If this unit is a **KILL TEAM** unit, this unit has:\n- **Deep Strike**.\n- When you target this unit with the **Rapid Ingress Stratagem**, that use is -1CP.' }
+        ],
+        stratagems:[
+          { id:'kraken-rounds-deathwatch-support', name:'Kraken Rounds', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Kill Team'] }, when:'Your Shooting phase when a **KILL TEAM** unit is **selected to shoot**.', target:'That **KILL TEAM** unit.', effect:'Your unit’s ranged attacks have:\n- Have +6" **R**.\n- Have +1 **S**.', gist:'a KILL TEAM unit’s ranged attacks get +6" range and +1 S', gistOf:'0ec4f7bb' },
+          { id:'dragonfire-rounds-deathwatch-support', name:'Dragonfire Rounds', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Kill Team'] }, when:'Your Shooting phase when a **KILL TEAM** unit is **selected to shoot**.', target:'That **KILL TEAM** unit.', effect:'Your unit’s ranged attacks:\n- Can re-roll **wound rolls** of 1.\n- Have **[IGNORES COVER]**.', gist:'a KILL TEAM unit’s ranged attacks re-roll Wound rolls of 1 and gain [IGNORES COVER]', gistOf:'a2eb55d2' },
+          { id:'hellfire-rounds-deathwatch-support', name:'Hellfire Rounds', cp:1, phases:['shooting'], turn:'your', needs:{ all:['Kill Team'] }, when:'Your Shooting phase when a **KILL TEAM** unit is **selected to shoot**.', target:'That **KILL TEAM** unit.', effect:'Your unit’s ranged attacks (excluding **[DEVASTATING WOUNDS]** attacks) have **[ANTI-non-VEHICLE 4+]**.', gist:'a KILL TEAM unit’s ranged attacks (not [DEVASTATING WOUNDS]) gain [ANTI-non-VEHICLE 4+]', gistOf:'be854996' },
+          { id:'blackstar-extraction-deathwatch-support', name:'Blackstar Extraction', cp:1, phases:['fight'], turn:'opp', needs:{ all:['Kill Team'] }, when:'End of your opponent’s Fight phase.', target:'One friendly **unengaged KILL TEAM** unit.', effect:'Place your unit in **strategic reserves**.', gist:'an unengaged KILL TEAM unit is placed in Strategic Reserves', gistOf:'22f956b5' }
+        ]
+      }
+    }
   }
 };
 
@@ -12623,7 +12888,7 @@ const DATASHEETS = {
     { name:'The Lion Helm', text:'This unit has 4+ **InSv**.', sumDef:'4+ invulnerable save', sumDefOf:'d0aab50a' },
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS' }
   ],
-  rules:['Leader','Combat Doctrines','Transhuman Strategist','Rapid Fire','Devastating Wounds','Anti'],
+  rules:['Leader','Combat Doctrines','Transhuman Strategist','Rapid Fire','Devastating Wounds','Anti','Sustained Hits'],
   kw:['Infantry','Character','Chapter Master','Epic Hero','Explosives','Deathwing','Imperium','Tacticus','Azrael','Faction: Adeptus Astartes','Faction: Dark Angels'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:150 }] }] },
   composition:[
@@ -12734,7 +12999,7 @@ const DATASHEETS = {
     { name:'Tactical Instinct', text:'This unit’s attacks have **[SUSTAINED HITS 1]**.', sumAtk:'[SUSTAINED HITS 1]', sumAtkOf:'87dcfda7' },
     { name:'Leader', text:'This model can be attached to the following units: DEATHWATCH VETERANS, DECIMUS KILL TEAM, FORTIS KILL TEAM' }
   ],
-  rules:['Feel No Pain 6+','Leader','Combat Doctrines','Transhuman Strategist','Torrent','Ignores Cover','Devastating Wounds','Anti'],
+  rules:['Feel No Pain 6+','Leader','Combat Doctrines','Transhuman Strategist','Torrent','Ignores Cover','Devastating Wounds','Anti','Sustained Hits'],
   kw:['Infantry','Captain','Character','Epic Hero','Kill Team','Explosives','Imperium','Watch Captain Artemis','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
@@ -12907,7 +13172,7 @@ const DATASHEETS = {
     { name:'Vivispectral Analysis Targeting', text:'This unit’s attacks have **[LETHAL HITS: non-VEHICLE]**.', sumAtk:'[LETHAL HITS: non-VEHICLE]', sumAtkOf:'c9efce51' },
     { name:'Support', text:'This model can be attached to the following units: AGGRESSOR SQUAD, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD' }
   ],
-  rules:['Support','Combat Doctrines','Close-quarters'],
+  rules:['Support','Combat Doctrines','Close-quarters','Lethal Hits'],
   kw:['Infantry','Apothecary','Character','Gravis','Imperium','Apothecary Biologis','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:60 }] }] },
   composition:[
@@ -13119,7 +13384,7 @@ const DATASHEETS = {
     { name:'Spiritual Leader', tag:'Once per battle round, per unit', text:'At the start of any phase, you can select one friendly **battle-shocked ADEPTUS ASTARTES** unit within 6" of this model. That unit is no longer **battle-shocked**.' },
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS, VANGUARD VETERAN SQUAD' }
   ],
-  rules:['Leader','Combat Doctrines','Close-quarters','Cleave'],
+  rules:['Leader','Combat Doctrines','Close-quarters','Cleave','Lance'],
   kw:['Infantry','Character','Explosives','Imperium','Tacticus','Chaplain','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:60 }] }] },
   composition:[
@@ -13147,7 +13412,7 @@ const DATASHEETS = {
     { name:'Relic Shield', text:'This model has +1 **W**.', sumSt:'+1 W', sumStOf:'09ab09df' },
     { name:'Leader', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, DEATHWING KNIGHTS, DEATHWING TERMINATOR SQUAD' }
   ],
-  rules:['Deep Strike','Leader','Combat Doctrines','Rapid Fire','Cleave'],
+  rules:['Deep Strike','Leader','Combat Doctrines','Rapid Fire','Cleave','Lance'],
   kw:['Infantry','Chaplain','Character','Imperium','Terminator','Deathwing','Chaplain in Terminator Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
@@ -13174,7 +13439,7 @@ const DATASHEETS = {
     { name:'Exhortation of Rage', text:'While this unit is at or **below half-strength**, this unit’s melee attacks can re-roll **wound rolls**.', sumAtk:'If this unit is at or Below Half-strength: re-roll Wound rolls in melee', sumAtkOf:'bb7490f4' },
     { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSORS WITH JUMP PACKS, VANGUARD VETERAN SQUAD WITH JUMP PACKS' }
   ],
-  rules:['Deep Strike','Leader','Combat Doctrines','Close-quarters','Cleave'],
+  rules:['Deep Strike','Leader','Combat Doctrines','Close-quarters','Cleave','Lance'],
   kw:['Infantry','Chaplain','Character','Explosives','Fly','Imperium','Jump Pack','Tacticus','Chaplain with Jump Pack','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
   composition:[
@@ -13406,7 +13671,7 @@ const DATASHEETS = {
     { name:'Storm Shield', text:'This model has a 4+ **InSv**.', sumDef:'This model: 4+ invulnerable save', sumDefOf:'a1b10cce' },
     { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, INNER CIRCLE COMPANIONS' }
   ],
-  rules:['Support','Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous'],
+  rules:['Support','Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous','Lethal Hits'],
   kw:['Infantry','Character','Explosives','Imperium','Tacticus','Lieutenant','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:50 }] }] },
   composition:[
@@ -13434,7 +13699,7 @@ const DATASHEETS = {
     { name:'Tactical Precision', text:'This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.', sumAtk:'[LETHAL HITS: non-MONSTER/VEHICLE]', sumAtkOf:'edbd6bc3' },
     { name:'Support', text:'This model can be attached to the following units: ELIMINATOR SQUAD, INCURSOR SQUAD, INFILTRATOR SQUAD, REIVER SQUAD' }
   ],
-  rules:['Deep Strike','Infiltrators','Scouts 6"','Support','Combat Doctrines','Precision','Close-quarters','Sustained Hits'],
+  rules:['Deep Strike','Infiltrators','Scouts 6"','Support','Combat Doctrines','Precision','Close-quarters','Sustained Hits','Lethal Hits'],
   kw:['Infantry','Character','Explosives','Imperium','Phobos','Smoke','Lieutenant in Phobos Armour','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:40 }] }] },
   composition:[
@@ -13517,7 +13782,7 @@ const DATASHEETS = {
     { name:'Purgatus Quarry', text:'At the start of the first battle round, select up to one enemy unit to be this unit’s **hunted**:\n- This unit’s attacks that target this unit’s **hunted** unit can re-roll **wound rolls** of 1.\n- Each time this unit’s **hunted** is **destroyed**, select up to one enemy unit to be this unit’s **hunted**.', sumAtk:'vs this unit’s hunted (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1', sumAtkOf:'5b8adfd6', sumOv:'Start of the first battle round: pick up to one enemy unit as this unit’s hunted (a new one when it is destroyed); re-roll Wound rolls of 1 vs it', sumOvOf:'5b8adfd6' },
     { name:'Leader', text:'This model can be attached to the following units: DEATHWATCH VETERANS, DECIMUS KILL TEAM, FORTIS KILL TEAM' }
   ],
-  rules:['Leader','Transhuman Strategist','Combat Doctrines','Lance'],
+  rules:['Leader','Transhuman Strategist','Combat Doctrines','Lance','Assault'],
   kw:['Infantry','Captain','Character','Kill Team','Explosives','Imperium','Watch Master','Faction: Adeptus Astartes','Faction: Deathwatch'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:105 }] }] },
   composition:[
@@ -13566,7 +13831,7 @@ const DATASHEETS = {
   ],
   ranged:[
     { name:'Absolvor Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] },
-    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','RAPID FIRE 2'] }
+    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','ASSAULT','RAPID FIRE 2'] }
   ],
   melee:[
     { name:'Crozius Arcanum', range:'Melee', A:'5', WS:'2+', S:'6', AP:'-1', D:'2', kw:['CLEAVE 1'] }
@@ -13576,7 +13841,7 @@ const DATASHEETS = {
     { name:'Catechism of Fire', text:'In your Shooting phase, when this unit is **selected to shoot**, you can select one **visible** enemy unit. This unit’s ranged attacks that target that unit have **[DEVASTATING WOUNDS]**.', sumAtk:'Pick a visible enemy unit when this unit is selected to shoot: [DEVASTATING WOUNDS] vs it', sumAtkOf:'e7212f68' },
     { name:'Leader', text:'This model can be attached to the following units: OUTRIDER SQUAD, RAVENWING BLACK KNIGHTS' }
   ],
-  rules:['Leader','Combat Doctrines','Close-quarters','Twin-linked','Rapid Fire','Cleave'],
+  rules:['Leader','Combat Doctrines','Close-quarters','Twin-linked','Rapid Fire','Cleave','Assault','Lance'],
   kw:['Mounted','Chaplain','Character','Explosives','Imperium','Ravenwing','Chaplain on Bike','Faction: Adeptus Astartes'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:85 }] },{ from:3, to:null, models:[{ models:1, pts:95 }] }] },
   composition:[
@@ -13919,7 +14184,7 @@ const DATASHEETS = {
     { name:'Aggressor', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
   ],
   ranged:[
-    { name:'Auto Boltstorm Gauntlets', range:'18"', A:'3', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS','TWIN-LINKED'] },
+    { name:'Auto Boltstorm Gauntlets', range:'18"', A:'3', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED'] },
     { name:'Close Quarters', group:'Flamestorm Gauntlets', range:'12"', A:'3', BS:'–', S:'4', AP:'-1', D:'1', kw:['CLOSE-QUARTERS','TORRENT','TWIN-LINKED'] },
     { name:'Ranged', group:'Flamestorm Gauntlets', range:'12"', A:'3', BS:'–', S:'4', AP:'-1', D:'1', kw:['TWIN-LINKED','TORRENT','BLAST 2'] },
     { name:'Fragstorm Grenade Launcher', range:'18"', A:'3', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 1'] }
@@ -14867,7 +15132,7 @@ const DATASHEETS = {
     { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
     { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
     { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] },
-    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'2+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','ASSAULT','RAPID FIRE 2'] }
+    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','ASSAULT','RAPID FIRE 2'] }
   ],
   melee:[
     { name:'Chainsword', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
@@ -15122,7 +15387,7 @@ const DATASHEETS = {
   ranged:[
     { name:'Hunter-killer Missile', range:'48"', A:'1', BS:'2+', S:'14', AP:'-3', D:'D3+3', kw:['ONE SHOT'] },
     { name:'Hurricane Bolter', range:'24"', A:'6', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','RAPID FIRE 6'] },
-    { name:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+3', kw:['MELTA 3'] },
+    { name:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] },
     { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] },
     { name:'Twin Assault Cannon', range:'24"', A:'6', BS:'3+', S:'6', AP:'-2', D:'1', kw:['SUSTAINED HITS 1','TWIN-LINKED'] }
   ],
@@ -17097,7 +17362,7 @@ const DATASHEETS = {
     { name:'Supreme Kunnin’', tag:'Once per phase, per army', text:'In your opponent’s Movement phase, when an enemy unit ends a move within 8" of this unit, if this unit is **unengaged**, this unit can:\n- Make a **normal move** of up to D6".\n- Or: If this unit is **riled up**, make a **normal move** of up to 5".' },
     { name:'Leader', text:'This model can be attached to the following units: MEGANOBZ' }
   ],
-  rules:['Deep Strike','Leader','Da Boss','Waaagh!','Hazardous','Lethal Hits','Rapid Fire','Blast','Torrent','Cleave','Extra Attacks','Twin-linked'],
+  rules:['Deep Strike','Leader','Da Boss','Waaagh!','Hazardous','Lethal Hits','Rapid Fire','Blast','Torrent','Cleave','Extra Attacks','Twin-linked','Ignores Cover'],
   kw:['Infantry','Character','Epic Hero','Mega Armour','Warboss','Nazdreg','Faction: Orks'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:175 }] }] },
   composition:[
@@ -17265,7 +17530,7 @@ const DATASHEETS = {
     { name:'Shokk-boosta', text:'In your Movement phase, when this unit is selected to make an **advance move**, you can use this ability. If you do:\n- This unit can change that **advance roll** to a 6.\n- This unit can move through all types of model.\n- When this unit ends that **advance move**, make a **hazard roll** for each model in this unit.' },
     { name:'Leader', text:'This model can be attached to the following units: BOYZ, BREAKA BOYZ, FLASH GITZ, LOOTAS, MEK GUNZ, NOBZ, TANKBUSTAS' }
   ],
-  rules:['Leader','Waaagh!','Hazardous','Anti'],
+  rules:['Leader','Waaagh!','Hazardous','Anti','Ignores Cover'],
   kw:['Infantry','Character','Explosives','Big Mek','Faction: Orks'],
   points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:100 }] },{ from:3, to:null, models:[{ models:1, pts:115 }] }] },
   composition:[
@@ -17300,7 +17565,7 @@ const DATASHEETS = {
     { name:'Kustom Force Field', text:'This unit has 4+ **InSv** against ranged attacks.', sumDef:'4+ invulnerable save against ranged attacks', sumDefOf:'e9dead84' },
     { name:'Leader', text:'This model can be attached to the following units: MEGANOBZ, MEK GUNZ' }
   ],
-  rules:['Leader','Waaagh!','Lethal Hits','Rapid Fire','Blast','Torrent','Hazardous','Close-quarters'],
+  rules:['Leader','Waaagh!','Lethal Hits','Rapid Fire','Blast','Torrent','Hazardous','Close-quarters','Ignores Cover'],
   kw:['Infantry','Big Mek','Character','Explosives','Mega Armour','Big Mek in Mega Armour','Faction: Orks'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 }] }] },
   composition:[
@@ -17327,7 +17592,7 @@ const DATASHEETS = {
     { name:'Support Shokka', text:'While this model is within 3" of a friendly **ORKS INFANTRY** unit (excluding **BIG MEK WITH SHOKK ATTACK GUN** units), this model has **Lone Operative**.', sumDef:'While this model is within 3" of a friendly ORKS INFANTRY unit (not BIG MEK WITH SHOKK ATTACK GUN): this model has Lone Operative', sumDefOf:'bd31f0b0' },
     { name:'Leader', text:'This model can be attached to the following units: BOYZ, LOOTAS, MEK GUNZ, NOBZ, TANKBUSTAS' }
   ],
-  rules:['Leader','Waaagh!','Blast','Heavy'],
+  rules:['Leader','Waaagh!','Blast','Heavy','Ignores Cover'],
   kw:['Infantry','Big Mek','Character','Explosives','Big Mek with Shokk Attack Gun','Faction: Orks'],
   points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:110 }] },{ from:2, to:null, models:[{ models:1, pts:125 }] }] },
   composition:[
@@ -17433,7 +17698,7 @@ const DATASHEETS = {
     { name:'Clever Know-wotz', text:'In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ORKS VEHICLE** model (excluding **AIRCRAFT/TITANIC** models) within 3" of this model:\n- That **VEHICLE** model **heals** D3 wounds.\n- That **VEHICLE** model’s attacks have +1 to **hit rolls** until the start of your next Movement phase.', sumAtk:'If picked by the Mek in your Movement phase (one ORKS VEHICLE model within 3", not AIRCRAFT/TITANIC): +1 to Hit rolls', sumAtkOf:'e560cd58' },
     { name:'Support', text:'This model can be attached to the following units: BOYZ, FLASH GITZ, LOOTAS, MEK GUNZ, NOBZ, TANKBUSTAS' }
   ],
-  rules:['Support','Waaagh!','Close-quarters','Hazardous'],
+  rules:['Support','Waaagh!','Close-quarters','Hazardous','Ignores Cover'],
   kw:['Infantry','Character','Explosives','Mek','Faction: Orks'],
   points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:65 }] }] },
   composition:[
@@ -19642,6 +19907,2814 @@ const DATASHEETS = {
     { on:'Mutalith Vortex Beast', choices:[{ name:'Warp vortex' },{ name:'Betentacled maw' },{ name:'Mutalith claws' }] }
   ],
   loadout:{ lines:[{ model:'Mutalith Vortex Beast', names:['Mutalith Vortex Beast'], default:['Warp vortex','Betentacled maw','Mutalith claws'] }], swaps:[], adds:[] }
+},
+'ultramarines/captain-titus':{
+  name:'Captain Titus', faction:'ultramarines', role:'Epic Hero',
+  stats:[
+    { name:'Captain Titus', M:'6"', T:'5', Sv:'3+', W:'6', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'2+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Master-crafted Bolter', range:'24"', A:'2', BS:'2+', S:'5', AP:'-1', D:'2', kw:['ASSAULT','RAPID FIRE 1','HEAVY'] }
+  ],
+  melee:[
+    { name:'Master-crafted Chainsword', range:'Melee', A:'8', WS:'2+', S:'5', AP:'-1', D:'2', kw:['ANTI-non-MONSTER/VEHICLE 2+'] }
+  ],
+  abilities:[
+    { name:'Press the Attack', text:'This unit’s melee attacks have:\n- **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.\n- Or: If the **assault doctrine** is active for this unit, **[SUSTAINED HITS 1]**.', sumAtk:'Melee attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] ([SUSTAINED HITS 1] with the assault doctrine)', sumAtkOf:'5f002fae' },
+    { name:'Righteous Fury', tag:'Once per battle, per army', text:'In the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 **S**, and when this unit has fought:\n- This model **heals** D3 wounds.\n- Or: If this model **destroyed** an enemy model this phase, this model **heals** 2D3 wounds.', sumAtk:'Once per battle (per army), if used in the Fight phase: +1 S in melee', sumAtkOf:'d30cd4f3', sumOv:'Once per battle (per army), in the Fight phase: +1 S in melee; when this unit has fought, this model heals D3 wounds (2D3 if it destroyed an enemy model this phase)', sumOvOf:'d30cd4f3' },
+    { name:'Honour of Ultramar', text:'In the fight phase, when this model is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6:\n- On a 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.', sumDef:'In the Fight phase, if this unit has not been selected to fight: when this model is destroyed, it stays on a 2+ until this unit has fought or the phase ends', sumDefOf:'85c2c452' },
+    { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD' }
+  ],
+  rules:['Feel No Pain 5+','Leader','Transhuman Strategist','Combat Doctrines','Close-quarters','Assault','Rapid Fire','Heavy','Anti','Sustained Hits'],
+  kw:['Infantry','Captain','Character','Epic Hero','Explosives','Imperium','Tacticus','Captain Titus','Faction: Adeptus Astartes','Faction: Ultramarines'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:115 }] }] },
+  composition:[
+    { model:'Captain Titus', min:1, max:1 }
+  ],
+  options:[
+    { on:'Captain Titus', choices:[{ name:'Bolt Pistol' },{ name:'Master-crafted Bolter' },{ name:'Master-crafted Chainsword' }] }
+  ],
+  loadout:{ lines:[{ model:'Captain Titus', names:['Captain Titus'], default:['Bolt Pistol','Master-crafted Bolter','Master-crafted Chainsword'] }], swaps:[], adds:[] }
+},
+'ultramarines/cato-sicarius':{
+  name:'Cato Sicarius', faction:'ultramarines', role:'Epic Hero',
+  stats:[
+    { name:'Cato Sicarius', M:'6"', T:'5', Sv:'2+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Artisan Plasma Pistol', range:'12"', A:'1', BS:'2+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Strike', group:'Talassarian Tempest Blade', range:'Melee', A:'5', WS:'2+', S:'6', AP:'-3', D:'3', kw:['DEVASTATING WOUNDS'] },
+    { name:'Coup de Grace', group:'Talassarian Tempest Blade', range:'Melee', A:'7', WS:'2+', S:'6', AP:'-2', D:'2', kw:['PRECISION'] },
+    { name:'Sweep', group:'Talassarian Tempest Blade', range:'Melee', A:'9', WS:'2+', S:'5', AP:'-2', D:'1', kw:['SUSTAINED HITS 1: INFANTRY'] }
+  ],
+  abilities:[
+    { name:'Captain of the Honour Guard', text:'If your army includes a **MARNEUS CALGAR** unit, replace this unit’s **Leader** ability with the **Support** ability (this unit can still be **attached** to the same units).' },
+    { name:'Knight Champion of Macragge', tag:'Once per phase, per army', text:'In your opponent’s Movement phase, when an enemy unit ends a move within 8" of this unit, if this unit is **unengaged**, this unit can make a **normal move** of up to 6".' },
+    { name:'Honour or Death', text:'When you target this unit with the **Heroic Intervention stratagem**, that use is -1 CP.' },
+    { name:'Leader', text:'This model can be attached to the following units: VICTRIX HONOUR GUARD' }
+  ],
+  rules:['Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Devastating Wounds','Precision','Sustained Hits'],
+  kw:['Infantry','Character','Epic Hero','Explosives','Imperium','Tacticus','Cato Sicarius','Faction: Adeptus Astartes','Faction: Ultramarines'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:115 }] }] },
+  composition:[
+    { model:'Cato Sicarius', min:1, max:1 }
+  ],
+  options:[
+    { on:'Cato Sicarius', choices:[{ name:'Artisan Plasma Pistol' },{ name:'Talassarian Tempest Blade' }] }
+  ],
+  loadout:{ lines:[{ model:'Cato Sicarius', names:['Cato Sicarius'], default:['Artisan Plasma Pistol','Talassarian Tempest Blade'] }], swaps:[], adds:[] }
+},
+'ultramarines/chief-librarian-tigurius':{
+  name:'Chief Librarian Tigurius', faction:'ultramarines', role:'Epic Hero',
+  stats:[
+    { name:'Chief Librarian Tigurius', M:'6"', T:'5', Sv:'3+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'2+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Storm of the Emperor’s Wrath', range:'18"', A:'D3+6', BS:'2+', S:'6', AP:'-2', D:'2', kw:['PSYCHIC','BLAST 1'] }
+  ],
+  melee:[
+    { name:'Rod of Tigurius', range:'Melee', A:'5', WS:'2+', S:'7', AP:'-2', D:'2', kw:['PSYCHIC'] }
+  ],
+  abilities:[
+    { name:'Prescience', tag:'psychic level 2', text:'In your Movement phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit has +1 **Sv** until the start of your next turn.', sumSt:'In your Movement phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): +1 Sv until the start of your next turn', sumStOf:'ccec1a29' },
+    { name:'Telepathic Assault', tag:'psychic level 1', text:'In your Shooting phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- Select one **visible** enemy unit within 24" of this unit. That enemy unit suffers 2D3 **mortal wounds**.' },
+    { name:'Chief Librarian', tag:'psyker level 3', text:'This model has the **psychic abilities** listed in the Psychic Abilities section.' },
+    { name:'Hood of Hellfire', tag:'Psychic', text:'This unit has **Feel No Pain 4+** against **psychic attacks** and **mortal wounds**.', sumDef:'Feel No Pain 4+ vs Psychic Attacks and mortal wounds', sumDefOf:'1b0ee2b0' },
+    { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, DESOLATION SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD' }
+  ],
+  rules:['Leader','Combat Doctrines','Librarius','Transhuman Strategist','Close-quarters','Psychic','Blast'],
+  kw:['Infantry','Character','Epic Hero','Explosives','Imperium','Psyker','Tacticus','Chief Librarian Tigurius','Faction: Adeptus Astartes','Faction: Ultramarines'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:115 }] }] },
+  composition:[
+    { model:'Chief Librarian Tigurius', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chief Librarian Tigurius', choices:[{ name:'Bolt Pistol' },{ name:'Rod of Tigurius' },{ name:'Storm of the Emperor’s Wrath' }] }
+  ],
+  loadout:{ lines:[{ model:'Chief Librarian Tigurius', names:['Chief Librarian Tigurius'], default:['Bolt Pistol','Rod of Tigurius','Storm of the Emperor’s Wrath'] }], swaps:[], adds:[] }
+},
+'ultramarines/kaius-konorius':{
+  name:'Kaius Konorius', faction:'ultramarines', role:'Epic Hero',
+  stats:[
+    { name:'Kaius Konorius', M:'6"', T:'5', Sv:'2+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'2+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Strike', group:'Severance and Rebuke', range:'Melee', A:'5', WS:'2+', S:'10', AP:'-3', D:'3', kw:['PRECISION'] },
+    { name:'Sweep', group:'Severance and Rebuke', range:'Melee', A:'6', WS:'2+', S:'6', AP:'-3', D:'2', kw:['CLEAVE 2'] }
+  ],
+  abilities:[
+    { name:'Veteran Bodyguard', text:'While this model is **attached** to a unit, other **CHARACTER** models in this unit have **Feel No Pain 4+**.', sumDef:'While attached: other CHARACTER models in this unit have Feel No Pain 4+', sumDefOf:'753eb7c2' },
+    { name:'Calgar’s Champion', text:'This model’s attacks that target a **CHARACTER** unit can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.', sumAtk:'This model vs CHARACTER units: re-roll Hit rolls of 1 and Wound rolls of 1', sumAtkOf:'637842db' },
+    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, STERNGUARD VETERAN SQUAD, VICTRIX HONOUR GUARD, VANGUARD VETERAN SQUAD' }
+  ],
+  rules:['Support','Combat Doctrines','Close-quarters','Precision','Cleave'],
+  kw:['Infantry','Character','Epic Hero','Imperium','Explosives','Tacticus','Kaius Konorius','Faction: Adeptus Astartes','Faction: Ultramarines'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:100 }] }] },
+  composition:[
+    { model:'Kaius Konorius', min:1, max:1 }
+  ],
+  options:[
+    { on:'Kaius Konorius', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Severance and Rebuke' }] }
+  ],
+  loadout:{ lines:[{ model:'Kaius Konorius', names:['Kaius Konorius'], default:['Heavy Bolt Pistol','Severance and Rebuke'] }], swaps:[], adds:[] }
+},
+'ultramarines/marneus-calgar':{
+  name:'Marneus Calgar', faction:'ultramarines', role:'Epic Hero',
+  stats:[
+    { name:'Marneus Calgar', M:'6"', T:'6', Sv:'2+', W:'6', Ld:'6+', OC:'1', InSv:'4+', base:'50mm' }
+  ],
+  ranged:[
+    { name:'Gauntlets of Ultramar', range:'18"', A:'4', BS:'2+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS','TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Gauntlets of Ultramar', range:'Melee', A:'6', WS:'2+', S:'10', AP:'-3', D:'3', kw:['TWIN-LINKED'], group:'Gauntlets of Ultramar' },
+    { name:'Gauntlets of Ultramar (Overhead Smash)', group:'Gauntlets of Ultramar', range:'Melee', A:'1', WS:'2+', S:'14', AP:'-3', D:'D3+3', kw:['EXTRA ATTACKS','TWIN-LINKED'] }
+  ],
+  abilities:[
+    { name:'Codex Adept', text:'The **assault doctrine**, **devastator doctrine** and **tactical doctrine** are active for this unit.' },
+    { name:'Master Tactician', text:'In your Movement phase, you can select one **visible** friendly **ADEPTUS ASTARTES** unit within 9" of this model, and select one **combat doctrine**. That **combat doctrine** is active for that unit until the start of your next Command phase.' },
+    { name:'Thunderhawk Insertion', text:'In the Declare Battle Formations step, you can select one friendly **GRAVIS/PHOBOS/TACTICUS** unit. That unit has **Deep Strike**.', sumOv:'At Declare Battle Formations: one friendly GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike', sumOvOf:'8ccb73ba' },
+    { name:'Leader', text:'This model can be attached to the following units: AGGRESSOR SQUAD, ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, VICTRIX HONOUR GUARD, VANGUARD VETERAN SQUAD' }
+  ],
+  rules:['Deep Strike','Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Twin-linked','Extra Attacks'],
+  kw:['Infantry','Chapter Master','Character','Epic Hero','Imperium','Terminator','Marneus Calgar','Faction: Adeptus Astartes','Faction: Ultramarines'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:200 }] }] },
+  composition:[
+    { model:'Marneus Calgar', min:1, max:1 }
+  ],
+  options:[
+    { on:'Marneus Calgar', choices:[{ name:'Gauntlets of Ultramar' }] }
+  ],
+  loadout:{ lines:[{ model:'Marneus Calgar', names:['Marneus Calgar'], default:['Gauntlets of Ultramar'] }], swaps:[], adds:[] }
+},
+'ultramarines/victrix-honour-guard':{
+  name:'Victrix Honour Guard', faction:'ultramarines', role:'Epic Hero',
+  stats:[
+    { name:'Chapter Ancient', M:'6"', T:'5', Sv:'2+', W:'3', Ld:'6+', OC:'2', InSv:'–', base:'40mm' },
+    { name:'Chapter Champion', M:'6"', T:'5', Sv:'2+', W:'3', Ld:'6+', OC:'2', InSv:'–', base:'40mm' },
+    { name:'Victrix Honour Guard', M:'6"', T:'5', Sv:'2+', W:'3', Ld:'6+', OC:'2', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Master-crafted Bolt Carbine', range:'24"', A:'2', BS:'2+', S:'5', AP:'-1', D:'2', kw:['RAPID FIRE 1','ASSAULT'] }
+  ],
+  melee:[
+    { name:'Blades of Honour', range:'Melee', A:'6', WS:'2+', S:'6', AP:'-2', D:'2', kw:['TWIN-LINKED','PRECISION'] },
+    { name:'Master-crafted Power Weapon', range:'Melee', A:'5', WS:'2+', S:'5', AP:'-2', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Glory of Ultramar', text:'In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was **destroyed** by those attacks, this unit can make a **surge move** of up to D6".' },
+    { name:'Honour Guard of Macragge', text:'Attacks that target this unit have -1 to **wound rolls**.', sumDef:'−1 to Wound rolls vs attacks on this unit', sumDefOf:'f413a004' },
+    { name:'Banner of Macragge', text:'- At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.\n- (Once per battle, per army) When this unit is **selected to fight**, you can use this ability. If you do, this unit’s melee attacks have +1 **A** and **S**.', sumAtk:'Once per battle (per army), if used, when this unit is selected to fight: +1 A and +1 S in melee', sumAtkOf:'e8b09060', sumOv:'Once per battle (per army), when this unit is selected to fight: +1 A and +1 S in melee', sumOvOf:'e8b09060' }
+  ],
+  rules:['Combat Doctrines','Rapid Fire','Assault','Twin-linked','Precision'],
+  kw:['Infantry','Imperium','Tacticus','Ancient','Epic Hero','Champion','Victrix Honour Guard','Faction: Adeptus Astartes','Faction: Ultramarines'],
+  kwOnly:{ Ancient:'Chapter Ancient', 'Epic Hero':'Chapter Ancient and Chapter Champion', Champion:'Chapter Champion' },
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:120 },{ models:6, pts:250 }] },{ from:3, to:null, models:[{ models:3, pts:150 },{ models:6, pts:280 }] }], wargear:[{ name:'Banner of Macragge', pts:15 }] },
+  composition:[
+    { model:'Chapter Ancient', min:0, max:1 },
+    { model:'Chapter Champion', min:0, max:1 },
+    { model:'Victrix Honour Guard', min:1, max:6 }
+  ],
+  options:[
+    { on:'Chapter Ancient', choices:[{ name:'Master-crafted Bolt Carbine' },{ name:'Master-crafted Power Weapon' },{ name:'Banner of Macragge' }] },
+    { on:'Chapter Champion', choices:[{ name:'Blades of Honour' }] },
+    { on:'Victrix Honour Guard', choices:[{ name:'Master-crafted Bolt Carbine' },{ name:'Master-crafted Power Weapon' }] }
+  ],
+  loadout:{ lines:[{ model:'Chapter Ancient', names:['Chapter Ancient'], default:['Master-crafted Bolt Carbine','Master-crafted Power Weapon'], wargear:['Banner of Macragge'] },{ model:'Chapter Champion', names:['Chapter Champion'], default:['Blades of Honour'] },{ model:'Victrix Honour Guard', names:['Victrix Honour Guard'], default:['Master-crafted Bolt Carbine','Master-crafted Power Weapon'] }], swaps:[], adds:[] }
+},
+'ultramarines/wardens-of-ultramar':{
+  name:'Wardens of Ultramar', faction:'ultramarines', role:'Epic Hero',
+  stats:[
+    { name:'Aemelia Minervas', M:'6"', T:'3', Sv:'4+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
+    { name:'Ancient Gadriel', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'2', InSv:'–', base:'40mm' },
+    { name:'Dainal Kornelius', M:'6"', T:'3', Sv:'4+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
+    { name:'Gaius Silva', M:'6"', T:'3', Sv:'4+', W:'3', Ld:'6+', OC:'1', InSv:'5+', base:'28.5mm' },
+    { name:'Lucia Vestha', M:'6"', T:'3', Sv:'4+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
+    { name:'Veteran Sergeant Metaurus', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Archeotech Laspistol', range:'12"', A:'1', BS:'3+', S:'4', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Astropathic Blast', range:'12"', A:'3', BS:'3+', S:'4', AP:'-1', D:'1', kw:['PSYCHIC','BLAST 1'] },
+    { name:'Focused Fire', group:'Bolt Rifle', range:'24"', A:'1', BS:'3+', S:'6', AP:'-1', D:'2', kw:['HEAVY','RAPID FIRE 1'] },
+    { name:'Saturation', group:'Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['ASSAULT','RAPID FIRE 1'] },
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'4', WS:'3+', S:'5', AP:'0', D:'1', kw:[] },
+    { name:'Force Stave', range:'Melee', A:'1', WS:'2+', S:'5', AP:'-2', D:'2', kw:['PSYCHIC'] },
+    { name:'Master-crafted Power Weapon', range:'Melee', A:'5', WS:'2+', S:'5', AP:'-2', D:'2', kw:['PRECISION'] },
+    { name:'Power Weapon', range:'Melee', A:'4', WS:'2+', S:'4', AP:'-2', D:'1', kw:[] },
+    { name:'Ultramarian Combat Weapons', range:'Melee', A:'4', WS:'3+', S:'4', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Raise the Banner', text:'At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.' },
+    { name:'Strategium Command', text:'When both players have deployed their armies, you can redeploy up to three friendly **ADEPTUS ASTARTES** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in **strategic reserves**.', sumOv:'After deployment: redeploy up to 3 friendly ADEPTUS ASTARTES units, Strategic Reserves allowed', sumOvOf:'c305f966' },
+    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD' }
+  ],
+  rules:['Support','Combat Doctrines','Close-quarters','Psychic','Blast','Heavy','Rapid Fire','Assault','Precision'],
+  kw:['Infantry','Epic Hero','Explosives','Imperium','Tacticus','Psyker','Wardens of Ultramar','Faction: Adeptus Astartes','Faction: Ultramarines'],
+  kwOnly:{ Psyker:'Dainal Kornelius' },
+  points:{ costs:[{ from:1, to:null, models:[{ models:6, pts:135 }] }] },
+  composition:[
+    { model:'Aemelia Minervas', min:1, max:1 },
+    { model:'Ancient Gadriel', min:1, max:1 },
+    { model:'Dainal Kornelius', min:1, max:1 },
+    { model:'Gaius Silva', min:1, max:1 },
+    { model:'Lucia Vestha', min:1, max:1 },
+    { model:'Veteran Sergeant Metaurus', min:1, max:1 }
+  ],
+  options:[
+    { on:'Aemelia Minervas', choices:[{ name:'Archeotech Laspistol' },{ name:'Power Weapon' }] },
+    { on:'Ancient Gadriel', choices:[{ name:'Bolt Rifle' },{ name:'Ceramite Fists' }] },
+    { on:'Dainal Kornelius', choices:[{ name:'Astropathic Blast' },{ name:'Force Stave' }] },
+    { on:'Gaius Silva', choices:[{ name:'Archeotech Laspistol' },{ name:'Power Weapon' }] },
+    { on:'Lucia Vestha', choices:[{ name:'Archeotech Laspistol' },{ name:'Ultramarian Combat Weapons' }] },
+    { on:'Veteran Sergeant Metaurus', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted Power Weapon' }] }
+  ],
+  loadout:{ lines:[{ model:'Aemelia Minervas', names:['Aemelia Minervas'], default:['Archeotech Laspistol','Power Weapon'] },{ model:'Ancient Gadriel', names:['Ancient Gadriel'], default:['Bolt Rifle','Ceramite Fists'] },{ model:'Dainal Kornelius', names:['Dainal Kornelius'], default:['Astropathic Blast','Force Stave'] },{ model:'Gaius Silva', names:['Gaius Silva'], default:['Archeotech Laspistol','Power Weapon'] },{ model:'Lucia Vestha', names:['Lucia Vestha'], default:['Archeotech Laspistol','Ultramarian Combat Weapons'] },{ model:'Veteran Sergeant Metaurus', names:['Veteran Sergeant Metaurus'], default:['Heavy Bolt Pistol','Master-crafted Power Weapon'] }], swaps:[], adds:[] }
+},
+'ultramarines/watch-captain-artemis':{
+  name:'Watch Captain Artemis', faction:'ultramarines', role:'Epic Hero',
+  stats:[
+    { name:'Watch Captain Artemis', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'4+', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Hellfire Extremis', range:'12"', A:'3', BS:'–', S:'4', AP:'-1', D:'1', kw:['TORRENT','IGNORES COVER','DEVASTATING WOUNDS','ANTI-INFANTRY 4+'] }
+  ],
+  melee:[
+    { name:'Master-crafted Power Weapon', range:'Melee', A:'6', WS:'2+', S:'6', AP:'-2', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Unstoppable Champion', tag:'Once per battle, per army', text:'At the end of a phase in which this model is **destroyed**, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged** with 3 wounds remaining.', sumDef:'Once per battle (per army): at the end of a phase in which this model is destroyed, on a 2+ it is set back up with 3 wounds remaining', sumDefOf:'ec398d2a', sumOv:'Once per battle (per army): at the end of a phase in which this model is destroyed, on a 2+ it is set back up as close as possible, unengaged, with 3 wounds remaining', sumOvOf:'ec398d2a' },
+    { name:'Tactical Instinct', text:'This unit’s attacks have **[SUSTAINED HITS 1]**.', sumAtk:'[SUSTAINED HITS 1]', sumAtkOf:'87dcfda7' },
+    { name:'Leader', text:'This model can be attached to the following units: DEATHWATCH VETERANS, DECIMUS KILL TEAM, FORTIS KILL TEAM' }
+  ],
+  rules:['Feel No Pain 6+','Leader','Combat Doctrines','Transhuman Strategist','Torrent','Ignores Cover','Devastating Wounds','Anti','Sustained Hits'],
+  kw:['Infantry','Captain','Character','Epic Hero','Kill Team','Explosives','Imperium','Watch Captain Artemis','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
+  composition:[
+    { model:'Watch Captain Artemis', min:1, max:1 }
+  ],
+  options:[
+    { on:'Watch Captain Artemis', choices:[{ name:'Hellfire Extremis' },{ name:'Master-crafted Power Weapon' }] }
+  ],
+  loadout:{ lines:[{ model:'Watch Captain Artemis', names:['Watch Captain Artemis'], default:['Hellfire Extremis','Master-crafted Power Weapon'] }], swaps:[], adds:[] }
+},
+'ultramarines/roboute-guilliman':{
+  name:'Roboute Guilliman', faction:'ultramarines', role:'Epic Hero',
+  stats:[
+    { name:'Roboute Guilliman', M:'8"', T:'10', Sv:'2+', W:'16', Ld:'5+', OC:'4', InSv:'4+', base:'60mm' }
+  ],
+  ranged:[
+    { name:'Hand of Dominion', range:'36"', A:'4', BS:'2+', S:'6', AP:'-2', D:'2', kw:['RAPID FIRE 2','SUSTAINED HITS 1'] }
+  ],
+  melee:[
+    { name:'The Emperor\'s Sword', range:'Melee', A:'10', WS:'2+', S:'10', AP:'-3', D:'2', kw:['DEVASTATING WOUNDS','CLEAVE 2'] },
+    { name:'Hand of Dominion', range:'Melee', A:'7', WS:'2+', S:'14', AP:'-4', D:'4', kw:['LETHAL HITS'] }
+  ],
+  abilities:[
+    { name:'Supreme Commander', text:'If this model is in your army, it must be your **WARLORD**.' },
+    { name:'Codex Adept', text:'The **assault doctrine**, **devastator doctrine** and **tactical doctrine** are active for this unit.' },
+    { name:'Primarch of the XIII', tag:'Aura', text:'While a friendly **ADEPTUS ASTARTES** unit is within 6" of this unit, that unit’s attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.', sumAtk:'Friendly ADEPTUS ASTARTES within 6" of Roboute Guilliman: re-roll Hit rolls of 1 and Wound rolls of 1', sumAtkOf:'83d4b7b8' },
+    { name:'Author of the Codex', text:'In your Movement phase, you can select one **visible** friendly **ADEPTUS ASTARTES** unit within 12" of this model, and select one **combat doctrine**. That **combat doctrine** is active for that unit in addition to any other **combat doctrines** that are active for that unit until the start of your next Command phase.' },
+    { name:'Leader of Astartes', text:'While this unit is within 3" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.', sumDef:'Within 3" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative', sumDefOf:'21019393' }
+  ],
+  rules:['Feel No Pain 5+','Combat Doctrines','Transhuman Strategist','Rapid Fire','Sustained Hits','Devastating Wounds','Cleave','Lethal Hits'],
+  kw:['Monster','Character','Epic Hero','Imperium','Mobile','Primarch','Faction: Adeptus Astartes','Faction: Ultramarines'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:430 }] }] },
+  composition:[
+    { model:'Roboute Guilliman', min:1, max:1 }
+  ],
+  options:[
+    { on:'Roboute Guilliman', choices:[{ name:'The Emperor\'s Sword' },{ name:'Hand of Dominion' }] }
+  ],
+  loadout:{ lines:[{ model:'Roboute Guilliman', names:['Roboute Guilliman'], default:['The Emperor\'s Sword','Hand of Dominion'] }], swaps:[], adds:[] }
+},
+'ultramarines/ancient':{
+  name:'Ancient', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Ancient', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'2', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Focused Fire', group:'Bolt Rifle', range:'24"', A:'1', BS:'3+', S:'6', AP:'-1', D:'2', kw:['RAPID FIRE 1','HEAVY'] },
+    { name:'Saturation', group:'Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 1','ASSAULT'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'4', WS:'3+', S:'5', AP:'0', D:'1', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'5', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Raise the Banner', text:'At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.' },
+    { name:'Honour of the Company', text:'This unit has +1 **OC**.', sumSt:'+1 OC', sumStOf:'a07526ef' },
+    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD' }
+  ],
+  rules:['Support','Combat Doctrines','Close-quarters','Rapid Fire','Heavy','Assault'],
+  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Ancient','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:40 }] }] },
+  composition:[
+    { model:'Ancient', min:1, max:1 }
+  ],
+  options:[
+    { on:'Ancient', choices:[{ name:'Bolt Pistol' },{ name:'Bolt Rifle' },{ name:'Ceramite Fists' },{ name:'Power Weapon' }] }
+  ],
+  loadout:{ lines:[{ model:'Ancient', names:['Ancient'], default:['Bolt Pistol','Bolt Rifle','Ceramite Fists'] }], swaps:[{ lines:['Ancient'], from:['Bolt Rifle'], to:[['Power Weapon']], limit:{ kind:'each', n:1 }, text:'This model’s Bolt Rifle can be replaced with 1 Power Weapon.' }], adds:[] }
+},
+'ultramarines/ancient-in-terminator-armour':{
+  name:'Ancient in Terminator Armour', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Ancient in Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'5', Ld:'6+', OC:'2', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Master-crafted Power Weapon', range:'Melee', A:'5', WS:'3+', S:'5', AP:'-2', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Raise the Banner', text:'At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.' },
+    { name:'Never Shall the Standard Fall', text:'While this unit is within range of an **objective**, attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'Within range of an objective, vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'394c6aaa' },
+    { name:'Support', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD' }
+  ],
+  rules:['Deep Strike','Support','Combat Doctrines','Rapid Fire'],
+  kw:['Infantry','Ancient','Character','Imperium','Terminator','Ancient in Terminator Armour','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:95 }] }] },
+  composition:[
+    { model:'Ancient in Terminator Armour', min:1, max:1 }
+  ],
+  options:[
+    { on:'Ancient in Terminator Armour', choices:[{ name:'Master-crafted Power Weapon' },{ name:'Storm Bolter' }] }
+  ],
+  loadout:{ lines:[{ model:'Ancient in Terminator Armour', names:['Ancient in Terminator Armour'], default:['Master-crafted Power Weapon','Storm Bolter'] }], swaps:[], adds:[] }
+},
+'ultramarines/apothecary':{
+  name:'Apothecary', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Apothecary', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Absolvor bolt pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Reductor Pistol', range:'Melee', A:'1', WS:'3+', S:'5', AP:'-4', D:'2', kw:['EXTRA ATTACKS'] },
+    { name:'Servo-armature', range:'Melee', A:'4', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Narthecium', text:'In your Command phase, this unit **heals** D3+1 wounds.' },
+    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD' }
+  ],
+  rules:['Support','Combat Doctrines','Close-quarters','Extra Attacks'],
+  kw:['Infantry','Character','Imperium','Tacticus','Apothecary','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:45 }] }] },
+  composition:[
+    { model:'Apothecary', min:1, max:1 }
+  ],
+  options:[
+    { on:'Apothecary', choices:[{ name:'Absolvor bolt pistol' },{ name:'Reductor Pistol' },{ name:'Servo-armature' }] }
+  ],
+  loadout:{ lines:[{ model:'Apothecary', names:['Apothecary'], default:['Absolvor bolt pistol','Reductor Pistol','Servo-armature'] }], swaps:[], adds:[] }
+},
+'ultramarines/apothecary-biologis':{
+  name:'Apothecary Biologis', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Apothecary Biologis', M:'5"', T:'6', Sv:'3+', W:'5', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Absolvor Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Servo-armature', range:'Melee', A:'4', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Vivispectral Analysis Targeting', text:'This unit’s attacks have **[LETHAL HITS: non-VEHICLE]**.', sumAtk:'[LETHAL HITS: non-VEHICLE]', sumAtkOf:'c9efce51' },
+    { name:'Support', text:'This model can be attached to the following units: AGGRESSOR SQUAD, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD' }
+  ],
+  rules:['Support','Combat Doctrines','Close-quarters','Lethal Hits'],
+  kw:['Infantry','Apothecary','Character','Gravis','Imperium','Apothecary Biologis','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:60 }] }] },
+  composition:[
+    { model:'Apothecary Biologis', min:1, max:1 }
+  ],
+  options:[
+    { on:'Apothecary Biologis', choices:[{ name:'Absolvor Bolt Pistol' },{ name:'Servo-armature' }] }
+  ],
+  loadout:{ lines:[{ model:'Apothecary Biologis', names:['Apothecary Biologis'], default:['Absolvor Bolt Pistol','Servo-armature'] }], swaps:[], adds:[] }
+},
+'ultramarines/bladeguard-ancient':{
+  name:'Bladeguard Ancient', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Bladeguard Ancient', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'3', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Relics of Battle', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Raise the Banner', text:'At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.' },
+    { name:'Deeds of Legend', text:'While this unit is within range of an **objective**, this unit’s melee attacks have +1 **A**.', sumAtk:'Within range of an objective: +1 A in melee', sumAtkOf:'a2611196' },
+    { name:'Support', text:'This model can be attached to the following unit: BLADEGUARD VETERAN SQUAD' }
+  ],
+  rules:['Support','Combat Doctrines','Close-quarters'],
+  kw:['Infantry','Ancient','Character','Explosives','Imperium','Tacticus','Bladeguard Ancient','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:70 }] }] },
+  composition:[
+    { model:'Bladeguard Ancient', min:1, max:1 }
+  ],
+  options:[
+    { on:'Bladeguard Ancient', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Relics of Battle' }] }
+  ],
+  loadout:{ lines:[{ model:'Bladeguard Ancient', names:['Bladeguard Ancient'], default:['Heavy Bolt Pistol','Relics of Battle'] }], swaps:[], adds:[] }
+},
+'ultramarines/captain':{
+  name:'Captain', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Captain', M:'6"', T:'5', Sv:'3+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'2+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Master-crafted Bolter', range:'24"', A:'2', BS:'2+', S:'5', AP:'-1', D:'2', kw:['RAPID FIRE 1','ASSAULT'] },
+    { name:'Neo-volkite Pistol', range:'12"', A:'1', BS:'2+', S:'5', AP:'0', D:'2', kw:['CLOSE-QUARTERS','DEVASTATING WOUNDS'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'2+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'2+', S:'8', AP:'-3', D:'2', kw:['HAZARDOUS','CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Master-crafted Power Weapon', range:'Melee', A:'6', WS:'2+', S:'6', AP:'-2', D:'2', kw:[] },
+    { name:'Power Fist', range:'Melee', A:'5', WS:'2+', S:'8', AP:'-2', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Strategic Acumen', text:'In your Command phase, you can use this ability. If you do, select one **combat doctrine** to be active for this unit until the start of your next Command phase.' },
+    { name:'Finest Hour', tag:'Once per battle, per unit', text:'In the Fight phase, when this unit is **selected to fight**, you can use this ability. If you do, this model’s melee attacks have:\n- +3 **A**.\n- **[DEVASTATING WOUNDS]**.', sumAtk:'Once per battle, if used, when this unit is selected to fight: this model gets +3 A and [DEVASTATING WOUNDS] in melee', sumAtkOf:'6b5cbcaf', sumOv:'Once per battle, when this unit is selected to fight: this model’s melee attacks get +3 A and [DEVASTATING WOUNDS]', sumOvOf:'6b5cbcaf' },
+    { name:'Relic Shield', text:'This model has +1 **W**.', sumSt:'+1 W', sumStOf:'09ab09df' },
+    { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VICTRIX HONOUR GUARD, VANGUARD VETERAN SQUAD' }
+  ],
+  rules:['Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Rapid Fire','Assault','Devastating Wounds','Hazardous'],
+  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Captain','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 }] }] },
+  composition:[
+    { model:'Captain', min:1, max:1 }
+  ],
+  options:[
+    { on:'Captain', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted Bolter' },{ name:'Master-crafted Power Weapon' },{ name:'Neo-volkite Pistol' },{ name:'Plasma Pistol' },{ name:'Relic Shield (this model’s Master-crafted Power Weapon cannot be replaced)' },{ name:'Power Fist' }] }
+  ],
+  loadout:{ lines:[{ model:'Captain', names:['Captain'], default:['Heavy Bolt Pistol','Master-crafted Bolter','Master-crafted Power Weapon'] }], swaps:[{ lines:['Captain'], from:['Master-crafted Bolter','Heavy Bolt Pistol'], to:[['Neo-volkite Pistol'],['Plasma Pistol']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Bolter and Heavy Bolt Pistol can be replaced with one of the following:' },{ lines:['Captain'], from:['Master-crafted Bolter'], to:[['Relic Shield (this model’s Master-crafted Power Weapon cannot be replaced)']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Bolter can be replaced with 1 Relic Shield (this model’s Master-crafted Power Weapon cannot be replaced).' },{ lines:['Captain'], from:['Master-crafted Power Weapon'], to:[['Power Fist']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Power Weapon can be replaced with 1 Power Fist.' }], adds:[] }
+},
+'ultramarines/captain-in-gravis-armour':{
+  name:'Captain in Gravis Armour', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Captain in Gravis Armour', M:'5"', T:'6', Sv:'3+', W:'6', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Boltstorm Gauntlet', range:'12"', A:'3', BS:'2+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Master-crafted Heavy Bolt Rifle', range:'30"', A:'2', BS:'2+', S:'6', AP:'-1', D:'3', kw:['HEAVY','ASSAULT','RAPID FIRE 1'] }
+  ],
+  melee:[
+    { name:'Boltstorm Gauntlet', range:'Melee', A:'5', WS:'2+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Master-crafted Power Weapon', range:'Melee', A:'6', WS:'2+', S:'6', AP:'-2', D:'2', kw:[] },
+    { name:'Relic Blade', range:'Melee', A:'2', WS:'2+', S:'6', AP:'-2', D:'2', kw:['EXTRA ATTACKS'] },
+    { name:'Relic Chainsword', range:'Melee', A:'3', WS:'2+', S:'5', AP:'-1', D:'2', kw:['EXTRA ATTACKS'] },
+    { name:'Relic Power Fist', range:'Melee', A:'1', WS:'2+', S:'8', AP:'-2', D:'2', kw:['EXTRA ATTACKS'] }
+  ],
+  abilities:[
+    { name:'Strategic Acumen', text:'In your Command phase, you can use this ability. If you do, select one **combat doctrine** to be active for this unit until the start of your next Command phase.' },
+    { name:'Refuse to Yield', text:'Attacks allocated to this model have -1 **D**.', sumDef:'−1 Damage to attacks allocated to this model', sumDefOf:'ddf26d05' },
+    { name:'Leader', text:'This model can be attached to the following units: AGGRESSOR SQUAD, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD' }
+  ],
+  rules:['Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Heavy','Assault','Rapid Fire','Extra Attacks'],
+  kw:['Infantry','Captain','Character','Explosives','Gravis','Imperium','Captain in Gravis Armour','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 }] }] },
+  composition:[
+    { model:'Captain in Gravis Armour', min:1, max:1 }
+  ],
+  options:[
+    { on:'Captain in Gravis Armour', choices:[{ name:'Master-crafted Heavy Bolt Rifle' },{ name:'Master-crafted Power Weapon' },{ name:'Boltstorm Gauntlet' },{ name:'Relic Blade' },{ name:'Relic Chainsword' },{ name:'Relic Power Fist' }] }
+  ],
+  loadout:{ lines:[{ model:'Captain in Gravis Armour', names:['Captain in Gravis Armour'], default:['Master-crafted Heavy Bolt Rifle','Master-crafted Power Weapon'] }], swaps:[{ lines:['Captain in Gravis Armour'], from:['Master-crafted Heavy Bolt Rifle','Master-crafted Power Weapon'], to:[['Boltstorm Gauntlet','Relic Blade'],['Boltstorm Gauntlet','Relic Chainsword'],['Boltstorm Gauntlet','Relic Power Fist']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Heavy Bolt Rifle and Master-crafted Power Weapon can be replaced with one of the following:' }], adds:[] }
+},
+'ultramarines/captain-in-phobos-armour':{
+  name:'Captain in Phobos Armour', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Captain in Phobos Armour', M:'8"', T:'4', Sv:'3+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Instigator Bolt Carbine', range:'24"', A:'2', BS:'2+', S:'5', AP:'-2', D:'2', kw:['ASSAULT','PRECISION','RAPID FIRE 1'] },
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'2+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Combat Knife', range:'Melee', A:'6', WS:'2+', S:'5', AP:'-1', D:'1', kw:['PRECISION','SUSTAINED HITS 1'] }
+  ],
+  abilities:[
+    { name:'Strategic Acumen', text:'In your Command phase, you can use this ability. If you do, select one **combat doctrine** to be active for this unit until the start of your next Command phase.' },
+    { name:'Tactical Fluidity', tag:'Once per battle round, per unit', text:'- In your Shooting phase, when this unit has shot, if this unit is **unengaged**, this unit can make a **normal move** of up to D6".\n- Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a **fall-back move** of up to 6".' },
+    { name:'Leader', text:'This model can be attached to the following units: ELIMINATOR SQUAD, INCURSOR SQUAD, INFILTRATOR SQUAD, REIVER SQUAD, SCOUT SQUAD' }
+  ],
+  rules:['Deep Strike','Infiltrators','Leader','Scouts 6"','Stealth','Combat Doctrines','Transhuman Strategist','Assault','Precision','Rapid Fire','Close-quarters','Sustained Hits'],
+  kw:['Infantry','Captain','Character','Explosives','Imperium','Phobos','Captain in Phobos Armour','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
+  composition:[
+    { model:'Captain in Phobos Armour', min:1, max:1 }
+  ],
+  options:[
+    { on:'Captain in Phobos Armour', choices:[{ name:'Bolt Pistol' },{ name:'Combat Knife' },{ name:'Instigator Bolt Carbine' }] }
+  ],
+  loadout:{ lines:[{ model:'Captain in Phobos Armour', names:['Captain in Phobos Armour'], default:['Bolt Pistol','Combat Knife','Instigator Bolt Carbine'] }], swaps:[], adds:[] }
+},
+'ultramarines/captain-in-terminator-armour':{
+  name:'Captain in Terminator Armour', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Captain in Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'6', Ld:'6+', OC:'1', InSv:'4+', base:'50mm' }
+  ],
+  ranged:[
+    { name:'Infernus', group:'Combi-weapon', range:'12"', A:'3', BS:'–', S:'4', AP:'0', D:'1', kw:['TORRENT','BLAST 1'] },
+    { name:'Purgatus', group:'Combi-weapon', range:'24"', A:'2', BS:'2+', S:'7', AP:'-2', D:'2', kw:[] },
+    { name:'Damnatus', group:'Combi-weapon', range:'12"', A:'1', BS:'2+', S:'9', AP:'-3', D:'D3+2', kw:['MELTA 2'] },
+    { name:'Storm Bolter', range:'24"', A:'2', BS:'2+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Relic Fist', range:'Melee', A:'5', WS:'2+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Relic Weapon', range:'Melee', A:'6', WS:'2+', S:'6', AP:'-2', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Strategic Acumen', text:'In your Command phase, you can use this ability. If you do, select one **combat doctrine** to be active for this unit until the start of your next Command phase.' },
+    { name:'Unstoppable Valour', text:'You can re-roll **charge rolls** for this unit.' },
+    { name:'Leader', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD' }
+  ],
+  rules:['Deep Strike','Leader','Combat Doctrines','Transhuman Strategist','Torrent','Blast','Melta','Rapid Fire'],
+  kw:['Infantry','Captain','Character','Imperium','Terminator','Captain in Terminator Armour','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 }] }] },
+  composition:[
+    { model:'Captain in Terminator Armour', min:1, max:1 }
+  ],
+  options:[
+    { on:'Captain in Terminator Armour', choices:[{ name:'Relic Weapon' },{ name:'Storm Bolter' },{ name:'Relic Fist' },{ name:'Combi-weapon' }] }
+  ],
+  loadout:{ lines:[{ model:'Captain in Terminator Armour', names:['Captain in Terminator Armour'], default:['Relic Weapon','Storm Bolter'] }], swaps:[{ lines:['Captain in Terminator Armour'], from:['Relic Weapon'], to:[['Relic Fist']], limit:{ kind:'each', n:1 }, text:'This model’s Relic Weapon can be replaced with 1 Relic Fist.' },{ lines:['Captain in Terminator Armour'], from:['Storm Bolter'], to:[['Combi-weapon']], limit:{ kind:'each', n:1 }, text:'This model’s Storm Bolter can be replaced with 1 Combi-weapon.' }], adds:[] }
+},
+'ultramarines/captain-with-jump-pack':{
+  name:'Captain with Jump Pack', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Captain with Jump Pack', M:'12"', T:'5', Sv:'3+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Hand Flamer', range:'9"', A:'3', BS:'–', S:'4', AP:'0', D:'1', kw:['CLOSE-QUARTERS','TORRENT'] },
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'2+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'2+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'2+', S:'8', AP:'-3', D:'2', kw:['HAZARDOUS','CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Chainsword', range:'Melee', A:'8', WS:'2+', S:'5', AP:'-1', D:'1', kw:['SUSTAINED HITS 1'] },
+    { name:'Power Fist', range:'Melee', A:'5', WS:'2+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Relic Weapon', range:'Melee', A:'6', WS:'2+', S:'6', AP:'-2', D:'2', kw:[] },
+    { name:'Thunder Hammer', range:'Melee', A:'5', WS:'3+', S:'8', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] }
+  ],
+  abilities:[
+    { name:'Strategic Acumen', text:'In your Command phase, you can use this ability. If you do, select one **combat doctrine** to be active for this unit until the start of your next Command phase.' },
+    { name:'Angel’s Wrath', text:'This unit has +1 to **advance rolls** and **charge rolls**.', sumSt:'+1 to Advance and Charge rolls', sumStOf:'e5cd0d0b' },
+    { name:'Relic Shield', text:'This model has +1 **W**.', sumSt:'+1 W', sumStOf:'09ab09df' },
+    { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSORS WITH JUMP PACKS, VANGUARD VETERAN SQUAD WITH JUMP PACKS' }
+  ],
+  rules:['Deep Strike','Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Torrent','Hazardous','Sustained Hits','Devastating Wounds'],
+  kw:['Infantry','Captain','Character','Explosives','Fly','Imperium','Jump Pack','Tacticus','Captain with Jump Pack','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:90 }] }] },
+  composition:[
+    { model:'Captain with Jump Pack', min:1, max:1 }
+  ],
+  options:[
+    { on:'Captain with Jump Pack', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Hand Flamer' },{ name:'Plasma Pistol' },{ name:'Power Fist' },{ name:'Relic Weapon' },{ name:'Thunder Hammer' },{ name:'Relic Shield' }] }
+  ],
+  loadout:{ lines:[{ model:'Captain with Jump Pack', names:['Captain with Jump Pack'], default:['Chainsword','Heavy Bolt Pistol'] }], swaps:[{ lines:['Captain with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Hand Flamer'],['Plasma Pistol']], limit:{ kind:'each', n:1 }, text:'This model’s Heavy Bolt Pistol can be replaced with one of the following:' },{ lines:['Captain with Jump Pack'], from:['Chainsword'], to:[['Power Fist'],['Relic Weapon']], limit:{ kind:'each', n:1 }, text:'This model’s Chainsword can be replaced with one of the following:' },{ lines:['Captain with Jump Pack'], from:['Heavy Bolt Pistol','Chainsword'], to:[['Thunder Hammer','Relic Shield'],['Chainsword','Relic Shield']], limit:{ kind:'each', n:1 }, text:'This model’s Heavy Bolt Pistol and Chainsword can be replaced with one of the following:' }], adds:[] }
+},
+'ultramarines/chaplain':{
+  name:'Chaplain', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Chaplain', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'5+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Absolvor Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Crozius Arcanum', range:'Melee', A:'5', WS:'2+', S:'6', AP:'-1', D:'2', kw:['CLEAVE 1'] }
+  ],
+  abilities:[
+    { name:'Litany of Hate', text:'This unit’s melee attacks have **[LANCE]**.', sumAtk:'Melee attacks gain [LANCE]', sumAtkOf:'14875961' },
+    { name:'Spiritual Leader', tag:'Once per battle round, per unit', text:'At the start of any phase, you can select one friendly **battle-shocked ADEPTUS ASTARTES** unit within 6" of this model. That unit is no longer **battle-shocked**.' },
+    { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD' }
+  ],
+  rules:['Leader','Combat Doctrines','Close-quarters','Cleave','Lance'],
+  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Chaplain','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:60 }] }] },
+  composition:[
+    { model:'Chaplain', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaplain', choices:[{ name:'Absolvor Bolt Pistol' },{ name:'Crozius Arcanum' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaplain', names:['Chaplain'], default:['Absolvor Bolt Pistol','Crozius Arcanum'] }], swaps:[], adds:[] }
+},
+'ultramarines/chaplain-in-terminator-armour':{
+  name:'Chaplain in Terminator Armour', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Chaplain in Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'5', Ld:'5+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Crozius Arcanum', range:'Melee', A:'5', WS:'2+', S:'6', AP:'-1', D:'2', kw:['CLEAVE 1'] }
+  ],
+  abilities:[
+    { name:'Litany of Hate', text:'This unit’s melee attacks have **[LANCE]**.', sumAtk:'Melee attacks gain [LANCE]', sumAtkOf:'14875961' },
+    { name:'Zealous Fortitude', text:'This unit has **Feel No Pain 4+** against **mortal wounds**.', sumDef:'Feel No Pain 4+ vs mortal wounds', sumDefOf:'b39ad448' },
+    { name:'Relic Shield', text:'This model has +1 **W**.', sumSt:'+1 W', sumStOf:'09ab09df' },
+    { name:'Leader', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD' }
+  ],
+  rules:['Deep Strike','Leader','Combat Doctrines','Rapid Fire','Cleave','Lance'],
+  kw:['Infantry','Chaplain','Character','Imperium','Terminator','Chaplain in Terminator Armour','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
+  composition:[
+    { model:'Chaplain in Terminator Armour', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaplain in Terminator Armour', choices:[{ name:'Crozius Arcanum' },{ name:'Storm Bolter' },{ name:'Relic Shield' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaplain in Terminator Armour', names:['Chaplain in Terminator Armour'], default:['Crozius Arcanum','Storm Bolter'] }], swaps:[{ lines:['Chaplain in Terminator Armour'], from:['Storm Bolter'], to:[['Relic Shield']], limit:{ kind:'each', n:1 }, text:'This model’s Storm Bolter can be replaced with 1 Relic Shield.' }], adds:[] }
+},
+'ultramarines/chaplain-with-jump-pack':{
+  name:'Chaplain with Jump Pack', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Chaplain with Jump Pack', M:'12"', T:'5', Sv:'3+', W:'4', Ld:'5+', OC:'1', InSv:'4+', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Absolvor Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Crozius Arcanum', range:'Melee', A:'5', WS:'2+', S:'6', AP:'-1', D:'2', kw:['CLEAVE 1'] }
+  ],
+  abilities:[
+    { name:'Litany of Hate', text:'This unit’s melee attacks have **[LANCE]**.', sumAtk:'Melee attacks gain [LANCE]', sumAtkOf:'14875961' },
+    { name:'Exhortation of Rage', text:'While this unit is at or **below half-strength**, this unit’s melee attacks can re-roll **wound rolls**.', sumAtk:'If this unit is at or Below Half-strength: re-roll Wound rolls in melee', sumAtkOf:'bb7490f4' },
+    { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSORS WITH JUMP PACKS, VANGUARD VETERAN SQUAD WITH JUMP PACKS' }
+  ],
+  rules:['Deep Strike','Leader','Combat Doctrines','Close-quarters','Cleave','Lance'],
+  kw:['Infantry','Chaplain','Character','Explosives','Fly','Imperium','Jump Pack','Tacticus','Chaplain with Jump Pack','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
+  composition:[
+    { model:'Chaplain with Jump Pack', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaplain with Jump Pack', choices:[{ name:'Absolvor Bolt Pistol' },{ name:'Crozius Arcanum' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaplain with Jump Pack', names:['Chaplain with Jump Pack'], default:['Absolvor Bolt Pistol','Crozius Arcanum'] }], swaps:[], adds:[] }
+},
+'ultramarines/judiciar':{
+  name:'Judiciar', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Judiciar', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'4+*', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Absolvor Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Executioner Relic Blade', range:'Melee', A:'5', WS:'2+', S:'7', AP:'-2', D:'2', kw:['PRECISION','DEVASTATING WOUNDS'] }
+  ],
+  abilities:[
+    { name:'Tempormortis', text:'This unit has **Fights First**.' },
+    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD' }
+  ],
+  rules:['Fights First','Support','Combat Doctrines','Close-quarters','Precision','Devastating Wounds'],
+  kw:['Infantry','Character','Imperium','Tacticus','Judiciar','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:50 }] }] },
+  composition:[
+    { model:'Judiciar', min:1, max:1 }
+  ],
+  options:[
+    { on:'Judiciar', choices:[{ name:'Absolvor Bolt Pistol' },{ name:'Executioner Relic Blade' }] }
+  ],
+  loadout:{ lines:[{ model:'Judiciar', names:['Judiciar'], default:['Absolvor Bolt Pistol','Executioner Relic Blade'] }], swaps:[], adds:[] }
+},
+'ultramarines/librarian':{
+  name:'Librarian', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Librarian', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Focused Witchfire', group:'Smite', range:'24"', A:'D3+3', BS:'3+', S:'6', AP:'-2', D:'2', kw:['DEVASTATING WOUNDS','PSYCHIC','HAZARDOUS'] },
+    { name:'Witchfire', group:'Smite', range:'24"', A:'D6', BS:'3+', S:'6', AP:'-1', D:'2', kw:['PSYCHIC'] }
+  ],
+  melee:[
+    { name:'Force Weapon', range:'Melee', A:'4', WS:'3+', S:'6', AP:'-2', D:'2', kw:['PSYCHIC'] }
+  ],
+  abilities:[
+    { name:'Veil of Time', tag:'psychic level 1', text:'When this unit is selected to make an **advance move**, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit can change that **advance roll** to a 6.' },
+    { name:'Force Dome', tag:'psychic level 1', text:'In your Movement phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit has 4+ **InSv** until the start of your next turn.', sumDef:'In your Movement phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): 4+ invulnerable save', sumDefOf:'18748e37' },
+    { name:'Librarian', tag:'psyker level 1', text:'This model has the **psychic abilities** listed in the Psychic Abilities section.' },
+    { name:'Psychic Hood', tag:'Psychic', text:'This unit has **Feel No Pain 4+** against **psychic attacks**.', sumDef:'Feel No Pain 4+ vs Psychic Attacks', sumDefOf:'3eefcb3b' },
+    { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD' }
+  ],
+  rules:['Leader','Combat Doctrines','Librarius','Close-quarters','Devastating Wounds','Psychic','Hazardous'],
+  kw:['Infantry','Character','Explosives','Imperium','Psyker','Tacticus','Librarian','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:75 }] }] },
+  composition:[
+    { model:'Librarian', min:1, max:1 }
+  ],
+  options:[
+    { on:'Librarian', choices:[{ name:'Bolt Pistol' },{ name:'Force Weapon' },{ name:'Smite' }] }
+  ],
+  loadout:{ lines:[{ model:'Librarian', names:['Librarian'], default:['Bolt Pistol','Force Weapon','Smite'] }], swaps:[], adds:[] }
+},
+'ultramarines/librarian-in-phobos-armour':{
+  name:'Librarian in Phobos Armour', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Librarian in Phobos Armor', M:'8"', T:'4', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Focused Witchfire', group:'Smite', range:'24"', A:'D3+3', BS:'3+', S:'6', AP:'-2', D:'2', kw:['DEVASTATING WOUNDS','PSYCHIC','HAZARDOUS'] },
+    { name:'Witchfire', group:'Smite', range:'24"', A:'D6', BS:'3+', S:'6', AP:'-1', D:'2', kw:['PSYCHIC'] }
+  ],
+  melee:[
+    { name:'Force weapon [Psychic]', range:'Melee', A:'4', WS:'3+', S:'6', AP:'-2', D:'2', kw:['PSYCHIC'] }
+  ],
+  abilities:[
+    { name:'Shrouding', tag:'psychic level 1', text:'When an enemy unit targets this unit, if this unit is not **battle-shocked**, you can make a psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- Attacks that target this unit have -1 to **hit rolls** until the end of the phase.', sumDef:'When targeted, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): −1 to Hit rolls vs attacks on this unit', sumDefOf:'c99822c4' },
+    { name:'Soul Sight', tag:'psychic level 1', text:'In your Shooting phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- Select one **visible** enemy unit. Ranged attacks that target that enemy unit have **[IGNORES COVER]**.', sumAtk:'In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks gain [IGNORES COVER] vs one visible enemy unit', sumAtkOf:'a4058129' },
+    { name:'Librarian', tag:'psyker level 1', text:'This model has the **psychic abilities** listed in the Psychic Abilities section.' },
+    { name:'Psychic Hood', tag:'Psychic', text:'This unit has **Feel No Pain 4+** against **psychic attacks**.', sumDef:'Feel No Pain 4+ vs Psychic Attacks', sumDefOf:'3eefcb3b' },
+    { name:'Leader', text:'This model can be attached to the following units: ELIMINATOR SQUAD, INCURSOR SQUAD, INFILTRATOR SQUAD, REIVER SQUAD, SCOUT SQUAD' }
+  ],
+  rules:['Deep Strike','Infiltrators','Leader','Scouts 6"','Stealth','Combat Doctrines','Librarius','Close-quarters','Devastating Wounds','Psychic','Hazardous'],
+  kw:['Infantry','Character','Explosives','Imperium','Phobos','Psyker','Librarian in Phobos Armour','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:85 }] },{ from:3, to:null, models:[{ models:1, pts:95 }] }] },
+  composition:[
+    { model:'Librarian in Phobos Armour', min:1, max:1 }
+  ],
+  options:[
+    { on:'Librarian in Phobos Armour', choices:[{ name:'Bolt Pistol' },{ name:'Force weapon [Psychic]' },{ name:'Smite' }] }
+  ],
+  loadout:{ lines:[{ model:'Librarian in Phobos Armour', names:['Librarian in Phobos Armour'], default:['Bolt Pistol','Force weapon [Psychic]','Smite'] }], swaps:[], adds:[] }
+},
+'ultramarines/librarian-in-terminator-armour':{
+  name:'Librarian in Terminator Armour', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Librarian in Terminator Armour', M:'5"', T:'6', Sv:'2+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Focused Witchfire', group:'Smite', range:'24"', A:'D3+3', BS:'3+', S:'6', AP:'-2', D:'2', kw:['DEVASTATING WOUNDS','PSYCHIC','HAZARDOUS'] },
+    { name:'Witchfire', group:'Smite', range:'24"', A:'D6', BS:'3+', S:'6', AP:'-1', D:'2', kw:['PSYCHIC'] },
+    { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Force Weapon', range:'Melee', A:'4', WS:'3+', S:'6', AP:'-2', D:'2', kw:['PSYCHIC'] }
+  ],
+  abilities:[
+    { name:'Might of Heroes', tag:'psychic level 1', text:'In the Fight phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit’s melee attacks have +2 **S**.', sumAtk:'In the Fight phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): +2 S in melee', sumAtkOf:'66e0f8df' },
+    { name:'Thunderous Force', tag:'psychic level 1', text:'In your Shooting phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit’s ranged attacks have +6" **R**.', sumAtk:'In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks get +6" range', sumAtkOf:'f61d8889' },
+    { name:'Librarian', tag:'psyker level 1', text:'This model has the **psychic abilities** listed in the Psychic Abilities section.' },
+    { name:'Psychic Hood', tag:'Psychic', text:'This unit has **Feel No Pain 4+** against **psychic attacks**.', sumDef:'Feel No Pain 4+ vs Psychic Attacks', sumDefOf:'3eefcb3b' },
+    { name:'Leader', text:'This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD' }
+  ],
+  rules:['Deep Strike','Leader','Combat Doctrines','Librarius','Devastating Wounds','Psychic','Hazardous','Rapid Fire'],
+  kw:['Infantry','Character','Imperium','Psyker','Terminator','Librarian in Terminator Armour','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:80 }] }] },
+  composition:[
+    { model:'Librarian in Terminator Armour', min:1, max:1 }
+  ],
+  options:[
+    { on:'Librarian in Terminator Armour', choices:[{ name:'Force Weapon' },{ name:'Smite' },{ name:'Storm Bolter' }] }
+  ],
+  loadout:{ lines:[{ model:'Librarian in Terminator Armour', names:['Librarian in Terminator Armour'], default:['Force Weapon','Smite','Storm Bolter'] }], swaps:[], adds:[] }
+},
+'ultramarines/lieutenant':{
+  name:'Lieutenant', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Lieutenant', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'2+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'2+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Master-crafted Bolter', range:'24"', A:'2', BS:'2+', S:'5', AP:'-1', D:'2', kw:[] },
+    { name:'Neo-volkite Pistol', range:'12"', A:'1', BS:'2+', S:'5', AP:'0', D:'2', kw:['CLOSE-QUARTERS','DEVASTATING WOUNDS'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'2+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'2+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'5', WS:'2+', S:'5', AP:'0', D:'1', kw:[] },
+    { name:'Master-crafted Power Weapon', range:'Melee', A:'5', WS:'2+', S:'6', AP:'-2', D:'2', kw:[] },
+    { name:'Power Fist', range:'Melee', A:'4', WS:'2+', S:'8', AP:'-2', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Demi-company Commander', tag:'Once per turn, per unit', text:'When a friendly **CAPTAIN** unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected **combat doctrine** is active for this unit until the start of your next Command phase.' },
+    { name:'Tactical Precision', text:'This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.', sumAtk:'[LETHAL HITS: non-MONSTER/VEHICLE]', sumAtkOf:'edbd6bc3' },
+    { name:'Storm Shield', text:'This model has a 4+ **InSv**.', sumDef:'This model: 4+ invulnerable save', sumDefOf:'a1b10cce' },
+    { name:'Support', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, DESOLATION SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD' }
+  ],
+  rules:['Support','Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous','Lethal Hits'],
+  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Lieutenant','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:50 }] }] },
+  composition:[
+    { model:'Lieutenant', min:1, max:1 }
+  ],
+  options:[
+    { on:'Lieutenant', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Master-crafted Bolter' },{ name:'Neo-volkite Pistol' },{ name:'Master-crafted Power Weapon' },{ name:'Heavy Bolt Pistol' },{ name:'Plasma Pistol' },{ name:'Power Fist' },{ name:'Storm Shield' }] }
+  ],
+  loadout:{ lines:[{ model:'Lieutenant', names:['Lieutenant'], default:['Bolt Pistol','Ceramite Fists','Master-crafted Bolter'] }], swaps:[{ lines:['Lieutenant'], from:['Master-crafted Bolter','Bolt Pistol'], to:[['Neo-volkite Pistol','Master-crafted Power Weapon']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Bolter and Bolt Pistol can be replaced with 1 Neo-volkite Pistol and 1 Master-crafted Power Weapon.' },{ lines:['Lieutenant'], from:['Bolt Pistol'], to:[['Heavy Bolt Pistol']], limit:{ kind:'each', n:1 }, text:'This model’s Bolt Pistol can be replaced with 1 Heavy Bolt Pistol.' },{ lines:['Lieutenant'], from:['Master-crafted Bolter'], to:[['Master-crafted Power Weapon'],['Plasma Pistol'],['Power Fist']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Bolter can be replaced with one of the following:' },{ lines:['Lieutenant'], from:['Ceramite Fists'], to:[['Master-crafted Power Weapon'],['Power Fist']], limit:{ kind:'each', n:1 }, text:'This model’s Ceramite Fists can be replaced with one of the following:' }], adds:[{ lines:['Lieutenant'], to:[['Storm Shield']], limit:{ kind:'each' }, text:'If this model is equipped with 1 Neo-volkite Pistol, it can be equipped with 1 Storm Shield (this model’s 1 Neo-volkite Pistol cannot be replaced).', need:['Neo-volkite Pistol'] }] }
+},
+'ultramarines/lieutenant-in-phobos-armour':{
+  name:'Lieutenant in Phobos Armour', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Lieutenant in Phobos Armour', M:'8"', T:'4', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Master-crafted bolt carbine', range:'24"', A:'2', BS:'2+', S:'5', AP:'-1', D:'2', kw:['ASSAULT','RAPID FIRE 1'] },
+    { name:'Special-issue Bolt Pistol', range:'12"', A:'1', BS:'2+', S:'5', AP:'-2', D:'2', kw:['PRECISION','CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Monomolecular Combat Blades', range:'Melee', A:'6', WS:'2+', S:'5', AP:'-1', D:'1', kw:['SUSTAINED HITS 1','PRECISION'] }
+  ],
+  abilities:[
+    { name:'Demi-company Commander', tag:'Once per turn, per unit', text:'When a friendly **CAPTAIN** unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected **combat doctrine** is active for this unit until the start of your next Command phase.' },
+    { name:'Tactical Precision', text:'This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.', sumAtk:'[LETHAL HITS: non-MONSTER/VEHICLE]', sumAtkOf:'edbd6bc3' },
+    { name:'Support', text:'This model can be attached to the following units: ELIMINATOR SQUAD, INCURSOR SQUAD, INFILTRATOR SQUAD, REIVER SQUAD' }
+  ],
+  rules:['Deep Strike','Infiltrators','Scouts 6"','Support','Combat Doctrines','Assault','Rapid Fire','Precision','Close-quarters','Sustained Hits','Lethal Hits'],
+  kw:['Infantry','Character','Explosives','Imperium','Phobos','Smoke','Lieutenant in Phobos Armour','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:40 }] }] },
+  composition:[
+    { model:'Lieutenant in Phobos Armour', min:1, max:1 }
+  ],
+  options:[
+    { on:'Lieutenant in Phobos Armour', choices:[{ name:'Monomolecular Combat Blades' },{ name:'Special-issue Bolt Pistol' },{ name:'Master-crafted bolt carbine' }] }
+  ],
+  loadout:{ lines:[{ model:'Lieutenant in Phobos Armour', names:['Lieutenant in Phobos Armour'], default:['Monomolecular Combat Blades','Special-issue Bolt Pistol'] }], swaps:[{ lines:['Lieutenant in Phobos Armour'], from:['Special-issue Bolt Pistol'], to:[['Master-crafted bolt carbine']], limit:{ kind:'each', n:1 }, text:'This model’s Special-issue Bolt Pistol can be replaced with 1 Master-crafted Bolt Carbine.' }], adds:[] }
+},
+'ultramarines/lieutenant-with-combi-weapon':{
+  name:'Lieutenant with Combi-weapon', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Lieutenant with Combi-weapon', M:'8"', T:'4', Sv:'3+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolter', group:'Combi-weapon', range:'24"', A:'2', BS:'2+', S:'5', AP:'-1', D:'2', kw:['RAPID FIRE 1','ASSAULT'] },
+    { name:'Flamer', group:'Combi-weapon', range:'12"', A:'3', BS:'–', S:'5', AP:'-1', D:'1', kw:['TORRENT','ASSAULT','BLAST 1'] }
+  ],
+  melee:[
+    { name:'Paired Combat Blades', range:'Melee', A:'6', WS:'2+', S:'5', AP:'-1', D:'1', kw:['SUSTAINED HITS 1'] }
+  ],
+  abilities:[
+    { name:'Priority Target Identified', tag:'Once per battle, per unit', text:'In your Command phase, you can use this ability. If you do, select one **visible terrain feature**. That terrain feature is identified until the end of the turn.\n- While an enemy unit is within an identified terrain feature, that enemy unit has +3" **detection range**.', sumOv:'Once per battle, in your Command phase: one visible terrain feature is identified; enemy units within it get +3" detection range', sumOvOf:'9cb9b228' },
+    { name:'Evade and Survive', tag:'Once per phase, per unit', text:'In your opponent’s Movement phase, when an enemy unit ends a move within 8" of this unit, if this unit is **unengaged**, this unit can make a **normal move** of up to D3+3".' }
+  ],
+  rules:['Feel No Pain 5+','Infiltrators','Lone Operative','Stealth','Combat Doctrines','Rapid Fire','Assault','Torrent','Blast','Sustained Hits'],
+  kw:['Infantry','Character','Explosives','Imperium','Phobos','Smoke','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:85 }] }] },
+  composition:[
+    { model:'Lieutenant with Combi-weapon', min:1, max:1 }
+  ],
+  options:[
+    { on:'Lieutenant with Combi-weapon', choices:[{ name:'Combi-weapon' },{ name:'Paired Combat Blades' }] }
+  ],
+  loadout:{ lines:[{ model:'Lieutenant with Combi-weapon', names:['Lieutenant with Combi-weapon'], default:['Combi-weapon','Paired Combat Blades'] }], swaps:[], adds:[] }
+},
+'ultramarines/techmarine':{
+  name:'Techmarine', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Techmarine', M:'6"', T:'5', Sv:'2+', W:'4', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Forge Bolter', range:'24"', A:'3', BS:'2+', S:'5', AP:'-1', D:'2', kw:['SUSTAINED HITS 1'] },
+    { name:'Grav-pistol', range:'12"', A:'2', BS:'2+', S:'2', AP:'-1', D:'3', kw:['ANTI-VEHICLE 2+','CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Omnissian Power Axe and Servo-arm', range:'Melee', A:'5', WS:'3+', S:'6', AP:'-2', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Techmarine', text:'While this model is within 3" of a friendly **ADEPTUS ASTARTES VEHICLE** unit, this model has **Lone Operative**.', sumDef:'Within 3" of a friendly ADEPTUS ASTARTES VEHICLE unit: this model has Lone Operative', sumDefOf:'0466894f' },
+    { name:'Blessings of the Omnissiah', text:'In your Movement phase, at the start or end of this unit’s move, you can select one friendly **ADEPTUS ASTARTES VEHICLE** model within 3" of this model:\n- That **VEHICLE** model **heals** D3 wounds.\n- That **VEHICLE** model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.', sumAtk:'If the Techmarine picks this VEHICLE model in your Movement phase (within 3" of the Techmarine): attacks ignore modifiers to Hit rolls and Wound rolls', sumAtkOf:'56009492' },
+    { name:'Leader', text:'This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, DESOLATION SQUAD, INTERCESSOR SQUAD, VANGUARD VETERAN SQUAD' }
+  ],
+  rules:['Leader','Combat Doctrines','Sustained Hits','Anti','Close-quarters'],
+  kw:['Infantry','Character','Explosives','Imperium','Tacticus','Techmarine','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:55 }] }] },
+  composition:[
+    { model:'Techmarine', min:1, max:1 }
+  ],
+  options:[
+    { on:'Techmarine', choices:[{ name:'Forge Bolter' },{ name:'Grav-pistol' },{ name:'Omnissian Power Axe and Servo-arm' }] }
+  ],
+  loadout:{ lines:[{ model:'Techmarine', names:['Techmarine'], default:['Forge Bolter','Grav-pistol','Omnissian Power Axe and Servo-arm'] }], swaps:[], adds:[] }
+},
+'ultramarines/watch-master':{
+  name:'Watch Master', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Watch Master', M:'6"', T:'5', Sv:'2+', W:'5', Ld:'6+', OC:'1', InSv:'4+', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Vigil Spear', range:'24"', A:'2', BS:'2+', S:'5', AP:'-1', D:'2', kw:[] }
+  ],
+  melee:[
+    { name:'Vigil Spear', range:'Melee', A:'6', WS:'2+', S:'6', AP:'-2', D:'2', kw:['LANCE'] }
+  ],
+  abilities:[
+    { name:'Strategic Knowledge', text:'- This unit’s ranged attacks have **[ASSAULT]**.\n- When this unit is selected to make an **advance move**, that advance move does not prevent this unit from being **eligible to declare a charge**.\n- When this unit is selected to make a **fall-back move**, that **fall-back move** does not prevent this unit from being **eligible to shoot** and **eligible to declare a charge**.', sumAtk:'Ranged attacks gain [ASSAULT]; Advance moves do not stop charges; Fall Back moves do not stop shooting or charges', sumAtkOf:'91e8df64' },
+    { name:'Watch Master', text:'This model’s attacks that target a **CHARACTER** unit can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.', sumAtk:'This model vs CHARACTER units: re-roll Hit rolls of 1 and Wound rolls of 1', sumAtkOf:'637842db' },
+    { name:'Purgatus Quarry', text:'At the start of the first battle round, select up to one enemy unit to be this unit’s **hunted**:\n- This unit’s attacks that target this unit’s **hunted** unit can re-roll **wound rolls** of 1.\n- Each time this unit’s **hunted** is **destroyed**, select up to one enemy unit to be this unit’s **hunted**.', sumAtk:'vs this unit’s hunted (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1', sumAtkOf:'5b8adfd6', sumOv:'Start of the first battle round: pick up to one enemy unit as this unit’s hunted (a new one when it is destroyed); re-roll Wound rolls of 1 vs it', sumOvOf:'5b8adfd6' },
+    { name:'Leader', text:'This model can be attached to the following units: DEATHWATCH VETERANS, DECIMUS KILL TEAM, FORTIS KILL TEAM' }
+  ],
+  rules:['Leader','Transhuman Strategist','Combat Doctrines','Lance','Assault'],
+  kw:['Infantry','Captain','Character','Kill Team','Explosives','Imperium','Watch Master','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:105 }] }] },
+  composition:[
+    { model:'Watch Master', min:1, max:1 }
+  ],
+  options:[
+    { on:'Watch Master', choices:[{ name:'Vigil Spear' }] }
+  ],
+  loadout:{ lines:[{ model:'Watch Master', names:['Watch Master'], default:['Vigil Spear'] }], swaps:[], adds:[] }
+},
+'ultramarines/captain-on-bike':{
+  name:'Captain on Bike', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Captain on Bike', M:'12"', T:'6', Sv:'3+', W:'6', Ld:'6+', OC:'2', InSv:'4+', base:'90×52mm Oval' }
+  ],
+  ranged:[
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'2+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'2+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'2+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] },
+    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'2+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','ASSAULT','RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Master-crafted Power Weapon', range:'Melee', A:'6', WS:'2+', S:'6', AP:'-2', D:'2', kw:[] },
+    { name:'Thunder Hammer', range:'Melee', A:'5', WS:'3+', S:'8', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] }
+  ],
+  abilities:[
+    { name:'Strategic Acumen', text:'In your Command phase, you can use this ability. If you do, select one **combat doctrine** to be active for this unit until the start of your next Command phase.' },
+    { name:'Into the Fray', text:'If this unit made a **charge move** this turn, this unit’s melee attacks have **[CLEAVE 1]**.', sumAtk:'If this unit made a charge move this turn: [CLEAVE 1] in melee', sumAtkOf:'edb08d51' },
+    { name:'Leader', text:'This model can be attached to the following units: OUTRIDER SQUAD' }
+  ],
+  rules:['Leader','Combat Doctrines','Transhuman Strategist','Close-quarters','Hazardous','Twin-linked','Assault','Rapid Fire','Devastating Wounds'],
+  kw:['Mounted','Captain','Character','Explosives','Imperium','Captain on Bike','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:110 }] }] },
+  composition:[
+    { model:'Captain on Bike', min:1, max:1 }
+  ],
+  options:[
+    { on:'Captain on Bike', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted Power Weapon' },{ name:'Twin Bolt Rifle' },{ name:'Plasma Pistol' },{ name:'Thunder Hammer' }] }
+  ],
+  loadout:{ lines:[{ model:'Captain on Bike', names:['Captain on Bike'], default:['Heavy Bolt Pistol','Master-crafted Power Weapon','Twin Bolt Rifle'] }], swaps:[{ lines:['Captain on Bike'], from:['Heavy Bolt Pistol'], to:[['Plasma Pistol']], limit:{ kind:'each', n:1 }, text:'This model’s Heavy Bolt Pistol can be replaced with 1 Plasma Pistol.' },{ lines:['Captain on Bike'], from:['Master-crafted Power Weapon'], to:[['Thunder Hammer']], limit:{ kind:'each', n:1 }, text:'This model’s Master-crafted Power Weapon can be replaced with 1 Thunder Hammer.' }], adds:[] }
+},
+'ultramarines/chaplain-on-bike':{
+  name:'Chaplain on Bike', faction:'ultramarines', role:'Character',
+  stats:[
+    { name:'Chaplain on Bike', M:'12"', T:'6', Sv:'3+', W:'5', Ld:'5+', OC:'2', InSv:'4+', base:'90×52.5mm Oval' }
+  ],
+  ranged:[
+    { name:'Absolvor Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['CLOSE-QUARTERS'] },
+    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','ASSAULT','RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Crozius Arcanum', range:'Melee', A:'5', WS:'2+', S:'6', AP:'-1', D:'2', kw:['CLEAVE 1'] }
+  ],
+  abilities:[
+    { name:'Litany of Hate', text:'This unit’s melee attacks have **[LANCE]**.', sumAtk:'Melee attacks gain [LANCE]', sumAtkOf:'14875961' },
+    { name:'Catechism of Fire', text:'In your Shooting phase, when this unit is **selected to shoot**, you can select one **visible** enemy unit. This unit’s ranged attacks that target that unit have **[DEVASTATING WOUNDS]**.', sumAtk:'Pick a visible enemy unit when this unit is selected to shoot: [DEVASTATING WOUNDS] vs it', sumAtkOf:'e7212f68' },
+    { name:'Leader', text:'This model can be attached to the following units: OUTRIDER SQUAD' }
+  ],
+  rules:['Leader','Combat Doctrines','Close-quarters','Twin-linked','Rapid Fire','Cleave','Assault','Lance'],
+  kw:['Mounted','Chaplain','Character','Explosives','Imperium','Chaplain on Bike','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:85 }] },{ from:3, to:null, models:[{ models:1, pts:95 }] }] },
+  composition:[
+    { model:'Chaplain on Bike', min:1, max:1 }
+  ],
+  options:[
+    { on:'Chaplain on Bike', choices:[{ name:'Absolvor Bolt Pistol' },{ name:'Crozius Arcanum' },{ name:'Twin Bolt Rifle' }] }
+  ],
+  loadout:{ lines:[{ model:'Chaplain on Bike', names:['Chaplain on Bike'], default:['Absolvor Bolt Pistol','Crozius Arcanum','Twin Bolt Rifle'] }], swaps:[], adds:[] }
+},
+'ultramarines/assault-intercessor-squad':{
+  name:'Assault Intercessor Squad', faction:'ultramarines', role:'Battleline',
+  stats:[
+    { name:'Assault Intercessor', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Assault Intercessor Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Hand Flamer', range:'9"', A:'3', BS:'–', S:'4', AP:'0', D:'1', kw:['CLOSE-QUARTERS','TORRENT'] },
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] }
+  ],
+  melee:[
+    { name:'Chainsword', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
+    { name:'Power Fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] },
+    { name:'Thunder Hammer', range:'Melee', A:'3', WS:'4+', S:'8', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] }
+  ],
+  abilities:[
+    { name:'Targeted Intercession', text:'If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **S** and **AP**.', sumAtk:'If this unit made a charge move this turn: +1 S and +1 AP in melee', sumAtkOf:'0020b58a' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Torrent','Hazardous','Devastating Wounds'],
+  kw:['Infantry','Battleline','Explosives','Imperium','Tacticus','Assault Intercessor Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:80 },{ models:10, pts:160 }] }] },
+  composition:[
+    { model:'Assault Intercessor Sergeant', min:1, max:1 },
+    { model:'Assault Intercessor', min:4, max:9 }
+  ],
+  options:[
+    { on:'Assault Intercessor Sergeant', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Hand Flamer' },{ name:'Plasma Pistol' },{ name:'Power Fist' },{ name:'Power Weapon' },{ name:'Thunder Hammer' }] },
+    { on:'Assault Intercessor', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' }] }
+  ],
+  loadout:{ lines:[{ model:'Assault Intercessor Sergeant', names:['Assault Intercessor Sergeant'], default:['Chainsword','Heavy Bolt Pistol'] },{ model:'Assault Intercessor', names:['Assault Intercessor'], default:['Chainsword','Heavy Bolt Pistol'] }], swaps:[{ lines:['Assault Intercessor Sergeant'], from:['Heavy Bolt Pistol'], to:[['Hand Flamer'],['Plasma Pistol']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant can have their Heavy Bolt Pistol replaced with one of the following:' },{ lines:['Assault Intercessor Sergeant'], from:['Chainsword'], to:[['Power Fist'],['Power Weapon'],['Thunder Hammer']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant can have their Chainsword replaced with one of the following:' }], adds:[] }
+},
+'ultramarines/heavy-intercessor-squad':{
+  name:'Heavy Intercessor Squad', faction:'ultramarines', role:'Battleline',
+  stats:[
+    { name:'Heavy Intercessor Sergeant', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'2', InSv:'–', base:'40mm' },
+    { name:'Heavy intercessor Squad', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'2', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Heavy Bolt Rifle', range:'30"', A:'2', BS:'3+', S:'5', AP:'-1', D:'2', kw:['HEAVY','RAPID FIRE 1'] },
+    { name:'Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['HEAVY','SUSTAINED HITS 1','RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Unyielding in the Face of the Foe', text:'While this unit is controlling an **objective**, this unit has +1 to **save rolls**.', sumDef:'While controlling an objective: +1 to save rolls', sumDefOf:'4c01a4b4' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Heavy','Rapid Fire','Sustained Hits'],
+  kw:['Infantry','Battleline','Explosives','Gravis','Imperium','Heavy Intercessor Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:115 },{ models:10, pts:230 }] }] },
+  composition:[
+    { model:'Heavy Intercessor Sergeant', min:1, max:1 },
+    { model:'Heavy Intercessor', min:0, max:9, group:'4-9 Heavy Intercessor', groupMin:4, groupMax:9 },
+    { model:'Heavy Intercessor w/Heavy Bolter', min:0, max:9, group:'4-9 Heavy Intercessor', groupMin:4, groupMax:9 },
+    { model:'Heavy Intercessors', min:0, max:9, group:'4-9 Heavy Intercessor', groupMin:4, groupMax:9 }
+  ],
+  options:[
+    { on:'Heavy Intercessor Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Heavy Bolt Rifle' }] },
+    { on:'Heavy Intercessor', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Heavy Bolt Rifle' },{ name:'Heavy Bolter' }] },
+    { on:'Heavy Intercessor w/Heavy Bolter', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Heavy Bolt Rifle' },{ name:'Heavy Bolter' }] },
+    { on:'Heavy Intercessors', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Heavy Bolt Rifle' },{ name:'Heavy Bolter' }] }
+  ],
+  loadout:{ lines:[{ model:'Heavy Intercessor Sergeant', names:['Heavy Intercessor Sergeant'], default:['Bolt Pistol','Ceramite Fists','Heavy Bolt Rifle'] },{ model:'Heavy Intercessor', names:['Heavy Intercessor','Heavy Intercessor w/Heavy Bolter','Heavy Intercessors'], default:['Bolt Pistol','Ceramite Fists','Heavy Bolt Rifle'] }], swaps:[{ lines:['Heavy Intercessor'], from:['Heavy Bolt Rifle'], to:[['Heavy Bolter']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Heavy Intercessor model can have their Heavy Bolt Rifle replaced with 1 Heavy Bolter.' }], adds:[] }
+},
+'ultramarines/intercessor-squad':{
+  name:'Intercessor Squad', faction:'ultramarines', role:'Battleline',
+  stats:[
+    { name:'Intercessor Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Intercessor Squad', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Bolt pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Focused Fire', group:'Bolt Rifle', range:'24"', A:'1', BS:'3+', S:'6', AP:'-1', D:'2', kw:['RAPID FIRE 1','HEAVY'] },
+    { name:'Saturation', group:'Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['ASSAULT','RAPID FIRE 1'] },
+    { name:'Frag', group:'Grenade Launcher', range:'24"', A:'4', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 1'] },
+    { name:'Krak', group:'Grenade Launcher', range:'24"', A:'1', BS:'3+', S:'10', AP:'-2', D:'3', kw:['RAPID FIRE 1'] },
+    { name:'Hand Flamer', range:'9"', A:'3', BS:'–', S:'4', AP:'0', D:'1', kw:['CLOSE-QUARTERS','TORRENT'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] }
+  ],
+  melee:[
+    { name:'Chainsword', range:'Melee', A:'5', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
+    { name:'Knives and Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] },
+    { name:'Power fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] },
+    { name:'Thunder Hammer', range:'Melee', A:'3', WS:'4+', S:'8', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] }
+  ],
+  abilities:[
+    { name:'Bolter Discipline', text:'In your Shooting phase, if any of the following apply, this unit’s ranged attacks have +1 to **hit rolls**:\n- This unit is within range of an **objective**.\n- The target of that attack is within range of an **objective**.', sumAtk:'In your Shooting phase, if this unit or the target is within range of an objective: +1 to Hit rolls', sumAtkOf:'4a2325b9' },
+    { name:'Tactical Mainstay', text:'- Being **engaged/battle-shocked** does not prevent this unit from being **eligible to start an action**.\n- When this unit **starts an action**, that **action** does not prevent this unit from being **eligible to shoot**.' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Rapid Fire','Heavy','Assault','Blast','Torrent','Hazardous','Devastating Wounds'],
+  kw:['Infantry','Battleline','Explosives','Imperium','Tacticus','Intercessor Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:80 },{ models:10, pts:150 }] }] },
+  composition:[
+    { model:'Intercessor Sergeant', min:1, max:1 },
+    { model:'Intercessor', min:4, max:9 }
+  ],
+  options:[
+    { on:'Intercessor Sergeant', choices:[{ name:'Bolt pistol' },{ name:'Bolt Rifle' },{ name:'Knives and Fists' },{ name:'Chainsword' },{ name:'Power fist' },{ name:'Power Weapon' },{ name:'Thunder Hammer' },{ name:'Hand Flamer' },{ name:'Plasma Pistol' }] },
+    { on:'Intercessor', choices:[{ name:'Bolt pistol' },{ name:'Bolt Rifle' },{ name:'Knives and Fists' },{ name:'Grenade Launcher' }] }
+  ],
+  loadout:{ lines:[{ model:'Intercessor Sergeant', names:['Intercessor Sergeant'], default:['Bolt pistol','Bolt Rifle','Knives and Fists'] },{ model:'Intercessor', names:['Intercessor'], default:['Bolt pistol','Bolt Rifle','Knives and Fists'] }], swaps:[{ lines:['Intercessor Sergeant'], from:['Knives and Fists'], to:[['Chainsword'],['Power fist'],['Power Weapon'],['Thunder Hammer']], limit:{ kind:'unit', n:1 }, text:'The Intercessor Sergeant can have their Knives and Fists replaced with one of the following:' },{ lines:['Intercessor Sergeant'], from:['Bolt Rifle'], to:[['Chainsword'],['Hand Flamer'],['Plasma Pistol'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Intercessor Sergeant can have their Bolt Rifle replaced with one of the following:' }], adds:[{ lines:['Intercessor'], to:[['Grenade Launcher']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Intercessor model can be equipped with 1 Grenade Launcher.' }] }
+},
+'ultramarines/deathwatch-veterans':{
+  name:'Deathwatch Veterans', faction:'ultramarines', role:'Battleline',
+  stats:[
+    { name:'Watch Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Deathwatch Veteran', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Boltgun', range:'24"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 1'] },
+    { name:'Damnatus', group:'Combi-weapon', range:'12"', A:'1', BS:'3+', S:'9', AP:'-3', D:'D3+2', kw:['MELTA 2'] },
+    { name:'Infernus', group:'Combi-weapon', range:'12"', A:'3', BS:'–', S:'4', AP:'0', D:'1', kw:['BLAST 1','TORRENT'] },
+    { name:'Purgatus', group:'Combi-weapon', range:'24"', A:'2', BS:'3+', S:'7', AP:'-2', D:'2', kw:[] },
+    { name:'Deathwatch Shotgun', range:'18"', A:'2', BS:'3+', S:'4', AP:'-1', D:'2', kw:['ASSAULT'] },
+    { name:'Frag Cannon', range:'18"', A:'2', BS:'3+', S:'7', AP:'-2', D:'2', kw:['HEAVY','LETHAL HITS','RAPID FIRE 1','BLAST 1'] },
+    { name:'Bolt', group:'Infernus Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['HEAVY','RAPID FIRE 2','SUSTAINED HITS 1'] },
+    { name:'Infernus', group:'Infernus Heavy Bolter', range:'12"', A:'3', BS:'–', S:'5', AP:'-1', D:'1', kw:['TORRENT','BLAST 1'] },
+    { name:'Stalker-pattern Boltgun', range:'24"', A:'1', BS:'3+', S:'5', AP:'-1', D:'2', kw:['HEAVY','PRECISION'] }
+  ],
+  melee:[
+    { name:'Black Shield Blades', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'1', kw:['TWIN-LINKED'] },
+    { name:'Heavy Thunder Hammer', range:'Melee', A:'3', WS:'4+', S:'10', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] },
+    { name:'Knives and Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'3', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] },
+    { name:'Xenophase Blade', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'1', kw:['DEVASTATING WOUNDS'] }
+  ],
+  abilities:[
+    { name:'Death to the Alien', text:'This unit’s attacks can:\n- Re-roll **hit rolls** of 1.\n- Or: If the target of those attacks does not have **IMPERIUM/CHAOS**, re-roll **hit rolls**.', sumAtk:'Re-roll Hit rolls of 1; vs a target without IMPERIUM/CHAOS: re-roll Hit rolls', sumAtkOf:'17905021' },
+    { name:'Storm Shield', text:'This model has a 4+ **InSv**.', sumDef:'This model: 4+ invulnerable save', sumDefOf:'a1b10cce' }
+  ],
+  rules:['Combat Doctrines','Rapid Fire','Melta','Blast','Torrent','Assault','Heavy','Lethal Hits','Sustained Hits','Precision','Twin-linked','Devastating Wounds'],
+  kw:['Infantry','Battleline','Kill Team','Explosives','Imperium','Deathwatch Veterans','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:115 },{ models:10, pts:220 }] }] },
+  composition:[
+    { model:'Watch Sergeant', min:1, max:1 },
+    { model:'Deathwatch Veteran', min:4, max:9 }
+  ],
+  options:[
+    { on:'Watch Sergeant', choices:[{ name:'Boltgun' },{ name:'Power Weapon' },{ name:'Combi-weapon' },{ name:'Xenophase Blade' }] },
+    { on:'Deathwatch Veteran', choices:[{ name:'Boltgun' },{ name:'Power Weapon' },{ name:'Stalker-pattern Boltgun' },{ name:'Knives and Fists' },{ name:'Infernus Heavy Bolter' },{ name:'Deathwatch Shotgun' },{ name:'Heavy Thunder Hammer' },{ name:'Frag Cannon' },{ name:'Black Shield Blades' },{ name:'Storm Shield' }] }
+  ],
+  loadout:{ lines:[{ model:'Watch Sergeant', names:['Watch Sergeant'], default:['Boltgun','Power Weapon'] },{ model:'Deathwatch Veteran', names:['Deathwatch Veteran'], default:['Boltgun','Power Weapon'] }], swaps:[{ lines:['Watch Sergeant'], from:['Boltgun'], to:[['Combi-weapon']], limit:{ kind:'unit', n:1 }, text:'The Watch Sergeant can have their Boltgun replaced with 1 Combi-weapon.' },{ lines:['Watch Sergeant'], from:['Power Weapon'], to:[['Xenophase Blade']], limit:{ kind:'unit', n:1 }, text:'The Watch Sergeant can have their Power Weapon replaced with 1 Xenophase Blade.' },{ lines:['Deathwatch Veteran'], from:['Boltgun','Power Weapon'], to:[['Stalker-pattern Boltgun','Knives and Fists']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Deathwatch Veteran model can have their Boltgun and Power Weapon replaced with 1 Stalker-pattern Boltgun and 1 Knives and Fists.' },{ lines:['Deathwatch Veteran'], from:['Boltgun','Power Weapon'], to:[['Infernus Heavy Bolter','Knives and Fists']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Deathwatch Veteran model can have their Boltgun and Power Weapon replaced with 1 Infernus Heavy Bolter and 1 Knives and Fists.' },{ lines:['Deathwatch Veteran'], from:['Boltgun','Power Weapon'], to:[['Deathwatch Shotgun','Knives and Fists']], limit:{ kind:'per', every:5, n:2 }, text:'For every 5 models in this unit, up to 2 Deathwatch Veteran models can each have their Boltgun and Power Weapon replaced with 1 Deathwatch Shotgun and 1 Knives and Fists.' },{ lines:['Deathwatch Veteran'], from:['Boltgun','Power Weapon'], to:[['Heavy Thunder Hammer']], limit:{ kind:'per', every:5, n:2 }, text:'For every 5 models in this unit, up to 2 Deathwatch Veteran models can each have their Boltgun and Power Weapon replaced with 1 Heavy Thunder Hammer.' },{ lines:['Deathwatch Veteran'], from:['Boltgun','Power Weapon'], to:[['Frag Cannon','Knives and Fists']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Deathwatch Veteran model can have their Boltgun and Power Weapon replaced with 1 Frag Cannon and 1 Knives and Fists.' },{ lines:['Deathwatch Veteran'], from:['Boltgun','Power Weapon'], to:[['Black Shield Blades']], limit:{ kind:'unit', n:1 }, text:'1 Deathwatch Veteran model can have their Boltgun and Power Weapon replaced with 1 Black Shield Blades.' },{ lines:['Deathwatch Veteran'], from:['Boltgun','Power Weapon'], to:[['Boltgun','Storm Shield'],['Power Weapon','Storm Shield']], limit:{ kind:'per', every:5, n:2 }, text:'For every 5 models in this unit, up to 2 Deathwatch Veteran models can each have their Boltgun and Power Weapon replaced with one of the following: 1 Boltgun and 1 Storm Shield, 1 Power Weapon and 1 Storm Shield' }], adds:[] }
+},
+'ultramarines/decimus-kill-team':{
+  name:'Decimus Kill Team', faction:'ultramarines', role:'Battleline',
+  stats:[
+    { name:'Deathwatch Veteran with Xenophase Blade and Special-Issue Bolt Pistol', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Kill Team Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-Issue Bolt Pistol and Knives and Fists', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Gravis Veteran', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'2', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Deathwatch Marksman Bolt Carbine', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['LETHAL HITS','HEAVY'] },
+    { name:'Frag Cannon', range:'18"', A:'2', BS:'3+', S:'7', AP:'-2', D:'2', kw:['LETHAL HITS','BLAST 1','HEAVY','RAPID FIRE 1'] },
+    { name:'Frag', group:'Grenade Launcher', range:'24"', A:'4', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 1'] },
+    { name:'Krak', group:'Grenade Launcher', range:'24"', A:'1', BS:'3+', S:'10', AP:'-2', D:'3', kw:['RAPID FIRE 1'] },
+    { name:'Hellstorm Bolt Rifle', range:'30"', A:'2', BS:'3+', S:'5', AP:'-2', D:'2', kw:['LETHAL HITS','ASSAULT','HEAVY'] },
+    { name:'Bolt', group:'Infernus Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['RAPID FIRE 2','HEAVY','SUSTAINED HITS 1'] },
+    { name:'Infernus', group:'Infernus Heavy Bolter', range:'12"', A:'3', BS:'–', S:'5', AP:'-1', D:'1', kw:['BLAST 1','TORRENT'] },
+    { name:'Standard', group:'Plasma Incinerator', range:'24"', A:'2', BS:'3+', S:'7', AP:'-2', D:'2', kw:['ASSAULT','RAPID FIRE 1'] },
+    { name:'Supercharge', group:'Plasma Incinerator', range:'24"', A:'2', BS:'3+', S:'8', AP:'-3', D:'2', kw:['HAZARDOUS','RAPID FIRE 1','ASSAULT'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] },
+    { name:'Special-issue Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS','PRECISION','LETHAL HITS'] },
+    { name:'Stalker Bolt Rifle', range:'30"', A:'2', BS:'3+', S:'5', AP:'-2', D:'2', kw:['PRECISION','HEAVY','LETHAL HITS'] }
+  ],
+  melee:[
+    { name:'Heavy Thunder Hammer', range:'Melee', A:'3', WS:'4+', S:'10', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] },
+    { name:'Knives and Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'1', kw:['SUSTAINED HITS 1'] },
+    { name:'Xenophase Blade', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'1', kw:['DEVASTATING WOUNDS'] }
+  ],
+  abilities:[
+    { name:'Death to the Alien', text:'This unit’s attacks can:\n- Re-roll **hit rolls** of 1.\n- Or: If the target of those attacks does not have **IMPERIUM/CHAOS**, re-roll **hit rolls**.', sumAtk:'Re-roll Hit rolls of 1; vs a target without IMPERIUM/CHAOS: re-roll Hit rolls', sumAtkOf:'17905021' },
+    { name:'Storm Shield', text:'This model has a 4+ **InSv**.', sumDef:'This model: 4+ invulnerable save', sumDefOf:'a1b10cce' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Lethal Hits','Heavy','Blast','Rapid Fire','Assault','Sustained Hits','Torrent','Hazardous','Precision','Devastating Wounds'],
+  kw:['Infantry','Battleline','Kill Team','Explosives','Imperium','Gravis','Tacticus','Decimus Kill Team','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  kwOnly:{ Gravis:'Gravis Veteran', Tacticus:'Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists and Kill Team Sergeant and Deathwatch Veteran with Xenophase Blade and Special-Issue Bolt Pistol and Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-Issue Bolt Pistol and Knives and Fists and Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol' },
+  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:110 },{ models:10, pts:210 }] }] },
+  composition:[
+    { model:'Deathwatch Veteran with Xenophase Blade and Special-Issue Bolt Pistol', min:1, max:1 },
+    { model:'Kill Team Sergeant', min:1, max:1 },
+    { model:'Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-Issue Bolt Pistol and Knives and Fists', min:1, max:2 },
+    { model:'Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol', min:1, max:2 },
+    { model:'Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fist', min:1, max:2 },
+    { model:'Gravis Veteran', min:1, max:2 }
+  ],
+  options:[
+    { on:'Deathwatch Veteran with Xenophase Blade and Special-Issue Bolt Pistol', choices:[{ name:'Special-issue Bolt Pistol' },{ name:'Xenophase Blade' }] },
+    { on:'Kill Team Sergeant', choices:[{ name:'Plasma Pistol' },{ name:'Power Weapon' }] },
+    { on:'Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-Issue Bolt Pistol and Knives and Fists', choices:[{ name:'Deathwatch Marksman Bolt Carbine' },{ name:'Knives and Fists' },{ name:'Special-issue Bolt Pistol' }] },
+    { on:'Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol', choices:[{ name:'Bolt Pistol' },{ name:'Heavy Thunder Hammer' },{ name:'Power Weapon' },{ name:'Storm Shield' }] },
+    { on:'Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fist', choices:[{ name:'Bolt Pistol' },{ name:'Knives and Fists' },{ name:'Stalker Bolt Rifle' },{ name:'Plasma Incinerator' }] },
+    { on:'Gravis Veteran', choices:[{ name:'Bolt Pistol' },{ name:'Infernus Heavy Bolter' },{ name:'Knives and Fists' },{ name:'Frag Cannon' },{ name:'Hellstorm Bolt Rifle' },{ name:'Grenade Launcher' }] }
+  ],
+  loadout:{ lines:[{ model:'Deathwatch Veteran with Xenophase Blade and Special-Issue Bolt Pistol', names:['Deathwatch Veteran with Xenophase Blade and Special-Issue Bolt Pistol'], default:['Special-issue Bolt Pistol','Xenophase Blade'] },{ model:'Kill Team Sergeant', names:['Kill Team Sergeant'], default:['Plasma Pistol','Power Weapon'] },{ model:'Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-Issue Bolt Pistol and Knives and Fists', names:['Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-Issue Bolt Pistol and Knives and Fists'], default:['Deathwatch Marksman Bolt Carbine','Knives and Fists','Special-issue Bolt Pistol'] },{ model:'Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol', names:['Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol'], default:['Bolt Pistol','Heavy Thunder Hammer'] },{ model:'Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fist', names:['Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fist'], default:['Bolt Pistol','Knives and Fists','Stalker Bolt Rifle'] },{ model:'Gravis Veteran', names:['Gravis Veteran'], default:['Bolt Pistol','Infernus Heavy Bolter','Knives and Fists'] }], swaps:[{ lines:['Gravis Veteran'], from:['Infernus Heavy Bolter'], to:[['Frag Cannon'],['Hellstorm Bolt Rifle','Grenade Launcher']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Gravis Veteran model can have their Infernus Heavy Bolter replaced with one of the following: 1 Frag Cannon, 1 Hellstorm Bolt Rifle and 1 Grenade Launcher' },{ lines:['Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol'], from:['Heavy Thunder Hammer'], to:[['Power Weapon','Storm Shield']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol model can have their Heavy Thunder Hammer replaced with 1 Power Weapon and 1 Storm Shield.' },{ lines:['Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fist'], from:['Stalker Bolt Rifle'], to:[['Plasma Incinerator']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fist model can have their Stalker Bolt Rifle replaced with 1 Plasma Incinerator.' }], adds:[] }
+},
+'ultramarines/drop-pod':{
+  name:'Drop Pod', faction:'ultramarines', role:'Dedicated Transport',
+  stats:[
+    { name:'Drop Pod', M:'–', T:'7', Sv:'3+', W:'8', Ld:'6+', OC:'–', InSv:'–', base:'Hull' }
+  ],
+  abilities:[
+    { name:'Drop Pod Assault', text:'- This unit must start the battle in **strategic reserves**.\n- In your first Movement phase, this unit can make an **ingress move**.\n- When this unit is set up, all units embarked within this unit must make a **disembark/assault disembark move**, and those units must be set up more than 8" away from all enemy units.' },
+    { name:'Deployment Complete', text:'When this unit is set up and all units embarked within it have disembarked, units cannot embark within this unit.' },
+    { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 12 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **GRAVIS/JUMP PACK/TERMINATOR** models.' }
+  ],
+  rules:['Deadly Demise 1','Deep Strike','Combat Doctrines'],
+  kw:['Vehicle','Dedicated Transport','Frame','Imperium','Transport','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:3, models:[{ models:1, pts:60 }] },{ from:4, to:null, models:[{ models:1, pts:70 }] }] },
+  composition:[
+    { model:'Drop Pod', min:1, max:1 }
+  ],
+  options:[],
+  loadout:{ lines:[{ model:'Drop Pod', names:['Drop Pod'], default:[] }], swaps:[], adds:[] }
+},
+'ultramarines/impulsor':{
+  name:'Impulsor', faction:'ultramarines', role:'Dedicated Transport',
+  stats:[
+    { name:'Impulsor', M:'12"', T:'9', Sv:'3+', W:'11', Ld:'6+', OC:'2', InSv:'–', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Frag', group:'Bellicatus Missile Array', range:'48"', A:'4', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 1'] },
+    { name:'Icarus', group:'Bellicatus Missile Array', range:'48"', A:'3', BS:'3+', S:'6', AP:'-1', D:'2', kw:['ANTI-FLY 2+'] },
+    { name:'Krak', group:'Bellicatus Missile Array', range:'48"', A:'1', BS:'3+', S:'10', AP:'-2', D:'D3+3', kw:[] },
+    { name:'Fragstorm Grenade Launchers', range:'18"', A:'6', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 2'] },
+    { name:'Ironhail Heavy Stubber', range:'36"', A:'3', BS:'3+', S:'4', AP:'-1', D:'1', kw:['RAPID FIRE 3'] },
+    { name:'Ironhail Skytalon Array', range:'36"', A:'6', BS:'3+', S:'4', AP:'-1', D:'1', kw:['RAPID FIRE 6'] },
+    { name:'Storm Bolters', range:'24"', A:'4', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 4'] }
+  ],
+  melee:[
+    { name:'Armoured Hull', range:'Melee', A:'3', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Rapid Disembarkation', text:'In your Movement phase, when this unit ends an **advance move**, units embarked within this unit can make a **shock disembark move**.' },
+    { name:'Orbital Comms Array', text:'This unit has **Scouts 6"**.' },
+    { name:'Shield Dome', text:'This unit has 5+ **InSv**.', sumDef:'5+ invulnerable save', sumDefOf:'5b20f326' },
+    { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 7 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **TERMINATOR/JUMP PACK** models. Each **GRAVIS** model takes up the space of 2 models.' }
+  ],
+  rules:['Deadly Demise D3','Firing Deck 7','Combat Doctrines','Blast','Anti','Rapid Fire'],
+  kw:['Vehicle','Dedicated Transport','Frame','Imperium','Transport','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:3, models:[{ models:1, pts:90 }] },{ from:4, to:null, models:[{ models:1, pts:100 }] }], wargear:[{ name:'Orbital Comms Array', pts:10 },{ name:'Bellicatus Missile Array', pts:5 },{ name:'Ironhail Skytalon Array', pts:5 }] },
+  composition:[
+    { model:'Impulsor', min:1, max:1 }
+  ],
+  options:[
+    { on:'Impulsor', choices:[{ name:'Armoured Hull' },{ name:'Storm Bolters' },{ name:'Fragstorm Grenade Launchers' },{ name:'Bellicatus Missile Array' },{ name:'Orbital Comms Array' },{ name:'Ironhail Skytalon Array' },{ name:'Shield Dome' },{ name:'Ironhail Heavy Stubber' }] }
+  ],
+  loadout:{ lines:[{ model:'Impulsor', names:['Impulsor'], default:['Armoured Hull','Storm Bolters'] }], swaps:[{ lines:['Impulsor'], from:['Storm Bolters'], to:[['Fragstorm Grenade Launchers']], limit:{ kind:'each', n:1 }, text:'This model’s Storm Bolters can be replaced with 1 Fragstorm Grenade Launchers.' }], adds:[{ lines:['Impulsor'], to:[['Bellicatus Missile Array'],['Orbital Comms Array'],['Ironhail Skytalon Array'],['Shield Dome']], limit:{ kind:'each' }, text:'This model can be equipped with one of the following:' },{ lines:['Impulsor'], to:[['Ironhail Heavy Stubber']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Ironhail Heavy Stubber.' }] }
+},
+'ultramarines/rhino':{
+  name:'Rhino', faction:'ultramarines', role:'Dedicated Transport',
+  stats:[
+    { name:'Rhino', M:'12"', T:'9', Sv:'3+', W:'10', Ld:'6+', OC:'2', InSv:'–', base:'Hull' }
+  ],
+  ranged:[
+    { name:'Hunter-killer Missile', range:'48"', A:'1', BS:'2+', S:'14', AP:'-3', D:'D3+3', kw:['ONE SHOT'] },
+    { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Armoured Tracks', range:'Melee', A:'3', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Veiling Smoke', tag:'Once per phase, per unit', text:'You can target this unit with the **Smokescreen stratagem**, regardless of any other uses of that **stratagem** this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that **stratagem** on other units this phase.' },
+    { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 12 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **GRAVIS/JUMP PACK/TERMINATOR** models.' }
+  ],
+  rules:['Deadly Demise D3','Firing Deck 2','Combat Doctrines','One Shot','Rapid Fire'],
+  kw:['Vehicle','Dedicated Transport','Frame','Imperium','Smoke','Transport','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:3, models:[{ models:1, pts:75 }] },{ from:4, to:null, models:[{ models:1, pts:85 }] }] },
+  composition:[
+    { model:'Rhino', min:1, max:1 }
+  ],
+  options:[
+    { on:'Rhino', choices:[{ name:'Armoured Tracks' },{ name:'Storm Bolter' },{ name:'Hunter-killer Missile' }] }
+  ],
+  loadout:{ lines:[{ model:'Rhino', names:['Rhino'], default:['Armoured Tracks','Storm Bolter'] }], swaps:[], adds:[{ lines:['Rhino'], to:[['Hunter-killer Missile']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Hunter-killer Missile.' }] }
+},
+'ultramarines/aggressor-squad':{
+  name:'Aggressor Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Aggressor Sergeant', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
+    { name:'Aggressor', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Auto Boltstorm Gauntlets', range:'18"', A:'3', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED'] },
+    { name:'Close Quarters', group:'Flamestorm Gauntlets', range:'12"', A:'3', BS:'–', S:'4', AP:'-1', D:'1', kw:['CLOSE-QUARTERS','TORRENT','TWIN-LINKED'] },
+    { name:'Ranged', group:'Flamestorm Gauntlets', range:'12"', A:'3', BS:'–', S:'4', AP:'-1', D:'1', kw:['TWIN-LINKED','TORRENT','BLAST 2'] },
+    { name:'Fragstorm Grenade Launcher', range:'18"', A:'3', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 1'] }
+  ],
+  melee:[
+    { name:'Twin Power Fists', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:['TWIN-LINKED'] }
+  ],
+  abilities:[
+    { name:'Close-quarters Firestorm', text:'This unit’s attacks that target an enemy unit within 9" of this unit have +1 **S**.', sumAtk:'vs enemy units within 9" of this unit: +1 S', sumAtkOf:'60bfcb6a' }
+  ],
+  rules:['Combat Doctrines','Twin-linked','Close-quarters','Torrent','Blast'],
+  kw:['Infantry','Gravis','Imperium','Aggressor Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:95 },{ models:6, pts:190 }] }] },
+  composition:[
+    { model:'Aggressor Sergeant', min:1, max:1 },
+    { model:'Aggressor', min:2, max:5 }
+  ],
+  options:[
+    { on:'Aggressor Sergeant', choices:[{ name:'Flamestorm Gauntlets' },{ name:'Twin Power Fists' },{ name:'Auto Boltstorm Gauntlets' },{ name:'Fragstorm Grenade Launcher' }] },
+    { on:'Aggressor', choices:[{ name:'Flamestorm Gauntlets' },{ name:'Twin Power Fists' },{ name:'Auto Boltstorm Gauntlets' },{ name:'Fragstorm Grenade Launcher' }] }
+  ],
+  loadout:{ lines:[{ model:'Aggressor Sergeant', names:['Aggressor Sergeant'], default:['Flamestorm Gauntlets','Twin Power Fists'] },{ model:'Aggressor', names:['Aggressor'], default:['Flamestorm Gauntlets','Twin Power Fists'] }], swaps:[{ lines:['Aggressor Sergeant','Aggressor'], from:['Flamestorm Gauntlets'], to:[['Auto Boltstorm Gauntlets','Fragstorm Grenade Launcher']], limit:{ kind:'each' }, text:'All models in this unit can each have their Flamestorm Gauntlets replaced with 1 Auto Boltstorm Gauntlets and 1 Fragstorm Grenade Launcher.' }], adds:[] }
+},
+'ultramarines/assault-intercessors-with-jump-packs':{
+  name:'Assault Intercessors with Jump Packs', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Assault Intercessor Sergeant with Jump Pack', M:'12"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Assault Intercessors with Jump Packs', M:'12"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Hand Flamer', range:'9"', A:'3', BS:'–', S:'4', AP:'0', D:'1', kw:['CLOSE-QUARTERS','TORRENT'] },
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Plasma pistol (Standard)', group:'Plasma pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Plasma pistol (Supercharge)', group:'Plasma pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] }
+  ],
+  melee:[
+    { name:'Chainsword', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
+    { name:'Power fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Hammer of Wrath', text:'When this unit ends a **charge move**, you can select one enemy unit **engaged** with this unit. For each model in this unit **engaged** with that enemy unit, roll one D6:\n- On a 4+, that enemy unit suffers 1 **mortal wound**.' }
+  ],
+  rules:['Deep Strike','Combat Doctrines','Close-quarters','Torrent','Hazardous'],
+  kw:['Infantry','Explosives','Fly','Imperium','Jump Pack','Tacticus','Assault Intercessors with Jump Packs','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:90 },{ models:10, pts:180 }] },{ from:3, to:null, models:[{ models:5, pts:100 },{ models:10, pts:190 }] }] },
+  composition:[
+    { model:'Assault Intercessor Sergeant with Jump Pack', min:1, max:1 },
+    { model:'Assault Intercessors with Jump Packs', min:4, max:9 }
+  ],
+  options:[
+    { on:'Assault Intercessor Sergeant with Jump Pack', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Hand Flamer' },{ name:'Plasma pistol' },{ name:'Power fist' },{ name:'Power Weapon' }] },
+    { on:'Assault Intercessors with Jump Packs', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Plasma pistol' }] }
+  ],
+  loadout:{ lines:[{ model:'Assault Intercessor Sergeant with Jump Pack', names:['Assault Intercessor Sergeant with Jump Pack'], default:['Chainsword','Heavy Bolt Pistol'] },{ model:'Assault Intercessors with Jump Packs', names:['Assault Intercessors with Jump Packs'], default:['Chainsword','Heavy Bolt Pistol'] }], swaps:[{ lines:['Assault Intercessor Sergeant with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Hand Flamer'],['Plasma pistol']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant with Jump Pack can have their Heavy Bolt Pistol replaced with one of the following:' },{ lines:['Assault Intercessor Sergeant with Jump Pack'], from:['Chainsword'], to:[['Power fist'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Assault Intercessor Sergeant with Jump Pack can have their Chainsword replaced with one of the following:' },{ lines:['Assault Intercessors with Jump Packs'], from:['Heavy Bolt Pistol'], to:[['Plasma pistol']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Assault Intercessor with Jump Pack model can have their Heavy Bolt Pistol replaced with 1 Plasma Pistol.' }], adds:[] }
+},
+'ultramarines/bladeguard-veteran-squad':{
+  name:'Bladeguard Veteran Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Bladeguard Veteran Sergeant', M:'6"', T:'5', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' },
+    { name:'Bladeguard Veteran', M:'6"', T:'5', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Neo-volkite Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'0', D:'2', kw:['CLOSE-QUARTERS','DEVASTATING WOUNDS'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['HAZARDOUS','CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Master-crafted power weapon', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'2', kw:[] }
+  ],
+  abilities:[
+    { name:'Bladeguard', tag:'Once per turn, per unit', text:'In the Fight phase, when this unit is **selected to fight** or when an enemy unit targets this unit, you can select one of the following:\n- This unit’s melee attacks have +1 to **hit rolls**.\n- Or: Attacks that target this unit have -1 to **hit rolls**.', sumAtk:'Fight phase, if picked: +1 to Hit rolls in melee', sumAtkOf:'7366a778', sumDef:'Fight phase, if picked: −1 to Hit rolls vs attacks on this unit', sumDefOf:'7366a778' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Devastating Wounds','Hazardous'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Bladeguard Veteran Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:95 },{ models:6, pts:190 }] },{ from:3, to:null, models:[{ models:3, pts:115 },{ models:6, pts:210 }] }] },
+  composition:[
+    { model:'Bladeguard Veteran Sergeant', min:1, max:1 },
+    { model:'Bladeguard Veteran', min:0, max:5, group:'2-5 Bladeguard Veteran', groupMin:2, groupMax:5 },
+    { model:'Bladeguard Veterans', min:0, max:5, group:'2-5 Bladeguard Veteran', groupMin:2, groupMax:5 }
+  ],
+  options:[
+    { on:'Bladeguard Veteran Sergeant', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted power weapon' },{ name:'Neo-volkite Pistol' },{ name:'Plasma Pistol' }] },
+    { on:'Bladeguard Veteran', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted power weapon' }] },
+    { on:'Bladeguard Veterans', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted power weapon' }] }
+  ],
+  loadout:{ lines:[{ model:'Bladeguard Veteran Sergeant', names:['Bladeguard Veteran Sergeant'], default:['Heavy Bolt Pistol','Master-crafted power weapon'] },{ model:'Bladeguard Veteran', names:['Bladeguard Veteran','Bladeguard Veterans'], default:['Heavy Bolt Pistol','Master-crafted power weapon'] }], swaps:[{ lines:['Bladeguard Veteran Sergeant'], from:['Heavy Bolt Pistol'], to:[['Neo-volkite Pistol'],['Plasma Pistol']], limit:{ kind:'unit', n:1 }, text:'The Bladeguard Veteran Sergeant can have their Heavy bolt pistol replaced with one of the following:' }], adds:[] }
+},
+'ultramarines/company-heroes':{
+  name:'Company Heroes', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Ancient', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'2', InSv:'–', base:'40mm' },
+    { name:'Company Champion', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'2', InSv:'–', base:'40mm' },
+    { name:'Company Veteran with Bolt Rifle', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'2', InSv:'–', base:'40mm' },
+    { name:'Company Veteran with Heavy Bolter', M:'6"', T:'5', Sv:'3+', W:'4', Ld:'6+', OC:'2', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Master-crafted Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'2', kw:['CLOSE-QUARTERS'] },
+    { name:'Master-crafted Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'2', kw:['ASSAULT','RAPID FIRE 1'] },
+    { name:'Master-crafted Heavy Bolter', range:'36"', A:'4', BS:'3+', S:'6', AP:'-1', D:'2', kw:['ASSAULT','RAPID FIRE 2','HEAVY','SUSTAINED HITS 1'] }
+  ],
+  melee:[
+    { name:'Combat Knife', range:'Melee', A:'5', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
+    { name:'Master-crafted Power Weapon', range:'Melee', A:'6', WS:'2+', S:'6', AP:'-2', D:'2', kw:['PRECISION'] }
+  ],
+  abilities:[
+    { name:'Raise the Banner', text:'At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.' },
+    { name:'Command Squad', text:'Attacks that target this unit have -1 to **wound rolls**.', sumDef:'−1 to Wound rolls vs attacks on this unit', sumDefOf:'f413a004' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Assault','Rapid Fire','Heavy','Sustained Hits','Precision'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Ancient','Company Heroes','Faction: Adeptus Astartes'],
+  kwOnly:{ Ancient:'Ancient' },
+  points:{ costs:[{ from:1, to:1, models:[{ models:4, pts:135 }] },{ from:2, to:null, models:[{ models:4, pts:155 }] }] },
+  composition:[
+    { model:'Ancient', min:1, max:1 },
+    { model:'Company Champion', min:1, max:1 },
+    { model:'Company Veteran with Bolt Rifle', min:1, max:1 },
+    { model:'Company Veteran with Heavy Bolter', min:1, max:1 }
+  ],
+  options:[
+    { on:'Ancient', choices:[{ name:'Combat Knife' },{ name:'Master-crafted Bolt Pistol' },{ name:'Master-crafted Bolt Rifle' }] },
+    { on:'Company Champion', choices:[{ name:'Master-crafted Bolt Pistol' },{ name:'Master-crafted Power Weapon' }] },
+    { on:'Company Veteran with Bolt Rifle', choices:[{ name:'Combat Knife' },{ name:'Master-crafted Bolt Pistol' },{ name:'Master-crafted Bolt Rifle' }] },
+    { on:'Company Veteran with Heavy Bolter', choices:[{ name:'Combat Knife' },{ name:'Master-crafted Bolt Pistol' },{ name:'Master-crafted Heavy Bolter' }] }
+  ],
+  loadout:{ lines:[{ model:'Ancient', names:['Ancient'], default:['Combat Knife','Master-crafted Bolt Pistol','Master-crafted Bolt Rifle'] },{ model:'Company Champion', names:['Company Champion'], default:['Master-crafted Bolt Pistol','Master-crafted Power Weapon'] },{ model:'Company Veteran with Bolt Rifle', names:['Company Veteran with Bolt Rifle'], default:['Combat Knife','Master-crafted Bolt Pistol','Master-crafted Bolt Rifle'] },{ model:'Company Veteran with Heavy Bolter', names:['Company Veteran with Heavy Bolter'], default:['Combat Knife','Master-crafted Bolt Pistol','Master-crafted Heavy Bolter'] }], swaps:[], adds:[] }
+},
+'ultramarines/damned-legionnaires':{
+  name:'Damned Legionnaires', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Legionnaire Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'4+', base:'32mm' },
+    { name:'Legionnaire', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'4+', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS','IGNORES COVER'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS','IGNORES COVER'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS','IGNORES COVER'] },
+    { name:'Boltgun', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['IGNORES COVER','RAPID FIRE 1'] },
+    { name:'Heavy Flamer', range:'12"', A:'3', BS:'–', S:'5', AP:'-1', D:'1', kw:['BLAST 2','TORRENT'] },
+    { name:'Meltagun', range:'12"', A:'1', BS:'3+', S:'9', AP:'-3', D:'D3+2', kw:['IGNORES COVER','MELTA 2'] },
+    { name:'Standard', group:'Plasma Gun', range:'24"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['IGNORES COVER','RAPID FIRE 1'] },
+    { name:'Supercharge', group:'Plasma Gun', range:'24"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['HAZARDOUS','IGNORES COVER','RAPID FIRE 1'] }
+  ],
+  melee:[
+    { name:'Chainsword', range:'Melee', A:'5', WS:'3+', S:'5', AP:'-3', D:'1', kw:[] },
+    { name:'Blazing Blade', range:'Melee', A:'4', WS:'3+', S:'6', AP:'-3', D:'1', kw:[] },
+    { name:'Spectral Weapon', range:'Melee', A:'3', WS:'3+', S:'5', AP:'-3', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Combat Squads', text:'In the Declare Battle Formations step, you can split this unit into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units).', sumOv:'In the Declare Battle Formations step, if used: this unit splits into two units, as equal in number of models as possible', sumOvOf:'77099ef8' },
+    { name:'Vengeful Spectres', text:'In your Shooting phase or the Fight phase, when this unit has attacked, select one enemy unit (excluding **MONSTER/VEHICLE** units) hit by those attacks. That unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**.' },
+    { name:'Legionnaire Banner', text:'At the end of your Movement phase, if this unit is controlling an **objective**, that **objective** is **secured**.' }
+  ],
+  rules:['Deep Strike','Close-quarters','Ignores Cover','Hazardous','Rapid Fire','Blast','Torrent','Melta'],
+  kw:['Explosives','Imperium','Infantry','Redacted','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:10, pts:165 }] },{ from:2, to:null, models:[{ models:10, pts:180 }] }] },
+  composition:[
+    { model:'Legionnaire Sergeant', min:1, max:1 },
+    { model:'Legionnaire', min:9, max:9 }
+  ],
+  options:[
+    { on:'Legionnaire Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Chainsword' },{ name:'Blazing Blade' },{ name:'Plasma Pistol' }] },
+    { on:'Legionnaire', choices:[{ name:'Boltgun' },{ name:'Bolt Pistol' },{ name:'Spectral Weapon' },{ name:'Heavy Flamer' },{ name:'Meltagun' },{ name:'Plasma Gun' }] }
+  ],
+  loadout:{ lines:[{ model:'Legionnaire Sergeant', names:['Legionnaire Sergeant'], default:['Bolt Pistol','Chainsword'] },{ model:'Legionnaire', names:['Legionnaire'], default:['Boltgun','Bolt Pistol','Spectral Weapon'] }], swaps:[{ lines:['Legionnaire Sergeant'], from:['Chainsword'], to:[['Blazing Blade']], limit:{ kind:'unit', n:1 }, text:'The Legionnaire Sergeant can have their Chainsword replaced with 1 Blazing Blade.' },{ lines:['Legionnaire Sergeant'], from:['Bolt Pistol'], to:[['Plasma Pistol']], limit:{ kind:'unit', n:1 }, text:'The Legionnaire Sergeant can have their Bolt Pistol replaced with 1 Plasma Pistol.' },{ lines:['Legionnaire'], from:['Boltgun'], to:[['Heavy Flamer']], limit:{ kind:'unit', n:1 }, text:'1 Legionnaire model can have their Boltgun replaced with 1 Heavy Flamer.' },{ lines:['Legionnaire'], from:['Boltgun'], to:[['Meltagun'],['Plasma Gun']], limit:{ kind:'unit', n:1 }, text:'1 Legionnaire model can have their Boltgun replaced with one of the following: 1 Meltagun, 1 Plasma Gun.' }], adds:[], unread:['Aid Unlooked For','This unit cannot be given an enhancement, unless otherwise stated.','1 Legionnaire model equipped with 1 Boltgun can be equipped with 1 Legionnaire Banner.'] }
+},
+'ultramarines/desolation-squad':{
+  name:'Desolation Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Desolation Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Desolation Marine', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Castellan Launcher', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['HEAVY'] },
+    { name:'Superfrag Rocket Launcher', range:'48"', A:'4', BS:'3+', S:'5', AP:'-1', D:'1', kw:['BLAST 1','HEAVY'] },
+    { name:'Superkrak Rocket Launcher', range:'48"', A:'1', BS:'3+', S:'10', AP:'-2', D:'D3+3', kw:['HEAVY'] },
+    { name:'Vengor Launcher', range:'48"', A:'4', BS:'3+', S:'7', AP:'-1', D:'2', kw:['BLAST 1','INDIRECT FIRE','HEAVY'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Targeter Optics', text:'This unit’s ranged attacks that target a **visible** enemy unit have **[IGNORES COVER]**.', sumAtk:'Ranged vs visible enemy units: [IGNORES COVER]', sumAtkOf:'08e1ff7b' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Heavy','Blast','Indirect Fire'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Desolation Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:140 }] },{ from:3, to:null, models:[{ models:5, pts:150 }] }], wargear:[{ name:'Vengor Launcher', pts:5 }] },
+  composition:[
+    { model:'Desolation Sergeant', min:1, max:1 },
+    { model:'Desolation Marine', min:4, max:4 }
+  ],
+  options:[
+    { on:'Desolation Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Castellan Launcher' },{ name:'Ceramite Fists' },{ name:'Superfrag Rocket Launcher' },{ name:'Vengor Launcher' },{ name:'Superkrak Rocket Launcher' }] },
+    { on:'Desolation Marine', choices:[{ name:'Bolt Pistol' },{ name:'Castellan Launcher' },{ name:'Ceramite Fists' },{ name:'Superfrag Rocket Launcher' },{ name:'Superkrak Rocket Launcher' }] }
+  ],
+  loadout:{ lines:[{ model:'Desolation Sergeant', names:['Desolation Sergeant'], default:['Bolt Pistol','Castellan Launcher','Ceramite Fists','Superfrag Rocket Launcher'] },{ model:'Desolation Marine', names:['Desolation Marine'], default:['Bolt Pistol','Castellan Launcher','Ceramite Fists','Superfrag Rocket Launcher'] }], swaps:[{ lines:['Desolation Sergeant'], from:['Superfrag Rocket Launcher'], to:[['Vengor Launcher']], limit:{ kind:'unit', n:1 }, text:'The Desolation Sergeant can have their Superfrag Rocket Launcher replaced with 1 Vengor Launcher.' },{ lines:['Desolation Sergeant'], from:['Superkrak Rocket Launcher'], to:[['Vengor Launcher']], limit:{ kind:'unit', n:1 }, text:'The Desolation Sergeant can have their Superkrak Rocket Launcher replaced with 1 Vengor Launcher.' },{ lines:['Desolation Sergeant','Desolation Marine'], from:['Superfrag Rocket Launcher'], to:[['Superkrak Rocket Launcher']], limit:{ kind:'each' }, text:'All models in this unit can each have their Superfrag Rocket Launcher replaced with 1 Superkrak Rocket Launcher.' }], adds:[] }
+},
+'ultramarines/eliminator-squad':{
+  name:'Eliminator Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Eliminator', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
+    { name:'Eliminator Sergeant', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Bolt Sniper Rifle', range:'36"', A:'1', BS:'3+', S:'6', AP:'-2', D:'3', kw:['HEAVY','PRECISION'] },
+    { name:'Instigator Bolt Carbine', range:'24"', A:'2', BS:'2+', S:'5', AP:'-2', D:'2', kw:['LETHAL HITS: non-MONSTER/VEHICLE','RAPID FIRE 2','PRECISION'] },
+    { name:'Las Fusil', range:'36"', A:'1', BS:'3+', S:'10', AP:'-3', D:'D3+3', kw:['HEAVY'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Chameleoline Cloaks', text:'This unit has -3" **detection range**.', sumDef:'−3" detection range', sumDefOf:'acd6d59d' },
+    { name:'Special-issue Optics and Ammunition', text:'In your Shooting phase, when this unit is **selected to shoot**, you can select one of the following:\n- This unit’s ranged attacks have **[IGNORES COVER]**.\n- Or: Select one enemy unit within 24" of this unit. That enemy unit has +6" **detection range** until this unit has shot.', sumAtk:'Pick one when this unit is selected to shoot: ranged [IGNORES COVER], or one enemy unit within 24" gets +6" detection range until this unit has shot', sumAtkOf:'003c5489' }
+  ],
+  rules:['Infiltrators','Stealth','Combat Doctrines','Close-quarters','Heavy','Precision','Lethal Hits','Rapid Fire'],
+  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Eliminator Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:85 }] },{ from:3, to:null, models:[{ models:3, pts:95 }] }], wargear:[{ name:'Las Fusil', pts:5 }] },
+  composition:[
+    { model:'Eliminator Sergeant', min:1, max:1 },
+    { model:'Eliminator', min:2, max:2 }
+  ],
+  options:[
+    { on:'Eliminator Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Bolt Sniper Rifle' },{ name:'Ceramite Fists' },{ name:'Instigator Bolt Carbine' },{ name:'Las Fusil' }] },
+    { on:'Eliminator', choices:[{ name:'Bolt Pistol' },{ name:'Bolt Sniper Rifle' },{ name:'Ceramite Fists' },{ name:'Las Fusil' }] }
+  ],
+  loadout:{ lines:[{ model:'Eliminator Sergeant', names:['Eliminator Sergeant'], default:['Bolt Pistol','Bolt Sniper Rifle','Ceramite Fists'] },{ model:'Eliminator', names:['Eliminator'], default:['Bolt Pistol','Bolt Sniper Rifle','Ceramite Fists'] }], swaps:[{ lines:['Eliminator Sergeant'], from:['Bolt Sniper Rifle'], to:[['Instigator Bolt Carbine'],['Las Fusil']], limit:{ kind:'unit', n:1 }, text:'The Eliminator Sergeant can have their Bolt Sniper Rifle replaced with one of the following:' },{ lines:['Eliminator'], from:['Bolt Sniper Rifle'], to:[['Las Fusil']], limit:{ kind:'each' }, text:'All Eliminator models in this unit can each have their Bolt Sniper Rifle replaced with 1 Las Fusil.' }], adds:[] }
+},
+'ultramarines/eradicator-squad-with-heavy-bolters':{
+  name:'Eradicator Squad with Heavy Bolters', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Eradicator', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
+    { name:'Eradicator Sergeant', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'6', AP:'-1', D:'2', kw:['SUSTAINED HITS 1','RAPID FIRE 2','HEAVY'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Overlapping Destruction', text:'In your Shooting phase, you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have **[BLAST 1]**.', sumAtk:'Pick one enemy unit in your Shooting phase: Heavy Bolter weapons get [BLAST 1] vs it', sumAtkOf:'c71b4635' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Sustained Hits','Rapid Fire','Heavy'],
+  kw:['Infantry','Explosives','Gravis','Imperium','Eradicator Squad with Heavy Bolters','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:100 },{ models:6, pts:215 }] },{ from:3, to:null, models:[{ models:3, pts:130 },{ models:6, pts:245 }] }] },
+  composition:[
+    { model:'Eradicator Sergeant', min:1, max:1 },
+    { model:'Eradicator', min:2, max:5 }
+  ],
+  options:[
+    { on:'Eradicator Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Heavy Bolter' }] },
+    { on:'Eradicator', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Heavy Bolter' }] }
+  ],
+  loadout:{ lines:[{ model:'Eradicator Sergeant', names:['Eradicator Sergeant'], default:['Bolt Pistol','Ceramite Fists','Heavy Bolter'] },{ model:'Eradicator', names:['Eradicator'], default:['Bolt Pistol','Ceramite Fists','Heavy Bolter'] }], swaps:[], adds:[] }
+},
+'ultramarines/eradicator-squad-with-melta-rifles':{
+  name:'Eradicator Squad with Melta Rifles', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Eradicator Sergeant', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
+    { name:'Eradicator Squad', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Bolt pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Melta Rifle', group:'Melta rifle', range:'18"', A:'1', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 2'] },
+    { name:'Melta Rifle HUNTER:Monster/Vehicle', group:'Melta rifle', hunter:true, range:'18"', A:'1', BS:'2+', S:'12', AP:'-3', D:'D3+2', kw:['MELTA 2'] },
+    { name:'Multi-melta', group:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] },
+    { name:'Multi-melta HUNTER:Monster/Vehicle', group:'Multi-melta', hunter:true, range:'18"', A:'2', BS:'2+', S:'12', AP:'-3', D:'D3+2', kw:['MELTA 3'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Total Obliteration', text:'This unit’s ranged attacks can re-roll **damage rolls**.', sumAtk:'Ranged attacks: re-roll Damage rolls', sumAtkOf:'93294bcf' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Melta'],
+  kw:['Infantry','Explosives','Gravis','Imperium','Eradicator Squad with Melta Rifles','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:110 },{ models:6, pts:200 }] },{ from:3, to:null, models:[{ models:3, pts:130 },{ models:6, pts:220 }] }] },
+  composition:[
+    { model:'Eradicator Sergeant', min:1, max:1 },
+    { model:'Eradicator', min:0, max:5, group:'2-5 Eradicator', groupMin:2, groupMax:5 },
+    { model:'Eradicator with Multi-melta', min:0, max:5, group:'2-5 Eradicator', groupMin:2, groupMax:5 }
+  ],
+  options:[
+    { on:'Eradicator Sergeant', choices:[{ name:'Bolt pistol' },{ name:'Ceramite Fists' },{ name:'Melta rifle' }] },
+    { on:'Eradicator', choices:[{ name:'Bolt pistol' },{ name:'Ceramite Fists' },{ name:'Melta rifle' },{ name:'Multi-melta' }] },
+    { on:'Eradicator with Multi-melta', choices:[{ name:'Bolt pistol' },{ name:'Ceramite Fists' },{ name:'Melta rifle' },{ name:'Multi-melta' }] }
+  ],
+  loadout:{ lines:[{ model:'Eradicator Sergeant', names:['Eradicator Sergeant'], default:['Bolt pistol','Ceramite Fists','Melta rifle'] },{ model:'Eradicator', names:['Eradicator','Eradicator with Multi-melta'], default:['Bolt pistol','Ceramite Fists','Melta rifle'] }], swaps:[{ lines:['Eradicator'], from:['Melta rifle'], to:[['Multi-melta']], limit:{ kind:'per', every:3, n:1 }, text:'For every 3 models in this unit, 1 Eradicator model can have their Melta Rifle replaced with 1 Multi-melta.' }], adds:[] }
+},
+'ultramarines/hellblaster-squad':{
+  name:'Hellblaster Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Hellblaster Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Hellblaster', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Standard', group:'Plasma Incinerator', range:'24"', A:'2', BS:'3+', S:'7', AP:'-2', D:'2', kw:['RAPID FIRE 1','ASSAULT'] },
+    { name:'Supercharge', group:'Plasma Incinerator', range:'24"', A:'2', BS:'3+', S:'8', AP:'-3', D:'2', kw:['ASSAULT','RAPID FIRE 1','HAZARDOUS'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Rites of Thermal Appeasement', text:'This unit has +1 to **hazard rolls** made for its Plasma Incinerator and Plasma Pistol weapons.' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Rapid Fire','Assault','Hazardous'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Hellblaster Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:115 },{ models:10, pts:230 }] },{ from:3, to:null, models:[{ models:5, pts:130 },{ models:10, pts:245 }] }] },
+  composition:[
+    { model:'Hellblaster Sergeant', min:1, max:1 },
+    { model:'Hellblaster', min:4, max:9 }
+  ],
+  options:[
+    { on:'Hellblaster Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Plasma Incinerator' },{ name:'Plasma Pistol' }] },
+    { on:'Hellblaster', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Plasma Incinerator' }] }
+  ],
+  loadout:{ lines:[{ model:'Hellblaster Sergeant', names:['Hellblaster Sergeant'], default:['Bolt Pistol','Ceramite Fists','Plasma Incinerator'] },{ model:'Hellblaster', names:['Hellblaster'], default:['Bolt Pistol','Ceramite Fists','Plasma Incinerator'] }], swaps:[{ lines:['Hellblaster Sergeant'], from:['Bolt Pistol'], to:[['Plasma Pistol']], limit:{ kind:'unit', n:1 }, text:'The Hellblaster Sergeant can have their Bolt Pistol replaced with 1 Plasma Pistol.' }], adds:[] }
+},
+'ultramarines/inceptor-squad':{
+  name:'Inceptor Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Inceptor', M:'10"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
+    { name:'Inceptor Sergeant', M:'10"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Assault Bolters', range:'18"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['ASSAULT','TWIN-LINKED','SUSTAINED HITS 2','CLOSE-QUARTERS'] },
+    { name:'Standard', group:'Plasma Exterminators', range:'18"', A:'2', BS:'3+', S:'7', AP:'-2', D:'2', kw:['ASSAULT','CLOSE-QUARTERS','TWIN-LINKED'] },
+    { name:'Supercharge', group:'Plasma Exterminators', range:'18"', A:'2', BS:'3+', S:'8', AP:'-3', D:'3', kw:['CLOSE-QUARTERS','HAZARDOUS','ASSAULT','TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Meteoric Descent', text:'If this unit made an **ingress move** this turn, this unit’s ranged attacks have +1 to **hit rolls**.', sumAtk:'If this unit made an ingress move this turn: ranged +1 to Hit rolls', sumAtkOf:'63091bf5' },
+    { name:'Parabolic Jetleap', text:'At the end of your opponent’s Fight phase, if this unit is **unengaged**, you can place this unit in **strategic reserves**.' }
+  ],
+  rules:['Deep Strike','Combat Doctrines','Assault','Twin-linked','Sustained Hits','Close-quarters','Hazardous'],
+  kw:['Infantry','Fly','Gravis','Imperium','Jump Pack','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:3, pts:130 },{ models:6, pts:260 }] },{ from:3, to:null, models:[{ models:3, pts:150 },{ models:6, pts:280 }] }] },
+  composition:[
+    { model:'Inceptor Sergeant', min:1, max:1 },
+    { model:'Inceptor', min:2, max:5 }
+  ],
+  options:[
+    { on:'Inceptor Sergeant', choices:[{ name:'Assault Bolters' },{ name:'Ceramite Fists' },{ name:'Plasma Exterminators' }] },
+    { on:'Inceptor', choices:[{ name:'Assault Bolters' },{ name:'Ceramite Fists' },{ name:'Plasma Exterminators' }] }
+  ],
+  loadout:{ lines:[{ model:'Inceptor Sergeant', names:['Inceptor Sergeant'], default:['Assault Bolters','Ceramite Fists'] },{ model:'Inceptor', names:['Inceptor'], default:['Assault Bolters','Ceramite Fists'] }], swaps:[{ lines:['Inceptor Sergeant','Inceptor'], from:['Assault Bolters'], to:[['Plasma Exterminators']], limit:{ kind:'each' }, text:'All models in this unit can each have their Assault Bolters replaced with 1 Plasma Exterminators.' }], adds:[] }
+},
+'ultramarines/incursor-squad':{
+  name:'Incursor Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Incursor', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Incursor Sergeant', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Occulus Bolt Carbine', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['IGNORES COVER','ASSAULT'] }
+  ],
+  melee:[
+    { name:'Paired Combat Blades', range:'Melee', A:'3', WS:'3+', S:'5', AP:'-1', D:'1', kw:['SUSTAINED HITS 1'] }
+  ],
+  abilities:[
+    { name:'Divinator-class Auspexes', tag:'Once per phase, per unit', text:'In your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to shoot**, you can use this ability. If you do, select one **visible** enemy unit within 18" of this unit. That unit is **scanned**:\n- While a unit is **scanned**, ranged attacks that target that unit can re-roll **hit rolls** of 1.', sumAtk:'If used when a friendly ADEPTUS ASTARTES unit is selected to shoot: one visible enemy unit within 18" of the Incursor Squad is scanned; ranged attacks vs it re-roll Hit rolls of 1', sumAtkOf:'5942aaa8' },
+    { name:'Haywire Mine', tag:'Once per battle, per unit', text:'In your Shooting phase, you can select one **visible** enemy unit within 6" of this unit and roll one D6. On a 2+:\n- That enemy unit suffers D3 **mortal wounds**.\n- Or: If that enemy unit is a **VEHICLE** unit, that enemy unit suffers 2D3 **mortal wounds**.', sumOv:'Once per battle, in your Shooting phase: one visible enemy unit within 6" suffers D3 mortal wounds on a 2+ (2D3 if a VEHICLE)', sumOvOf:'2a1297fb' }
+  ],
+  rules:['Scouts 6"','Combat Doctrines','Close-quarters','Ignores Cover','Assault','Sustained Hits'],
+  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Incursor Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:95 },{ models:10, pts:170 }] },{ from:3, to:null, models:[{ models:5, pts:105 },{ models:10, pts:180 }] }] },
+  composition:[
+    { model:'Incursor Sergeant', min:1, max:1 },
+    { model:'Incursor', min:4, max:9 }
+  ],
+  options:[
+    { on:'Incursor Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Occulus Bolt Carbine' },{ name:'Paired Combat Blades' }] },
+    { on:'Incursor', choices:[{ name:'Bolt Pistol' },{ name:'Occulus Bolt Carbine' },{ name:'Paired Combat Blades' }] }
+  ],
+  loadout:{ lines:[{ model:'Incursor Sergeant', names:['Incursor Sergeant'], default:['Bolt Pistol','Occulus Bolt Carbine','Paired Combat Blades'] },{ model:'Incursor', names:['Incursor'], default:['Bolt Pistol','Occulus Bolt Carbine','Paired Combat Blades'] }], swaps:[], adds:[] }
+},
+'ultramarines/infernus-squad':{
+  name:'Infernus Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Infernus Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Infernus Marine', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Pyreblaster', range:'12"', A:'3', BS:'–', S:'5', AP:'-1', D:'1', kw:['BLAST 1','TORRENT'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Driven from Cover', text:'In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. Friendly **ADEPTUS ASTARTES** units’ ranged attacks that target that enemy unit have **[IGNORES COVER]**.', sumAtk:'After the Infernus Squad has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy unit it hit gain [IGNORES COVER]', sumAtkOf:'f85e5c49' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Blast','Torrent'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Infernus Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:95 },{ models:10, pts:190 }] },{ from:3, to:null, models:[{ models:5, pts:105 },{ models:10, pts:200 }] }] },
+  composition:[
+    { model:'Infernus Sergeant', min:1, max:1 },
+    { model:'Infernus Marine', min:4, max:9 }
+  ],
+  options:[
+    { on:'Infernus Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Pyreblaster' }] },
+    { on:'Infernus Marine', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Pyreblaster' }] }
+  ],
+  loadout:{ lines:[{ model:'Infernus Sergeant', names:['Infernus Sergeant'], default:['Bolt Pistol','Ceramite Fists','Pyreblaster'] },{ model:'Infernus Marine', names:['Infernus Marine'], default:['Bolt Pistol','Ceramite Fists','Pyreblaster'] }], swaps:[], adds:[] }
+},
+'ultramarines/infiltrator-squad':{
+  name:'Infiltrator Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Infiltrator Sergeant', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Infiltrator', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Marksman Bolt Carbine', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 1','PRECISION'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Omni-scramblers', text:'In your Shooting phase, you can select one **visible** enemy unit within 18" of this unit. That unit is **detected**:\n- While a unit is **detected**, that unit has +3" **detection range**.' },
+    { name:'Helix Gauntlet', text:'In your Command phase, this unit **heals** D3 wounds.' }
+  ],
+  rules:['Infiltrators','Combat Doctrines','Close-quarters','Rapid Fire','Precision'],
+  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Infiltrator Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:85 },{ models:10, pts:150 }] }] },
+  composition:[
+    { model:'Infiltrator Sergeant', min:1, max:1 },
+    { model:'Infiltrator', min:4, max:9 }
+  ],
+  options:[
+    { on:'Infiltrator Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Marksman Bolt Carbine' },{ name:'Helix Gauntlet' }] },
+    { on:'Infiltrator', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Marksman Bolt Carbine' },{ name:'Helix Gauntlet' }] },
+    { on:'unit', choices:[{ name:'Helix Gauntlet' }] }
+  ],
+  loadout:{ lines:[{ model:'Infiltrator Sergeant', names:['Infiltrator Sergeant'], default:['Bolt Pistol','Ceramite Fists','Marksman Bolt Carbine'] },{ model:'Infiltrator', names:['Infiltrator'], default:['Bolt Pistol','Ceramite Fists','Marksman Bolt Carbine'] }], swaps:[], adds:[{ lines:['Infiltrator Sergeant','Infiltrator'], to:[['Helix Gauntlet']], limit:{ kind:'unit', n:1 }, text:'1 model can be equipped with 1 Helix Gauntlet.' }] }
+},
+'ultramarines/deathwatch-terminator-squad':{
+  name:'Deathwatch Terminator Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Deathwatch Terminator', M:'5"', T:'6', Sv:'2+', W:'3', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' },
+    { name:'Deathwatch Terminator Sergeant', M:'5"', T:'6', Sv:'2+', W:'3', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Assault Cannon', range:'24"', A:'6', BS:'3+', S:'6', AP:'-2', D:'1', kw:['SUSTAINED HITS 1'] },
+    { name:'Frag', group:'Cyclone Missile Launcher', range:'36"', A:'8', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 2'] },
+    { name:'Krak', group:'Cyclone Missile Launcher', range:'36"', A:'2', BS:'3+', S:'10', AP:'-2', D:'D3+3', kw:[] },
+    { name:'Heavy Flamer', range:'12"', A:'3', BS:'–', S:'5', AP:'-1', D:'1', kw:['TORRENT','BLAST 2'] },
+    { name:'Standard', group:'Plasma Cannon', range:'36"', A:'3', BS:'3+', S:'7', AP:'-2', D:'2', kw:['BLAST 1'] },
+    { name:'Supercharge', group:'Plasma Cannon', range:'36"', A:'3', BS:'3+', S:'8', AP:'-3', D:'3', kw:['HAZARDOUS','BLAST 1'] },
+    { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Hunter: Monster/Vehicle', group:'Chainfist', hunter:true, range:'Melee', A:'3', WS:'3+', S:'12', AP:'-2', D:'3', kw:[] },
+    { name:'Standard', group:'Chainfist', range:'Melee', A:'2', WS:'4+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Power Fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'5', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] },
+    { name:'Thunder Hammer', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] },
+    { name:'Twin Lightning Claws', range:'Melee', A:'6', WS:'3+', S:'5', AP:'-2', D:'1', kw:['TWIN-LINKED'] }
+  ],
+  abilities:[
+    { name:'Terminatus Assault', text:'- This unit can re-roll **charge rolls**.\n- After this unit ends a **charge move**, each enemy unit **engaged** with this unit makes a **battle-shock roll**, with -1 to that **battle-shock roll** if it’s a non-**IMPERIUM/CHAOS** unit.' },
+    { name:'Teleport Homer', text:'At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do:\n- When you target this unit with the **Rapid Ingress stratagem**, you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that **stratagem**, this unit must be set up within 3" of that Teleport Homer token and not within 8" of an enemy unit. That Teleport Homer token is then removed from the battlefield.\n- If an enemy unit ends a move within 1" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield.', sumOv:'Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3" of the token and not within 8" of enemies', sumOvOf:'85320f57' },
+    { name:'Storm Shield', text:'This model has +1 **W**.', sumSt:'+1 W', sumStOf:'09ab09df' }
+  ],
+  rules:['Deep Strike','Combat Doctrines','Sustained Hits','Blast','Torrent','Hazardous','Rapid Fire','Devastating Wounds','Twin-linked'],
+  kw:['Infantry','Kill Team','Terminator','Imperium','Deathwatch Terminator Squad','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:400 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:440 }] }], wargear:[{ name:'Storm Shield', pts:10 },{ name:'Cyclone Missile Launcher', pts:10 },{ name:'Chainfist', pts:5 },{ name:'Plasma cannon', pts:10 }] },
+  composition:[
+    { model:'Deathwatch Terminator Sergeant', min:1, max:1 },
+    { model:'Deathwatch Terminator', min:0, max:9, group:'4-9 Deathwatch Terminator', groupMin:4, groupMax:9 },
+    { model:'Deathwatch Terminator w/ Heavy Weapon', min:0, max:9, group:'4-9 Deathwatch Terminator', groupMin:4, groupMax:9 }
+  ],
+  options:[
+    { on:'Deathwatch Terminator Sergeant', choices:[{ name:'Power Fist' },{ name:'Storm Bolter' },{ name:'Chainfist' },{ name:'Power Weapon' },{ name:'Thunder Hammer' },{ name:'Storm Shield' },{ name:'Twin Lightning Claws' }] },
+    { on:'Deathwatch Terminator', choices:[{ name:'Power Fist' },{ name:'Storm Bolter' },{ name:'Chainfist' },{ name:'Power Weapon' },{ name:'Thunder Hammer' },{ name:'Storm Shield' },{ name:'Twin Lightning Claws' },{ name:'Assault Cannon' },{ name:'Cyclone Missile Launcher' },{ name:'Heavy Flamer' },{ name:'Plasma Cannon' }] },
+    { on:'Deathwatch Terminator w/ Heavy Weapon', choices:[{ name:'Power Fist' },{ name:'Storm Bolter' },{ name:'Chainfist' },{ name:'Power Weapon' },{ name:'Thunder Hammer' },{ name:'Storm Shield' },{ name:'Twin Lightning Claws' },{ name:'Assault Cannon' },{ name:'Cyclone Missile Launcher' },{ name:'Heavy Flamer' },{ name:'Plasma Cannon' }] }
+  ],
+  loadout:{ lines:[{ model:'Deathwatch Terminator Sergeant', names:['Deathwatch Terminator Sergeant'], default:['Power Fist','Storm Bolter'] },{ model:'Deathwatch Terminator', names:['Deathwatch Terminator','Deathwatch Terminator w/ Heavy Weapon'], default:['Power Fist','Storm Bolter'] }], swaps:[{ lines:['Deathwatch Terminator Sergeant','Deathwatch Terminator'], from:['Power Fist','Storm Bolter'], to:[['Storm Bolter','Chainfist'],['Storm Bolter','Power Weapon'],['Thunder Hammer','Storm Shield'],['Twin Lightning Claws']], limit:{ kind:'each' }, text:'Any number of models can each have their Power Fist and Storm Bolter replaced with one of the following: 1 Storm Bolter and 1 Chainfist, 1 Storm Bolter and 1 Power Weapon, 1 Thunder Hammer and 1 Storm Shield, 1 Twin Lightning Claws' },{ lines:['Deathwatch Terminator'], from:['Storm Bolter'], to:[['Assault Cannon'],['Cyclone Missile Launcher','Storm Bolter'],['Heavy Flamer'],['Plasma Cannon']], limit:{ kind:'unit', n:3 }, text:'Up to 3 Deathwatch Terminator models can each have their Storm Bolter replaced with one of the following: 1 Assault Cannon, 1 Cyclone Missile Launcher and 1 Storm Bolter, 1 Heavy Flamer, 1 Plasma Cannon' }], adds:[] }
+},
+'ultramarines/fortis-kill-team':{
+  name:'Fortis Kill Team', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Kill Team Intercessor with Castellan Launcher, Superfrag Rocket Launcher and Knives and Fists', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Kill Team Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Deathwatch Intercessor with Plasma Incinerator, Bolt Pistol and Knives and Fists', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Kill Team Intercessor with Deathwatch Bolt Rifle, Bolt Pistol and Knives and Fists', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Kill Team Intercessor with Heavy Bolt Pistol and Chainsword', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' },
+    { name:'Kill Team Intercessor with Pyreblaster, Bolt Pistol and Knives and Fists', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'2', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Castellan Launcher', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['HEAVY'] },
+    { name:'Deathwatch Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-2', D:'1', kw:['ASSAULT','LETHAL HITS','HEAVY'] },
+    { name:'Frag', group:'Grenade Launcher', range:'24"', A:'4', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 1'] },
+    { name:'Krak', group:'Grenade Launcher', range:'24"', A:'1', BS:'3+', S:'10', AP:'-2', D:'3', kw:['RAPID FIRE 1'] },
+    { name:'Hand Flamer', range:'9"', A:'3', BS:'–', S:'4', AP:'0', D:'1', kw:['CLOSE-QUARTERS','TORRENT'] },
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Standard', group:'Plasma Incinerator', range:'24"', A:'2', BS:'3+', S:'7', AP:'-2', D:'2', kw:['RAPID FIRE 1','ASSAULT'] },
+    { name:'Supercharge', group:'Plasma Incinerator', range:'24"', A:'2', BS:'3+', S:'8', AP:'-3', D:'2', kw:['HAZARDOUS','RAPID FIRE 1','ASSAULT'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['HAZARDOUS','CLOSE-QUARTERS'] },
+    { name:'Pyreblaster', range:'12"', A:'3', BS:'–', S:'5', AP:'-1', D:'1', kw:['TORRENT','BLAST 1'] },
+    { name:'Superfrag Rocket Launcher', range:'48"', A:'4', BS:'3+', S:'5', AP:'-1', D:'1', kw:['BLAST 1','HEAVY'] },
+    { name:'Superkrak Rocket Launcher', range:'48"', A:'1', BS:'3+', S:'10', AP:'-2', D:'D3+3', kw:['HEAVY'] },
+    { name:'Vengor Launcher', range:'48"', A:'4', BS:'3+', S:'7', AP:'-1', D:'2', kw:['HEAVY','BLAST 1','INDIRECT FIRE'] }
+  ],
+  melee:[
+    { name:'Chainsword', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
+    { name:'Knives and Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] },
+    { name:'Power Fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] },
+    { name:'Thunder Hammer', range:'Melee', A:'3', WS:'4+', S:'8', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] }
+  ],
+  abilities:[
+    { name:'Fortis Doctrines', text:'This unit’s attacks that target a unit:\n- **Below starting strength**, have +1 to **hit rolls**.\n- Or: at or **below half-strength** have +1 to hit rolls and **wound rolls**.', sumAtk:'vs a unit Below Starting Strength: +1 to Hit rolls; vs a unit at or Below Half-strength: +1 to Hit rolls and Wound rolls', sumAtkOf:'8ee01a06' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Heavy','Assault','Lethal Hits','Blast','Rapid Fire','Torrent','Hazardous','Indirect Fire','Devastating Wounds'],
+  kw:['Infantry','Kill Team','Explosives','Imperium','Tacticus','Fortis Kill Team','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:10, pts:210 }] },{ from:3, to:null, models:[{ models:10, pts:225 }] }] },
+  composition:[
+    { model:'Kill Team Intercessor with Castellan Launcher, Superfrag Rocket Launcher and Knives and Fists', min:1, max:1 },
+    { model:'Kill Team Sergeant', min:1, max:1 },
+    { model:'Deathwatch Intercessor with Plasma Incinerator, Bolt Pistol and Knives and Fist', min:2, max:2 },
+    { model:'Kill Team Intercessor with Deathwatch Bolt Rifle, Bolt Pistol and Knives and Fist', min:2, max:2 },
+    { model:'Kill Team Intercessor with Heavy Bolt Pistol and Chainsword', min:2, max:2 },
+    { model:'Kill Team Intercessor with Pyreblaster, Bolt Pistol and Knives and Fist', min:2, max:2 }
+  ],
+  options:[
+    { on:'Kill Team Intercessor with Castellan Launcher, Superfrag Rocket Launcher and Knives and Fists', choices:[{ name:'Castellan Launcher' },{ name:'Knives and Fists' },{ name:'Superfrag Rocket Launcher' },{ name:'Superkrak Rocket Launcher' },{ name:'Vengor Launcher' },{ name:'Astartes Grenade Launcher' }] },
+    { on:'Kill Team Sergeant', choices:[{ name:'Bolt Pistol' },{ name:'Deathwatch Bolt Rifle' },{ name:'Knives and Fists' },{ name:'Chainsword' },{ name:'Power Fist' },{ name:'Power Weapon' },{ name:'Thunder Hammer' },{ name:'Hand Flamer' },{ name:'Plasma Pistol' },{ name:'Astartes Grenade Launcher' }] },
+    { on:'Deathwatch Intercessor with Plasma Incinerator, Bolt Pistol and Knives and Fist', choices:[{ name:'Bolt Pistol' },{ name:'Knives and Fists' },{ name:'Plasma Incinerator' },{ name:'Plasma Pistol' },{ name:'Astartes Grenade Launcher' }] },
+    { on:'Kill Team Intercessor with Deathwatch Bolt Rifle, Bolt Pistol and Knives and Fist', choices:[{ name:'Bolt Pistol' },{ name:'Deathwatch Bolt Rifle' },{ name:'Knives and Fists' },{ name:'Astartes Grenade Launcher' }] },
+    { on:'Kill Team Intercessor with Heavy Bolt Pistol and Chainsword', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Astartes Grenade Launcher' }] },
+    { on:'Kill Team Intercessor with Pyreblaster, Bolt Pistol and Knives and Fist', choices:[{ name:'Bolt Pistol' },{ name:'Knives and Fists' },{ name:'Pyreblaster' },{ name:'Astartes Grenade Launcher' }] },
+    { on:'unit', choices:[{ name:'Astartes Grenade Launcher' }] }
+  ],
+  loadout:{ lines:[{ model:'Kill Team Intercessor with Castellan Launcher, Superfrag Rocket Launcher and Knives and Fists', names:['Kill Team Intercessor with Castellan Launcher, Superfrag Rocket Launcher and Knives and Fists'], default:['Castellan Launcher','Knives and Fists','Superfrag Rocket Launcher'] },{ model:'Kill Team Sergeant', names:['Kill Team Sergeant'], default:['Bolt Pistol','Deathwatch Bolt Rifle','Knives and Fists'] },{ model:'Deathwatch Intercessor with Plasma Incinerator, Bolt Pistol and Knives and Fist', names:['Deathwatch Intercessor with Plasma Incinerator, Bolt Pistol and Knives and Fist'], default:['Bolt Pistol','Knives and Fists','Plasma Incinerator'] },{ model:'Kill Team Intercessor with Deathwatch Bolt Rifle, Bolt Pistol and Knives and Fist', names:['Kill Team Intercessor with Deathwatch Bolt Rifle, Bolt Pistol and Knives and Fist'], default:['Bolt Pistol','Deathwatch Bolt Rifle','Knives and Fists'] },{ model:'Kill Team Intercessor with Heavy Bolt Pistol and Chainsword', names:['Kill Team Intercessor with Heavy Bolt Pistol and Chainsword'], default:['Chainsword','Heavy Bolt Pistol'] },{ model:'Kill Team Intercessor with Pyreblaster, Bolt Pistol and Knives and Fist', names:['Kill Team Intercessor with Pyreblaster, Bolt Pistol and Knives and Fist'], default:['Bolt Pistol','Knives and Fists','Pyreblaster'] }], swaps:[{ lines:['Kill Team Sergeant'], from:['Knives and Fists'], to:[['Chainsword'],['Power Fist'],['Power Weapon'],['Thunder Hammer']], limit:{ kind:'unit', n:1 }, text:'The Kill Team Sergeant can have their Knives and Fists replaced with one of the following: 1 Chainsword, 1 Power Fist, 1 Power Weapon, 1 Thunder Hammer' },{ lines:['Kill Team Sergeant'], from:['Deathwatch Bolt Rifle'], to:[['Chainsword'],['Hand Flamer'],['Plasma Pistol'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Kill Team Sergeant can have their Deathwatch Bolt Rifle replaced with one of the following: 1 Chainsword, 1 Hand Flamer, 1 Plasma Pistol, 1 Power Weapon' },{ lines:['Deathwatch Intercessor with Plasma Incinerator, Bolt Pistol and Knives and Fist'], from:['Bolt Pistol'], to:[['Plasma Pistol']], limit:{ kind:'unit', n:1 }, text:'1 Deathwatch Intercessor with Plasma Incinerator, Bolt Pistol and Knives and Fist model can have their Bolt Pistol replaced with 1 Plasma Pistol.' },{ lines:['Kill Team Intercessor with Castellan Launcher, Superfrag Rocket Launcher and Knives and Fists'], from:['Superfrag Rocket Launcher'], to:[['Superkrak Rocket Launcher']], limit:{ kind:'unit', n:1 }, text:'The Kill Team Intercessor with Castellan Launcher, Superfrag Rocket Launcher and Knives and Fist can have their Superfrag Rocket Launcher replaced with 1 Superkrak Rocket Launcher.' },{ lines:['Kill Team Intercessor with Castellan Launcher, Superfrag Rocket Launcher and Knives and Fists'], from:['Superfrag Rocket Launcher'], to:[['Vengor Launcher']], limit:{ kind:'unit', n:1 }, text:'1 Kill Team Intercessor with Castellan Launcher, Superfrag Rocket Launcher and Knives and Fist model can have their Superfrag Rocket Launcher replaced with 1 Vengor Launcher.' }], adds:[{ lines:['Kill Team Intercessor with Castellan Launcher, Superfrag Rocket Launcher and Knives and Fists','Kill Team Sergeant','Deathwatch Intercessor with Plasma Incinerator, Bolt Pistol and Knives and Fist','Kill Team Intercessor with Deathwatch Bolt Rifle, Bolt Pistol and Knives and Fist','Kill Team Intercessor with Heavy Bolt Pistol and Chainsword','Kill Team Intercessor with Pyreblaster, Bolt Pistol and Knives and Fist'], to:[['Astartes Grenade Launcher']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 model equipped with a Deathwatch Bolt Rifle can be equipped with 1 Astartes Grenade Launcher.', need:['Deathwatch Bolt Rifle'] }] }
+},
+'ultramarines/indomitor-kill-team':{
+  name:'Indomitor Kill Team', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Kill Team Heavy Intercessor with Flamestorm Gauntlets and Twin Power Fists', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
+    { name:'Kill Team Heavy Intercessor with Melta Rifle, Bolt Pistol and Ceramite Fists', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
+    { name:'Kill Team Heavy Intercessor with Deathwatch Heavy Bolt Rifle and Ceramite Fists.', M:'5"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Auto Boltstorm Gauntlets', range:'18"', A:'3', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS','TWIN-LINKED'] },
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Deathwatch Heavy Bolt Rifle', range:'30"', A:'2', BS:'3+', S:'5', AP:'-2', D:'2', kw:['ASSAULT','LETHAL HITS','HEAVY'] },
+    { name:'Deathwatch Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-2', D:'3', kw:['ASSAULT','HEAVY','LETHAL HITS','SUSTAINED HITS 1'] },
+    { name:'Flamestorm Gauntlets', range:'12"', A:'3', BS:'–', S:'4', AP:'-1', D:'1', kw:['BLAST 2','TORRENT','TWIN-LINKED'] },
+    { name:'Close Quarters', group:'Flamestorm Gauntlets', range:'12"', A:'3', BS:'–', S:'4', AP:'-1', D:'1', kw:['CLOSE-QUARTERS','TWIN-LINKED','TORRENT'] },
+    { name:'Fragstorm Grenade Launcher', range:'18"', A:'3', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 1'] },
+    { name:'Melta Rifle', group:'Melta Rifle', range:'18"', A:'1', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 2'] },
+    { name:'Hunter', group:'Melta Rifle', hunter:true, range:'18"', A:'1', BS:'2+', S:'12', AP:'-3', D:'D3+2', kw:['MELTA 2'] },
+    { name:'Multi-melta', group:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] },
+    { name:'Hunter', group:'Multi-melta', hunter:true, range:'18"', A:'2', BS:'2+', S:'12', AP:'-3', D:'D3+2', kw:['MELTA 3'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] },
+    { name:'Twin Power Fists', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:['TWIN-LINKED'] }
+  ],
+  abilities:[
+    { name:'Indomitor Doctrines', text:'- This unit’s ranged attacks that target the closest eligible enemy unit, have +1 **S**.\n- If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **S**.', sumAtk:'Ranged vs the closest eligible enemy unit: +1 S; if this unit made a charge move this turn: +1 S in melee', sumAtkOf:'13759b27' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Twin-linked','Assault','Lethal Hits','Heavy','Sustained Hits','Blast','Torrent','Melta'],
+  kw:['Infantry','Kill Team','Explosives','Gravis','Imperium','Indomitor Kill Team','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:10, pts:280 }] },{ from:3, to:null, models:[{ models:10, pts:300 }] }] },
+  composition:[
+    { model:'Kill Team Heavy Intercessor with Flamestorm Gauntlets and Twin Power Fist', min:3, max:3 },
+    { model:'Kill Team Heavy Intercessor with Melta Rifle, Bolt Pistol and Ceramite Fist', min:3, max:3 },
+    { model:'Kill Team Heavy Intercessor with Deathwatch Heavy Bolt Rifle and Ceramite Fists.', min:4, max:4 }
+  ],
+  options:[
+    { on:'Kill Team Heavy Intercessor with Flamestorm Gauntlets and Twin Power Fist', choices:[{ name:'Flamestorm Gauntlets' },{ name:'Twin Power Fists' },{ name:'Auto Boltstorm Gauntlets' },{ name:'Fragstorm Grenade Launcher' }] },
+    { on:'Kill Team Heavy Intercessor with Melta Rifle, Bolt Pistol and Ceramite Fist', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Melta Rifle' },{ name:'Multi-melta' }] },
+    { on:'Kill Team Heavy Intercessor with Deathwatch Heavy Bolt Rifle and Ceramite Fists.', choices:[{ name:'Ceramite Fists' },{ name:'Deathwatch Heavy Bolt Rifle' },{ name:'Deathwatch Heavy Bolter' }] }
+  ],
+  loadout:{ lines:[{ model:'Kill Team Heavy Intercessor with Flamestorm Gauntlets and Twin Power Fist', names:['Kill Team Heavy Intercessor with Flamestorm Gauntlets and Twin Power Fist'], default:['Flamestorm Gauntlets','Twin Power Fists'] },{ model:'Kill Team Heavy Intercessor with Melta Rifle, Bolt Pistol and Ceramite Fist', names:['Kill Team Heavy Intercessor with Melta Rifle, Bolt Pistol and Ceramite Fist'], default:['Bolt Pistol','Ceramite Fists','Melta Rifle'] },{ model:'Kill Team Heavy Intercessor with Deathwatch Heavy Bolt Rifle and Ceramite Fists.', names:['Kill Team Heavy Intercessor with Deathwatch Heavy Bolt Rifle and Ceramite Fists.'], default:['Ceramite Fists','Deathwatch Heavy Bolt Rifle'] }], swaps:[{ lines:['Kill Team Heavy Intercessor with Deathwatch Heavy Bolt Rifle and Ceramite Fists.'], from:['Deathwatch Heavy Bolt Rifle'], to:[['Deathwatch Heavy Bolter']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Kill Team Heavy Intercessor with Deathwatch Heavy Bolt Rifle and Ceramite Fists model can have their Deathwatch Heavy Bolt Rifle replaced with 1 Deathwatch Heavy Bolter.' },{ lines:['Kill Team Heavy Intercessor with Flamestorm Gauntlets and Twin Power Fist'], from:['Flamestorm Gauntlets'], to:[['Auto Boltstorm Gauntlets','Fragstorm Grenade Launcher']], limit:{ kind:'each' }, text:'Any number of Kill Team Heavy Intercessor with Flamestorm Gauntlets and Twin Power Fist models can each have their Flamestorm Gauntlets replaced with 1 Auto Boltstorm Gauntlets and 1 Fragstorm Grenade Launcher.' },{ lines:['Kill Team Heavy Intercessor with Melta Rifle, Bolt Pistol and Ceramite Fist'], from:['Melta Rifle'], to:[['Multi-melta']], limit:{ kind:'unit', n:1 }, text:'1 Kill Team Heavy Intercessor with Melta Rifle, Bolt Pistol and Ceramite Fist model can have their Melta Rifle replaced with 1 Multi-melta.' }], adds:[] }
+},
+'ultramarines/spectrus-kill-team':{
+  name:'Spectrus Kill Team', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fists', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
+    { name:'Kill Team Infiltrator with Deathwatch Occulus Bolt Carbine, Bolt Pistol and Paired Combat Blades', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Kill Team Infiltrator with Special-Issue Bolt Pistol and Combat Knife', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Kill Team Infiltrator with Deathwatch Marksman Bolt Carbine, Bolt Pistol and Ceramite Fists', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Bolt Sniper Rifle', range:'36"', A:'1', BS:'3+', S:'6', AP:'-2', D:'3', kw:['PRECISION','HEAVY'] },
+    { name:'Deathwatch Bolt Carbine', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['PRECISION','LETHAL HITS'] },
+    { name:'Deathwatch Marksman Bolt Carbine', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['HEAVY','LETHAL HITS'] },
+    { name:'Deathwatch Occulus Bolt Carbine', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['ASSAULT','IGNORES COVER','LETHAL HITS'] },
+    { name:'Instigator Bolt Carbine', range:'24"', A:'2', BS:'2+', S:'5', AP:'-2', D:'2', kw:['LETHAL HITS: non-MONSTER/VEHICLE','PRECISION','RAPID FIRE 2'] },
+    { name:'Las Fusil', range:'36"', A:'1', BS:'3+', S:'10', AP:'-3', D:'D3+3', kw:['HEAVY'] },
+    { name:'Special-issue Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS','PRECISION'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] },
+    { name:'Combat Knife', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-1', D:'1', kw:['PRECISION'] },
+    { name:'Paired Combat Blades', range:'Melee', A:'3', WS:'3+', S:'5', AP:'-1', D:'1', kw:['SUSTAINED HITS 1'] }
+  ],
+  abilities:[
+    { name:'Spectrus Doctrines', text:'At the end of your opponent’s Fight phase, if this unit is **unengaged**, you can place this unit in **strategic reserves**.' },
+    { name:'Helix Gauntlet', text:'In your Command phase, this unit **heals** D3 wounds.' }
+  ],
+  rules:['Infiltrators','Scouts 6"','Combat Doctrines','Close-quarters','Precision','Heavy','Lethal Hits','Assault','Ignores Cover','Rapid Fire','Sustained Hits'],
+  kw:['Infantry','Explosives','Kill Team','Phobos','Imperium','Smoke','Spectrus Kill Team','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:10, pts:185 }] },{ from:3, to:null, models:[{ models:10, pts:195 }] }] },
+  composition:[
+    { model:'Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fist', min:2, max:2 },
+    { model:'Kill Team Infiltrator with Deathwatch Occulus Bolt Carbine, Bolt Pistol and Paired Combat Blade', min:2, max:2 },
+    { model:'Kill Team Infiltrator with Special-Issue Bolt Pistol and Combat Knife', min:2, max:2 },
+    { model:'Kill Team Infiltrator with Deathwatch Marksman Bolt Carbine, Bolt Pistol and Ceramite Fist', min:4, max:4 }
+  ],
+  options:[
+    { on:'Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fist', choices:[{ name:'Bolt Pistol' },{ name:'Bolt Sniper Rifle' },{ name:'Ceramite Fists' },{ name:'Las Fusil' },{ name:'Instigator Bolt Carbine' }] },
+    { on:'Kill Team Infiltrator with Deathwatch Occulus Bolt Carbine, Bolt Pistol and Paired Combat Blade', choices:[{ name:'Bolt Pistol' },{ name:'Deathwatch Occulus Bolt Carbine' },{ name:'Paired Combat Blades' }] },
+    { on:'Kill Team Infiltrator with Special-Issue Bolt Pistol and Combat Knife', choices:[{ name:'Combat Knife' },{ name:'Special-issue Bolt Pistol' },{ name:'Deathwatch Bolt Carbine' },{ name:'Ceramite Fists' }] },
+    { on:'Kill Team Infiltrator with Deathwatch Marksman Bolt Carbine, Bolt Pistol and Ceramite Fist', choices:[{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Deathwatch Marksman Bolt Carbine' },{ name:'Helix Gauntlet' }] }
+  ],
+  loadout:{ lines:[{ model:'Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fist', names:['Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fist'], default:['Bolt Pistol','Bolt Sniper Rifle','Ceramite Fists'] },{ model:'Kill Team Infiltrator with Deathwatch Occulus Bolt Carbine, Bolt Pistol and Paired Combat Blade', names:['Kill Team Infiltrator with Deathwatch Occulus Bolt Carbine, Bolt Pistol and Paired Combat Blade'], default:['Bolt Pistol','Deathwatch Occulus Bolt Carbine','Paired Combat Blades'] },{ model:'Kill Team Infiltrator with Special-Issue Bolt Pistol and Combat Knife', names:['Kill Team Infiltrator with Special-Issue Bolt Pistol and Combat Knife'], default:['Combat Knife','Special-issue Bolt Pistol'] },{ model:'Kill Team Infiltrator with Deathwatch Marksman Bolt Carbine, Bolt Pistol and Ceramite Fist', names:['Kill Team Infiltrator with Deathwatch Marksman Bolt Carbine, Bolt Pistol and Ceramite Fist'], default:['Bolt Pistol','Ceramite Fists','Deathwatch Marksman Bolt Carbine'] }], swaps:[{ lines:['Kill Team Infiltrator with Deathwatch Marksman Bolt Carbine, Bolt Pistol and Ceramite Fist'], from:['Deathwatch Marksman Bolt Carbine'], to:[['Helix Gauntlet']], limit:{ kind:'unit', n:1 }, text:'1 Kill Team Infiltrator with Deathwatch Marksman Bolt Carbine, Bolt Pistol and Ceramite Fist model can have their Deathwatch Marksman Bolt Carbine replaced with 1 Helix Gauntlet.' },{ lines:['Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fist'], from:['Bolt Sniper Rifle'], to:[['Las Fusil']], limit:{ kind:'each' }, text:'Any number of Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fist models can each have their Bolt Sniper Rifle replaced with 1 Las Fusil.' },{ lines:['Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fist'], from:['Bolt Sniper Rifle'], to:[['Instigator Bolt Carbine']], limit:{ kind:'each' }, text:'Any number of Kill Team Infiltrator with Bolt Sniper Rifle, Bolt Pistol and Ceramite Fist models can each have their Bolt Sniper Rifle replaced with 1 Instigator Bolt Carbine.' },{ lines:['Kill Team Infiltrator with Special-Issue Bolt Pistol and Combat Knife'], from:['Combat Knife'], to:[['Deathwatch Bolt Carbine','Ceramite Fists']], limit:{ kind:'each' }, text:'Any number of Kill Team Infiltrator with Special-issue Bolt Pistol and Combat Knife models can each have their Combat Knife replaced with 1 Deathwatch Bolt Carbine and 1 Ceramite Fists.' }], adds:[] }
+},
+'ultramarines/talonstrike-kill-team':{
+  name:'Talonstrike Kill Team', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Kill Team Sergeant with Jump Pack', M:'12"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Kill Team Heavy Intercessor with Jump Pack', M:'10"', T:'6', Sv:'3+', W:'3', Ld:'6+', OC:'1', InSv:'–', base:'40mm' },
+    { name:'Kill Team Intercessor with Jump Pack', M:'12"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Assault Bolters', range:'18"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['ASSAULT','TWIN-LINKED','SUSTAINED HITS 2','CLOSE-QUARTERS'] },
+    { name:'Hand Flamer', range:'9"', A:'3', BS:'7+', S:'4', AP:'0', D:'1', kw:['TORRENT','CLOSE-QUARTERS'] },
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Standard', group:'Plasma Exterminators', range:'18"', A:'2', BS:'3+', S:'7', AP:'-2', D:'2', kw:['TWIN-LINKED','ASSAULT','CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Exterminators', range:'18"', A:'2', BS:'3+', S:'8', AP:'-3', D:'3', kw:['CLOSE-QUARTERS','ASSAULT','HAZARDOUS','TWIN-LINKED'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] },
+    { name:'Chainsword', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
+    { name:'Power Fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Talonstrike Doctrines', text:'In a turn this unit was set up on the battlefield:\n- This unit’s attacks have +1 **AP**.\n- This unit’s melee attacks have **[LANCE]**.', sumAtk:'In a turn this unit was set up on the battlefield: +1 AP; melee attacks gain [LANCE]', sumAtkOf:'7871017e' }
+  ],
+  rules:['Deep Strike','Combat Doctrines','Assault','Twin-linked','Sustained Hits','Close-quarters','Torrent','Hazardous'],
+  kw:['Infantry','Kill Team','Explosives','Jump Pack','Fly','Imperium','Tacticus','Gravis','Talonstrike Kill Team','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  kwOnly:{ Tacticus:'Kill Team Intercessor with Jump Pack and Kill Team Sergeant with Jump Pack', Gravis:'Kill Team Heavy Intercessor with Jump Pack' },
+  points:{ costs:[{ from:1, to:2, models:[{ models:10, pts:280 }] },{ from:3, to:null, models:[{ models:10, pts:300 }] }] },
+  composition:[
+    { model:'Kill Team Sergeant with Jump Pack', min:1, max:1 },
+    { model:'Kill Team Heavy Intercessor with Jump Pack', min:5, max:5 },
+    { model:'Kill Team Intercessor with Jump Pack', min:4, max:4 }
+  ],
+  options:[
+    { on:'Kill Team Sergeant with Jump Pack', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Power Fist' },{ name:'Power Weapon' },{ name:'Hand Flamer' },{ name:'Plasma Pistol' }] },
+    { on:'Kill Team Heavy Intercessor with Jump Pack', choices:[{ name:'Assault Bolters' },{ name:'Ceramite Fists' },{ name:'Plasma Exterminators' }] },
+    { on:'Kill Team Intercessor with Jump Pack', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Plasma Pistol' }] }
+  ],
+  loadout:{ lines:[{ model:'Kill Team Sergeant with Jump Pack', names:['Kill Team Sergeant with Jump Pack'], default:['Chainsword','Heavy Bolt Pistol'] },{ model:'Kill Team Heavy Intercessor with Jump Pack', names:['Kill Team Heavy Intercessor with Jump Pack'], default:['Assault Bolters','Ceramite Fists'] },{ model:'Kill Team Intercessor with Jump Pack', names:['Kill Team Intercessor with Jump Pack'], default:['Chainsword','Heavy Bolt Pistol'] }], swaps:[{ lines:['Kill Team Sergeant with Jump Pack'], from:['Chainsword'], to:[['Power Fist'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Kill Team Sergeant with Jump Pack can have their Chainsword replaced with one of the following: 1 Power Fist, 1 Power Weapon' },{ lines:['Kill Team Sergeant with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Hand Flamer'],['Plasma Pistol']], limit:{ kind:'unit', n:1 }, text:'The Kill Team Sergeant with Jump Pack can have their Heavy Bolt Pistol replaced with one of the following: 1 Hand Flamer, 1 Plasma Pistol' },{ lines:['Kill Team Intercessor with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Plasma Pistol']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Kill Team Intercessor with Jump Pack model can have their Heavy Bolt Pistol replaced with 1 Plasma Pistol.' },{ lines:['Kill Team Heavy Intercessor with Jump Pack'], from:['Assault Bolters'], to:[['Plasma Exterminators']], limit:{ kind:'each' }, text:'Any number of Kill Team Heavy Intercessor with Jump Pack models can each have their Assault Bolters replaced with 1 Plasma Exterminator.' }], adds:[] }
+},
+'ultramarines/sternguard-veteran-squad':{
+  name:'Sternguard Veteran Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Sternguard Veteran Sergeant', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Sternguard Veteran', M:'6"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Infernus', group:'Artificer Firearm', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['ASSAULT','RAPID FIRE 2'] },
+    { name:'Purgatus', group:'Artificer Firearm', range:'24"', A:'1', BS:'3+', S:'7', AP:'-2', D:'2', kw:['ASSAULT','RAPID FIRE 1'] },
+    { name:'Damnatus', group:'Artificer Firearm', range:'12"', A:'1', BS:'3+', S:'9', AP:'-3', D:'D3+2', kw:['ASSAULT','MELTA 2'] },
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['HEAVY','RAPID FIRE 2','SUSTAINED HITS 1'] },
+    { name:'Pyrecannon', range:'12"', A:'4', BS:'–', S:'6', AP:'-1', D:'1', kw:['BLAST 2','TORRENT'] }
+  ],
+  melee:[
+    { name:'Ceramite Fists', range:'Melee', A:'4', WS:'3+', S:'5', AP:'0', D:'1', kw:[] },
+    { name:'Chainsword', range:'Melee', A:'6', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
+    { name:'Power Fist', range:'Melee', A:'4', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'5', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Veteran Marksmen', text:'This unit’s ranged attacks can re-roll **hit rolls** of 1.', sumAtk:'Ranged: re-roll Hit rolls of 1', sumAtkOf:'b7c965e0' }
+  ],
+  rules:['Combat Doctrines','Assault','Rapid Fire','Melta','Close-quarters','Heavy','Sustained Hits','Blast','Torrent'],
+  kw:['Infantry','Explosives','Imperium','Tacticus','Sternguard Veteran Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:105 },{ models:10, pts:210 }] },{ from:3, to:null, models:[{ models:5, pts:120 },{ models:10, pts:225 }] }] },
+  composition:[
+    { model:'Sternguard Veteran Sergeant', min:1, max:1 },
+    { model:'Sternguard Veteran', min:4, max:9 }
+  ],
+  options:[
+    { on:'Sternguard Veteran Sergeant', choices:[{ name:'Artificer Firearm' },{ name:'Bolt Pistol' },{ name:'Chainsword' },{ name:'Power Fist' },{ name:'Power Weapon' }] },
+    { on:'Sternguard Veteran', choices:[{ name:'Artificer Firearm' },{ name:'Bolt Pistol' },{ name:'Ceramite Fists' },{ name:'Heavy Bolter' },{ name:'Pyrecannon' }] }
+  ],
+  loadout:{ lines:[{ model:'Sternguard Veteran Sergeant', names:['Sternguard Veteran Sergeant'], default:['Artificer Firearm','Bolt Pistol','Chainsword'] },{ model:'Sternguard Veteran', names:['Sternguard Veteran'], default:['Artificer Firearm','Bolt Pistol','Ceramite Fists'] }], swaps:[{ lines:['Sternguard Veteran Sergeant'], from:['Chainsword'], to:[['Power Fist'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Sternguard Veteran Sergeant can have their Chainsword replaced with one of the following:' },{ lines:['Sternguard Veteran'], from:['Artificer Firearm'], to:[['Heavy Bolter'],['Pyrecannon']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Sternguard Veteran model can have their Artificer Firearm replaced with one of the following:' }], adds:[] }
+},
+'ultramarines/terminator-assault-squad':{
+  name:'Terminator Assault Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Terminator Sergeant', M:'5"', T:'6', Sv:'2+', W:'3', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' },
+    { name:'Terminator', M:'5"', T:'6', Sv:'2+', W:'3', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  melee:[
+    { name:'Thunder Hammer', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] },
+    { name:'Twin Lightning Claws', range:'Melee', A:'6', WS:'3+', S:'5', AP:'-2', D:'1', kw:['TWIN-LINKED'] }
+  ],
+  abilities:[
+    { name:'Teleport Homer', tag:'Once per battle, per unit', text:'At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do:\n- When you target this unit with the **Rapid Ingress stratagem**, you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that **stratagem**, this unit must be set up within 3" of that Teleport Homer token and not within 8" of an enemy unit. That Teleport Homer token is then removed from the battlefield.\n- If an enemy unit ends a move within 1" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield.', sumOv:'Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3" of the token and not within 8" of enemies', sumOvOf:'85320f57' },
+    { name:'Terminatus Assault', text:'If this unit made a **charge move** this turn, this unit’s:\n- Lightning Claws weapons have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.\n- Thunder Hammer weapons have **[SUSTAINED HITS 1: MONSTER/VEHICLE]**.', sumAtk:'If this unit made a charge move this turn: Lightning Claws weapons get [SUSTAINED HITS 1: non-MONSTER/VEHICLE]; Thunder Hammer weapons get [SUSTAINED HITS 1: MONSTER/VEHICLE]', sumAtkOf:'feb2140d' },
+    { name:'Storm Shield', text:'This model has +1 **W**.', sumSt:'+1 W', sumStOf:'09ab09df' }
+  ],
+  rules:['Deep Strike','Combat Doctrines','Devastating Wounds','Twin-linked'],
+  kw:['Infantry','Imperium','Terminator','Terminator Assault Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:170 },{ models:10, pts:360 }] },{ from:3, to:null, models:[{ models:5, pts:210 },{ models:10, pts:400 }] }], wargear:[{ name:'Storm Shield', pts:10 }] },
+  composition:[
+    { model:'Terminator Sergeant', min:1, max:1 },
+    { model:'Terminator', min:4, max:9 }
+  ],
+  options:[
+    { on:'Terminator Sergeant', choices:[{ name:'Twin Lightning Claws' },{ name:'Storm Shield' },{ name:'Thunder Hammer' }] },
+    { on:'Terminator', choices:[{ name:'Twin Lightning Claws' },{ name:'Storm Shield' },{ name:'Thunder Hammer' }] }
+  ],
+  loadout:{ lines:[{ model:'Terminator Sergeant', names:['Terminator Sergeant'], default:['Twin Lightning Claws'] },{ model:'Terminator', names:['Terminator'], default:['Twin Lightning Claws'] }], swaps:[{ lines:['Terminator Sergeant','Terminator'], from:['Twin Lightning Claws'], to:[['Storm Shield','Thunder Hammer']], limit:{ kind:'each' }, text:'Any number of models can each have their Twin Lightning Claws replaced with 1 Storm Shield and 1 Thunder Hammer.' }], adds:[] }
+},
+'ultramarines/terminator-squad':{
+  name:'Terminator Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Terminator', M:'5"', T:'6', Sv:'2+', W:'3', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' },
+    { name:'Terminator Sergeant', M:'5"', T:'6', Sv:'2+', W:'3', Ld:'6+', OC:'1', InSv:'4+', base:'40mm' }
+  ],
+  ranged:[
+    { name:'Assault Cannon', range:'24"', A:'6', BS:'3+', S:'6', AP:'-2', D:'1', kw:['SUSTAINED HITS 1'] },
+    { name:'Frag', group:'Cyclone Missile Launcher', range:'36"', A:'8', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 2'] },
+    { name:'Krak', group:'Cyclone Missile Launcher', range:'36"', A:'2', BS:'3+', S:'10', AP:'-2', D:'D3+3', kw:[] },
+    { name:'Heavy Flamer', range:'12"', A:'3', BS:'–', S:'5', AP:'-1', D:'1', kw:['TORRENT','BLAST 2'] },
+    { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Standard', group:'Chainfist', range:'Melee', A:'2', WS:'4+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Hunter', group:'Chainfist', hunter:true, range:'Melee', A:'3', WS:'3+', S:'12', AP:'-2', D:'3', kw:[] },
+    { name:'Power Fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'5', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Teleport Homer', tag:'Once per battle, per unit', text:'At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do:\n- When you target this unit with the **Rapid Ingress stratagem**, you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that **stratagem**, this unit must be set up within 3" of that Teleport Homer token and not within 8" of an enemy unit. That Teleport Homer token is then removed from the battlefield.\n- If an enemy unit ends a move within 1" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield.', sumOv:'Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3" of the token and not within 8" of enemies', sumOvOf:'85320f57' },
+    { name:'Fury of the First', text:'This unit’s attacks that target a unit within 9" of this unit have +1 **AP**.', sumAtk:'vs units within 9" of this unit: +1 AP', sumAtkOf:'e232b68e' }
+  ],
+  rules:['Deep Strike','Combat Doctrines','Sustained Hits','Blast','Torrent','Rapid Fire'],
+  kw:['Infantry','Imperium','Terminator','Terminator Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:190 },{ models:10, pts:400 }] },{ from:3, to:null, models:[{ models:5, pts:230 },{ models:10, pts:440 }] }], wargear:[{ name:'Chainfist', pts:5 },{ name:'Cyclone Missile Launcher', pts:10 }] },
+  composition:[
+    { model:'Terminator Sergeant', min:1, max:1 },
+    { model:'Terminator', min:4, max:9 }
+  ],
+  options:[
+    { on:'Terminator Sergeant', choices:[{ name:'Power Fist' },{ name:'Storm Bolter' },{ name:'Chainfist' },{ name:'Power Weapon' }] },
+    { on:'Terminator', choices:[{ name:'Power Fist' },{ name:'Storm Bolter' },{ name:'Chainfist' },{ name:'Assault Cannon' },{ name:'Heavy Flamer' },{ name:'Cyclone Missile Launcher' },{ name:'Storm Bolter (that model’s Storm Bolter cannot be replaced)' }] }
+  ],
+  loadout:{ lines:[{ model:'Terminator Sergeant', names:['Terminator Sergeant'], default:['Power Fist','Storm Bolter'] },{ model:'Terminator', names:['Terminator'], default:['Power Fist','Storm Bolter'] }], swaps:[{ lines:['Terminator Sergeant'], from:['Power Fist'], to:[['Chainfist'],['Power Weapon']], limit:{ kind:'unit', n:1 }, text:'The Terminator Sergeant can have their Power Fist replaced with one of the following:' },{ lines:['Terminator'], from:['Power Fist'], to:[['Chainfist']], limit:{ kind:'each' }, text:'Any number of Terminator models can each have their Power Fist replaced with 1 Chainfist.' },{ lines:['Terminator'], from:['Storm Bolter'], to:[['Assault Cannon'],['Heavy Flamer'],['Cyclone Missile Launcher','Storm Bolter (that model’s Storm Bolter cannot be replaced)']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Terminator model can have their Storm Bolter replaced with one of the following:' }], adds:[] }
+},
+'ultramarines/vanguard-veteran-squad-with-jump-packs':{
+  name:'Vanguard Veteran Squad with Jump Packs', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Vanguard Veteran Sergeant', M:'12"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Vanguard Veteran', M:'12"', T:'5', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Standard', group:'Plasma pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['HAZARDOUS','CLOSE-QUARTERS'] }
+  ],
+  melee:[
+    { name:'Master-crafted Power Weapon', range:'Melee', A:'3', WS:'3+', S:'5', AP:'-2', D:'2', kw:[] },
+    { name:'Power Fist', range:'Melee', A:'3', WS:'3+', S:'8', AP:'-2', D:'2', kw:[] },
+    { name:'Relic Blade', range:'Melee', A:'3', WS:'3+', S:'6', AP:'-2', D:'2', kw:['CLEAVE 1','LETHAL HITS: non-MONSTER/VEHICLE'] },
+    { name:'Thunder Hammer', range:'Melee', A:'3', WS:'4+', S:'8', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] }
+  ],
+  abilities:[
+    { name:'Vanguard Assault', text:'If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **A**.', sumAtk:'If this unit made a charge move this turn: +1 A in melee', sumAtkOf:'5a0804ed' },
+    { name:'Combat Shield', text:'This model has 5+ **InSv**.', sumDef:'This model: 5+ invulnerable save', sumDefOf:'5b101018' }
+  ],
+  rules:['Deep Strike','Combat Doctrines','Close-quarters','Hazardous','Cleave','Lethal Hits','Devastating Wounds'],
+  kw:['Infantry','Explosives','Fly','Imperium','Jump Pack','Tacticus','Vanguard Veteran Squad with Jump Packs','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:5, pts:100 },{ models:10, pts:210 }] },{ from:3, to:null, models:[{ models:5, pts:120 },{ models:10, pts:230 }] }] },
+  composition:[
+    { model:'Vanguard Veteran Sergeant with Jump Pack', min:1, max:1 },
+    { model:'Vanguard Veteran with Jump Pack', min:4, max:9 }
+  ],
+  options:[
+    { on:'Vanguard Veteran Sergeant with Jump Pack', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Relic Blade' },{ name:'Power Fist' },{ name:'Thunder Hammer' },{ name:'Plasma pistol' },{ name:'Combat Shield' }] },
+    { on:'Vanguard Veteran with Jump Pack', choices:[{ name:'Heavy Bolt Pistol' },{ name:'Master-crafted Power Weapon' },{ name:'Combat Shield' },{ name:'Plasma pistol' }] }
+  ],
+  loadout:{ lines:[{ model:'Vanguard Veteran Sergeant with Jump Pack', names:['Vanguard Veteran Sergeant with Jump Pack'], default:['Heavy Bolt Pistol','Relic Blade'] },{ model:'Vanguard Veteran with Jump Pack', names:['Vanguard Veteran with Jump Pack'], default:['Heavy Bolt Pistol','Master-crafted Power Weapon'] }], swaps:[{ lines:['Vanguard Veteran Sergeant with Jump Pack'], from:['Relic Blade'], to:[['Power Fist'],['Thunder Hammer']], limit:{ kind:'unit', n:1 }, text:'The Vanguard Veteran Sergeant with Jump Pack can have their Relic Blade replaced with one of the following:' },{ lines:['Vanguard Veteran Sergeant with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Plasma pistol']], limit:{ kind:'unit', n:1 }, text:'The Vanguard Veteran Sergeant with Jump Pack can have their Heavy Bolt Pistol replaced with 1 Plasma Pistol.' },{ lines:['Vanguard Veteran Sergeant with Jump Pack','Vanguard Veteran with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Combat Shield']], limit:{ kind:'each' }, text:'All models in this unit can each have their Heavy Bolt Pistol replaced with 1 Combat Shield.' },{ lines:['Vanguard Veteran with Jump Pack'], from:['Heavy Bolt Pistol'], to:[['Plasma pistol']], limit:{ kind:'per', every:5, n:2 }, text:'For every 5 models in this unit, up to 2 Vanguard Veteran with Jump Pack models can each have their Heavy Bolt Pistol replaced with 1 Plasma Pistol.' }], adds:[] }
+},
+'ultramarines/reiver-squad':{
+  name:'Reiver Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Reiver Sergeant', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' },
+    { name:'Reiver Squad', M:'8"', T:'4', Sv:'3+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'32mm' }
+  ],
+  ranged:[
+    { name:'Bolt Carbine', range:'18"', A:'3', BS:'3+', S:'5', AP:'-1', D:'1', kw:['PRECISION','ASSAULT'] },
+    { name:'Special-issue Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-2', D:'1', kw:['CLOSE-QUARTERS','PRECISION'] }
+  ],
+  melee:[
+    { name:'Monomolecular Combat Knife', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-1', D:'1', kw:['PRECISION'] }
+  ],
+  abilities:[
+    { name:'Terror Troops', tag:'Aura', text:'While an enemy model is within 3" of this unit, that enemy model has -1 **OC**.', sumFoe:'Enemy models within 3": −1 OC', sumFoeOf:'06bb9e88' },
+    { name:'Fearsome Assault', text:'At the start of the Fight phase, each enemy unit **engaged** with a unit with this ability makes a **battle-shock roll**, with -1 to that **battle-shock roll**.' },
+    { name:'Grapnel Launchers', text:'When this unit makes a move, this unit can:\n- Move through all types of model.\n- Ignore all vertical distance for the purposes of how far this unit has moved.' },
+    { name:'Grav-chutes', text:'This unit has **Deep Strike**.' }
+  ],
+  rules:['Scouts 6"','Combat Doctrines','Precision','Assault','Close-quarters'],
+  kw:['Infantry','Explosives','Imperium','Phobos','Smoke','Reiver Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:85 },{ models:10, pts:165 }] }] },
+  composition:[
+    { model:'Reiver Sergeant', min:1, max:1 },
+    { model:'Reiver', min:0, max:9, group:'4-9 Reiver', groupMin:4, groupMax:9 },
+    { model:'Reivers', min:0, max:9, group:'4-9 Reiver', groupMin:4, groupMax:9 }
+  ],
+  options:[
+    { on:'Reiver Sergeant', choices:[{ name:'Bolt Carbine' },{ name:'Monomolecular Combat Knife' },{ name:'Special-issue Bolt Pistol' },{ name:'Grav-chutes' },{ name:'Grapnel Launchers' }] },
+    { on:'Reiver', choices:[{ name:'Bolt Carbine' },{ name:'Monomolecular Combat Knife' },{ name:'Special-issue Bolt Pistol' },{ name:'Grav-chutes' },{ name:'Grapnel Launchers' }] },
+    { on:'Reivers', choices:[{ name:'Bolt Carbine' },{ name:'Monomolecular Combat Knife' },{ name:'Special-issue Bolt Pistol' },{ name:'Grav-chutes' },{ name:'Grapnel Launchers' }] },
+    { on:'unit', choices:[{ name:'Grav-chutes' },{ name:'Grapnel Launchers' }] }
+  ],
+  loadout:{ lines:[{ model:'Reiver Sergeant', names:['Reiver Sergeant'], default:['Bolt Carbine','Monomolecular Combat Knife','Special-issue Bolt Pistol'] },{ model:'Reiver', names:['Reiver','Reivers'], default:['Bolt Carbine','Monomolecular Combat Knife','Special-issue Bolt Pistol'] }], swaps:[], adds:[{ lines:['Reiver Sergeant','Reiver'], to:[['Grav-chutes']], limit:{ kind:'unit', n:1 }, text:'This unit can be equipped with 1 Grav-chutes' },{ lines:['Reiver Sergeant','Reiver'], to:[['Grapnel Launchers']], limit:{ kind:'unit', n:1 }, text:'This unit can be equipped with 1 Grapnel Launchers' }] }
+},
+'ultramarines/scout-squad':{
+  name:'Scout Squad', faction:'ultramarines', role:'Infantry',
+  stats:[
+    { name:'Scout Sergeant', M:'6"', T:'4', Sv:'4+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' },
+    { name:'Scout Squad', M:'6"', T:'4', Sv:'4+', W:'2', Ld:'6+', OC:'1', InSv:'–', base:'28.5mm' }
+  ],
+  ranged:[
+    { name:'Bolt pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Boltgun', range:'24"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 1'] },
+    { name:'Heavy Bolter', range:'36"', A:'3', BS:'4+', S:'5', AP:'-1', D:'2', kw:['RAPID FIRE 2','SUSTAINED HITS 1','HEAVY'] },
+    { name:'Frag', group:'Missile Launcher', range:'48"', A:'4', BS:'4+', S:'4', AP:'-1', D:'1', kw:['BLAST 1','HEAVY'] },
+    { name:'Krak', group:'Missile Launcher', range:'48"', A:'1', BS:'4+', S:'10', AP:'-2', D:'D3+3', kw:[] },
+    { name:'Shotgun', range:'18"', A:'2', BS:'3+', S:'4', AP:'-1', D:'1', kw:['ASSAULT','BLAST 1'] },
+    { name:'Sniper Rifle', range:'36"', A:'1', BS:'3+', S:'5', AP:'-2', D:'2', kw:['HEAVY','PRECISION'] }
+  ],
+  melee:[
+    { name:'Chainsword', range:'Melee', A:'4', WS:'3+', S:'4', AP:'-1', D:'1', kw:[] },
+    { name:'Combat Knife', range:'Melee', A:'3', WS:'3+', S:'4', AP:'-1', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Flexible Asset', text:'When this unit is selected to make an **advance/fall-back move**, that **advance/fall-back move** does not prevent this unit from being **eligible to start an action**.' }
+  ],
+  rules:['Infiltrators','Scouts 6"','Combat Doctrines','Close-quarters','Rapid Fire','Sustained Hits','Heavy','Blast','Assault','Precision'],
+  kw:['Infantry','Explosives','Imperium','Smoke','Scout Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:5, pts:65 },{ models:10, pts:120 }] }] },
+  composition:[
+    { model:'Scout Sergeant', min:1, max:1 },
+    { model:'Scout', min:4, max:9 }
+  ],
+  options:[
+    { on:'Scout Sergeant', choices:[{ name:'Boltgun' },{ name:'Bolt pistol' },{ name:'Combat Knife' },{ name:'Shotgun' },{ name:'Chainsword' }] },
+    { on:'Scout', choices:[{ name:'Boltgun' },{ name:'Bolt pistol' },{ name:'Combat Knife' },{ name:'Shotgun' },{ name:'Sniper Rifle' },{ name:'Heavy Bolter' },{ name:'Missile Launcher' }] }
+  ],
+  loadout:{ lines:[{ model:'Scout Sergeant', names:['Scout Sergeant'], default:['Boltgun','Bolt pistol','Combat Knife'] },{ model:'Scout', names:['Scout'], default:['Boltgun','Bolt pistol','Combat Knife'] }], swaps:[{ lines:['Scout Sergeant'], from:['Boltgun'], to:[['Shotgun']], limit:{ kind:'unit', n:1 }, text:'The Scout Sergeant can have their Boltgun replaced with 1 Shotgun.' },{ lines:['Scout Sergeant'], from:['Combat Knife'], to:[['Chainsword']], limit:{ kind:'unit', n:1 }, text:'The Scout Sergeant can have their Combat Knife replaced with 1 Chainsword.' },{ lines:['Scout'], from:['Boltgun'], to:[['Shotgun']], limit:{ kind:'each' }, text:'Any number of Scout models can each have their Boltgun replaced with 1 Shotgun.' },{ lines:['Scout'], from:['Boltgun'], to:[['Sniper Rifle']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Scout model can have their Boltgun replaced with 1 Sniper Rifle.' },{ lines:['Scout'], from:['Boltgun'], to:[['Heavy Bolter'],['Missile Launcher']], limit:{ kind:'per', every:5, n:1 }, text:'For every 5 models in this unit, 1 Scout model can have their Boltgun replaced with one of the following:' }], adds:[] }
+},
+'ultramarines/outrider-squad':{
+  name:'Outrider Squad', faction:'ultramarines', role:'Mounted',
+  stats:[
+    { name:'Outrider', M:'12"', T:'6', Sv:'3+', W:'4', Ld:'6+', OC:'2', InSv:'–', base:'90×52.5mm Oval' },
+    { name:'Outrider Sergeant', M:'12"', T:'6', Sv:'3+', W:'4', Ld:'6+', OC:'2', InSv:'–', base:'90×52.5mm Oval' }
+  ],
+  ranged:[
+    { name:'Heavy Bolt Pistol', range:'18"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Standard', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'7', AP:'-2', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Supercharge', group:'Plasma Pistol', range:'12"', A:'1', BS:'3+', S:'8', AP:'-3', D:'2', kw:['CLOSE-QUARTERS','HAZARDOUS'] },
+    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','ASSAULT','RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Chainsword', range:'Melee', A:'4', WS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
+    { name:'Power Weapon', range:'Melee', A:'3', WS:'3+', S:'5', AP:'-2', D:'1', kw:[] },
+    { name:'Thunder Hammer', range:'Melee', A:'3', WS:'4+', S:'8', AP:'-2', D:'3', kw:['DEVASTATING WOUNDS'] }
+  ],
+  abilities:[
+    { name:'Full-throttle Assault', text:'If this unit made a **charge move** this turn, this unit’s:\n- Thunder Hammer weapons have +1 to **hit rolls** and **[SUSTAINED HITS 1]**.\n- Other melee weapons have +1 **D** and **[SUSTAINED HITS 1]**.', sumAtk:'If this unit made a charge move this turn: Thunder Hammer weapons get +1 to Hit rolls and [SUSTAINED HITS 1]; other melee weapons get +1 D and [SUSTAINED HITS 1]', sumAtkOf:'932adddc' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Hazardous','Twin-linked','Assault','Rapid Fire','Devastating Wounds'],
+  kw:['Mounted','Explosives','Imperium','Outrider Squad','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:3, pts:90 },{ models:6, pts:180 }] }] },
+  composition:[
+    { model:'Outrider Sergeant', min:1, max:1 },
+    { model:'Outrider', min:2, max:5 }
+  ],
+  options:[
+    { on:'Outrider Sergeant', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Twin Bolt Rifle' },{ name:'Power Weapon' },{ name:'Thunder Hammer' },{ name:'Plasma Pistol' }] },
+    { on:'Outrider', choices:[{ name:'Chainsword' },{ name:'Heavy Bolt Pistol' },{ name:'Twin Bolt Rifle' },{ name:'Plasma Pistol' }] }
+  ],
+  loadout:{ lines:[{ model:'Outrider Sergeant', names:['Outrider Sergeant'], default:['Chainsword','Heavy Bolt Pistol','Twin Bolt Rifle'] },{ model:'Outrider', names:['Outrider'], default:['Chainsword','Heavy Bolt Pistol','Twin Bolt Rifle'] }], swaps:[{ lines:['Outrider Sergeant'], from:['Chainsword'], to:[['Power Weapon'],['Thunder Hammer']], limit:{ kind:'unit', n:1 }, text:'The Outrider Sergeant can have their Chainsword replaced with one of the following:' },{ lines:['Outrider Sergeant','Outrider'], from:['Heavy Bolt Pistol'], to:[['Plasma Pistol']], limit:{ kind:'per', every:3, n:1 }, text:'For every 3 models in this unit, 1 model can have their Heavy Bolt Pistol replaced with 1 Plasma Pistol.' }], adds:[] }
+},
+'ultramarines/invader-atvs':{
+  name:'Invader ATVs', faction:'ultramarines', role:'Mounted',
+  stats:[
+    { name:'Invader ATVs', M:'10"', T:'6', Sv:'3+', W:'8', Ld:'6+', OC:'2', InSv:'–', base:'Hull' }
+  ],
+  ranged:[
+    { name:'Bolt Pistol', range:'12"', A:'1', BS:'3+', S:'5', AP:'-1', D:'1', kw:['CLOSE-QUARTERS'] },
+    { name:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] },
+    { name:'Onslaught Gatling Cannon', range:'24"', A:'8', BS:'3+', S:'5', AP:'-1', D:'1', kw:['DEVASTATING WOUNDS: non-MONSTER/VEHICLE'] },
+    { name:'Twin Bolt Rifle', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','ASSAULT','RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Armoured Impact', range:'Melee', A:'4', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Aggressive Reconnaissance', text:'In your Shooting phase, this unit’s ranged attacks that target an enemy unit that is not within 6" of any other enemy units have +1 to **wound rolls**.', sumAtk:'In your Shooting phase, vs an enemy unit not within 6" of any other enemy units: ranged +1 to Wound rolls', sumAtkOf:'b2810a9f' }
+  ],
+  rules:['Combat Doctrines','Close-quarters','Melta','Devastating Wounds','Twin-linked','Assault','Rapid Fire'],
+  kw:['Mounted','Vehicle','Frame','Imperium','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:65 },{ models:2, pts:130 }] },{ from:3, to:null, models:[{ models:1, pts:75 },{ models:2, pts:140 }] }], wargear:[{ name:'Multi-melta', pts:5 }] },
+  composition:[
+    { model:'Invader ATVs', min:1, max:2 }
+  ],
+  options:[
+    { on:'Invader ATVs', choices:[{ name:'Armoured Impact' },{ name:'Bolt Pistol' },{ name:'Onslaught Gatling Cannon' },{ name:'Twin Bolt Rifle' },{ name:'Multi-melta' }] }
+  ],
+  loadout:{ lines:[{ model:'Invader ATVs', names:['Invader ATVs'], default:['Armoured Impact','Bolt Pistol','Onslaught Gatling Cannon','Twin Bolt Rifle'] }], swaps:[{ lines:['Invader ATVs'], from:['Onslaught Gatling Cannon'], to:[['Multi-melta']], limit:{ kind:'each' }, text:'All models in this unit can each have their Onslaught Gatling Cannon replaced with 1 Multi-melta.' }], adds:[] }
+},
+'ultramarines/firestrike-servo-turrets':{
+  name:'Firestrike Servo-turrets', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Firestrike Servo-turrets', M:'5"', T:'6', Sv:'2+', W:'6', Ld:'6+', OC:'2', InSv:'–', base:'80mm' }
+  ],
+  ranged:[
+    { name:'Twin Firestrike Autocannon', range:'48"', A:'4', BS:'2+', S:'9', AP:'-1', D:'3', kw:['TWIN-LINKED','RAPID FIRE 2'] },
+    { name:'Twin Firestrike Las-talon', range:'36"', A:'2', BS:'2+', S:'10', AP:'-3', D:'D3+3', kw:['TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Hovering Bulk', range:'Melee', A:'3', WS:'3+', S:'5', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Sentinel Protocols', tag:'Once per phase, per unit', text:'You can target this unit with the **Fire Overwatch stratagem**, regardless of any other uses of that **stratagem** this phase. If you do:\n- This unit’s **snap shooting** attacks hit on unmodified **hit rolls** of 4+ until that **stratagem** is resolved.\n- That use does not prevent any uses of that **stratagem** on other units this phase.' }
+  ],
+  rules:['Combat Doctrines','Twin-linked','Rapid Fire'],
+  kw:['Vehicle','Artillery','Imperium','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:80 },{ models:2, pts:160 }] }] },
+  composition:[
+    { model:'Firestrike Servo-turret', min:1, max:2 }
+  ],
+  options:[
+    { on:'Firestrike Servo-turret', choices:[{ name:'Hovering Bulk' },{ name:'Twin Firestrike Las-talon' },{ name:'Twin Firestrike Autocannon' }] }
+  ],
+  loadout:{ lines:[{ model:'Firestrike Servo-turret', names:['Firestrike Servo-turret'], default:['Hovering Bulk','Twin Firestrike Las-talon'] }], swaps:[{ lines:['Firestrike Servo-turret'], from:['Twin Firestrike Las-talon'], to:[['Twin Firestrike Autocannon']], limit:{ kind:'each' }, text:'Any number of models can each have their Twin Firestrike Las-talon replaced with 1 Twin Firestrike Autocannon.' }], adds:[] }
+},
+'ultramarines/corvus-blackstar':{
+  name:'Corvus Blackstar', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Corvus Blackstar', M:'14"', T:'10', Sv:'3+', W:'14', Ld:'6+', OC:'0', InSv:'–', base:'120×92mm Oval' }
+  ],
+  ranged:[
+    { name:'Blackstar Rocket Launcher', range:'30"', A:'4', BS:'3+', S:'5', AP:'0', D:'1', kw:['BLAST 1'] },
+    { name:'Hurricane Bolter', range:'24"', A:'6', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','RAPID FIRE 6'] },
+    { name:'Stormstrike Missile Launcher', range:'48"', A:'1', BS:'3+', S:'10', AP:'-2', D:'3', kw:[] },
+    { name:'Twin Assault Cannon', range:'24"', A:'6', BS:'3+', S:'6', AP:'-2', D:'1', kw:['TWIN-LINKED','SUSTAINED HITS 1'] },
+    { name:'Twin Lascannon', range:'48"', A:'1', BS:'3+', S:'12', AP:'-3', D:'D3+3', kw:['TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Armoured Hull', range:'Melee', A:'3', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Blackstar Cluster Launcher', text:'In your Movement phase, when this unit ends a **normal move**, select up to one enemy unit this unit moved over during that move and roll six D6:\n- For each 4+, that unit suffers 1 **mortal wound**.' },
+    { name:'Auspex Array', text:'Ranged weapons equipped by the bearer have the **[IGNORES COVER]** ability.', sumAtk:'Ranged attacks gain [IGNORES COVER]', sumAtkOf:'8207c371' },
+    { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 12 **DEATHWATCH INFANTRY** models. Each **GRAVIS/JUMP PACK/TERMINATOR** model takes up the space of 2 models.' }
+  ],
+  rules:['Damaged 5','Deadly Demise D6','Hover','Stealth','Combat Doctrines','Blast','Twin-linked','Rapid Fire','Sustained Hits'],
+  kw:['Vehicle','Transport','Fly','Imperium','Smoke','Faction: Adeptus Astartes','Faction: Deathwatch'],
+  points:{ costs:[{ from:1, to:null, models:[{ models:1, pts:180 }] }] },
+  composition:[
+    { model:'Corvus Blackstar', min:1, max:1 }
+  ],
+  options:[
+    { on:'Corvus Blackstar', choices:[{ name:'Armoured Hull' },{ name:'Blackstar Rocket Launcher' },{ name:'Twin Assault Cannon' },{ name:'Auspex Array' },{ name:'Stormstrike Missile Launcher' },{ name:'Twin Lascannon' },{ name:'Hurricane Bolter' }] }
+  ],
+  loadout:{ lines:[{ model:'Corvus Blackstar', names:['Corvus Blackstar'], default:['Armoured Hull','Blackstar Rocket Launcher','Blackstar Rocket Launcher','Twin Assault Cannon'], wargear:['Auspex Array'] }], swaps:[{ lines:['Corvus Blackstar'], from:['Blackstar Rocket Launcher','Blackstar Rocket Launcher'], to:[['Stormstrike Missile Launcher','Stormstrike Missile Launcher']], limit:{ kind:'each', n:1 }, text:'This model’s 2 Blackstar Rocket Launchers can be replaced with 2 Stormstrike Missile Launchers.' },{ lines:['Corvus Blackstar'], from:['Twin Assault Cannon'], to:[['Twin Lascannon']], limit:{ kind:'each', n:1 }, text:'This model’s Twin Assault Cannon can be replaced with 1 Twin Lascannon.' }], adds:[{ lines:['Corvus Blackstar'], to:[['Hurricane Bolter']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Hurricane Bolter' }] }
+},
+'ultramarines/land-raider':{
+  name:'Land Raider', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Land Raider', M:'10"', T:'12', Sv:'2+', W:'16', Ld:'6+', OC:'5', InSv:'–', base:'Hull' }
+  ],
+  ranged:[
+    { name:'Godhammer Lascannon', range:'48"', A:'2', BS:'3+', S:'12', AP:'-3', D:'D3+3', kw:[] },
+    { name:'Hunter-killer Missile', range:'48"', A:'1', BS:'2+', S:'14', AP:'-3', D:'D3+3', kw:['ONE SHOT'] },
+    { name:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] },
+    { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] },
+    { name:'Twin Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['TWIN-LINKED','SUSTAINED HITS 1','RAPID FIRE 2'] }
+  ],
+  melee:[
+    { name:'Armoured Tracks', range:'Melee', A:'6', WS:'4+', S:'8', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Assault Ramp', text:'In your Movement phase, when this unit ends a **normal move**, units embarked within this unit can make an **assault disembark move**.' },
+    { name:'Power of the Machine Spirit', text:'This unit’s ranged attacks can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**.', sumAtk:'Ranged: re-roll one Hit roll and one Wound roll', sumAtkOf:'38ba514a' },
+    { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 14 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **JUMP PACK** models. Each **GRAVIS/TERMINATOR** model takes up the space of 2 models.' }
+  ],
+  rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','One Shot','Melta','Rapid Fire','Twin-linked','Sustained Hits'],
+  kw:['Vehicle','Frame','Imperium','Smoke','Transport','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:245 }] },{ from:2, to:null, models:[{ models:1, pts:265 }] }] },
+  composition:[
+    { model:'Land Raider', min:1, max:1 }
+  ],
+  options:[
+    { on:'Land Raider', choices:[{ name:'Armoured Tracks' },{ name:'Godhammer Lascannon' },{ name:'Twin Heavy Bolter' },{ name:'Hunter-killer Missile' },{ name:'Multi-melta' },{ name:'Storm Bolter' }] }
+  ],
+  loadout:{ lines:[{ model:'Land Raider', names:['Land Raider'], default:['Armoured Tracks','Godhammer Lascannon','Godhammer Lascannon','Twin Heavy Bolter'] }], swaps:[], adds:[{ lines:['Land Raider'], to:[['Hunter-killer Missile']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Hunter-killer Missile.' },{ lines:['Land Raider'], to:[['Multi-melta']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Multi-melta.' },{ lines:['Land Raider'], to:[['Storm Bolter']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Storm Bolter.' }] }
+},
+'ultramarines/land-raider-crusader':{
+  name:'Land Raider Crusader', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Land Raider Crusader', M:'12"', T:'12', Sv:'2+', W:'16', Ld:'6+', OC:'5', InSv:'–', base:'Hull' }
+  ],
+  ranged:[
+    { name:'Hunter-killer Missile', range:'48"', A:'1', BS:'2+', S:'14', AP:'-3', D:'D3+3', kw:['ONE SHOT'] },
+    { name:'Hurricane Bolter', range:'24"', A:'6', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED','RAPID FIRE 6'] },
+    { name:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] },
+    { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] },
+    { name:'Twin Assault Cannon', range:'24"', A:'6', BS:'3+', S:'6', AP:'-2', D:'1', kw:['SUSTAINED HITS 1','TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Armoured Tracks', range:'Melee', A:'6', WS:'4+', S:'8', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Assault Ramp', text:'In your Movement phase, when this unit ends a **normal move**, units embarked within this unit can make an **assault disembark move**.' },
+    { name:'Fury of the Machine Spirit', text:'This unit’s ranged attacks that target a unit within 12" of this unit have **[LETHAL HITS]**.', sumAtk:'Ranged vs units within 12" of this unit: [LETHAL HITS]', sumAtkOf:'ff078cf8' },
+    { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 16 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **JUMP PACK** models. Each **GRAVIS/TERMINATOR** model takes up the space of 2 models.' }
+  ],
+  rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','One Shot','Twin-linked','Rapid Fire','Melta','Sustained Hits'],
+  kw:['Vehicle','Explosives','Frame','Imperium','Smoke','Transport','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:220 }] },{ from:2, to:null, models:[{ models:1, pts:240 }] }] },
+  composition:[
+    { model:'Land Raider Crusader', min:1, max:1 }
+  ],
+  options:[
+    { on:'Land Raider Crusader', choices:[{ name:'Armoured Tracks' },{ name:'Hurricane Bolter' },{ name:'Twin Assault Cannon' },{ name:'Hunter-killer Missile' },{ name:'Multi-melta' },{ name:'Storm Bolter' }] }
+  ],
+  loadout:{ lines:[{ model:'Land Raider Crusader', names:['Land Raider Crusader'], default:['Armoured Tracks','Hurricane Bolter','Hurricane Bolter','Twin Assault Cannon'] }], swaps:[], adds:[{ lines:['Land Raider Crusader'], to:[['Hunter-killer Missile']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Hunter-killer Missile.' },{ lines:['Land Raider Crusader'], to:[['Multi-melta']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Multi-melta.' },{ lines:['Land Raider Crusader'], to:[['Storm Bolter']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Storm Bolter.' }] }
+},
+'ultramarines/land-raider-redeemer':{
+  name:'Land Raider Redeemer', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Land Raider Redeemer', M:'12"', T:'12', Sv:'2+', W:'16', Ld:'6+', OC:'5', InSv:'–', base:'Hull' }
+  ],
+  ranged:[
+    { name:'Flamestorm Cannon', range:'12"', A:'4', BS:'–', S:'6', AP:'-2', D:'2', kw:['TORRENT','BLAST 2'] },
+    { name:'Hunter-killer Missile', range:'48"', A:'1', BS:'2+', S:'14', AP:'-3', D:'D3+3', kw:['ONE SHOT'] },
+    { name:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] },
+    { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] },
+    { name:'Twin Assault Cannon', range:'24"', A:'6', BS:'3+', S:'6', AP:'-2', D:'1', kw:['SUSTAINED HITS 1','TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Armoured Tracks', range:'Melee', A:'6', WS:'4+', S:'8', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Assault Ramp', text:'In your Movement phase, when this unit ends a **normal move**, units embarked within this unit can make an **assault disembark move**.' },
+    { name:'Wrath of the Machine Spirit', text:'This unit’s ranged attacks that target a unit within 12" of this unit have **[DEVASTATING WOUNDS: non-MONSTER/VEHICLE]**.', sumAtk:'Ranged vs units within 12" of this unit: [DEVASTATING WOUNDS: non-MONSTER/VEHICLE]', sumAtkOf:'5097d174' },
+    { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 14 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **JUMP PACK** models. Each **GRAVIS/TERMINATOR** model takes up the space of 2 models.' }
+  ],
+  rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','Torrent','Blast','One Shot','Melta','Rapid Fire','Sustained Hits','Twin-linked'],
+  kw:['Vehicle','Explosives','Frame','Imperium','Smoke','Transport','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:260 }] },{ from:2, to:null, models:[{ models:1, pts:280 }] }] },
+  composition:[
+    { model:'Land Raider Redeemer', min:1, max:1 }
+  ],
+  options:[
+    { on:'Land Raider Redeemer', choices:[{ name:'Armoured Tracks' },{ name:'Flamestorm Cannon' },{ name:'Twin Assault Cannon' },{ name:'Hunter-killer Missile' },{ name:'Multi-melta' },{ name:'Storm Bolter' }] }
+  ],
+  loadout:{ lines:[{ model:'Land Raider Redeemer', names:['Land Raider Redeemer'], default:['Armoured Tracks','Flamestorm Cannon','Flamestorm Cannon','Twin Assault Cannon'] }], swaps:[], adds:[{ lines:['Land Raider Redeemer'], to:[['Hunter-killer Missile']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Hunter-killer Missile.' },{ lines:['Land Raider Redeemer'], to:[['Multi-melta']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Multi-melta.' },{ lines:['Land Raider Redeemer'], to:[['Storm Bolter']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Storm Bolter.' }] }
+},
+'ultramarines/repulsor':{
+  name:'Repulsor', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Repulsor', M:'10"', T:'12', Sv:'3+', W:'16', Ld:'6+', OC:'5', InSv:'–', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Defensive Array', range:'24"', A:'18', BS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
+    { name:'Heavy Onslaught Gatling Cannon', range:'24"', A:'12', BS:'3+', S:'6', AP:'-1', D:'1', kw:['DEVASTATING WOUNDS: non-MONSTER/VEHICLE','SUSTAINED HITS 2: non-MONSTER/VEHICLE'] },
+    { name:'Hunter-slayer Missile', range:'48"', A:'1', BS:'2+', S:'14', AP:'-3', D:'D3+3', kw:['INDIRECT FIRE','ONE SHOT'] },
+    { name:'Las-talon', range:'36"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+3', kw:[] },
+    { name:'Twin Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['RAPID FIRE 2','SUSTAINED HITS 1','TWIN-LINKED'] },
+    { name:'Twin Lascannon', range:'48"', A:'1', BS:'3+', S:'12', AP:'-3', D:'D3+3', kw:['TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Armoured Hull', range:'Melee', A:'6', WS:'4+', S:'8', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Combat Embarkation', text:'In your opponent’s Charge phase, when an enemy unit has selected **charge targets**, you can select one friendly **unengaged ADEPTUS ASTARTES** unit that was one of those **charge targets** and is eligible to embark within this **TRANSPORT**. If every model in that unit is within 3" of this **TRANSPORT**, that unit can embark within this **TRANSPORT**. That enemy unit can then select new **charge targets** for that **charge move**.' },
+    { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 14 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **JUMP PACK** models. Each **GRAVIS/TERMINATOR** model takes up the space of 2 models.' }
+  ],
+  rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','Devastating Wounds','Sustained Hits','Indirect Fire','One Shot','Rapid Fire','Twin-linked'],
+  kw:['Vehicle','Frame','Imperium','Smoke','Transport','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:200 }] },{ from:3, to:null, models:[{ models:1, pts:220 }] }] },
+  composition:[
+    { model:'Repulsor', min:1, max:1 }
+  ],
+  options:[
+    { on:'Repulsor', choices:[{ name:'Armoured Hull' },{ name:'Defensive Array' },{ name:'Heavy Onslaught Gatling Cannon' },{ name:'Hunter-slayer Missile' },{ name:'Twin Heavy Bolter' },{ name:'Las-talon' },{ name:'Twin Lascannon' }] }
+  ],
+  loadout:{ lines:[{ model:'Repulsor', names:['Repulsor'], default:['Armoured Hull','Defensive Array','Heavy Onslaught Gatling Cannon','Hunter-slayer Missile','Twin Heavy Bolter'] }], swaps:[{ lines:['Repulsor'], from:['Heavy Onslaught Gatling Cannon'], to:[['Las-talon']], limit:{ kind:'each', n:1 }, text:'This model’s Heavy Onslaught Gatling Cannon can be replaced with 1 Las-talon.' },{ lines:['Repulsor'], from:['Twin Heavy Bolter'], to:[['Twin Lascannon']], limit:{ kind:'each', n:1 }, text:'This model’s Twin Heavy Bolter can be replaced with 1 Twin Lascannon.' }], adds:[] }
+},
+'ultramarines/repulsor-executioner':{
+  name:'Repulsor Executioner', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Repulsor Executioner', M:'10"', T:'12', Sv:'3+', W:'16', Ld:'6+', OC:'5', InSv:'–', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Defensive Array', range:'24"', A:'18', BS:'3+', S:'5', AP:'-1', D:'1', kw:[] },
+    { name:'Heavy Laser Destroyer', range:'72"', A:'2', BS:'3+', S:'16', AP:'-4', D:'D6+4', kw:['DEVASTATING WOUNDS','HEAVY'] },
+    { name:'Heavy Onslaught Gatling Cannon', range:'24"', A:'12', BS:'3+', S:'6', AP:'-1', D:'1', kw:['SUSTAINED HITS 2: non-MONSTER/VEHICLE','DEVASTATING WOUNDS: non-MONSTER/VEHICLE'] },
+    { name:'Standard', group:'Macro Plasma Incinerator', range:'36"', A:'D3+3', BS:'3+', S:'9', AP:'-3', D:'2', kw:['BLAST 1'] },
+    { name:'Supercharge', group:'Macro Plasma Incinerator', range:'36"', A:'D3+3', BS:'3+', S:'10', AP:'-4', D:'3', kw:['HAZARDOUS','BLAST 1'] },
+    { name:'Twin Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['SUSTAINED HITS 1','RAPID FIRE 2','TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Armoured Hull', range:'Melee', A:'6', WS:'4+', S:'8', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Executioner', text:'This unit’s ranged attacks that target a unit not **below half-strength** have +1 to **hit rolls**.', sumAtk:'Ranged vs units not Below Half-strength: +1 to Hit rolls', sumAtkOf:'c4628a1e' },
+    { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 7 **ADEPTUS ASTARTES INFANTRY** models. It cannot transport **JUMP PACK** models. Each **GRAVIS/TERMINATOR** model takes up the space of 2 models.' }
+  ],
+  rules:['Damaged 6','Deadly Demise D6','Combat Doctrines','Devastating Wounds','Heavy','Sustained Hits','Blast','Hazardous','Rapid Fire','Twin-linked'],
+  kw:['Vehicle','Frame','Imperium','Smoke','Transport','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:270 }] },{ from:3, to:null, models:[{ models:1, pts:290 }] }], wargear:[{ name:'Heavy Laser Destroyer', pts:10 }] },
+  composition:[
+    { model:'Repulsor Executioner', min:1, max:1 }
+  ],
+  options:[
+    { on:'Repulsor Executioner', choices:[{ name:'Armoured Hull' },{ name:'Defensive Array' },{ name:'Heavy Laser Destroyer' },{ name:'Heavy Onslaught Gatling Cannon' },{ name:'Twin Heavy Bolter' },{ name:'Macro Plasma Incinerator' }] }
+  ],
+  loadout:{ lines:[{ model:'Repulsor Executioner', names:['Repulsor Executioner'], default:['Armoured Hull','Defensive Array','Heavy Laser Destroyer','Heavy Onslaught Gatling Cannon','Twin Heavy Bolter'] }], swaps:[{ lines:['Repulsor Executioner'], from:['Heavy Laser Destroyer'], to:[['Macro Plasma Incinerator']], limit:{ kind:'each', n:1 }, text:'This model’s Heavy Laser Destroyer can be replaced with 1 Macro Plasma Incinerator.' }], adds:[] }
+},
+'ultramarines/ballistus-dreadnought':{
+  name:'Ballistus Dreadnought', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Ballistus Dreadnought', M:'8"', T:'10', Sv:'2+', W:'12', Ld:'6+', OC:'4', InSv:'–', base:'90mm' }
+  ],
+  ranged:[
+    { name:'Ballistus Lascannon', range:'48"', A:'2', BS:'3+', S:'12', AP:'-3', D:'D3+3', kw:[] },
+    { name:'Frag', group:'Ballistus Missile Launcher', range:'48"', A:'D6+6', BS:'3+', S:'5', AP:'-1', D:'1', kw:['BLAST 2'] },
+    { name:'Krak', group:'Ballistus Missile Launcher', range:'48"', A:'2', BS:'3+', S:'10', AP:'-2', D:'D3+3', kw:[] },
+    { name:'Storm Bolters', range:'24"', A:'4', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 4'] }
+  ],
+  melee:[
+    { name:'Armoured Feet', range:'Melee', A:'5', WS:'3+', S:'7', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Ballistus Strike', text:'This unit’s ranged attacks that target an enemy unit within 24" of this unit have **[SUSTAINED HITS 1]**.', sumAtk:'Ranged vs enemy units within 24" of this unit: [SUSTAINED HITS 1]', sumAtkOf:'5274270d' }
+  ],
+  rules:['Damaged 4','Deadly Demise D3','Combat Doctrines','Blast','Rapid Fire'],
+  kw:['Vehicle','Dreadnought','Imperium','Walker','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:150 }] },{ from:3, to:null, models:[{ models:1, pts:170 }] }] },
+  composition:[
+    { model:'Ballistus Dreadnought', min:1, max:1 }
+  ],
+  options:[
+    { on:'Ballistus Dreadnought', choices:[{ name:'Armoured Feet' },{ name:'Ballistus Lascannon' },{ name:'Ballistus Missile Launcher' },{ name:'Storm Bolters' }] }
+  ],
+  loadout:{ lines:[{ model:'Ballistus Dreadnought', names:['Ballistus Dreadnought'], default:['Armoured Feet','Ballistus Lascannon','Ballistus Missile Launcher','Storm Bolters'] }], swaps:[], adds:[] }
+},
+'ultramarines/brutalis-dreadnought':{
+  name:'Brutalis Dreadnought', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Brutalis Dreadnought', M:'10"', T:'10', Sv:'2+', W:'12', Ld:'6+', OC:'4', InSv:'–', base:'90mm' }
+  ],
+  ranged:[
+    { name:'Bolt Rifles', range:'24"', A:'4', BS:'3+', S:'5', AP:'-1', D:'1', kw:['TWIN-LINKED'] },
+    { name:'Twin Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['TWIN-LINKED','SUSTAINED HITS 1','RAPID FIRE 2'] },
+    { name:'Twin Icarus Ironhail Heavy Stubber', range:'36"', A:'3', BS:'3+', S:'4', AP:'-1', D:'1', kw:['ANTI-FLY 3+','RAPID FIRE 3','TWIN-LINKED'] },
+    { name:'Twin Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['TWIN-LINKED','MELTA 3'] }
+  ],
+  melee:[
+    { name:'Brutalis Fists', range:'Melee', A:'6', WS:'3+', S:'12', AP:'-3', D:'D3+3', kw:['TWIN-LINKED'] },
+    { name:'Brutalis Talons', range:'Melee', A:'8', WS:'3+', S:'10', AP:'-2', D:'2', kw:['SUSTAINED HITS 1: non-MONSTER/VEHICLE','TWIN-LINKED','CLEAVE 2'] }
+  ],
+  abilities:[
+    { name:'Brutalis Charge', tag:'Once per phase, per unit', text:'You can target this unit with the **Crushing Impact stratagem**, regardless of any other uses of that **stratagem** this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that **stratagem** on other units this phase.' }
+  ],
+  rules:['Damaged 4','Deadly Demise D3','Combat Doctrines','Twin-linked','Sustained Hits','Rapid Fire','Anti','Melta','Cleave'],
+  kw:['Vehicle','Dreadnought','Imperium','Walker','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:160 }] },{ from:3, to:null, models:[{ models:1, pts:180 }] }] },
+  composition:[
+    { model:'Brutalis Dreadnought', min:1, max:1 }
+  ],
+  options:[
+    { on:'Brutalis Dreadnought', choices:[{ name:'Bolt Rifles' },{ name:'Brutalis Fists' },{ name:'Twin Heavy Bolter' },{ name:'Twin Icarus Ironhail Heavy Stubber' },{ name:'Brutalis Talons' },{ name:'Twin Multi-melta' }] }
+  ],
+  loadout:{ lines:[{ model:'Brutalis Dreadnought', names:['Brutalis Dreadnought'], default:['Bolt Rifles','Brutalis Fists','Twin Heavy Bolter','Twin Icarus Ironhail Heavy Stubber'] }], swaps:[{ lines:['Brutalis Dreadnought'], from:['Bolt Rifles','Brutalis Fists'], to:[['Brutalis Talons']], limit:{ kind:'each', n:1 }, text:'This model’s Bolt Rifles and Brutalis Fists can be replaced with 1 Brutalis Talons.' },{ lines:['Brutalis Dreadnought'], from:['Twin Heavy Bolter'], to:[['Twin Multi-melta']], limit:{ kind:'each', n:1 }, text:'This model’s Twin Heavy Bolter can be replaced with 1 Twin Multi-melta.' }], adds:[] }
+},
+'ultramarines/redemptor-dreadnought':{
+  name:'Redemptor Dreadnought', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Redemptor Dreadnought', M:'8"', T:'10', Sv:'2+', W:'12', Ld:'6+', OC:'4', InSv:'–', base:'90mm' }
+  ],
+  ranged:[
+    { name:'Fragstorm Grenade Launchers', range:'18"', A:'6', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 2'] },
+    { name:'Heavy Flamer', range:'12"', A:'3', BS:'–', S:'5', AP:'-1', D:'1', kw:['BLAST 2','TORRENT'] },
+    { name:'Heavy Onslaught Gatling Cannon', range:'24"', A:'12', BS:'3+', S:'6', AP:'-1', D:'1', kw:['DEVASTATING WOUNDS: non-MONSTER/VEHICLE','SUSTAINED HITS 2: non-MONSTER/VEHICLE'] },
+    { name:'Icarus Rocket Pod', range:'24"', A:'3', BS:'3+', S:'6', AP:'-1', D:'2', kw:['ANTI-FLY 2+'] },
+    { name:'Standard', group:'Macro Plasma Incinerator', range:'36"', A:'D3+3', BS:'3+', S:'9', AP:'-3', D:'2', kw:['BLAST 1'] },
+    { name:'Supercharge', group:'Macro Plasma Incinerator', range:'36"', A:'D3+3', BS:'3+', S:'10', AP:'-4', D:'3', kw:['BLAST 1','HAZARDOUS'] },
+    { name:'Onslaught Gatling Cannon', range:'24"', A:'8', BS:'3+', S:'5', AP:'-1', D:'1', kw:['DEVASTATING WOUNDS: non-MONSTER/VEHICLE'] },
+    { name:'Storm Bolters', range:'24"', A:'4', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 4'] }
+  ],
+  melee:[
+    { name:'Redemptor Fist', range:'Melee', A:'5', WS:'3+', S:'12', AP:'-3', D:'D3+3', kw:[] }
+  ],
+  abilities:[
+    { name:'Duty Eternal', text:'Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.', sumDef:'vs attacks with S greater than this unit’s T: −1 to Wound rolls', sumDefOf:'15a3c4f8' }
+  ],
+  rules:['Damaged 4','Deadly Demise D3','Combat Doctrines','Blast','Torrent','Devastating Wounds','Sustained Hits','Anti','Hazardous','Rapid Fire'],
+  kw:['Vehicle','Dreadnought','Imperium','Walker','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:180 }] },{ from:3, to:null, models:[{ models:1, pts:200 }] }], wargear:[{ name:'Macro plasma incinerator', pts:10 }] },
+  composition:[
+    { model:'Redemptor Dreadnought', min:1, max:1 }
+  ],
+  options:[
+    { on:'Redemptor Dreadnought', choices:[{ name:'Fragstorm Grenade Launchers' },{ name:'Heavy Flamer' },{ name:'Heavy Onslaught Gatling Cannon' },{ name:'Redemptor Fist' },{ name:'Storm Bolters' },{ name:'Onslaught Gatling Cannon' },{ name:'Macro Plasma Incinerator' },{ name:'Icarus Rocket Pod' }] }
+  ],
+  loadout:{ lines:[{ model:'Redemptor Dreadnought', names:['Redemptor Dreadnought'], default:['Fragstorm Grenade Launchers','Heavy Flamer','Heavy Onslaught Gatling Cannon','Redemptor Fist'] }], swaps:[{ lines:['Redemptor Dreadnought'], from:['Fragstorm Grenade Launchers'], to:[['Storm Bolters']], limit:{ kind:'each', n:1 }, text:'This model’s Fragstorm Grenade Launchers can be replaced with 1 Storm Bolters.' },{ lines:['Redemptor Dreadnought'], from:['Heavy Flamer'], to:[['Onslaught Gatling Cannon']], limit:{ kind:'each', n:1 }, text:'This model’s Heavy Flamer can be replaced with 1 Onslaught Gatling Cannon.' },{ lines:['Redemptor Dreadnought'], from:['Heavy Onslaught Gatling Cannon'], to:[['Macro Plasma Incinerator']], limit:{ kind:'each', n:1 }, text:'This model’s Heavy Onslaught Gatling Cannon can be replaced with 1 Macro Plasma Incinerator.' }], adds:[{ lines:['Redemptor Dreadnought'], to:[['Icarus Rocket Pod']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Icarus Rocket Pod.' }] }
+},
+'ultramarines/thunderhawk-gunship':{
+  name:'Thunderhawk Gunship', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Thunderhawk Gunship', M:'14"', T:'12', Sv:'2+', W:'30', Ld:'6+', OC:'0', InSv:'–', base:'Unique' }
+  ],
+  ranged:[
+    { name:'Lascannon', range:'48"', A:'1', BS:'3+', S:'12', AP:'-3', D:'D3+3', kw:[] },
+    { name:'Hellstrike Missile Battery', range:'72"', A:'4', BS:'3+', S:'8', AP:'-2', D:'3', kw:['ANTI-FLY 4+'] },
+    { name:'Thunderhawk Heavy Cannon', range:'48"', A:'10', BS:'3+', S:'10', AP:'-2', D:'3', kw:['BLAST 2'] },
+    { name:'Turbo-laser Destructor', range:'96"', A:'3', BS:'3+', S:'20', AP:'-4', D:'D6+6', kw:['BLAST 2'] },
+    { name:'Twin Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['RAPID FIRE 2','TWIN-LINKED','SUSTAINED HITS 1'] }
+  ],
+  melee:[
+    { name:'Armoured Hull', range:'Melee', A:'6', WS:'4+', S:'8', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Aerial Assault', text:'In your Movement phase, when this unit ends a **normal move**, units embarked within this unit can make an **assault disembark move**, provided every model in the embarked unit has **Deep Strike**.' },
+    { name:'Thunderhawk Cluster Bombs', text:'In your Movement phase, when this unit ends a **normal/advance move**, you can select one enemy unit this unit moved over during that move and roll six D6:\n- For each 3+, that enemy unit suffers 1 **mortal wound**.' },
+    { name:'Transport', tag:'Capacity', text:'This model has a **transport capacity** of 30 **ADEPTUS ASTARTES INFANTRY** models. Or **ADEPTUS ASTARTES MOUNTED** models. Each **JUMP PACK**, **GRAVIS**, **TERMINATOR** model takes up the space of 2 models. Each **ADEPTUS ASTARTES MOUNTED** model takes up the space of 4 models.' }
+  ],
+  rules:['Deadly Demise D6+2','Damaged 10','Hover','Combat Doctrines','Anti','Blast','Rapid Fire','Twin-linked','Sustained Hits'],
+  kw:['Vehicle','Fly','Titanic','Imperium','Transport','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:850 }] },{ from:2, to:null, models:[{ models:1, pts:950 }] }] },
+  composition:[
+    { model:'Thunderhawk Gunship', min:1, max:1 }
+  ],
+  options:[
+    { on:'Thunderhawk Gunship', choices:[{ name:'Armoured Hull' },{ name:'Hellstrike Missile Battery' },{ name:'Lascannon' },{ name:'Thunderhawk Heavy Cannon' },{ name:'Twin Heavy Bolter' },{ name:'Turbo-laser Destructor' }] }
+  ],
+  loadout:{ lines:[{ model:'Thunderhawk Gunship', names:['Thunderhawk Gunship'], default:['Armoured Hull','Hellstrike Missile Battery','Lascannon','Lascannon','Thunderhawk Heavy Cannon','Twin Heavy Bolter','Twin Heavy Bolter','Twin Heavy Bolter','Twin Heavy Bolter'] }], swaps:[{ lines:['Thunderhawk Gunship'], from:['Thunderhawk cluster bombs'], to:[['Hellstrike Missile Battery']], limit:{ kind:'each', n:1 }, text:'This model’s Thunderhawk cluster bombs can be replaced with 1 hellstrike missile battery.' },{ lines:['Thunderhawk Gunship'], from:['Thunderhawk Heavy Cannon'], to:[['Turbo-laser Destructor']], limit:{ kind:'each', n:1 }, text:'This model’s Thunderhawk heavy cannon can be replaced with 1 turbo-laser destructor.' }], adds:[] }
+},
+'ultramarines/land-speeder':{
+  name:'Land Speeder', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Land Speeder', M:'14"', T:'8', Sv:'3+', W:'9', Ld:'6+', OC:'3', InSv:'–', base:'105×70mm Oval' }
+  ],
+  ranged:[
+    { name:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] },
+    { name:'Onslaught Gatling Cannon', range:'24"', A:'8', BS:'3+', S:'5', AP:'-1', D:'1', kw:['DEVASTATING WOUNDS: non-MONSTER/VEHICLE'] },
+    { name:'Pyrecannon', range:'12"', A:'4', BS:'–', S:'6', AP:'-1', D:'1', kw:['BLAST 2','TORRENT'] },
+    { name:'Stormfury Missile Launcher', range:'48"', A:'1', BS:'3+', S:'10', AP:'-3', D:'D3+3', kw:[] }
+  ],
+  melee:[
+    { name:'Armoured Impact', range:'Melee', A:'3', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Purgation Run', text:'In your Shooting phase, when this unit has shot, you can use this ability. If you do:\n- This unit can make a **normal move** of up to D6".\n- This unit is not **eligible to declare a charge** until the end of the turn.' }
+  ],
+  rules:['Deep Strike','Combat Doctrines','Melta','Devastating Wounds','Blast','Torrent'],
+  kw:['Vehicle','Fly','Frame','Imperium','Speeder','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:115 }] },{ from:3, to:null, models:[{ models:1, pts:125 }] }] },
+  composition:[
+    { model:'Land Speeder', min:1, max:1 }
+  ],
+  options:[
+    { on:'Land Speeder', choices:[{ name:'Armoured Impact' },{ name:'Multi-melta' },{ name:'Onslaught Gatling Cannon' },{ name:'Stormfury Missile Launcher' },{ name:'Pyrecannon' }] }
+  ],
+  loadout:{ lines:[{ model:'Land Speeder', names:['Land Speeder'], default:['Armoured Impact','Multi-melta','Onslaught Gatling Cannon','Stormfury Missile Launcher'] }], swaps:[{ lines:['Land Speeder'], from:['Onslaught Gatling Cannon'], to:[['Pyrecannon']], limit:{ kind:'each', n:1 }, text:'This model’s Onslaught Gatling Cannon can be replaced with 1 Pyrecannon.' }], adds:[] }
+},
+'ultramarines/storm-speeder-hailstrike':{
+  name:'Storm Speeder Hailstrike', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Storm Speeder Hailstrike', M:'14"', T:'9', Sv:'3+', W:'11', Ld:'6+', OC:'3', InSv:'–', base:'90mm' }
+  ],
+  ranged:[
+    { name:'Fragstorm Grenade Launchers', range:'18"', A:'6', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 2','IGNORES COVER'] },
+    { name:'Ironhail Heavy Stubber Array', range:'36"', A:'6', BS:'3+', S:'4', AP:'-1', D:'1', kw:['RAPID FIRE 6','IGNORES COVER'] },
+    { name:'Onslaught Gatling Cannon', range:'24"', A:'8', BS:'3+', S:'5', AP:'-1', D:'1', kw:['DEVASTATING WOUNDS: non-MONSTER/VEHICLE','IGNORES COVER'] }
+  ],
+  melee:[
+    { name:'Armoured Impact', range:'Melee', A:'3', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Hailstrike', text:'In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. Friendly **ADEPTUS ASTARTES** units’ ranged attacks that target that enemy unit have **[IGNORES COVER]**.', sumAtk:'After the Storm Speeder Hailstrike has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy unit it hit gain [IGNORES COVER]', sumAtkOf:'f85e5c49' }
+  ],
+  rules:['Deadly Demise D3','Deep Strike','Combat Doctrines','Blast','Ignores Cover','Rapid Fire','Devastating Wounds'],
+  kw:['Vehicle','Fly','Frame','Imperium','Speeder','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:110 }] },{ from:3, to:null, models:[{ models:1, pts:120 }] }] },
+  composition:[
+    { model:'Storm Speeder Hailstrike', min:1, max:1 }
+  ],
+  options:[
+    { on:'Storm Speeder Hailstrike', choices:[{ name:'Armoured Impact' },{ name:'Fragstorm Grenade Launchers' },{ name:'Ironhail Heavy Stubber Array' },{ name:'Onslaught Gatling Cannon' }] }
+  ],
+  loadout:{ lines:[{ model:'Storm Speeder Hailstrike', names:['Storm Speeder Hailstrike'], default:['Armoured Impact','Fragstorm Grenade Launchers','Ironhail Heavy Stubber Array','Onslaught Gatling Cannon'] }], swaps:[], adds:[] }
+},
+'ultramarines/storm-speeder-hammerstrike':{
+  name:'Storm Speeder Hammerstrike', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Storm Speeder Hammerstrike', M:'14"', T:'9', Sv:'3+', W:'11', Ld:'6+', OC:'3', InSv:'–', base:'90mm' }
+  ],
+  ranged:[
+    { name:'Hammerstrike Missile Launcher', range:'36"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:[] },
+    { name:'Krakstorm Grenade Launchers', range:'18"', A:'2', BS:'3+', S:'9', AP:'-1', D:'2', kw:[] },
+    { name:'Melta Destroyer', range:'18"', A:'3', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] }
+  ],
+  melee:[
+    { name:'Armoured Impact', range:'Melee', A:'3', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Hammerstrike', text:'This unit’s ranged attacks that target an enemy unit within a **terrain area** have **[SUSTAINED HITS 1]**.', sumAtk:'Ranged vs enemy units within a terrain area: [SUSTAINED HITS 1]', sumAtkOf:'40ac9043' }
+  ],
+  rules:['Deadly Demise D3','Deep Strike','Combat Doctrines','Melta'],
+  kw:['Vehicle','Fly','Frame','Imperium','Speeder','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:140 }] },{ from:3, to:null, models:[{ models:1, pts:155 }] }] },
+  composition:[
+    { model:'Storm Speeder Hammerstrike', min:1, max:1 }
+  ],
+  options:[
+    { on:'Storm Speeder Hammerstrike', choices:[{ name:'Armoured Impact' },{ name:'Hammerstrike Missile Launcher' },{ name:'Krakstorm Grenade Launchers' },{ name:'Melta Destroyer' }] }
+  ],
+  loadout:{ lines:[{ model:'Storm Speeder Hammerstrike', names:['Storm Speeder Hammerstrike'], default:['Armoured Impact','Hammerstrike Missile Launcher','Krakstorm Grenade Launchers','Melta Destroyer'] }], swaps:[], adds:[] }
+},
+'ultramarines/storm-speeder-thunderstrike':{
+  name:'Storm Speeder Thunderstrike', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Storm Speeder Thunderstrike', M:'14"', T:'9', Sv:'3+', W:'11', Ld:'6+', OC:'3', InSv:'–', base:'90mm' }
+  ],
+  ranged:[
+    { name:'Stormfury Missile Launcher', range:'48"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+3', kw:[] },
+    { name:'Thunderstrike Icarus Rocket Pod', range:'24"', A:'6', BS:'3+', S:'6', AP:'-1', D:'2', kw:['ANTI-FLY 2+'] },
+    { name:'Thunderstrike Las-talon', range:'36"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+3', kw:[] }
+  ],
+  melee:[
+    { name:'Armoured Impact', range:'Melee', A:'3', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Thunderstrike', text:'This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit have +1 to **wound rolls**.', sumAtk:'Ranged vs MONSTER/VEHICLE units: +1 to Wound rolls', sumAtkOf:'21de7c30' },
+    { name:'Shattered Defences', text:'In your Shooting phase, when this unit has shot, select one enemy **MONSTER/VEHICLE** unit hit by those attacks. Friendly **ADEPTUS ASTARTES** units’ ranged attacks that target that enemy unit have +1 **AP**.', sumAtk:'After the Storm Speeder Thunderstrike has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy MONSTER/VEHICLE unit it hit get +1 AP', sumAtkOf:'0e01dd0c' }
+  ],
+  rules:['Deadly Demise D3','Deep Strike','Combat Doctrines','Anti'],
+  kw:['Vehicle','Fly','Frame','Imperium','Speeder','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:155 }] },{ from:3, to:null, models:[{ models:1, pts:170 }] }] },
+  composition:[
+    { model:'Storm Speeder Thunderstrike', min:1, max:1 }
+  ],
+  options:[
+    { on:'Storm Speeder Thunderstrike', choices:[{ name:'Armoured Impact' },{ name:'Stormfury Missile Launcher' },{ name:'Thunderstrike Icarus Rocket Pod' },{ name:'Thunderstrike Las-talon' }] }
+  ],
+  loadout:{ lines:[{ model:'Storm Speeder Thunderstrike', names:['Storm Speeder Thunderstrike'], default:['Armoured Impact','Stormfury Missile Launcher','Thunderstrike Icarus Rocket Pod','Thunderstrike Las-talon'] }], swaps:[], adds:[] }
+},
+'ultramarines/astraeus':{
+  name:'Astraeus', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Astraeus', M:'10"', T:'12', Sv:'2+', W:'24', Ld:'6+', OC:'8', InSv:'5+*', base:'Hull' }
+  ],
+  ranged:[
+    { name:'Astareus Las-ripper', range:'36"', A:'2', BS:'3+', S:'12', AP:'-3', D:'D3+3', kw:[] },
+    { name:'Ironhail Heavy Stubber', range:'36"', A:'3', BS:'3+', S:'4', AP:'-1', D:'1', kw:['RAPID FIRE 3'] },
+    { name:'Standard', group:'Plasma Eradicator', range:'36"', A:'3', BS:'3+', S:'7', AP:'-2', D:'2', kw:['BLAST 2'] },
+    { name:'Supercharge', group:'Plasma Eradicator', range:'36"', A:'3', BS:'3+', S:'8', AP:'-3', D:'3', kw:['BLAST 2','HAZARDOUS'] },
+    { name:'Storm Bolter', range:'24"', A:'2', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 2'] },
+    { name:'Twin Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['TWIN-LINKED','SUSTAINED HITS 1','RAPID FIRE 2'] },
+    { name:'Twin Lascannon', range:'48"', A:'1', BS:'3+', S:'12', AP:'-3', D:'D3+3', kw:['TWIN-LINKED'] },
+    { name:'Twin Macro-accelerator Cannon', range:'72"', A:'12', BS:'3+', S:'10', AP:'-1', D:'3', kw:['TWIN-LINKED','SUSTAINED HITS 1'] }
+  ],
+  melee:[
+    { name:'Armoured Hull', range:'Melee', A:'6', WS:'4+', S:'8', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Suppression Fire', text:'In your Shooting phase, when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is **suppressed** until the start of your next turn:\n- While a unit is **suppressed**, that unit’s attacks have -1 to **hit rolls**.', sumDef:'If the attacker is suppressed (one enemy unit picked after the Astraeus’s Twin Macro-accelerator Cannon hit it in your Shooting phase): −1 to Hit rolls', sumDefOf:'0d6a1541' }
+  ],
+  rules:['Deadly Demise D6+2','Damaged 8','Combat Doctrines','Rapid Fire','Blast','Hazardous','Twin-linked','Sustained Hits'],
+  kw:['Vehicle','Titanic','Frame','Imperium','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:1, models:[{ models:1, pts:550 }] },{ from:2, to:null, models:[{ models:1, pts:650 }] }] },
+  composition:[
+    { model:'Astraeus', min:1, max:1 }
+  ],
+  options:[
+    { on:'Astraeus', choices:[{ name:'Armoured Hull' },{ name:'Astareus Las-ripper' },{ name:'Ironhail Heavy Stubber' },{ name:'Storm Bolter' },{ name:'Twin Heavy Bolter' },{ name:'Twin Macro-accelerator Cannon' },{ name:'Plasma Eradicator' },{ name:'Twin Lascannon' }] }
+  ],
+  loadout:{ lines:[{ model:'Astraeus', names:['Astraeus'], default:['Armoured Hull','Astareus Las-ripper','Astareus Las-ripper','Ironhail Heavy Stubber','Storm Bolter','Twin Heavy Bolter','Twin Macro-accelerator Cannon'] }], swaps:[{ lines:['Astraeus'], from:['Astareus Las-ripper','Astareus Las-ripper'], to:[['Plasma Eradicator','Plasma Eradicator']], limit:{ kind:'each', n:1 }, text:'This model’s 2 Astareus Las-rippers can be replaced with 2 Plasma Eradicator.' },{ lines:['Astraeus'], from:['Twin Heavy Bolter'], to:[['Twin Lascannon']], limit:{ kind:'each', n:1 }, text:'This model’s Twin Heavy Bolter can be replaced with 1 Twin Lascannon.' }], adds:[{ lines:['Astraeus'], to:[['Ironhail Heavy Stubber']], limit:{ kind:'each' }, text:'This model can be equipped with 1 Ironhail Heavy Stubber' }] }
+},
+'ultramarines/gladiator-lancer':{
+  name:'Gladiator Lancer', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Gladiator Lancer', M:'10"', T:'10', Sv:'3+', W:'12', Ld:'6+', OC:'3', InSv:'–', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Defensive Array', range:'24"', A:'6', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 6'] },
+    { name:'Laser Destroyer', range:'72"', A:'2', BS:'3+', S:'14', AP:'-3', D:'D6+3', kw:['HEAVY'] }
+  ],
+  melee:[
+    { name:'Armoured Hull', range:'Melee', A:'3', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Aquilon Optics', text:'This unit’s ranged attacks that target a **MONSTER/VEHICLE** unit can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**.\n- Re-roll one **damage roll**.', sumAtk:'Ranged vs MONSTER/VEHICLE units: re-roll one Hit roll, one Wound roll and one Damage roll', sumAtkOf:'6069966f' }
+  ],
+  rules:['Damaged 4','Deadly Demise D3','Combat Doctrines','Rapid Fire','Heavy'],
+  kw:['Vehicle','Frame','Imperium','Smoke','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:160 }] },{ from:3, to:null, models:[{ models:1, pts:180 }] }] },
+  composition:[
+    { model:'Gladiator Lancer', min:1, max:1 }
+  ],
+  options:[
+    { on:'Gladiator Lancer', choices:[{ name:'Armoured Hull' },{ name:'Defensive Array' },{ name:'Laser Destroyer' }] }
+  ],
+  loadout:{ lines:[{ model:'Gladiator Lancer', names:['Gladiator Lancer'], default:['Armoured Hull','Defensive Array','Laser Destroyer'] }], swaps:[], adds:[] }
+},
+'ultramarines/gladiator-reaper':{
+  name:'Gladiator Reaper', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Gladiator Reaper', M:'10"', T:'10', Sv:'3+', W:'12', Ld:'6+', OC:'3', InSv:'–', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Defensive Array', range:'24"', A:'12', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 12'] },
+    { name:'Twin Heavy Onslaught Gatling Cannon', range:'24"', A:'12', BS:'3+', S:'6', AP:'-1', D:'1', kw:['SUSTAINED HITS 2: non-MONSTER/VEHICLE','TWIN-LINKED','DEVASTATING WOUNDS: non-MONSTER/VEHICLE'] }
+  ],
+  melee:[
+    { name:'Armoured Hull', range:'Melee', A:'3', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Reaping Tally', text:'This unit’s ranged attacks that target a unit (excluding **MONSTER/VEHICLE** units) have +1 **AP**.', sumAtk:'Ranged vs units other than MONSTER/VEHICLE: +1 AP', sumAtkOf:'ce52d897' }
+  ],
+  rules:['Deadly Demise D3','Damaged 4','Combat Doctrines','Rapid Fire','Sustained Hits','Twin-linked','Devastating Wounds'],
+  kw:['Vehicle','Frame','Imperium','Smoke','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:165 }] },{ from:3, to:null, models:[{ models:1, pts:185 }] }] },
+  composition:[
+    { model:'Gladiator Reaper', min:1, max:1 }
+  ],
+  options:[
+    { on:'Gladiator Reaper', choices:[{ name:'Armoured Hull' },{ name:'Defensive Array' },{ name:'Twin Heavy Onslaught Gatling Cannon' }] }
+  ],
+  loadout:{ lines:[{ model:'Gladiator Reaper', names:['Gladiator Reaper'], default:['Armoured Hull','Defensive Array','Twin Heavy Onslaught Gatling Cannon'] }], swaps:[], adds:[] }
+},
+'ultramarines/gladiator-valiant':{
+  name:'Gladiator Valiant', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Gladiator Valiant', M:'10"', T:'10', Sv:'3+', W:'12', Ld:'6+', OC:'3', InSv:'–', base:'100mm' }
+  ],
+  ranged:[
+    { name:'Defensive Array', range:'24"', A:'6', BS:'3+', S:'5', AP:'-1', D:'1', kw:['RAPID FIRE 6'] },
+    { name:'Multi-melta', range:'18"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+2', kw:['MELTA 3'] },
+    { name:'Twin Las-talon', range:'36"', A:'2', BS:'3+', S:'10', AP:'-3', D:'D3+3', kw:['TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Armoured Hull', range:'Melee', A:'3', WS:'4+', S:'6', AP:'0', D:'1', kw:[] }
+  ],
+  abilities:[
+    { name:'Priority Target Acquisition', text:'This unit’s ranged attacks that target a unit within 12" of this unit have +1 **S**.', sumAtk:'Ranged vs units within 12" of this unit: +1 S', sumAtkOf:'5085b6fe' }
+  ],
+  rules:['Damaged 4','Deadly Demise D3','Combat Doctrines','Rapid Fire','Melta','Twin-linked'],
+  kw:['Vehicle','Frame','Imperium','Smoke','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:165 }] },{ from:3, to:null, models:[{ models:1, pts:185 }] }] },
+  composition:[
+    { model:'Gladiator Valiant', min:1, max:1 }
+  ],
+  options:[
+    { on:'Gladiator Valiant', choices:[{ name:'Armoured Hull' },{ name:'Defensive Array' },{ name:'Multi-melta' },{ name:'Twin Las-talon' }] }
+  ],
+  loadout:{ lines:[{ model:'Gladiator Valiant', names:['Gladiator Valiant'], default:['Armoured Hull','Defensive Array','Multi-melta','Multi-melta','Twin Las-talon'] }], swaps:[], adds:[] }
+},
+'ultramarines/invictor-tactical-warsuit':{
+  name:'Invictor Tactical Warsuit', faction:'ultramarines', role:'Vehicle',
+  stats:[
+    { name:'Invictor Tactical Warsuit', M:'10"', T:'9', Sv:'3+', W:'12', Ld:'6+', OC:'4', InSv:'–', base:'90mm' }
+  ],
+  ranged:[
+    { name:'Fragstorm Grenade Launcher', range:'18"', A:'3', BS:'3+', S:'4', AP:'-1', D:'1', kw:['BLAST 1'] },
+    { name:'Heavy Bolter', range:'36"', A:'3', BS:'3+', S:'5', AP:'-1', D:'2', kw:['SUSTAINED HITS 1','RAPID FIRE 2'] },
+    { name:'Incendium Cannon', range:'12"', A:'4', BS:'–', S:'6', AP:'-1', D:'2', kw:['TORRENT','BLAST 2'] },
+    { name:'Ironhail Heavy Stubbers', range:'36"', A:'6', BS:'3+', S:'4', AP:'-1', D:'1', kw:['RAPID FIRE 6'] },
+    { name:'Twin Ironhail Autocannon', range:'48"', A:'4', BS:'3+', S:'9', AP:'-1', D:'3', kw:['TWIN-LINKED'] }
+  ],
+  melee:[
+    { name:'Invictor Fist', range:'Melee', A:'5', WS:'3+', S:'12', AP:'-2', D:'3', kw:[] }
+  ],
+  abilities:[
+    { name:'Forward Assault Warsuit', text:'At the start of the first battle round, you can select one enemy unit to be this unit’s **mark**:\n- This unit’s attacks that target this unit’s **mark** can re-roll **wound rolls** of 1.\n- Each time this unit’s **mark** is **destroyed**, select one enemy unit to be this unit’s **mark**.', sumAtk:'vs this unit’s mark (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1', sumAtkOf:'e144324f', sumOv:'Start of the first battle round: pick an enemy unit as this unit’s mark (a new one when it is destroyed); re-roll Wound rolls of 1 vs it', sumOvOf:'e144324f' }
+  ],
+  rules:['Damaged 4','Deadly Demise D3','Scouts 8"','Combat Doctrines','Blast','Sustained Hits','Rapid Fire','Torrent','Twin-linked'],
+  kw:['Vehicle','Imperium','Phobos','Walker','Faction: Adeptus Astartes'],
+  points:{ costs:[{ from:1, to:2, models:[{ models:1, pts:145 }] },{ from:3, to:null, models:[{ models:1, pts:160 }] }] },
+  composition:[
+    { model:'Invictor Tactical Warsuit', min:1, max:1 }
+  ],
+  options:[
+    { on:'Invictor Tactical Warsuit', choices:[{ name:'Fragstorm Grenade Launcher' },{ name:'Heavy Bolter' },{ name:'Incendium Cannon' },{ name:'Invictor Fist' },{ name:'Ironhail Heavy Stubbers' },{ name:'Twin Ironhail Autocannon' }] }
+  ],
+  loadout:{ lines:[{ model:'Invictor Tactical Warsuit', names:['Invictor Tactical Warsuit'], default:['Fragstorm Grenade Launcher','Heavy Bolter','Incendium Cannon','Invictor Fist','Ironhail Heavy Stubbers'] }], swaps:[{ lines:['Invictor Tactical Warsuit'], from:['Incendium Cannon'], to:[['Twin Ironhail Autocannon']], limit:{ kind:'each', n:1 }, text:'This model’s Incendium Cannon can be replaced with 1 Twin Ironhail Autocannon.' }], adds:[] }
 },
 'world-eaters/kharn-the-betrayer':{
   name:'Khârn the Betrayer', faction:'world-eaters', role:'Epic Hero',
@@ -22226,6 +25299,28 @@ const CHECKLIST = {
   "r|tyranids|Synapse":{"u":"fight:either"},
   "r|tyranids|Synaptic Imperatives":{"at":"Start of the battle round","s":1,"oc":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},"o":[{"n":"Synaptic Augmentation","u":"shooting:opp,fight:either"},{"n":"Surging Vitality","u":"movement:your,charge:either"},{"n":"Goaded to Slaughter","u":"fight:either"}]},
   "r|tyranids|Vanguard Prime":{"x":1},
+  "r|ultramarines|Assault Mastery":{"x":1},
+  "r|ultramarines|Codex Discipline":{"x":1},
+  "r|ultramarines|Codex Fire-patterns":{"u":"shooting:your"},
+  "r|ultramarines|Combat Doctrines":{"at":"Start of your Command phase","t":"command:your","s":1,"oc":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},"o":[{"n":"ASSAULT DOCTRINE","u":"movement:your,charge:your","a":1},{"n":"DEVASTATOR DOCTRINE","u":"shooting:your"},{"n":"TACTICAL DOCTRINE","u":"movement:your,shooting:your,charge:your","a":1}]},
+  "r|ultramarines|Combined Deployment":{"t":"shooting:your","u":"shooting:your"},
+  "r|ultramarines|Death Blow":{"u":"charge:either"},
+  "r|ultramarines|Devastator Mastery":{"x":1},
+  "r|ultramarines|Enduring Vengeance":{"x":1},
+  "r|ultramarines|Indomitable Defence":{"u":"shooting:opp,fight:either"},
+  "r|ultramarines|Ironstorm Auto-targeters":{"u":"shooting:your"},
+  "r|ultramarines|Librarius":{"x":1},
+  "r|ultramarines|Lightning-fast Strike":{"u":"movement:your"},
+  "r|ultramarines|Mastered Doctrines":{"x":1,"o":[{"n":"Restrictions","x":1}]},
+  "r|ultramarines|Mission Tactics":{"x":1,"o":[{"n":"Furor Tactics","u":"shooting:your,fight:either"},{"n":"Malleus Tactics","u":"shooting:your,fight:either"},{"n":"Purgatus Tactics","u":"shooting:your,fight:either"}]},
+  "r|ultramarines|Shadow Masters":{"u":"movement:your,shooting:your,charge:your"},
+  "r|ultramarines|Space Marine Chapters":{"x":1},
+  "r|ultramarines|Special Move Types":{"u":"movement:your,charge:your"},
+  "r|ultramarines|Tactical Mastery":{"x":1},
+  "r|ultramarines|Transhuman Strategist":{"at":"Start of the battle round","s":1},
+  "r|ultramarines|Vanguard Ambushers":{"t":"movement:your","u":"shooting:your,fight:your"},
+  "r|ultramarines|Walking Fortress":{"u":"movement:your,shooting:your"},
+  "r|ultramarines|Wrath of the Chapter":{"u":"movement:your"},
   "r|world-eaters|Adamantine Avalanche":{"t":"fight:either","s":1},
   "r|world-eaters|Blessings of Khorne":{"at":"Start of the battle round","s":1,"oc":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},"o":[{"n":"Unbridled Bloodlust","row":"Unbridled Bloodlust · double 1+","u":"charge:either"},{"n":"Rage-fuelled Invigoration","row":"Rage-fuelled Invigoration · double 2+","u":"fight:either"},{"n":"Total Carnage","row":"Total Carnage · double 3+","u":"fight:either"},{"n":"Martial Excellence","row":"Martial Excellence · double 4+ or triple 1+","u":"fight:either"},{"n":"Warp Blades","row":"Warp Blades · double 5+ or triple 2+","u":"fight:either"},{"n":"Decapitating Strikes","row":"Decapitating Strikes · double 6 or triple 3+","u":"fight:either"}]},
   "r|world-eaters|Blood Tithe":{"t":"command:either","s":1,"oc":{"u":"command:either,movement:either,shooting:either,charge:either,fight:either"},"o":[{"n":"Enraged Abjuration","u":"command:either,movement:either,shooting:either,charge:either,fight:either"},{"n":"Daemonic Rage","u":"fight:either"},{"n":"Boon of Blood","u":"shooting:opp,fight:either"},{"n":"Might of Khorne"}],"g":[{"name":"Feel No Pain 5+ against Psychic Attacks and mortal wounds","to":{"any":["Faction: Blood Legions","Faction: World Eaters"]},"opt":"Enraged Abjuration","while":"Enraged Abjuration active"},{"name":"Blessings of Khorne","to":{"all":["Faction: Blood Legions"]},"opt":"Might of Khorne","while":"Might of Khorne active"}]},
@@ -22312,6 +25407,7 @@ const BOXES = {
   "a|13orn98":{"d":[{"quote":"While this model is within 3\" of a friendly **HERETIC ASTARTES INFANTRY** unit, this model has **Lone Operative**.","df":[["loneOp",true]],"on":[["nearFriendly",{"d":3,"kw":"heretic astartes infantry"}]],"kind":"all","scope":{"models":"model"}}],"n":"Lord of Chaos"},
   "a|13qtwma":{"d":[{"quote":"While this model is within 3\" of a friendly SEKHETAR ROBOTS unit, this model has **Lone Operative**.","df":[["loneOp",true]],"on":[["opt","Kine-shielded Guardians"],["nearFriendly",{"d":3,"kw":"sekhetar robots"}]],"kind":"all","lead":"**SORCERER**/**EXALTED SORCERER** model only. This model has the following abilities:","scope":{"models":"model"},"opt":"Kine-shielded Guardians"}],"ox":[{"quote":"**Soul Bound:** In your Movement phase, at the start or end of this unit’s move, you can select one friendly **SEKHETAR ROBOTS** unit within 3\" of this model.","why":"a selection, what follows is its effect"},{"quote":"That **SEKHETAR ROBOTS** unit **heals** D3+1 wounds.","why":"wounds or models healed or returned"}],"n":"Walking Rampart"},
   "a|13tny8k":{"n":"Eye of the Warp"},
+  "a|13tyxa7":{"n":"Thunderhawk Insertion"},
   "a|13ur237":{"b":[{"quote":"Until the end of the phase, each time a friendly **HERETIC ASTARTES** model makes an attack that targets that unit, re-roll a **Wound roll** of 1.","fx":[["rrWound1",true]],"on":[["targetSelected",true],["targetKw",{"any":["Vehicle"]}]],"kind":"ranged","lead":"At the start of your Shooting phase, select one **visible** enemy **VEHICLE** unit.","reach":{"all":["Faction: Heretic Astartes"]},"mark":"selected"}],"n":"Spirit Thief"},
   "a|13wd5o4":{"ox":[{"quote":"Once per turn, you can target the bearer with the **Crushing Impact** Stratagem for 0CP.","why":"Command points or a stratagem's cost"}],"n":"Vengeful Tread"},
   "a|13zce2e":{"ox":[{"quote":"At the start of each player’s Command phase, this model regains up to D3 lost wounds.","why":"wounds or models healed or returned"}],"n":"Unstoppable Monster"},
@@ -22347,6 +25443,7 @@ const BOXES = {
   "a|15d82hj":{"b":[{"quote":"Each time this model makes a ranged attack that targets an enemy unit (excluding units that can **FLY**), add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["targetKw",{"none":["Fly"]}]],"kind":"ranged","scope":{"models":"model"}}],"n":"Strafing Run"},
   "a|15f64aw":{"b":[{"quote":"Each time this model makes an attack that targets a unit **Below Half-strength**, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["targetBelowHalf",true]],"kind":"all","scope":{"models":"model"}}],"ox":[{"quote":"Each time an enemy unit is destroyed as the result of this model’s attacks, before removing the last model in that unit from the battlefield, each other unit from your opponent’s army that is within 3\" of it must take a **Battle-shock test**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Executioner"},
   "a|15f6dy0":{"snc":[{"quote":"This unit has +1 to **advance rolls**.","stat":"Advance","why":"it changes Advance rolls, which the lines under a profile count only from army and detachment rules"}],"n":"Fuel-mixa Grot"},
+  "a|15ihnkl":{"n":"Student of the Codex"},
   "a|15iiwia":{"d":[{"quote":"The bearer has the **Feel No Pain 3+** ability against **Psychic Attacks** and **mortal wounds**.","df":[["fnpPsyMortal",3]],"on":[],"kind":"all","scope":{"models":"model"}}],"n":"Brass Collar of Bloody Vengeance"},
   "a|15lgsb7":{"ox":[{"quote":"Each time the bearer’s unit makes a **Dark Pact** and does not fail the resulting **Leadership test**, if the result of that test was 8 or more, you gain 1CP.","why":"Command points or a stratagem's cost"}],"n":"Eye of Tzeentch"},
   "a|15rzi5r":{"b":[{"quote":"Each time this model makes an attack that targets a **CHARACTER** unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["targetKw",{"any":["Character"]}]],"kind":"all","scope":{"models":"model"}},{"quote":"if that attack targets a **PSYKER CHARACTER** unit, you can re-roll the Hit roll and you can re-roll the Wound roll instead","fx":[["rrHit",true],["rrWound",true]],"on":[["targetKw",{"all":["Psyker","Character"]}]],"kind":"all","lead":"Each time this model makes an attack that targets a **CHARACTER** unit, re-roll a **Hit roll** of 1 and re-roll a **Wound roll** of 1.","scope":{"models":"model"}}],"ox":[{"quote":"Each time this model destroys a **CHARACTER** unit, this model regains up to D3 lost wounds (if that **CHARACTER** unit was a **PSYKER** unit, this model regains up to 3 lost wounds instead).","why":"wounds or models healed or returned"}],"n":"Hunter of Souls"},
@@ -22447,6 +25544,7 @@ const BOXES = {
   "a|1aouh5u":{"n":"Unholy Speed"},
   "a|1aozpff":{"snc":[{"quote":"This model has +1 **T**.","stat":"T","why":"it changes T, which the lines under a profile count only from army and detachment rules"}],"n":"Blessed Plate"},
   "a|1apz5xf":{"b":[{"quote":"This unit’s melee attacks have +1 to **hit rolls**.","fx":[["hit",1]],"on":[],"kind":"melee","lead":"**WINGED TYRANID PRIME**/**TYRANID PRIME WITH LASH WHIP** model only.","scope":{"weapon":"lash whip"}}],"n":"Ocular Adaptation"},
+  "a|1ar64tc":{"ox":[{"quote":"In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is **unengaged**, this unit can make a **normal move** of up to 6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Knight Champion of Macragge"},
   "a|1au7aqj":{"n":"Grand Illusion"},
   "a|1auad6w":{"b":[{"quote":"+1 to **hit rolls**.\n+1 to **wound rolls**.","fx":[["hit",1],["wound",1]],"on":[["aura",6]],"kind":"melee","lead":"While a friendly **ORKS** unit is within 6\" of this unit, that unit’s melee attacks have:","reach":{"all":["Faction: Orks"]},"mark":"aura"}],"reach":{"all":["Faction: Orks"]},"ox":[{"quote":"While a friendly **ORKS** unit is within 6\" of this unit, that unit’s melee attacks have:","why":"a heading of the lines that follow"}],"n":"Prophet of da Great Waaagh!"},
   "a|1awo6pn":{"nc":[{"quote":"**Hit rolls**.","why":"its words are read by no catalogue effect"}],"n":"Deathwing"},
@@ -22485,6 +25583,7 @@ const BOXES = {
   "a|1ct0vdn":{"nc":[{"quote":"Each time this model makes an attack that targets a unit that can **FLY**, add 1 to the **Hit roll**.","why":"a condition on its target the script does not read: not counted without it","atk":true}],"n":"Airborne Predator"},
   "a|1cu89d4":{"b":[{"quote":"This unit’s melee attacks can re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[],"kind":"melee"}],"n":"Big an’ Stompy"},
   "a|1cvaz99":{"ox":[{"quote":"In your Command phase, this unit **heals** D3 wounds.","why":"wounds or models healed or returned"}],"n":"Helix Gauntlet"},
+  "a|1cwmjmb":{"d":[{"quote":"**Feel No Pain 5+**.","df":[["fnp",5]],"on":[],"kind":"all","lead":"**ADEPTUS ASTARTES** model only. This model has:"}],"n":"Armour of Antoninus"},
   "a|1cxonyo":{"b":[{"quote":"This unit’s attacks that target a **hidden** unit have +1 to **hit rolls**.","fx":[["hit",1]],"on":[["q","that target a hidden unit"]],"kind":"all"}],"n":"Nowhere to Hide"},
   "a|1cxv1mp":{"b":[{"quote":"While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["hit",-1]],"on":[["q","While this model has 1-6 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-6 wounds remaining"},
   "a|1d5821k":{"dnc":[{"quote":"Enemy units cannot target this unit with **snap shooting** attacks.","why":"which units can select it as a target"}],"n":"Linebreaker Onslaught"},
@@ -22528,6 +25627,7 @@ const BOXES = {
   "a|1f3ae5d":{"n":"Powers of the C’tan"},
   "a|1f4q0h3":{"d":[{"quote":"That unit must take a **Leadership test**: if that test is passed, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**; if that test is failed, that unit is not eligible to shoot this phase.","df":[["hitMinus",1]],"on":[["oncePerTurn",true],["q","if that test is passed"]],"kind":"ranged","lead":"Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit within 12\" of and visible to the bearer.","foe":true}],"dnc":[{"quote":"if that test is failed, that unit is not eligible to shoot this phase","why":"whether the enemy unit is eligible to attack"}],"ox":[{"quote":"Once per turn, at the start of your opponent’s Shooting phase, select one enemy VEHICLE unit within 12\" of and visible to the bearer.","why":"terrain and visibility"}],"n":"Lord of Machines"},
   "a|1f54nl3":{"snc":[{"quote":"You can ignore any or all modifiers to this model’s Move characteristic and to **Advance** and **Charge rolls** made for it.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Siege Crawler"},
+  "a|1f55d5b":{"snc":[{"quote":"This unit has +1 **Sv** until the start of your next turn.","stat":"Sv","why":"it changes Sv, which the lines under a profile count only from army and detachment rules"}],"n":"Prescience"},
   "a|1f6v9ps":{"b":[{"quote":"While this model is leading a unit, weapons equipped by models in that unit have the **[SUSTAINED HITS 1]** ability.","fx":[["sus","1"]],"on":[["leading",true]],"kind":"all"}],"n":"Malefic Maelstrom"},
   "a|1f6xmvq":{"n":"Pack Leader"},
   "a|1f7qtur":{"b":[{"quote":"Add 1 to the Attacks and Damage characteristics of melee weapons (excluding Extra Attacks weapons) equipped by the bearer.","fx":[["a",1],["d",1]],"on":[],"kind":"melee","lead":"**WORLD EATERS** model only.","scope":{"wkwNot":"EXTRA ATTACKS","models":"model"}}],"n":"Berzerker Glaive"},
@@ -22613,6 +25713,7 @@ const BOXES = {
   "a|1jhu6xm":{"b":[{"quote":"This unit’s attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.","fx":[["lethal",true]],"on":[["targetKw",{"none":["Monster","Vehicle"]}]],"kind":"all"}],"n":"Tactical Precision"},
   "a|1jjy11u":{"ox":[{"quote":"That enemy unit has +6\" **detection range** until this unit has shot.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Eye of Oblivion"},
   "a|1jlwto6":{"n":"Explorator Dispensation"},
+  "a|1jpc2by":{"d":[{"quote":"This unit has **Feel No Pain 4+** against **psychic attacks** and **mortal wounds**.","df":[["fnpPsyMortal",4]],"on":[],"kind":"all"}],"n":"Hood of Hellfire"},
   "a|1jsf0qa":{"ox":[{"quote":"You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.","why":"Command points or a stratagem's cost"}],"n":"Shock Charge"},
   "a|1jvdsgq":{"ox":[{"quote":"When you target this unit with the **Fire Overwatch**/**Heroic Intervention** stratagem, that use is -1 **CP**.","why":"Command points or a stratagem's cost"}],"n":"Ancestral Overbleed"},
   "a|1jwog48":{"n":"Kaptin’s Hat"},
@@ -22635,6 +25736,7 @@ const BOXES = {
   "a|1kuydao":{"ox":[{"quote":"If this unit is **riled up**, that enemy unit has -1 to the **hazard rolls** made for that **desperate escape**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Wimp-kickaz"},
   "a|1kw2clp":{"b":[{"quote":"While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["oc",-5],["hit",-1]],"on":[["q","While this model has 1-9 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-9 wounds remaining"},
   "a|1l0b9wc":{"n":"Daemonic Allegiance"},
+  "a|1l0et8j":{"d":[{"quote":"While this unit is within 3\" of a friendly **ADEPTUS ASTARTES INFANTRY** unit, this unit has **Lone Operative**.","df":[["loneOp",true]],"on":[["nearFriendly",{"d":3,"kw":"adeptus astartes infantry"}]],"kind":"all"}],"n":"Leader of Astartes"},
   "a|1l151r1":{"n":"Gore-stained Veterans"},
   "a|1l1s5ut":{"ox":[{"quote":"For each model in this unit **engaged** with that enemy unit, roll one D6:","why":"a heading of the lines that follow"},{"quote":"On a 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Hammer of Wrath"},
   "a|1l30ebl":{"b":[{"quote":"While a unit is **scanned**, ranged attacks that target that unit can re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[["targetSelected",true],["used",true],["q","While a unit is scanned"]],"kind":"ranged","lead":"In your Shooting phase, when a friendly **ADEPTUS ASTARTES** unit is **selected to shoot**, you can use this ability. If you do, select one **visible** enemy unit within 18\" of this unit. That unit is **scanned**:"}],"ox":[{"quote":"If you do, select one **visible** enemy unit within 18\" of this unit.","why":"terrain and visibility"}],"n":"Divinator-class Auspexes"},
@@ -22684,6 +25786,7 @@ const BOXES = {
   "a|1nyx31v":{"reach":{"all":["Faction: Heretic Astartes"]},"n":"Malevolent Locus"},
   "a|1o03wkj":{"d":[{"quote":"While a friendly **LEGIONES DAEMONICA TZEENTCH** unit is within 6\" of the bearer, models in that unit have the **Feel No Pain 4+** ability against **Psychic Attacks** and **mortal wounds**.","df":[["fnpPsyMortal",4]],"on":[["aura",6]],"kind":"all","lead":"**LEGIONES DAEMONICA TZEENTCH** model only.","reach":{"all":["Faction: Legiones Daemonica","Tzeentch"]},"mark":"aura"}],"n":"Improbable Shield (Aura)"},
   "a|1o08f2g":{"ox":[{"quote":"In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a **surge move** of up to D6+2\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Blistering Assault"},
+  "a|1o0wzfv":{"n":"Captain of the Honour Guard"},
   "a|1o1spku":{"dnc":[{"quote":"Each time an attack is allocated to the bearer, change the Damage characteristic of that attack to 1.","why":"about attacks against it, in words no catalogue effect reads"}],"n":"Mantle of the Gnosticarch"},
   "a|1o4o2fz":{"ox":[{"quote":"At the end of your Command phase, this model regains up to D3 lost wounds.","why":"wounds or models healed or returned"}],"n":"Repair Auto-simulacra"},
   "a|1o6aa04":{"n":"Raider’s Due"},
@@ -22757,6 +25860,7 @@ const BOXES = {
   "a|1rpbuoi":{"b":[{"quote":"Each time this unit makes a **Dark Pact**, until the end of the phase, each time a model in this unit makes an attack, you can re-roll the **Hit roll**.","fx":[["rrHit",true]],"on":[["q","Each time this unit makes a Dark Pact"]],"kind":"all"}],"n":"Despoilers"},
   "a|1rqmfkd":{"snc":[{"quote":"While an enemy unit is within 6\" of this unit, if this unit contains one or more **BLUE HORROR** models, worsen the Leadership characteristic of models in that enemy unit by 1.","stat":"Ld","why":"it changes an enemy unit's Ld, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Sullen Malevolence"},
   "a|1rs9lde":{"reach":{"all":["Faction: Adeptus Mechanicus"]},"d":[{"quote":"While a friendly **ADEPTUS MECHANICUS** unit is within 6\" of this model, that unit has the **Stealth** ability.","df":[["stealth",true]],"on":[["opt","Canticles of the Omnissiah: the one selected (at the start of your Command phase)"],["aura",6]],"kind":"all","reach":{"all":["Faction: Adeptus Mechanicus"]},"mark":"aura"}],"n":"Shroudpsalm"},
+  "a|1rsn7p0":{"b":[{"quote":"If you do, this unit’s melee attacks have +1 **S**, and when this unit has fought:","fx":[["s",1]],"on":[["oncePerBattle",true],["used",true]],"kind":"melee","lead":"In the Fight phase, you can use this ability."}],"ox":[{"quote":"This model **heals** D3 wounds.","why":"wounds or models healed or returned"},{"quote":"If this model **destroyed** an enemy model this phase, this model **heals** 2D3 wounds.","why":"wounds or models healed or returned"}],"n":"Righteous Fury"},
   "a|1rt7zjl":{"reach":{"all":["Faction: Necrons"]},"ox":[{"quote":"While a friendly **NECRONS** unit is within 3\" of this model, each time that unit’s **Reanimation Protocols** activate, that unit **heals** an additional D3 wounds.","why":"wounds or models healed or returned"}],"n":"Nanoscarab Reanimation Beam"},
   "a|1rusnxu":{"snc":[{"quote":"While a unit is wracked with agonies, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.","stat":"M","why":"it changes an enemy unit's M, which the lines under a profile count only from army and detachment rules","foe":true},{"quote":"While a unit is wracked with agonies, subtract 2\" from its Move characteristic and subtract 2 from **Charge rolls** made for it.","stat":"Charge","why":"it changes an enemy unit's Charge rolls, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Wracking Agonies"},
   "a|1rwssy1":{"ox":[{"quote":"At the end of the Fight phase, roll one D6 for each enemy unit within 6\" of this model: on a 4+, that enemy unit suffers D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Drain Life"},
@@ -22787,6 +25891,7 @@ const BOXES = {
   "a|1tnbi7q":{"reach":{"all":["Faction: Necrons"]},"d":[{"quote":"While a friendly **NECRONS** unit is within 6\" of the bearer, models in that unit have the **Feel No Pain 5+** ability against **mortal wounds** and **Psychic Attacks**.","df":[["fnpPsyMortal",5]],"on":[["aura",6]],"kind":"all","reach":{"all":["Faction: Necrons"]},"mark":"aura"}],"n":"Nullstone Field Generator"},
   "a|1tnnuoa":{"n":"Infernal Infusion"},
   "a|1tqkgp":{"n":"Flying Horror"},
+  "a|1tw6egy":{"d":[{"quote":"Attacks that target this unit have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[],"kind":"all"}],"n":"Honour Guard of Macragge"},
   "a|1u4cct":{"b":[{"quote":"Each time this model makes an attack that targets an enemy unit that is **Below Half-strength**, you can re-roll the **Hit roll** and you can re-roll the **Wound roll**.","fx":[["rrHit",true],["rrWound",true]],"on":[["belowHalf",true],["targetBelowHalf",true]],"kind":"all","scope":{"models":"model"}}],"n":"Driven by Hatred"},
   "a|1uafk4g":{"n":"Canoptek Retinue"},
   "a|1ubkyvd":{"n":"Rites of Thermal Appeasement"},
@@ -22841,6 +25946,7 @@ const BOXES = {
   "a|1wjo0sj":{"ox":[{"quote":"While an enemy unit is within an identified terrain feature, that enemy unit has +3\" **detection range**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Priority Target Identified"},
   "a|1wksxl8":{"n":"Adept of the Codex"},
   "a|1wlb28r":{"n":"Mist-wreathed Shadow Realms"},
+  "a|1wqim1g":{"n":"Codex Adept"},
   "a|1wqrp1c":{"b":[{"quote":"If it does, until the end of the phase, add 3 to the Attacks characteristic of melee weapons equipped by this model and improve the Armour Penetration characteristic of those weapons by 1.","fx":[["a",3],["ap",1]],"on":[["oncePerBattle",true],["used",true]],"kind":"melee","lead":"Once per battle, at the start of the Fight phase, this model can use this ability.","scope":{"models":"model"}}],"n":"Euphoric Strikes"},
   "a|1wu86k6":{"d":[{"quote":"While this model is within 3\" of one or more friendly **LEGIONES DAEMONICA INFANTRY** units, this model has the **Lone Operative** ability.","df":[["loneOp",true]],"on":[["nearFriendly",{"d":3,"kw":"legiones daemonica infantry"}]],"kind":"all","scope":{"models":"model"}}],"n":"Daemonic Lord"},
   "a|1wv7bdk":{"d":[{"quote":"Attacks that target this unit have -1 **AP**.","df":[["apWorse",1]],"on":[],"kind":"all"}],"n":"Living Fortress"},
@@ -22958,8 +26064,10 @@ const BOXES = {
   "a|5u9feq":{"d":[{"quote":"While this model is within 3\" of one or more friendly **SLAANESH INFANTRY** units, this model has the **Lone Operative** ability.","df":[["loneOp",true]],"on":[["nearFriendly",{"d":3,"kw":"slaanesh infantry"}]],"kind":"all","scope":{"models":"model"}}],"n":"Lord of Excess"},
   "a|5uaeg2":{"ox":[{"quote":"If it does, this Enhancement is expended, then each enemy unit within **Engagement Range** of the bearer must take a **Battle-shock test**, subtracting 1 from the result.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Herald of Triumph"},
   "a|5v787t":{"n":"Murderous Onslaught"},
+  "a|5vxgez":{"b":[{"quote":"+1 **S** and **AP**.","fx":[],"on":[],"kind":"melee","lead":"**ADEPTUS ASTARTES** model only. This model’s melee attacks have:","scope":{"models":"model"},"pick":[{"name":"+1 S, +1 AP","fx":[["s",1],["ap",1]],"quote":"+1 **S** and **AP**.","on":[]},{"name":"+2 S, +2 AP","fx":[["s",2],["ap",2]],"quote":"If the **assault doctrine** is active for this unit, +2 **S** and **AP**.","on":[["q","If the assault doctrine is active for this unit"]]}]}],"n":"Oath of Macragge"},
   "a|5wv1pt":{"b":[{"quote":"While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["hit",-1]],"on":[["q","While this model has 1-4 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-4 wounds remaining"},
   "a|5zjk6y":{"ox":[{"quote":"If it does, you can add one new **SPORE MINES** unit to your army and set it up anywhere on the battlefield that is wholly within 48\" of this unit and more than 8\" horizontally away from all enemy units.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Seed Spore Mines"},
+  "a|5zy8qh":{"ox":[{"quote":"In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was **destroyed** by those attacks, this unit can make a **surge move** of up to D6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Glory of Ultramar"},
   "a|611p4g":{"b":[{"quote":"While this model has 1-7 wounds remaining, add 2 to the Attacks characteristic of this model’s Slaughter and Carnage.","fx":[["a",2]],"on":[["q","While this model has 1-7 wounds remaining"]],"kind":"all","scope":{"weapon":"slaughter and carnage","models":"model"}}],"n":"Damaged: 1-7 wounds remaining"},
   "a|63kh19":{"snc":[{"quote":"While this model is leading a unit, models in that unit have a Move characteristic of 10\" and each time a model in that unit makes a **Normal**, **Advance**, Fall Back or **Charge move**, it can move horizontally through **terrain features**.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules","on":[["leading",true]]}],"n":"Aggressive Advance"},
   "a|65wpmk":{"n":"Devastating Charge"},
@@ -22991,12 +26099,14 @@ const BOXES = {
   "a|7a103c":{"b":[{"quote":"This unit’s ranged attacks have **[IGNORES COVER]**.","fx":[["ignoresCover",true]],"on":[["q","In your Shooting phase, when this unit is selected to shoot, you can select one of the following"]],"kind":"ranged","lead":"In your Shooting phase, when this unit is **selected to shoot**, you can select one of the following:"}],"ox":[{"quote":"That enemy unit has +6\" **detection range** until this unit has shot.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Special-issue Optics and Ammunition"},
   "a|7af0w1":{"b":[{"quote":"While this model has 1-7 wounds remaining, subtract 4 from its Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["oc",-4],["hit",-1]],"on":[["q","While this model has 1-7 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-7 wounds remaining"},
   "a|7cl9ap":{"b":[{"quote":"Re-roll one **hit roll**.\nRe-roll one **wound roll**.","fx":[["oneHit",true],["oneWound",true]],"on":[],"kind":"all","lead":"**TACTICUS** model only. This unit’s attacks can:"}],"n":"Martial Paragon"},
+  "a|7co81n":{"ox":[{"quote":"Select one **visible** enemy unit within 24\" of this unit.","why":"terrain and visibility"},{"quote":"That enemy unit suffers 2D3 **mortal wounds**.","why":"mortal wounds"}],"n":"Telepathic Assault"},
   "a|7dgh70":{"b":[{"quote":"If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **S** and **AP**.","fx":[["s",1],["ap",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Targeted Intercession"},
   "a|7ksije":{"nc":[{"quote":"That disembarking unit’s attacks that target a **MONSTER/VEHICLE** unit have +1 to **wound rolls** until the end of the turn.","why":"the attacks of the unit that disembarks from it, which no reach reads","atk":true}],"ox":[{"quote":"In your Movement phase, when a unit embarked within this unit is selected to make a **disembark move**, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Beastscent"},
   "a|7odqal":{"snc":[{"quote":"While an enemy unit is within **Engagement Range** of this unit, halve the Objective Control characteristic of models in that enemy unit.","stat":"OC","why":"it changes an enemy unit's OC, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Chitinous Horrors"},
   "a|7q9j70":{"b":[{"quote":"This unit’s ranged attacks can re-roll **hit rolls** of 1.","fx":[["rrHit1",true]],"on":[],"kind":"ranged"}],"n":"Veteran Marksmen"},
   "a|7sqoel":{"d":[{"quote":"While the bearer is within 3\" of one or more friendly **THOUSAND SONS VEHICLE** units, the bearer has the **Lone Operative** ability.","df":[["loneOp",true]],"on":[["q","While the bearer is within 3\" of one or more friendly THOUSAND SONS VEHICLE units"]],"kind":"all","lead":"**THOUSAND SONS INFANTRY** model only.","scope":{"models":"model"}}],"n":"Perplexing Cloak"},
   "a|7v4u5w":{"n":"Dynamic Efficiency"},
+  "a|7vrvzy":{"dnc":[{"quote":"On a 2+, do not remove this model from the battlefield.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"In the fight phase, when this model is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6:","why":"a heading of the lines that follow"}],"n":"Honour of Ultramar"},
   "a|7y7zbn":{"ox":[{"quote":"At the start of your Command phase, if the bearer is on the battlefield, roll one D6, adding 1 to the result if the bearer is wholly within 12\" of your opponent’s deployment zone: on a 5+, you gain 1 CP.","why":"Command points or a stratagem's cost"}],"n":"Despot’s Claim"},
   "a|816x0t":{"n":"Supercharged Engines"},
   "a|81ksp6":{"nc":[{"quote":"This unit’s **snap shooting** attacks hit on unmodified **hit rolls** of 4+ until that **stratagem** is resolved.","why":"its words are read by no catalogue effect"}],"n":"Sentinel Protocols"},
@@ -23140,11 +26250,13 @@ const BOXES = {
   "a|erffw0":{"reach":{"all":["Khorne","Faction: Legiones Daemonica"]},"n":"Greater Daemon of Khorne"},
   "a|eujmwh":{"n":"Minefield Detail"},
   "a|ewm6xg":{"nc":[{"quote":"This model’s weapons have **[PSYCHIC]**.","why":"its words are read by no catalogue effect","atk":true}],"n":"Touched by the Warp"},
+  "a|exlwqq":{"b":[{"quote":"Re-roll **hit rolls** of 1.\nRe-roll **wound rolls** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["aura",6]],"kind":"all","lead":"While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit’s attacks can:","reach":{"all":["Faction: Adeptus Astartes"]},"mark":"aura"}],"reach":{"all":["Faction: Adeptus Astartes"]},"ox":[{"quote":"While a friendly **ADEPTUS ASTARTES** unit is within 6\" of this unit, that unit’s attacks can:","why":"a heading of the lines that follow"}],"n":"Primarch of the XIII"},
   "a|eyx1ad":{"b":[{"quote":"This unit’s ranged attacks can re-roll **damage rolls**.","fx":[["rrDmg",true]],"on":[],"kind":"ranged"}],"n":"Total Obliteration"},
   "a|f2g5if":{"ox":[{"quote":"Make a **Normal move** of up to 6\".","why":"a move, setting up or embarking (not a characteristic)"},{"quote":"Make a Normal move of up to 12\", provided every model in this unit ends that move wholly within 6\" of one or more friendly **ADEPTUS MECHANICUS BATTLELINE** units.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Ride the Thermals"},
   "a|f4o2t5":{"d":[{"quote":"While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["q","While a unit is suppressed"]],"kind":"all","until":"until the start of your next turn","lead":"Until the start of your next turn, that enemy unit is suppressed.","foe":true}],"n":"Blazing Salvoes"},
   "a|f65zci":{"n":"Clandestine Infiltrator"},
   "a|f68q98":{"n":"Dimensional Overseer"},
+  "a|f6bsku":{"ox":[{"quote":"In your Movement phase, you can select one **visible** friendly **ADEPTUS ASTARTES** unit within 12\" of this model, and select one **combat doctrine**.","why":"a selection, what follows is its effect"}],"n":"Author of the Codex"},
   "a|f9iwwo":{"d":[{"quote":"This unit has 4+ **InSv** until the start of your next turn.","df":[["inv",4]],"on":[["used",true],["q","if this unit is not battle-shocked"]],"kind":"all","until":"until the start of your next turn","lead":"In your Movement phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:"}],"n":"Force Dome"},
   "a|f9qs1":{"b":[{"quote":"This model’s melee attacks have +1 **A**.","fx":[["a",1]],"on":[],"kind":"melee","scope":{"models":"model"}}],"n":"Pact of Cursed Pinions"},
   "a|fdgl61":{"ox":[{"quote":"In the Fight phase, after this model has finished making its attacks, if this model destroyed one or more enemy units this phase, each enemy unit within 6\" of this model must take a **Battle-shock test**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Plough Through the Enemy"},
@@ -23229,6 +26341,7 @@ const BOXES = {
   "a|jinf8r":{"b":[{"quote":"This model’s ranged attacks (excluding **[Psychic]** attacks) have +1 **A**, **S**, **AP** and **D**.","fx":[["a",1],["s",1],["ap",1],["d",1]],"on":[["q","(excluding [Psychic] attacks)"]],"kind":"ranged","lead":"**ADEPTUS ASTARTES INFANTRY**/**MOUNTED** model only.","scope":{"models":"model"}}],"n":"Master-forged Firearms"},
   "a|jleh1q":{"reach":{"all":["Faction: Necrons","Battleline"]},"d":[{"quote":"While a friendly **NECRONS BATTLELINE** unit is within 3\" of this model, each time a model in that unit makes an attack, improve the Armour Penetration characteristic of that attack by 1, and each time an attack targets that unit, worsen the Armour Penetration characteristic of that attack by 1.","df":[["apWorse",1]],"on":[["aura",3]],"kind":"all","reach":{"all":["Faction: Necrons","Battleline"]},"mark":"aura"}],"n":"Mechanical Augmentation"},
   "a|jqvonl":{"b":[{"quote":"Friendly **ADEPTUS ASTARTES** units’ ranged attacks that target that enemy unit have +1 **AP**.","fx":[["ap",1]],"on":[["targetSelected",true]],"kind":"ranged","lead":"In your Shooting phase, when this unit has shot, select one enemy **MONSTER/VEHICLE** unit hit by those attacks.","reach":{"all":["Faction: Adeptus Astartes"]},"mark":"selected"}],"n":"Shattered Defences"},
+  "a|jr282i":{"b":[{"quote":"Re-roll **hit rolls** of 1.\nRe-roll **wound rolls** of 1.","fx":[["rrHit1",true],["rrWound1",true]],"on":[["targetKw",{"any":["Character"]}]],"kind":"all","lead":"This model’s attacks that target a **CHARACTER** unit can:","scope":{"models":"model"}}],"n":"Calgar’s Champion"},
   "a|js24xs":{"d":[{"quote":"Each time an attack targets this model, if the Strength characteristic of that attack is greater than this model’s Toughness characteristic, subtract 1 from the **Wound roll**.","df":[["woundMinus",1]],"on":[["q","if the Strength characteristic of that attack is greater than this model's Toughness characteristic"]],"kind":"all","scope":{"models":"model"}}],"n":"Advanced Quantum Shielding"},
   "a|ju5g68":{"n":"Voice Eater"},
   "a|juwpbk":{"nc":[{"quote":"If it does, until the end of the phase, triple the Attacks and Strength characteristics of this model’s Staff of Tomorrow and every successful **Wound roll** made for this model’s attacks scores a Critical Wound.","why":"its words are read by no catalogue effect"}],"n":"The Stars Are Right"},
@@ -23249,6 +26362,7 @@ const BOXES = {
   "a|kna3cu":{"ox":[{"quote":"In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Meet Any Challenge"},
   "a|kpng8q":{"ox":[{"quote":"At the end of your opponent’s Fight phase, select one **visible** enemy unit (excluding **Lone Operative** units) within 24\" of this unit, and roll one D6 for that unit:","why":"a heading of the lines that follow"},{"quote":"On a 1-3, that enemy unit suffers D3 **mortal wounds**.","why":"mortal wounds"},{"quote":"On a 4-5, that enemy unit suffers 3 **mortal wounds**.","why":"mortal wounds"},{"quote":"On a 6, that enemy unit suffers D3+3 **mortal wounds**.","why":"mortal wounds"}],"n":"Boom Bomb"},
   "a|krjhg4":{"ox":[{"quote":"Each time this unit ends a **Normal move**, you can select one enemy unit it moved over during that move and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Wraith Form"},
+  "a|kubiv7":{"n":"Strategium Command"},
   "a|kuipw1":{"n":"Tempormortis"},
   "a|kzu4f2":{"ox":[{"quote":"At the start of the Fight phase, each enemy unit within **Engagement Range** of this model must take a **Battle-shock test**, subtracting 1 from that test if that enemy unit is **Below Half-strength**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Bloodied Terror"},
   "a|l0cllf":{"dnc":[{"quote":"In the Fight phase, when an enemy unit targets this unit, after that unit has resolved its attacks, you can use this ability.","why":"about attacks against it, in words no catalogue effect reads"}],"n":"Frenzy"},
@@ -23434,11 +26548,14 @@ const BOXES = {
   "a|u8sk4y":{"d":[{"quote":"While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**.","df":[["hitMinus",1]],"on":[["q","While a unit is suppressed"]],"kind":"all","until":"until the start of your next turn","lead":"Until the start of your next turn, that enemy unit is suppressed.","foe":true}],"ox":[{"quote":"At the start of your Shooting phase, you can select one **VEHICLE** model within 6\" of the bearer or, if the bearer is embarked within a **TRANSPORT**, you can select that **TRANSPORT** model.","why":"a selection, what follows is its effect"}],"n":"Unleash Hell"},
   "a|ub9sey":{"b":[{"quote":"If this unit made a **charge move** this turn, this unit’s melee attacks have +1 **S**.","fx":[["s",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Murderous Charge"},
   "a|uc39pe":{"nc":[{"quote":"This unit’s Scavenged Shivs weapons have +1 **A**, **WS** and **S**.","why":"weapons of a name the unit with it has none of (those of a unit it leads)","atk":true}],"riled":true,"n":"Super Runts"},
+  "a|ucm1ed":{"b":[{"quote":"If you do, this unit’s melee attacks have +1 **A** and **S**.","fx":[["a",1],["s",1]],"on":[["oncePerBattle",true],["used",true]],"kind":"melee","lead":"(Once per battle, per army) When this unit is **selected to fight**, you can use this ability."}],"n":"Banner of Macragge"},
   "a|udum88":{"b":[{"quote":"Each time this model makes an attack, if it is below its Starting Strength, add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["belowStarting",true]],"kind":"all","scope":{"models":"model"}},{"quote":"If this model is also **Below Half-strength**, add 1 to the **Wound roll** as well.","fx":[["wound",1]],"on":[["belowStarting",true],["belowHalf",true]],"kind":"all","lead":"Each time this model makes an attack, if it is below its Starting Strength, add 1 to the **Hit roll**.","scope":{"models":"model"}}],"n":"Glutton for Punishment"},
   "a|uj59ei":{"d":[{"quote":"While an enemy unit is within 6\" of this model, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**, and, if that enemy unit is **Below Half-strength**, subtract 1 from the **Wound roll** as well.","df":[["hitMinus",1]],"on":[["q","While an enemy unit is within 6\" of this model"]],"kind":"all","foe":true},{"quote":"While an enemy unit is within 6\" of this model, each time a model in that unit makes an attack, subtract 1 from the **Hit roll**, and, if that enemy unit is **Below Half-strength**, subtract 1 from the **Wound roll** as well.","df":[["woundMinus",1]],"on":[["q","While an enemy unit is within 6\" of this model"],["attackerBelowHalf",true]],"kind":"all","foe":true}],"n":"Encephalic Diffusion"},
   "a|uk1hd":{"ox":[{"quote":"In your Shooting phase, select one enemy unit within 18\" of and **visible** to this model (excluding units with the **Lone Operative** ability that are not part of an Attached unit and are not within 12\" of this model) and roll four D6: for each 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Living Lightning"},
   "a|uk2z4u":{"snc":[{"quote":"Add 4\" to the bearer’s Move characteristic.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Invigorated Mechatendrils"},
+  "a|ukeeyc":{"ox":[{"quote":"When you target this unit with the **Heroic Intervention stratagem**, that use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Honour or Death"},
   "a|us36z":{"ox":[{"quote":"That use is -1 CP.","why":"Command points or a stratagem's cost"}],"n":"Veiling Smoke"},
+  "a|utx6b4":{"b":[{"quote":"**[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.","fx":[],"on":[],"kind":"melee","lead":"This unit’s melee attacks have:","pick":[{"name":"[SUSTAINED HITS 1]","fx":[["sus","1"]],"quote":"**[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.","on":[["targetKw",{"none":["Monster","Vehicle"]}]]},{"name":"[SUSTAINED HITS 1]","fx":[["sus","1"]],"quote":"If the **assault doctrine** is active for this unit, **[SUSTAINED HITS 1]**.","on":[["q","If the assault doctrine is active for this unit"]]}]}],"n":"Press the Attack"},
   "a|uulhog":{"b":[{"quote":"Add 1 to the Strength characteristic of melee weapons equipped by models in the bearer’s unit.","fx":[["s",1]],"on":[],"kind":"melee","lead":"**TYRANIDS** model only."},{"quote":"The first time the bearer’s unit destroys an enemy unit in the Fight phase while the bearer is within 6\" of one or more friendly **HARVESTER** units, until the end of the battle, add 1 to the Attacks characteristic of melee weapons equipped by models in the bearer’s unit.","fx":[["a",1]],"on":[["q","The first time the bearer's unit destroys an enemy unit in the Fight phase"],["q","while the bearer is within 6\" of one or more friendly HARVESTER units"]],"kind":"melee","lead":"Add 1 to the Strength characteristic of melee weapons equipped by models in the bearer’s unit.","lasts":"battle"}],"n":"Parasitic Biomorphology"},
   "a|uwea7i":{"ox":[{"quote":"If you do increase the CP cost of that use of that **stratagem** by 1CP.","why":"Command points or a stratagem's cost"}],"n":"Malign Presence"},
   "a|uylbsn":{"ox":[{"quote":"In your opponent’s Battle-shock step, if an enemy unit within 8\" of this unit is **below starting strength**, that enemy unit makes a **battle-shock roll**.","why":"a test or roll of the battle (Battle-shock, Leadership, Desperate Escape, Psychic, a Blessings of Khorne roll, a Ritual)"}],"n":"Mortality Shroud (Aura)"},
@@ -23446,6 +26563,7 @@ const BOXES = {
   "a|v2j916":{"ox":[{"quote":"In your Shooting phase, you can select one **visible** enemy unit within 18\" of this unit.","why":"a selection, what follows is its effect"},{"quote":"While a unit is **detected**, that unit has +3\" **detection range**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Purity of Execution"},
   "a|v2qfpv":{"n":"Veil of Darkness"},
   "a|v53ppi":{"b":[{"quote":"At the start of the battle, select one melee weapon equipped by the bearer; add 1 to the Attacks characteristic of that weapon.","fx":[["a",1]],"on":[],"kind":"melee","lead":"**EMPEROR’S CHILDREN** model only.","scope":{"models":"model"}},{"quote":"If it does, while resolving those attacks, add 1 to the Damage characteristic of that weapon and that weapon has the **[devastating wounds]** and **[hazardous]** abilities.","fx":[["d",1],["dev",true],["hazardous",true]],"on":[["used",true],["q","while resolving those attacks"]],"kind":"melee","lead":"In addition, each time the bearer is selected to fight, it can use this Enhancement.","scope":{"models":"model"}}],"n":"Possessed Blade"},
+  "a|v5xmlt":{"d":[{"quote":"While this model is **attached** to a unit, other **CHARACTER** models in this unit have **Feel No Pain 4+**.","df":[["fnp",4]],"on":[["q","While this model is attached to a unit"]],"kind":"all"}],"n":"Veteran Bodyguard"},
   "a|v79x43":{"d":[{"quote":"This model has 5+ **InSv**.","df":[["inv",5]],"on":[],"kind":"all","scope":{"models":"model"}}],"n":"Combat Shield"},
   "a|v8qyre":{"snc":[{"quote":"While an enemy unit is within **Engagement Range** of the bearer’s unit, subtract 1 from the Objective Control characteristic of models in that enemy unit.","stat":"OC","why":"it changes an enemy unit's OC, which the lines under a profile count only from army and detachment rules","foe":true}],"n":"Mantle of Gloom (Aura)"},
   "a|v9g10a":{"n":"Karnivore"},
@@ -23491,6 +26609,7 @@ const BOXES = {
   "a|xgckl5":{"ox":[{"quote":"In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within **Engagement Range** of one or more enemy units, this unit can make a **Normal move** of up to D6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Loping Speed"},
   "a|xj8hkd":{"n":"Combat Embarkation"},
   "a|xnxjm5":{"b":[{"quote":"While a friendly **WORLD EATERS** unit is within 6\" of this unit, each time a model in that unit makes a melee attack that targets a unit (excluding **MONSTERS** and **VEHICLES**), add 1 to the **Hit roll**.","fx":[["hit",1]],"on":[["aura",6],["targetKw",{"none":["Monster","Vehicle"],"said":"MONSTERS and VEHICLES"}]],"kind":"melee","reach":{"all":["Faction: World Eaters"]},"mark":"aura"},{"quote":"If that attack targets a unit (excluding **MONSTERS** and **VEHICLES**) that is **Below Half-strength**, add 1 to the **Wound roll** as well.","fx":[["wound",1]],"on":[["aura",6],["targetBelowHalf",true],["targetKw",{"none":["Monster","Vehicle"],"said":"MONSTERS and VEHICLES"}]],"kind":"melee","lead":"While a friendly **WORLD EATERS** unit is within 6\" of this unit, each time a model in that unit makes a melee attack that targets a unit (excluding **MONSTERS** and **VEHICLES**), add 1 to the **Hit roll**.","reach":{"all":["Faction: World Eaters"]},"mark":"aura"}],"reach":{"all":["Faction: World Eaters"]},"n":"Beacons of Rage"},
+  "a|xoco9k":{"ox":[{"quote":"In your Movement phase, you can select one **visible** friendly **ADEPTUS ASTARTES** unit within 9\" of this model, and select one **combat doctrine**.","why":"a selection, what follows is its effect"}],"n":"Master Tactician"},
   "a|xt1xvf":{"n":"Objective Ravaged"},
   "a|xv10x1":{"n":"Raid Leader"},
   "a|xwfllq":{"n":"Split"},
@@ -23521,6 +26640,7 @@ const BOXES = {
   "a|z97t3h":{"ox":[{"quote":"This model has a **transport capacity** of 12 **ADEPTUS MECHANICUS INFANTRY** models.","why":"transport capacity"}],"n":"Transport"},
   "a|zbbijo":{"ox":[{"quote":"In your Movement phase, at the start or end of this unit’s move, you can select one friendly **battle-shocked MUTANT** unit within 6\" of this model.","why":"a selection, what follows is its effect"}],"n":"Unravelled Fates"},
   "a|zcevae":{"b":[{"quote":"While a friendly **LEGIONES DAEMONICA KHORNE** unit (excluding **MONSTERS**) is within 6\" of the bearer, weapons equipped by models in that unit have the **[LANCE]** ability.","fx":[["lance",true]],"on":[["aura",6]],"kind":"all","lead":"**LEGIONES DAEMONICA KHORNE** model only.","reach":{"all":["Faction: Legiones Daemonica","Khorne"],"none":["Monster"]},"mark":"aura"}],"n":"Slaughterthirst (Aura)"},
+  "a|zed9d4":{"b":[{"quote":"This unit’s ranged attacks have **[Sustained Hits 1]**.","fx":[["sus","1"]],"on":[],"kind":"ranged","lead":"**ADEPTUS ASTARTES** model only."}],"n":"Veteran of Behemoth"},
   "a|zi42v9":{"b":[{"quote":"While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the **Hit roll**.","fx":[["hit",-1]],"on":[["q","While this model has 1-7 wounds remaining"]],"kind":"all","scope":{"models":"model"}}],"n":"Damaged: 1-7 wounds remaining"},
   "a|zj5k2c":{"b":[{"quote":"Each time this model makes an attack with a radium jezzail that targets an **INFANTRY** unit, you can re-roll the **wound roll**.","fx":[["rrWound",true]],"on":[["targetKw",{"any":["Infantry"]}]],"kind":"all","scope":{"weapon":"radium jezzail","models":"model"}},{"quote":"Each time this model makes an attack with a Skatros transuranic arquebus that targets a **MONSTER** or **VEHICLE** unit, you can re-roll the **wound roll**.","fx":[["rrWound",true]],"on":[["targetKw",{"any":["Monster","Vehicle"]}]],"kind":"all","lead":"Each time this model makes an attack with a radium jezzail that targets an **INFANTRY** unit, you can re-roll the **wound roll**.","scope":{"weapon":"skatros transuranic arquebus","models":"model"}}],"n":"Achillan Eye"},
   "a|zk162e":{"b":[{"quote":"While a friendly **WAR DOG** model is within 6\" of this model, ranged weapons equipped by that **WAR DOG** model have the **[SUSTAINED HITS 1]** ability.","fx":[["sus","1"]],"on":[["aura",6]],"kind":"ranged","reach":{"all":["War Dog"]},"mark":"aura"}],"reach":{"all":["War Dog"]},"n":"Offerings for the Dark Gods"},
@@ -23638,6 +26758,7 @@ const BOXES = {
   "r|1p9ywjd":{"b":[{"quote":"Until the start of your next Command phase, each time a **NOBLE**, **LYCHGUARD** or **TRIARCH** unit from your army makes an attack that targets that unit, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["targetSelected",true]],"kind":"all","lead":"In your Command phase, select one enemy unit.","reach":{"any":["Noble","Lychguard","Triarch"]},"mark":"selected","lasts":"round"}],"n":"Worthy Foes"},
   "r|1paintw":{"b":[{"quote":"In your Shooting phase, when a friendly **BREAKA BOYZ**/**FLASH GITZ**/**TANKBUSTAS** unit is **selected to shoot**, if any of the following apply, that unit’s attacks can re-roll **hit rolls** of 1:","fx":[["rrHit1",true]],"on":[["objective",true]],"kind":"ranged"}],"n":"Wreckin’ and Lootin’"},
   "r|1pou8og":{"snc":[{"quote":"Friendly **LEGIONES DAEMONICA CHARACTER** models (excluding **MONSTER** models) have +1 **Ld** and **OC**.","stat":"Ld","why":"it changes Ld, which the lines under a profile count only from army and detachment rules","reach":{"all":["Faction: Legiones Daemonica","Character"],"none":["Monster"]}},{"quote":"Friendly **LEGIONES DAEMONICA CHARACTER** models (excluding **MONSTER** models) have +1 **Ld** and **OC**.","stat":"OC","why":"it changes OC, which the lines under a profile count only from army and detachment rules","reach":{"all":["Faction: Legiones Daemonica","Character"],"none":["Monster"]}}],"n":"Loci of Power"},
+  "r|1q58vrj":{"n":"Mastered Doctrines"},
   "r|1q9s4bg":{"ox":[{"quote":"That unit can make a **normal move** of up to D6\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Shadow Masters"},
   "r|1qnxzsn":{"ox":[{"quote":"Each time a **LEGIONES DAEMONICA** unit from your army is set up on the battlefield using the **Deep Strike** ability, if it is set up wholly within your army’s Shadow of Chaos, and/or if it is set up wholly within 6\" of one or more friendly **BLOODTHIRSTER**, **GREAT UNCLEAN ONE**, **KAIROS FATEWEAVER**, **KEEPER OF SECRETS**, **LORD OF CHANGE**, **ROTIGUS**, **SHALAXI HELBANE** or **SKARBRAND** units with which it shares the **KHORNE**, **TZEENTCH**, **NURGLE** or **SLAANESH** keyword, it can be set up anywhere that is more than 6\" horizontally away from all enemy models, instead of more than 8\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Warp Rifts"},
   "r|1qvdcbw":{"b":[{"quote":"Re-roll one **hit roll**.\nRe-roll one **wound roll**.","fx":[["oneHit",true],["oneWound",true]],"on":[],"kind":"ranged","lead":"Friendly **ADEPTUS ASTARTES VEHICLE** units’ (excluding **WALKER** units) ranged attacks can:","reach":{"all":["Faction: Adeptus Astartes","Vehicle"],"none":["Walker"]},"mark":"friendly"}],"n":"Ironstorm Auto-targeters"},
@@ -23818,6 +26939,7 @@ const BOXES = {
   "s|17lrdyd":{"b":[{"quote":"Until the end of the turn, your unit can ignore any or all modifiers to its Move characteristic and to **Advance rolls** made for it, and ranged weapons equipped by models in your unit have the **[ASSAULT]** ability.","fx":[["assault",true]],"on":[],"kind":"ranged","lasts":"turn"}],"snc":[{"quote":"Until the end of the turn, your unit can ignore any or all modifiers to its Move characteristic and to **Advance rolls** made for it, and ranged weapons equipped by models in your unit have the **[ASSAULT]** ability.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Inexorable Advance"},
   "s|17ogcpq":{"ox":[{"quote":"Your unit can make a **normal move** of up to D3+3\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"We Are Vengeance"},
   "s|17w8tv":{"d":[{"quote":"Until the end of the phase, models in your unit have the **Feel No Pain 5+** ability.","df":[["fnp",5]],"on":[],"kind":"all"}],"n":"Bionic Endurance"},
+  "s|17y9sru":{"b":[{"quote":"Your unit’s ranged attacks have **[IGNORES COVER]**.","fx":[["ignoresCover",true]],"on":[],"kind":"ranged"}],"n":"Exemplary Vigilance"},
   "s|180gswe":{"b":[{"quote":"Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit, re-roll a **Hit roll** of 1.","fx":[["rrHit1",true]],"on":[],"kind":"all"},{"quote":"If the target of that attack is unravelling, re-roll a **Wound roll** of 1 as well.","fx":[["rrWound1",true]],"on":[["q","If the target of that attack is unravelling"]],"kind":"all","lead":"Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit, re-roll a **Hit roll** of 1."}],"n":"Entrophasic Aura Targeting"},
   "s|18200fx":{"b":[{"quote":"Until the end of the phase, each time a model in an **EMPEROR’S CHILDREN CHARACTER** unit from your army that is not your army’s Favoured Champions makes an attack, add 1 to the Strength characteristic of that attack.","fx":[["s",1]],"on":[],"kind":"all"}],"n":"Heightened Jealousy"},
   "s|18bqrgc":{"ox":[{"quote":"Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if it is a **KHORNE** unit: on a 4+, do not remove it from play.","why":"a model that fights on after it is destroyed"}],"n":"Eternal Hate"},
@@ -23876,6 +26998,7 @@ const BOXES = {
   "s|1f3edn0":{"d":[{"quote":"Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Wound roll**.","df":[["woundMinus",1]],"on":[],"kind":"all"}],"n":"Daemonic Resistance"},
   "s|1f5cexz":{"ox":[{"quote":"Select one **visible** enemy unit within 12\" of your unit.","why":"terrain and visibility"},{"quote":"That enemy unit has +6\" **detection range**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Soulseeing"},
   "s|1f8lgc9":{"ox":[{"quote":"One model in your unit regains up to 3 lost wounds.","why":"wounds or models healed or returned"}],"n":"Skinshift"},
+  "s|1fa4wmt":{"ox":[{"quote":"Your unit can make a **normal move** of up to D3+3\".","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Practical Tactics"},
   "s|1fam0fr":{"nc":[{"quote":"Select one of those objective markers. That objective marker remains under your control until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase.","why":"its target was just destroyed: its effect is for other units, which cannot be its target"}],"n":"Blood Offering"},
   "s|1fana3y":{"ox":[{"quote":"Your unit can be set up more than 6\" horizontally from all enemy units (instead of more than 8\").","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Relic Teleportarium"},
   "s|1fb3rqb":{"n":"Clandestine Reposition"},
@@ -23898,6 +27021,7 @@ const BOXES = {
   "s|1h0r4gw":{"n":"Hero’s Tread"},
   "s|1h6r8rc":{"snc":[{"quote":"Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.","stat":"M","why":"it changes M, which the lines under a profile count only from army and detachment rules"}],"n":"Chronoshift"},
   "s|1h8pn34":{"b":[{"quote":"Have +1 **A**.","fx":[["a",1]],"on":[],"kind":"ranged","lead":"Your unit’s **[BLAST]** ranged attacks:"}],"nc":[{"quote":"Do not have **[BLAST]**.","why":"its words are read by no catalogue effect","atk":true}],"n":"Foebreaker Firestorm"},
+  "s|1hacx2t":{"b":[{"quote":"Your unit’s melee attacks have **[Lance]**.","fx":[["lance",true]],"on":[],"kind":"melee"}],"n":"Courage and Honour!"},
   "s|1hbafv0":{"n":"Nanosaturation"},
   "s|1hfl963":{"dnc":[{"quote":"On a 4+, do not remove that model from the battlefield.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6, with +1 to that roll if the **assault doctrine** is active for your unit:","why":"a heading of the lines that follow"}],"n":"Duty in Death"},
   "s|1hiz5aw":{"ox":[{"quote":"Each selected unit **heals** 3 wounds.","why":"wounds or models healed or returned"}],"n":"Delicious Eating Squigs"},
@@ -23960,6 +27084,7 @@ const BOXES = {
   "s|1lrbicr":{"d":[{"quote":"Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the **Wound roll**","df":[["woundMinus",1]],"on":[["sOverT",true]],"kind":"all"}],"n":"Lancebreaker"},
   "s|1lryox2":{"n":"Unnatural Aggression"},
   "s|1lvb9vj":{"ox":[{"quote":"Roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound** and one model in your unit regains up to 1 lost wound.","why":"mortal wounds"}],"n":"Pterrorshades"},
+  "s|1lxncks":{"n":"Ultramarian Adaptivity"},
   "s|1m1ztz9":{"ox":[{"quote":"Until the end of the phase, when your unit ends a **Charge move**, select one enemy unit within **Engagement Range** of it, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 **mortal wound**.","why":"mortal wounds"}],"n":"Precision Onslaught"},
   "s|1marn3r":{"n":"Reactive Safeguard"},
   "s|1mtqb1v":{"n":"Diabolic Regeneration"},
@@ -24093,6 +27218,7 @@ const BOXES = {
   "s|1yxz8h1":{"ox":[{"quote":"For each of those **TRANSPORTS** wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into **Strategic Reserves**.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Outflanking Strike"},
   "s|1yygi2h":{"n":"Invisible Hunter"},
   "s|1yznnkx":{"dnc":[{"quote":"On a 4+, do not remove that model from the battlefield.","why":"what happens when one of its models is destroyed"}],"ox":[{"quote":"When a model in your unit is **destroyed**, if your unit has not been **selected to fight** this phase, roll one D6, with +1 to that roll if your unit is **engaged** with an enemy unit within range of your **vowed objective**:","why":"a heading of the lines that follow"}],"n":"Duty Unto Death"},
+  "s|1z0kolr":{"d":[{"quote":"Attacks that target your unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.","df":[["woundMinus",1]],"on":[["sOverT",true]],"kind":"all"}],"n":"Tactical Foresight"},
   "s|226rce":{"b":[{"quote":"Your unit’s ranged attacks that target a unit within 9\" have +1 **AP**.","fx":[["ap",1]],"on":[["q","that target a unit within 9\""]],"kind":"ranged"}],"n":"Glowin’ Dakka"},
   "s|22gvbz":{"b":[{"quote":"Your unit’s melee attacks have +1 **A**.","fx":[["a",1]],"on":[["charged",true]],"kind":"melee","lasts":"turn"}],"n":"Unbridled Carnage"},
   "s|27h27":{"ox":[{"quote":"Your unit can make a Normal move of up to 6\", but must end that move as close as possible to that enemy unit.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Predatory Pursuit"},
@@ -24539,6 +27665,7 @@ const AGREE = {
     "a|1cgfri6":{"d":["A"]},
     "a|1cre2d9":{"d":[0,0]},
     "a|1cu89d4":{"b":["A"]},
+    "a|1cwmjmb":{"d":[0]},
     "a|1cxonyo":{"b":[0]},
     "a|1cxv1mp":{"b":["A"]},
     "a|1d6u66r":{"b":["A"]},
@@ -24595,6 +27722,7 @@ const AGREE = {
     "a|1ipdzsg":{"b":["A"]},
     "a|1j6lbpi":{"d":["A"]},
     "a|1jhu6xm":{"b":["A"]},
+    "a|1jpc2by":{"d":["A"]},
     "a|1k0ub8m":{"b":["A"]},
     "a|1k3vxfa":{"b":["A"]},
     "a|1k5cc00":{"b":[0,0]},
@@ -24608,6 +27736,7 @@ const AGREE = {
     "a|1kqay8v":{"b":[0]},
     "a|1ksp20z":{"b":["A"]},
     "a|1kw2clp":{"b":["A"]},
+    "a|1l0et8j":{"d":["A"]},
     "a|1l30ebl":{"b":[0]},
     "a|1l3bs7h":{"d":["A"]},
     "a|1l5kk0h":{"b":["A"]},
@@ -24655,6 +27784,7 @@ const AGREE = {
     "a|1riztmj":{"d":["A"]},
     "a|1rpbuoi":{"b":[0]},
     "a|1rs9lde":{"d":["A"]},
+    "a|1rsn7p0":{"b":[0]},
     "a|1rwv7hn":{"d":[0]},
     "a|1rx86st":{"b":["A"]},
     "a|1sf98ms":{"d":[0]},
@@ -24672,6 +27802,7 @@ const AGREE = {
     "a|1tds4uh":{"b":["A"]},
     "a|1tk2z2h":{"b":["A"]},
     "a|1tnbi7q":{"d":["A"]},
+    "a|1tw6egy":{"d":["A"]},
     "a|1u4cct":{"b":[0]},
     "a|1ug3d3g":{"d":["A"]},
     "a|1uqcywd":{"b":[0]},
@@ -24743,6 +27874,7 @@ const AGREE = {
     "a|5pzucl":{"d":["A"]},
     "a|5tl14a":{"d":["A"]},
     "a|5u9feq":{"d":["A"]},
+    "a|5vxgez":{"b":[0]},
     "a|5wv1pt":{"b":["A"]},
     "a|611p4g":{"b":["A"]},
     "a|668ujr":{"b":[0]},
@@ -24826,6 +27958,7 @@ const AGREE = {
     "a|eiy2sc":{"b":["A"]},
     "a|eongg6":{"b":["A"],"d":["A"]},
     "a|epxy1p":{"b":[0,0]},
+    "a|exlwqq":{"b":["A"]},
     "a|eyx1ad":{"b":["A"]},
     "a|f4o2t5":{"d":[0]},
     "a|f9iwwo":{"d":["A"]},
@@ -24871,6 +28004,7 @@ const AGREE = {
     "a|jinf8r":{"b":["A"]},
     "a|jleh1q":{"d":[0]},
     "a|jqvonl":{"b":[0]},
+    "a|jr282i":{"b":["A"]},
     "a|js24xs":{"d":["A"]},
     "a|jux8qg":{"d":["A"]},
     "a|k9opjk":{"d":["A"]},
@@ -24957,11 +28091,14 @@ const AGREE = {
     "a|u76n25":{"b":[0]},
     "a|u8sk4y":{"d":[0]},
     "a|ub9sey":{"b":["A"]},
+    "a|ucm1ed":{"b":[0]},
     "a|udum88":{"b":["A","A"]},
     "a|uj59ei":{"d":[0,0]},
+    "a|utx6b4":{"b":[0]},
     "a|uulhog":{"b":["A","A"]},
     "a|v1pjsa":{"d":["A"]},
     "a|v53ppi":{"b":[0,0]},
+    "a|v5xmlt":{"d":[0]},
     "a|v79x43":{"d":["A"]},
     "a|vaick5":{"b":["A"]},
     "a|vgfbzz":{"b":["A"]},
@@ -24997,6 +28134,7 @@ const AGREE = {
     "a|yylazo":{"b":["A"]},
     "a|z1go3t":{"b":["A"]},
     "a|zcevae":{"b":["A"]},
+    "a|zed9d4":{"b":["A"]},
     "a|zi42v9":{"b":["A"]},
     "a|zj5k2c":{"b":["A","A"]},
     "a|zk162e":{"b":["A"]},
@@ -25163,6 +28301,7 @@ const AGREE = {
     "s|17kmhoz":{"b":[0]},
     "s|17lrdyd":{"b":[0]},
     "s|17w8tv":{"d":["A"]},
+    "s|17y9sru":{"b":["A"]},
     "s|180gswe":{"b":["A",0]},
     "s|18200fx":{"b":[0]},
     "s|19zwopg":{"b":[0,0]},
@@ -25190,6 +28329,7 @@ const AGREE = {
     "s|1fvcp8i":{"d":["A"]},
     "s|1gzc66x":{"d":["A"]},
     "s|1h8pn34":{"b":[0]},
+    "s|1hacx2t":{"b":["A"]},
     "s|1hy2ppq":{"b":[0]},
     "s|1idkn7n":{"d":["A"]},
     "s|1itcknh":{"d":[0]},
@@ -25254,6 +28394,7 @@ const AGREE = {
     "s|1y1cq2a":{"b":[0]},
     "s|1ycnal7":{"d":["A"]},
     "s|1yxlw6b":{"b":[0,0]},
+    "s|1z0kolr":{"d":["A"]},
     "s|226rce":{"b":["A"]},
     "s|22gvbz":{"b":["A"]},
     "s|2isafx":{"d":["A"]},
@@ -25579,6 +28720,7 @@ const BUILD_INDEX = {
     "Nightmare’s Master":{"ph":["fight"],"turn":"either"},
     "Noctilith Mantle":{"ph":["shooting"],"turn":"your"},
     "Not a Shell Wasted":{"ph":["movement","shooting"],"turn":"opp","turns":{"shooting":"your"}},
+    "Oath of Macragge":{"ph":["fight"],"turn":"either"},
     "Oblivion Knight":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
     "Occulus Infernum":{"ph":["movement","shooting"],"turn":"your"},
     "Ocular Adaptation":{"ph":["fight"],"turn":"either"},
@@ -25666,6 +28808,7 @@ const BUILD_INDEX = {
     "Venator Omni-auspex":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
     "Venerable Champion (Aura)":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
     "Vengeful Tread":{"ph":["charge"],"turn":"your"},
+    "Veteran of Behemoth":{"ph":["movement","shooting"],"turn":"opp","turns":{"shooting":"your"}},
     "Vingh’s Wafers of Dynamism":{"at":"Start of the first battle round","ph":["command"],"turn":"either"},
     "Warmaster’s Gift":{"ph":["movement","shooting","fight"],"turn":"either","turns":{"movement":"opp","shooting":"your"}},
     "Warp Tracer":{"ph":["shooting"],"turn":"your"},
@@ -25726,10 +28869,10 @@ const BUILD_INDEX = {
     "chaos-space-marines/nightmare-hunt":[{"text":"UNIQUE: **NIGHTMARE**","check":{"kind":"tag","tag":"NIGHTMARE"},"page":"points page (Chaos Space Marines)"}],
     "chaos-space-marines/pactbound-zealots":[{"text":"When mustering your army, when you select a **HERETIC ASTARTES** unit to include in your army, if that unit is not an **EPIC HERO** and does not already have one of the following keywords, you must select one for that unit and note it on your Army Roster: **KHORNE**, **TZEENTCH**, **NURGLE**, **SLAANESH**, **CHAOS UNDIVIDED**.","check":{"kind":"mark","marks":["Khorne","Tzeentch","Nurgle","Slaanesh","Chaos Undivided"],"of":["Heretic Astartes"],"except":["Epic Hero"]}},{"text":"- You cannot select the **KHORNE** keyword for a **PSYKER** unit.","check":{"kind":"markNot","mark":["Khorne"],"not":["Psyker"]}},{"text":"- A **CHARACTER**/**EPIC HERO** unit can only be attached to a unit if both units share the same keyword from the list above.","check":{"kind":"markAttached","with":["Character","Epic Hero"],"marks":["Khorne","Tzeentch","Nurgle","Slaanesh","Chaos Undivided"]}}],
     "dark-angels":[{"rule":"Space Marine Chapters","text":"If an **ADEPTUS ASTARTES** unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the **ADEPTUS ASTARTES** and **ULTRAMARINES** Faction keywords,and is therefore from the Ultramarines Chapter.\nYou cannot include units from more than one Chapter in your army.","check":{"kind":"chapters","all":["Adeptus Astartes"]},"except":[{"detachment":"dark-angels/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
-    "dark-angels/darkflight-pursuit":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
+    "dark-angels/darkflight-pursuit":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]},"except":[{"detachment":"dark-angels/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
     "dark-angels/deathwatch-support":[{"text":"You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","check":{"kind":"count","with":["Deathwatch"],"only":true,"max":{"Incursion":{"Kill Team":1,"Character":1},"Strike Force":{"Kill Team":1,"Character":1},"Onslaught":{"Kill Team":1,"Character":1}}}},{"text":"When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Deathwatch"]}},{"text":"In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.","check":{"kind":"enhancements","units":["Deathwatch"]}}],
-    "dark-angels/inner-circle-task-force":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
-    "dark-angels/wrath-of-the-rock":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]}}],
+    "dark-angels/inner-circle-task-force":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]},"except":[{"detachment":"dark-angels/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
+    "dark-angels/wrath-of-the-rock":[{"text":"**Restrictions:** Your army can include **DARK ANGELS** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Dark Angels"]},"except":[{"detachment":"dark-angels/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
     "emperors-children":[{"rule":"Pact of Excess","text":"When mustering your army, unless specifically stated otherwise, you cannot select **LEGIONS OF EXCESS** as your Army Faction.","check":{"kind":"armyFaction","not":["Legions of Excess"]}},{"rule":"Pact of Excess","text":"When mustering your army, unless specifically stated otherwise, you cannot select **LEGIONS OF EXCESS** as your Army Faction.","check":{"kind":"faction","not":["Legions of Excess"]},"core":{"ref":"Core Rules 25.04 (Select Units)","text":"You can only select units with your faction keyword and units available to your **army faction**."},"except":[{"detachment":"emperors-children/carnival-of-excess","text":["You can include **LEGIONS OF EXCESS** units in your army, even though they do not have the **EMPEROR’S CHILDREN** Faction keyword."],"units":["Legions of Excess"]}]}],
     "emperors-children/carnival-of-excess":[{"text":"You can include **LEGIONS OF EXCESS** units in your army, even though they do not have the **EMPEROR’S CHILDREN** Faction keyword. The combined points cost of such units you can include in your army is:\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts","check":{"kind":"cap","with":["Legions of Excess"],"points":{"Incursion":500,"Strike Force":1000,"Onslaught":1500}}},{"text":"No **LEGIONS OF EXCESS** models from your army can be your **WARLORD**.","check":{"kind":"warlord","not":["Legions of Excess"]}}],
     "emperors-children/frenzied-host":[{"text":"This **detachment** has the **HOST** tag and cannot be taken with another **HOST** detachment.","check":{"kind":"tag","tag":"HOST"}}],
@@ -25747,6 +28890,9 @@ const BUILD_INDEX = {
     "thousand-sons/ritual-of-regeneration":[{"text":"UNIQUE: **RUBRICAE**","check":{"kind":"tag","tag":"RUBRICAE"},"page":"points page (Thousand Sons)"}],
     "thousand-sons/rubricae-phalanx":[{"text":"UNIQUE: **RUBRICAE**","check":{"kind":"tag","tag":"RUBRICAE"},"page":"points page (Thousand Sons)"}],
     "thousand-sons/servants-of-change":[{"text":"This **detachment** has the **MUTANT** tag and cannot be taken with another **MUTANT** detachment.","check":{"kind":"tag","tag":"MUTANT"}}],
+    "ultramarines":[{"rule":"Space Marine Chapters","text":"If an **ADEPTUS ASTARTES** unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the **ADEPTUS ASTARTES** and **ULTRAMARINES** Faction keywords,and is therefore from the Ultramarines Chapter.\nYou cannot include units from more than one Chapter in your army.","check":{"kind":"chapters","all":["Adeptus Astartes"]},"except":[{"detachment":"ultramarines/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
+    "ultramarines/blade-of-ultramar":[{"text":"**Restrictions:** Your army can include **ULTRAMARINES** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.","check":{"kind":"exclude","all":["Adeptus Astartes"],"factions":["Adeptus Astartes","Ultramarines"]},"except":[{"detachment":"ultramarines/deathwatch-support","text":["You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."],"units":["Deathwatch"]}]}],
+    "ultramarines/deathwatch-support":[{"text":"You can include up to one **DEATHWATCH KILL TEAM** unit and up to one **DEATHWATCH CHARACTER** unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.","check":{"kind":"count","with":["Deathwatch"],"only":true,"max":{"Incursion":{"Kill Team":1,"Character":1},"Strike Force":{"Kill Team":1,"Character":1},"Onslaught":{"Kill Team":1,"Character":1}}}},{"text":"When mustering your army, unless otherwise stated, you cannot select a **DEATHWATCH** model to be your **WARLORD**.","check":{"kind":"warlord","not":["Deathwatch"]}},{"text":"In addition **DEATHWATCH** units can only contain **enhancements** taken from this detachment.","check":{"kind":"enhancements","units":["Deathwatch"]}}],
     "world-eaters":[{"rule":"Pact of Blood","text":"When mustering your army, unless specifically stated otherwise, you cannot select **BLOOD LEGIONS** as your Army Faction.","check":{"kind":"armyFaction","not":["Blood Legions"]}},{"rule":"Pact of Blood","text":"When mustering your army, unless specifically stated otherwise, you cannot select **BLOOD LEGIONS** as your Army Faction.","check":{"kind":"faction","not":["Blood Legions"]},"core":{"ref":"Core Rules 25.04 (Select Units)","text":"You can only select units with your faction keyword and units available to your **army faction**."},"except":[{"detachment":"world-eaters/khorne-daemonkin","text":["You can include the **BLOOD LEGIONS** units in your army."],"units":["Blood Legions"]}]}],
     "world-eaters/brazen-engines":[{"text":"This **detachment** has the **ONSLAUGHT** tag and cannot be taken with another **ONSLAUGHT detachment**.","check":{"kind":"tag","tag":"ONSLAUGHT"}}],
     "world-eaters/khorne-daemonkin":[{"text":"You can include the **BLOOD LEGIONS** units in your army. The combined points cost of such units you can include in your army is:\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts","check":{"kind":"cap","with":["Blood Legions"],"points":{"Incursion":500,"Strike Force":1000,"Onslaught":1500}}},{"text":"No **BLOOD LEGIONS** model from your army can be your **WARLORD**.","check":{"kind":"warlord","not":["Blood Legions"]}}]
@@ -25881,7 +29027,14 @@ const RULE_OPTIONS = [
   { rule:'Orks · Madcap Meks rule · Unpredictable Genius', option:'5', text:'**Lifted:** The target unit has **FLY**, and cannot have the **benefit of cover**, until your unit has shot.', found:'table row, trigger: the rule\'s', explicit:false, trigger:{ ph:['shooting'], turn:'your' }, used:{ ph:['shooting'], turn:'your' }, phases:{ ph:['shooting'], turn:'your' } },
   { rule:'Orks · Madcap Meks rule · Unpredictable Genius', option:'6', text:'**Runtified:** The target unit has -1 **T** until your unit has shot.', found:'table row, trigger: the rule\'s', explicit:false, trigger:{ ph:['shooting'], turn:'your' }, used:{ ph:['shooting'], turn:'your' }, phases:{ ph:['shooting'], turn:'your' } },
   { rule:'Orks · Wurrband rule · Powers of da Waaagh!', option:'Roar of Mork (psychic level 1)', text:'In your Movement phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:', found:'"**Name:** effect"', explicit:true, trigger:{ ph:['movement'], turn:'your' }, used:null, phases:{ ph:['movement'], turn:'your' } },
-  { rule:'Orks · Wurrband rule · Powers of da Waaagh!', option:'Visions of Violence (psychic level 1)', text:'At the start of the Fight phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:', found:'"**Name:** effect"', explicit:true, trigger:{ ph:['fight'], turn:'either' }, used:null, phases:{ ph:['fight'], turn:'either' } }
+  { rule:'Orks · Wurrband rule · Powers of da Waaagh!', option:'Visions of Violence (psychic level 1)', text:'At the start of the Fight phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:', found:'"**Name:** effect"', explicit:true, trigger:{ ph:['fight'], turn:'either' }, used:null, phases:{ ph:['fight'], turn:'either' } },
+  { rule:'Ultramarines army rule · Combat Doctrines', option:'ASSAULT DOCTRINE', text:'When this unit is selected to make an **advance move**, that **advance move** does not prevent this unit from being **eligible to declare a charge**.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['command'], turn:'your' }, used:{ ph:['movement','charge'], turn:'your' }, phases:{ ph:['command','movement','charge'], turn:'your' } },
+  { rule:'Ultramarines army rule · Combat Doctrines', option:'DEVASTATOR DOCTRINE', text:'This unit\'s ranged attacks have **[ASSAULT]**.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['command'], turn:'your' }, used:{ ph:['shooting'], turn:'your' }, phases:{ ph:['command','shooting'], turn:'your' } },
+  { rule:'Ultramarines army rule · Combat Doctrines', option:'TACTICAL DOCTRINE', text:'When this unit is selected to make a **fall-back move**, that **fall-back move** does not prevent this unit from being **eligible to shoot** and **eligible to declare a charge**.', found:'heading in capitals and its line, trigger: the rule\'s', explicit:false, trigger:{ ph:['command'], turn:'your' }, used:{ ph:['movement','shooting','charge'], turn:'your' }, phases:{ ph:['command','movement','shooting','charge'], turn:'your' } },
+  { rule:'Ultramarines · Blade of Ultramar rule · Mastered Doctrines', option:'Restrictions', text:'Your army can include **ULTRAMARINES** units, but it cannot include any **ADEPTUS ASTARTES** units drawn from any other Chapter.', found:'"**Name:** effect"', explicit:false, trigger:null, used:null, phases:null },
+  { rule:'Ultramarines · Deathwatch Support rule · Mission Tactics', option:'Furor Tactics', text:'If the **devastator doctrine** is active for your unit, your unit\'s attacks have **[SUSTAINED HITS 1]**.', found:'heading "**Name**" and its line', explicit:false, trigger:null, used:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' } }, phases:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' } } },
+  { rule:'Ultramarines · Deathwatch Support rule · Mission Tactics', option:'Malleus Tactics', text:'If the **tactical doctrine** is active for your unit, your unit\'s attacks have **[LETHAL HITS]**.', found:'heading "**Name**" and its line', explicit:false, trigger:null, used:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' } }, phases:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' } } },
+  { rule:'Ultramarines · Deathwatch Support rule · Mission Tactics', option:'Purgatus Tactics', text:'If the **assault doctrine** is active for your unit, your unit\'s attacks that target an enemy unit within 9" of this unit have **[PRECISION]**.', found:'heading "**Name**" and its line', explicit:false, trigger:null, used:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' } }, phases:{ ph:['movement','shooting','fight'], turn:'either', turns:{ movement:'opp', shooting:'your' } } }
 ];
 const GRANTS = [
   { rule:'World Eaters · Khorne Daemonkin rule · Blood Tithe', option:'Enraged Abjuration', grants:'Feel No Pain 5+ against Psychic Attacks and mortal wounds', type:'ability', to:{ any:['Faction: Blood Legions','Faction: World Eaters'] }, while:'Enraged Abjuration active', text:'**BLOOD LEGIONS** and **WORLD EATERS** models from your army have the **Feel No Pain 5+** ability against **Psychic Attacks** and **mortal wounds**.' },
@@ -25960,6 +29113,9 @@ const GRANTS = [
   { rule:'Orks · Taktikal Brigade rule · Suspiciously Well Organised', grants:'BATTLELINE', type:'keyword or weapon ability', to:{ all:['Stormboyz'] }, while:null, text:'- Friendly **STORMBOYZ** units have **BATTLELINE**.' },
   { rule:'Orks · Kult of Speed rule · Adrenaline Junkies', grants:'BATTLELINE', type:'keyword or weapon ability', to:{ all:['Warbikers'] }, while:null, text:'- Friendly **WARBIKERS** units have **BATTLELINE**.' },
   { rule:'Orks · Wurrband rule · Powers of da Waaagh!', option:'Visions of Violence (psychic level 1)', grants:'Fights First', type:'ability', to:'this unit / model', while:'Visions of Violence (psychic level 1) active', text:'- This unit has **Fights First**.' },
+  { rule:'Ultramarines · Deathwatch Support rule · Mission Tactics', grants:'Furor Tactics', type:'ability', to:{ all:['Kill Team'] }, while:null, text:'Friendly **KILL TEAM** units with this ability have the following abilities:' },
+  { rule:'Ultramarines · Deathwatch Support rule · Mission Tactics', grants:'Malleus Tactics', type:'ability', to:{ all:['Kill Team'] }, while:null, text:'Friendly **KILL TEAM** units with this ability have the following abilities:' },
+  { rule:'Ultramarines · Deathwatch Support rule · Mission Tactics', grants:'Purgatus Tactics', type:'ability', to:{ all:['Kill Team'] }, while:null, text:'Friendly **KILL TEAM** units with this ability have the following abilities:' },
   { rule:'healybois · The Swarmlord · Guardian Organism', grants:'Feel No Pain 5+', type:'ability', to:{ all:['Character'] }, while:'While a CHARACTER model is leading this unit', text:'While a **CHARACTER** model is leading this unit, that **CHARACTER** has the **Feel No Pain 5+** ability.' },
   { rule:'healybois · Norn Assimilator · Singular Purpose', grants:'Feel No Pain 5+', type:'ability', to:'this unit / model', while:'Until the end of the battle', text:'Until the end of the battle, while this model is within range of that objective marker, it has the **Feel No Pain 5+** ability and an Objective Control characteristic of 15.' },
   { rule:'healybois · Norn Emissary · Unnatural Resilience', grants:'Feel No Pain 4+ against mortal wounds', type:'ability', to:'this unit / model', while:null, text:'This model has the **Feel No Pain 4+** ability against **mortal wounds**.' },

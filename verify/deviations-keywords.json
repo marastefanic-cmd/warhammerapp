@@ -297,6 +297,202 @@
   "evidence": "verify/.cache/waha/ds/dark-angels_Damned-Legionnaires.html: KEYWORDS – ALL MODELS \"EXPLOSIVES; IMPERIUM; INFANTRY; REDACTED\", FACTION KEYWORDS \"ADEPTUS ASTARTES\"."
  },
  {
+  "army": "catalog",
+  "unit": "ultramarines/roboute-guilliman",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). A test-only fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026, no list of the app) shows New Recruit’s “Roboute Guilliman”; the catalogue takes name keywords from the app’s lists only, as for every faction. The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Roboute-Guilliman.html: KEYWORDS \"MONSTER; CHARACTER; EPIC HERO; IMPERIUM; MOBILE; PRIMARCH\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/lieutenant-with-combi-weapon",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Lieutenant-with-Combi-weapon.html: KEYWORDS \"INFANTRY; CHARACTER; EXPLOSIVES; IMPERIUM; PHOBOS; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/drop-pod",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Drop-Pod.html: KEYWORDS \"VEHICLE; DEDICATED TRANSPORT; FRAME; IMPERIUM; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/impulsor",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). A test-only fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026, no list of the app) shows New Recruit’s “Impulsor”; the catalogue takes name keywords from the app’s lists only, as for every faction. The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Impulsor.html: KEYWORDS \"VEHICLE; DEDICATED TRANSPORT; FRAME; IMPERIUM; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/rhino",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Rhino.html: KEYWORDS \"VEHICLE; DEDICATED TRANSPORT; FRAME; IMPERIUM; SMOKE; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/damned-legionnaires",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Damned-Legionnaires.html: KEYWORDS \"EXPLOSIVES; IMPERIUM; INFANTRY; REDACTED\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/inceptor-squad",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Inceptor-Squad.html: KEYWORDS \"INFANTRY; FLY; GRAVIS; IMPERIUM; JUMP PACK\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/invader-atvs",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Invader-ATVs.html: KEYWORDS \"MOUNTED; VEHICLE; FRAME; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/firestrike-servo-turrets",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Firestrike-Servo-turrets.html: KEYWORDS \"VEHICLE; ARTILLERY; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/corvus-blackstar",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Corvus-Blackstar.html: KEYWORDS \"VEHICLE; TRANSPORT; FLY; IMPERIUM; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/land-raider",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Land-Raider.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/land-raider-crusader",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Land-Raider-Crusader.html: KEYWORDS \"VEHICLE; EXPLOSIVES; FRAME; IMPERIUM; SMOKE; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/land-raider-redeemer",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Land-Raider-Redeemer.html: KEYWORDS \"VEHICLE; EXPLOSIVES; FRAME; IMPERIUM; SMOKE; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/repulsor",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Repulsor.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/repulsor-executioner",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Repulsor-Executioner.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/ballistus-dreadnought",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out (its DREADNOUGHT is a keyword other datasheets share, not this one’s name), no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Ballistus-Dreadnought.html: KEYWORDS \"VEHICLE; DREADNOUGHT; IMPERIUM; WALKER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/brutalis-dreadnought",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out (its DREADNOUGHT is a keyword other datasheets share, not this one’s name), no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Brutalis-Dreadnought-UL.html: KEYWORDS \"VEHICLE; DREADNOUGHT; IMPERIUM; WALKER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/redemptor-dreadnought",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out (its DREADNOUGHT is a keyword other datasheets share, not this one’s name), no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Redemptor-Dreadnought.html: KEYWORDS \"VEHICLE; DREADNOUGHT; IMPERIUM; WALKER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/thunderhawk-gunship",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Thunderhawk-Gunship.html: KEYWORDS \"VEHICLE; FLY; TITANIC; IMPERIUM; TRANSPORT\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/land-speeder",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out (its SPEEDER is a keyword other datasheets share, not this one’s name), no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Land-Speeder.html: KEYWORDS \"VEHICLE; FLY; FRAME; IMPERIUM; SPEEDER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/storm-speeder-hailstrike",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Storm-Speeder-Hailstrike.html: KEYWORDS \"VEHICLE; FLY; FRAME; IMPERIUM; SPEEDER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/storm-speeder-hammerstrike",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Storm-Speeder-Hammerstrike.html: KEYWORDS \"VEHICLE; FLY; FRAME; IMPERIUM; SPEEDER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/storm-speeder-thunderstrike",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Storm-Speeder-Thunderstrike.html: KEYWORDS \"VEHICLE; FLY; FRAME; IMPERIUM; SPEEDER\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/astraeus",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Astraeus.html: KEYWORDS \"VEHICLE; TITANIC; FRAME; IMPERIUM\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/gladiator-lancer",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Gladiator-Lancer.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/gladiator-reaper",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Gladiator-Reaper.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/gladiator-valiant",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Gladiator-Valiant.html: KEYWORDS \"VEHICLE; FRAME; IMPERIUM; SMOKE\"."
+ },
+ {
+  "army": "catalog",
+  "unit": "ultramarines/invictor-tactical-warsuit",
+  "kw": "name",
+  "reason": "No name keyword: Wahapedia’s new-codex page leaves name keywords out, no GW rule’s or LEADER / SUPPORT section’s bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner’s has this datasheet to give New Recruit’s spelling, and BSData is not used (the owner’s decision, 22 Nov 2026). The row has no name keyword until a list shows it; as the Dark Angels’ and the Orks’.",
+  "evidence": "verify/.cache/waha/ds/ultramarines_Invictor-Tactical-Warsuit.html: KEYWORDS \"VEHICLE; IMPERIUM; PHOBOS; WALKER\"."
+ },
+ {
   "datasheet": "chaos-space-marines/Lord Discordant on Helstalker",
   "nameKeyword": "Lord Discordant",
   "from": "page",

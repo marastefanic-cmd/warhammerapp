@@ -1,0 +1,44 @@
+[
+ {
+  "key": "ultramarines-merge-dda0bbf|conflict",
+  "where": "verify/import-test.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "I re-ran the merge with git merge-tree --write-tree 1b90430 9f30d0a, which gives tree fb15563. import-test.js is its only conflict. dda0bbf differs from that tree only there, and only by removing the conflict markers: the <<<<<<< 1b90430, ======= and >>>>>>> 9f30d0a lines are dropped and a blank line replaces =======. Both blocks are kept whole: wt-next’s 7b’’’’’’’’’ (Ultramarines, nerf-when) and main’s 7b-friend (the friend’s four exports)."
+ },
+ {
+  "key": "ultramarines-merge-dda0bbf|no-code",
+  "where": "builder.js, verify/from-waha.js, verify/waha-loadout.js, docs, sources",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Every file except import-test.js is git’s automatic merge, byte for byte: the diff between tree fb15563 and dda0bbf is import-test.js alone. Against 9f30d0a, the code differences are wt-next’s own: builder.js (the Deathwatch except, 6 lines), from-waha.js, tables.js, catalog.js and build-index.js. Main’s new code enters unchanged: builder.js allegiance notes, or/keep and the Ld set, waha-loadout’s Chaos Bikers and Chosen sentences, from-waha’s import-friend exports. None of main’s new waha-loadout sentence forms occur on an Ultramarines or Dark Angels datasheet page, so the committed Ultramarines catalogue is not stale against it. The pages’ only “cannot be replaced” lines are in parentheses and are not the Chosen form."
+ },
+ {
+  "key": "ultramarines-merge-dda0bbf|data-js",
+  "where": "data.js",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Compared table by table and key by key against the merge base 0db9f2c, using wt-next 1b90430 (W) and main 9f30d0a (L). Every key of DATASHEETS, FACTIONS, BOXES, AGREE, CHECKLIST, BUILD_INDEX, RULES, RULE_SRC and NR_IDS equals the side that changed it. No key was changed on both sides. Main changed only 3 DATASHEETS rows: chaos-space-marines/chaos-terminator-squad, chosen and chaos-bikers. wt-next changed the Ultramarines rows and the intended Dark Angels and Orks rows (the v1.7 errata and the 25 Rules lines). The arrays (CONCEPTS, RULE_ALIASES, CORE_STRATAGEMS, ARMIES, RESOLVE, RULE_OPTIONS, GRANTS) equal wt-next, and main left all of them as at the base. VERSION is main’s 2026-12-21.4. The worktree’s data.js equals dda0bbf’s."
+ },
+ {
+  "key": "ultramarines-merge-dda0bbf|boxes-agree",
+  "where": "data.js BOXES, AGREE",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "Main changed no BOXES or AGREE key against 0db9f2c. The merge’s BOXES and AGREE equal wt-next 1b90430’s exactly: the 31 Ultramarines boxes and 15 AGREE rows, nothing else. The gate’s agree step passes (1118 compared / 404 fall back / 7 V / 16 core, the same as round 2)."
+ },
+ {
+  "key": "ultramarines-merge-dda0bbf|friend-exports",
+  "where": "verify/sources/import-friend (5 exports)",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "I ran I.make(I.slim(export)) on each of the five files, once in a detached checkout of 9f30d0a and once in dda0bbf, and diffed the full outputs: the whole army object, or every error. They are identical except one line. Templars of Titan (Grey Knights) is refused by name on both, and the merge’s message now also lists Ultramarines among the factions the app imports; 7b-friend builds that list from DL.factions, so it is expected. The other results: Blade of the Triarchy builds at 1995 pts with 11 units; Fellhammer Task Force and The Exiled Legion give the same refusals as main; Murderband is refused at 2035 pts over Strike Force. The gate’s import step runs 7b-friend with the rest: 507 checks, 0 failures. The temporary checkout was removed."
+ },
+ {
+  "key": "ultramarines-merge-dda0bbf|gate",
+  "where": "Gate",
+  "verdict": "ok",
+  "status": "checked",
+  "why": "node verify/run.js at dda0bbf (no --accept). It was launched from a script that waited until no other heavy run (run.js, reimport, derived-proof, build-parity, playwright, chromium) had been seen for 60 s, with the check and the launch in the same shell. Every step PASSES but snapshots and helpers: data, tables, fingerprints 1912/1912, readings, evidence, lines, defence, agree, invariants, derive, choice, marks, dispositions, gw-site, points, bases, catalog, nr, texts, numbers, keywords, words, calc 234, import 507 checks 0 failures, reimport, derived, screens 390px and 320px (558), build-parity (15 byte for byte). snapshots: healybois.txt changed by counts only. sha256 of verify/out/snapshots/healybois.txt is 6eb0080e4454cd908a2efa6e3de9d2347633858ef13456860a7ab4ed37088656; with VERSION 2026-12-21.4 put back to .3 it is e4e80dcbaaf7d724e770a49537373f8bc79af6301ccf2d86d72abf14d18cd5c5, round 2’s. helpers: 23 to check (result-ultramarines-2). Generated files restored."
+ }
+]

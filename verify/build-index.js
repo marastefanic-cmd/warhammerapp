@@ -199,7 +199,18 @@ function restrictions(D){
     if(c.kind === 'cap'){ const ps = typeof c.points === 'number' ? [c.points] : Object.values(c.points || {}); if(!ps.length || ps.some(n => !said(x.text, n))) fail(where + ': a cap its words do not print');
       if(typeof c.points === 'object') for(const b of Object.keys(c.points)) if(!x.text.includes('**' + b + ':**')) fail(where + ': battle size ' + b + ' not in its words'); }
     if(c.kind === 'require' && !(Number.isInteger(c.min) && said(x.text, c.min))) fail(where + ': a minimum its words do not print');
-    (out[x.detachment] = out[x.detachment] || []).push(Object.assign({ text:x.text, check:c }, x.gwSite ? { page:x.gwSite.page } : {}));
+    // (an exception to a detachment's restriction, as an army rule's: a detachment of the list whose words state otherwise, held the same way;
+    // Deathwatch Support's "This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions
+    // listed in detachments." (GW's Deathwatch faction updates v1.7, 9 Dec 2026) for an exclude: its DEATHWATCH units let through)
+    for(const e of x.except || []){
+      const d2 = detOf(e.detachment), ts = [].concat(e.text || []);
+      if(!d2) fail(where + ': exception ' + e.detachment + ': no such detachment in data.js FACTIONS');
+      else if(!ts.length || ts.some(t => !ruleText(d2).includes(t))) fail(where + ': exception ' + e.detachment + ': its words are not in the detachment’s rule text as data.js has it');
+      const inB = (t, k) => [...t.matchAll(/(\*\*|~~)([^*~]+?)(\*\*|~~)/g)].some(m => new RegExp('(^|[^A-Z’\'])' + String(k).toUpperCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^A-Z’\'])').test(m[2]));
+      for(const kw of e.units || []) if(!ts.some(t => inB(t, kw))) fail(where + ': exception ' + e.detachment + ': ' + kw + ' is not printed in bold in its words');
+      if(!e.units) fail(where + ': exception ' + e.detachment + ': no units');
+    }
+    (out[x.detachment] = out[x.detachment] || []).push(Object.assign({ text:x.text, check:c }, x.gwSite ? { page:x.gwSite.page } : {}, x.except ? { except:x.except } : {}));
   }
   // (an army rule's limits: by faction, keyed by the faction's id; a keyword of the check, of an exception's units or allow, printed in
   // bold in the words (within a bold run: **ANATHEMA PSYKANA CHARACTER**))

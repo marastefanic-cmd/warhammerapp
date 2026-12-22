@@ -190,9 +190,11 @@ function readCatalogue() {
       // (a Hunter profile keeps its "(Hunter: …)" mark where the row's name has none, a catalogue row's "Hunter" (hunter: true))
       const hm = w.hunter && typeof w.hunter === 'string' ? ' (Hunter: ' + w.hunter + ')' : '';
       const pname = w.group ? (pick ? '➤ ' : '') + g + ' - ' + (pr0 ? pr0.name + (w.hunter && !/HUNTER:/i.test(pr0.name) ? hm : '') : w.profile + hm) : g;
+      // (GW's "ANTI-<span>non-</span>MONSTER/VEHICLE", Captain Titus' Master-crafted Chainsword: one keyword, [ANTI-non-MONSTER/VEHICLE 2+], as GW
+      // writes [ANTI-non-VEHICLE 4+] in Hellfire Rounds; the page's spans no space inside it)
       let s = wsel.find(x => x.name === g && x._kind === kind);
       if (!s) { s = { id: id(), name: g, type: 'upgrade', number: 1, profiles: [], rules: [], _kind: kind }; wsel.push(s); }
-      s.profiles.push({ id: id(), name: pname, typeName: kind === 'ranged' ? 'Ranged Weapons' : 'Melee Weapons', characteristics: [['Range', w.range], ['A', w.A], [kind === 'ranged' ? 'BS' : 'WS', /^[-–]$/.test(w.skill) ? 'N/A' : w.skill], ['S', w.S], ['AP', w.AP], ['D', w.D], ['Keywords', w.kw.map(k => String(k).replace(/\bnon-\s+/i, 'non-')).join(', ')]].map(([k, v]) => ({ name: k, $text: v == null ? '' : String(v) })) });
+      s.profiles.push({ id: id(), name: pname, typeName: kind === 'ranged' ? 'Ranged Weapons' : 'Melee Weapons', characteristics: [['Range', w.range], ['A', w.A], [kind === 'ranged' ? 'BS' : 'WS', /^[-–]$/.test(w.skill) ? 'N/A' : w.skill], ['S', w.S], ['AP', w.AP], ['D', w.D], ['Keywords', w.kw.map(k => String(k).replace(/\bnon-\s+/i, 'non-').replace(/\bANTI-\s+(?=non-)/i, 'ANTI-')).join(', ')]].map(([k, v]) => ({ name: k, $text: v == null ? '' : String(v) })) });
       for (const k of w.kw) { const b = ruleName(D, k); if (b && !s.rules.some(r => r.name === b)) s.rules.push({ id: id(), name: b }); }
     }
     for (const s of wsel) { delete s._kind; if (!s.rules.length) delete s.rules; }
@@ -419,6 +421,36 @@ function build() {
     for (const a of h.abilityAdd || []) { if ((row.abilities || []).some(x => x.name === a.name)) continue; const i = a.after ? row.abilities.findIndex(x => x.name === a.after) : -1; if (a.after && i < 0) bad('no ability ' + a.after);
       const o = Object.assign({ name: a.name }, a.tag ? { tag: a.tag } : {}, { text: a.text }); row.abilities.splice(i + 1, 0, o); handApplied.push({ id, field: 'ability[' + a.name + '].text', app: a.text, was: null, why: h.why }); }
   }
+  // New Recruit's names where GW's datasheet names a weapon or a model's profile otherwise and a fixture export of the owner's shows New
+  // Recruit's (the hand file's nrNames: { "<row id>": { weapons:[{ kind, gw:"<GW's group - name, or name>", nr:{ group?, name } }],
+  // profiles:[{ gw, nr }], why } }, each checked by hand against GW's newest profile, verify/review/todo-<faction>.json): the row's
+  // weapon (and its loadout's and options' item) and profile take New Recruit's name, its values stay GW's; the weapon is listed in
+  // weaponNames (New Recruit's name, GW's), as a list's export names it (verify/catalog.js, verify/numbers.js read GW's by it)
+  const nrWeaponNames = [];
+  for (const [id, h] of Object.entries(HAND().nrNames || {})) {
+    if (id[0] === '_') continue;
+    const row = rows[id], bad = w => { throw new Error('verify/sources/hand/catalog-' + faction + '.json nrNames ' + id + ': ' + w); };
+    if (!row) bad('no catalogue row');
+    const items = [];
+    for (const x of h.weapons || []) {
+      // (a row whose weapon already has New Recruit's name, an earlier run's row the rows were named by: the same)
+      const full = r => r.group ? r.group + ' - ' + r.name : r.name, nrFull = x.nr.group ? x.nr.group + ' - ' + x.nr.name : x.nr.name;
+      const w = (row[x.kind] || []).find(r => full(r) === x.gw) || (row[x.kind] || []).find(r => full(r) === nrFull) || bad('no ' + x.kind + ' weapon ' + x.gw);
+      const oldItem = w.group || w.name, was = x.gw;
+      if (x.nr.group) w.group = x.nr.group; else delete w.group; w.name = x.nr.name;
+      items.push([oldItem, w.group || w.name]);
+      nrWeaponNames.push({ unit: id.split('/')[1], kind: x.kind, app: w.group ? w.group + ' - ' + w.name : w.name, gw: was, file: 'verify/sources/hand/catalog-' + faction + '.json nrNames' });
+      handApplied.push({ id, field: x.kind + '[' + was + '].name', app: w.group ? w.group + ' - ' + w.name : w.name, was, why: h.why });
+    }
+    // (an item every weapon row of its old name now has the new one: the loadout's, options' and composition's item renamed)
+    for (const [o, n] of items) { if (o === n || [].concat(row.ranged || [], row.melee || []).some(r => (r.group || r.name) === o)) continue;
+      const q = v => JSON.stringify(v).slice(1, -1);
+      for (const f of ['options', 'loadout']) if (row[f]) row[f] = JSON.parse(JSON.stringify(row[f]).split('"' + q(o) + '"').join('"' + q(n) + '"')); }
+    for (const x of h.profiles || []) { const st = (row.stats || []).find(r => r.name === x.gw) || (row.stats || []).find(r => r.name === x.nr) || bad('no profile ' + x.gw); st.name = x.nr;
+      // (and the model a keyword of only some models names by its profile, kwOnly: "Psyker": "Dainal Komelius")
+      if (row.kwOnly) for (const [k, v] of Object.entries(row.kwOnly)) row.kwOnly[k] = String(v).split(' and ').map(n => n === x.gw ? x.nr : n).join(' and ');
+      handApplied.push({ id, field: 'stats[' + x.gw + '].name', app: x.nr, was: x.gw, why: h.why }); }
+  }
   // the detachments the catalogue adds (data.js lacks them): as data.js gets them, but for verify/derive.js's labels; a detachment's GW
   // name over Wahapedia's (the hand file's detachmentNames: { "<Wahapedia's>": { gw, why } }); a stratagem id another detachment has
   // gets its detachment's id after it (a not-read detachment's too where its faction comes first in FACTIONS, as verify/tables.js stratIds
@@ -431,7 +463,9 @@ function build() {
     // (GW's name over Wahapedia's heading: the detachment's name and id GW's, Wahapedia's kept as waha)
     let id0 = id1;
     if (gn) { const w = d.nr || d.name; delete d.nr; const o = { name: typo(gn.gw), waha: typo(w) }; for (const [k, v] of Object.entries(d)) if (!(k in o)) o[k] = v; Object.keys(d).forEach(k => delete d[k]); Object.assign(d, o); id0 = slug(gn.gw); }
-    for (const s of d.stratagems || []) { if (s.gist === null) delete s.gist; if (taken.has(s.id)) s.id = s.id + '-' + id0; taken.add(s.id); }
+    // (and that id another faction's detachment of the same name has too, a Space Marines Chapter's: the faction's after it, the Ultramarines'
+    // Gladius Task Force Armour of Contempt, armour-of-contempt-gladius-task-force-ultramarines beside the Dark Angels')
+    for (const s of d.stratagems || []) { if (s.gist === null) delete s.gist; if (taken.has(s.id)) s.id = s.id + '-' + id0; if (taken.has(s.id)) s.id = s.id + '-' + faction; taken.add(s.id); }
     detachmentRows[id0] = d;
   }
   // GW's Faction Pack Rules Updates over Wahapedia's words for the detachments the catalogue adds (as applyPack for the datasheets): an
@@ -478,7 +512,7 @@ function build() {
   const cat = { _about: 'A faction catalogue: every current datasheet (and detachment) of the faction as rows for data.js (docs/catalog.md). The rows are the committed source; verify/tables.js --write merges them into DATASHEETS and the gate step catalog (verify/catalog.js) holds every row to GW’s datasheets and faction page (Wahapedia). A new faction’s catalogue is written by verify/from-waha.js.',
     faction, origin: { built: 'by verify/from-waha.js from Wahapedia’s faction page and datasheet pages (GW’s codex and Faction Pack as Wahapedia transcribes them), GW’s Faction Pack updates over them; New Recruit’s names where an export of the owner’s has shown them', heldTo: 'GW’s datasheets and faction page (Wahapedia), by the gate step catalog (verify/catalog.js)' },
     counts: { datasheets: Object.keys(rows).length, detachments: C.dets.length, excluded: C.excluded.length },
-    datasheets: rows, detachments: C.dets.map(d => Object.assign({ name: typo((DN[d.name] || {}).gw || d.name) }, DN[d.name] ? { waha: typo(d.name) } : {}, { dp: d.dp, dispositions: d.dispositions })), detachmentRows, excluded: C.excluded, weaponNames: E.gwNames, packApplied: packApplied.concat(detApplied.filter(x => x.title)), handApplied: handApplied.concat(detApplied.filter(x => !x.title)),
+    datasheets: rows, detachments: C.dets.map(d => Object.assign({ name: typo((DN[d.name] || {}).gw || d.name) }, DN[d.name] ? { waha: typo(d.name) } : {}, { dp: d.dp, dispositions: d.dispositions })), detachmentRows, excluded: C.excluded, weaponNames: (E.gwNames || []).concat(nrWeaponNames), packApplied: packApplied.concat(detApplied.filter(x => x.title)), handApplied: handApplied.concat(detApplied.filter(x => !x.title)),
     modelNames: Object.entries(HAND().modelNames || {}).map(([nr, x]) => ({ nr, gw: x.gw, kind: x.kind })),
     unread: Object.entries(rows).filter(([, r]) => (r.loadout.unread || []).length).map(([id, r]) => ({ id, sentences: r.loadout.unread })) };
   // the AI layers, where the hand file has written them (aiRead): each datasheet ability's summaries ({ "<id>": { "<ability>": { sumAtk,

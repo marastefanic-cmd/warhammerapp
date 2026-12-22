@@ -38,7 +38,10 @@ module.exports = ROOT => {
     const sec = head => { const a = L.indexOf(head), o = []; if(a < 0) return o;
       for(let k = a + 1; k < L.length && !/^[A-Z][A-Z’' ]{3,}$/.test(L[k]) && !/^YOUR /.test(L[k]) && !/^KEYWORDS/.test(L[k]); k++) o.push(L[k]); return o; };
     // (an "equipped with:" line the page wraps, "This model is equipped with: 1 chastiser gatling cannon;" / "1 frag bombard; …": one line)
-    const C = sec('UNIT COMPOSITION').reduce((o, l) => { const p = o[o.length - 1]; if (p && /equipped with:.*;$/i.test(p) && !/^- /.test(l) && !/equipped with:/i.test(l)) o[o.length - 1] = p + ' ' + l; else o.push(l); return o; }, []), W = sec('WARGEAR OPTIONS');
+    // (a page with no WARGEAR OPTIONS of its own whose costs have GW's "WARGEAR OPTIONS" cost heading, "per Banner of Macragge" / "15" (the
+    // Victrix Honour Guard, Ultramarines): those lines are a cost (verify/catalog.js gwCosts), no wargear option)
+    const W0 = sec('WARGEAR OPTIONS'), W = W0.length && W0.every((l, i) => i % 2 ? /^\d+$/.test(l) : /^per \S/.test(l)) ? [] : W0;
+    const C = sec('UNIT COMPOSITION').reduce((o, l) => { const p = o[o.length - 1]; if (p && /equipped with:.*;$/i.test(p) && !/^- /.test(l) && !/equipped with:/i.test(l)) o[o.length - 1] = p + ' ' + l; else o.push(l); return o; }, []);
     // (a line of several models, "- 1 Jakhal Pack Leader, 1 Dishonoured and 8 Jakhals", and its alternatives after "or:": each model, its
     // numbers from the fewest to the most the alternatives give, 0 where an alternative has none)
     const alts = [[]];
