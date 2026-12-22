@@ -347,6 +347,12 @@
   "at": "2026-10-23",
   "why": "Enhancement, Faction Pack 1.3 Rules Update wording: \"LORD ON JUGGERNAUT model only. The bearer has the Deep Strike ability, and it has the BLOOD LEGIONS Faction keyword instead of the WORLD EATERS Faction keyword.\" (Wahapedia errata identical; its old \"LEADER: FLESH HOUNDS, BLOODCRUSHERS\" line is gone in the update, so leading Khorne Berzerkers is allowed by the Lord's own Leader list)."
  },
+ "02ea02a1253aa43a": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Shield of Prophecy; Wahapedia, verify/.cache/waha, word for word after markup): “GREY KNIGHTS model only. Once per battle, at the start of the battle round, the bearer can use this Enhancement. If it does, until the end of the battle round, add 2 to the Toughness characteristic of models in the bearer’s unit.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "03230a965c1018aa": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -689,6 +695,12 @@
   "at": "2026-10-26",
   "why": "“If that enemy unit is within range of an objective marker, you can re-roll the Wound roll instead”: a fact about the target (targetObjective), melee."
  },
+ "05cae2c179609897": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (A Threat Ended; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Fight phase, when a friendly PALADIN SQUAD unit is selected to fight. TARGET: That PALADIN SQUAD unit. EFFECT: Your unit’s melee attacks have [PRECISION].” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "05ceaa88cf8ca796": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -700,6 +712,12 @@
   "by": "review:r18-game",
   "at": "2026-10-21",
   "why": "For a rule with no ph tags, the phase and turn come from its first words: “At the start of your turn” → your Command phase, “At the end of your opponent’s turn” → their Fight phase (the end of that turn)."
+ },
+ "05e9da0fbdb85de0": {
+  "verdict": "ok",
+  "by": "review:grey-knights-4",
+  "at": "2026-12-22",
+  "why": "The only change is that, after a segment’s quotes, a leading “· ” is dropped before the next label is read. A separator cannot let words through unquoted. Every segment must still begin with a NOTE_LABELS label plus “: ” and hold at least one “…” quote, and anything else returns bad. I tested the function copied out of texts.js: “A.” · Wahapedia’s datasheet: “B” gives two segments. “A.” · prose → bad. “A.” prose · … → bad. “A.”·Label (no spaces) → bad. A doubled “· · ” → bad. A label with no quote, followed by “· ”, → bad. Two quotes then “· ” → one segment with both. The one lax case is a trailing “ · ” with nothing after it, which is accepted. It carries no words, so it is harmless. Each quote of each segment is still located word for word by checkQuotes in that label’s documents. (The item’s description says labels are “gw or waha”; there is now also the gwlog kind, a wording point only.)"
  },
  "05ef13c63a41f5b3": {
   "verdict": "ok",
@@ -790,6 +808,12 @@
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "Pack 1.2: “In your Shooting phase, you can select one visible enemy unit within 12\" of a friendly WAR DOG unit.”"
+ },
+ "06815b2f79598612": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Argent Wrath; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Charge phase, just after a GREY KNIGHTS VEHICLE unit from your army ends a Charge move. TARGET: That GREY KNIGHTS VEHICLE unit. EFFECT: Each enemy unit within 3\" of your unit must take a Battle-shock test, subtracting 1 from that test.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "0683187950592830": {
   "verdict": "ok",
@@ -1019,6 +1043,12 @@
   "at": "2026-10-17",
   "why": "“WHEN: Your Shooting phase, when a friendly ORKS INFANTRY unit is selected to shoot.” Shooting."
  },
+ "083d60dbc4023a70": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Unending Fidelity; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One GREY KNIGHTS INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not shot or fought this phase, roll one D6. On a 4+, do not remove the destroyed model from play; it can shoot or fight after the attacking unit has finished making its attacks, and is then removed from play.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "084c191a9eb35f6a": {
   "verdict": "ok",
   "by": "review:r20-damage",
@@ -1162,6 +1192,12 @@
   "by": "review:r10-superterm",
   "at": "2026-10-21",
   "why": "\"that unit’s melee attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.\" No turn limit; melee attacks are made in the Fight phase (\"WHILE FIGHTING: You must select one melee weapon\", 04.01) of either turn."
+ },
+ "097070abbdd684ad": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Truesilver Aegis; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Any phase, when a friendly PALADIN SQUAD unit suffers a mortal wound. TARGET: That PALADIN SQUAD unit. EFFECT: Your unit has Feel No Pain 4+ against mortal wounds.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "097963d6d6fc9dd7": {
   "verdict": "ok",
@@ -1984,6 +2020,12 @@
   "by": "review:readings-3 (its fix)",
   "at": "2026-10-26",
   "why": "Matches the file (line 112). The enemy's and forbidden re-roll filters work on the earlier review's cases and on mine ('your opponent cannot re-roll', 'that enemy unit cannot re-roll', 'enemy units within 6\" of it can re-roll'). But the filter drops every re-roll in the whole sentence. Missed: 'You can re-roll Hit rolls for this unit, and enemy units cannot re-roll Hit rolls that target it.' and 'While an enemy unit is within 6\" of this model you can re-roll Hit rolls for this unit.' (the enemy pattern runs on to the unit's own 'you can re-roll'). The fix reads re-rolls clause by clause, and keeps a clause that says 'you / this unit can re-roll'. Noted only: 'Each time an attack targets this unit, add 1 to the Hit roll' (the enemy's +1, a drawback) is read as the unit's own hit+1. That is stricter but would ask for a misleading reading."
+ },
+ "0fd81d7576f6dd57": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (The Sixty-sixth Seal; Wahapedia, verify/.cache/waha, word for word after markup): “GREY KNIGHTS model only. In your Shooting phase, each time a model in the bearer’s unit makes an attack, improve the Armour Penetration characteristic of that attack by 1.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Name GW’s (“The Sixty-sixth Seal”), New Recruit’s “Sixty-sixth Seal” only as nr."
  },
  "0fe6f52c8dc8fe0a": {
   "verdict": "ok",
@@ -2963,6 +3005,12 @@
   "at": "2026-10-22",
   "why": "Trigger \"just after an EMPEROR’S CHILDREN unit from your army destroys an enemy unit\", EFFECT \"Increase your pledge to Slaanesh by 1\", RESTRICTIONS \"once per battle round\": all kept; the phases are the row's tag."
  },
+ "18da9919e3b572c4": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Phial of the Abyss; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “GREY KNIGHTS INFANTRY model only. Models in the bearer’s unit have the Stealth ability.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "18f2130732ecc041": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -3923,6 +3971,12 @@
   "at": "2026-10-16",
   "why": "Verbatim Wahapedia FAQ in 15.01 (\"…has an original cost of 2CP\"); consistent with 15.01 \"increase the CP cost of that stratagem by the amount shown\"."
  },
+ "204b2e4e195e509f": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Sigil of the Hunt; Wahapedia, verify/.cache/waha, word for word after markup): “GREY KNIGHTS model only. In your Shooting phase, each time a model in the bearer’s unit makes an attack, re-roll a Hit roll of 1.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "20575a36d2b94bdb": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -4126,6 +4180,12 @@
   "by": "review:r20-damage",
   "at": "2026-10-21",
   "why": "Each mark matches its Blessing. Martial Excellence (“Melee weapons … have the [SUSTAINED HITS 1] ability”) and Warp Blades ([LETHAL HITS]) are melee. Decapitating Strikes (“each time a model in this unit makes a melee attack that targets an INFANTRY unit, that attack has the [DEVASTATING WOUNDS] ability”) is melee vs any Infantry. Total Carnage is onDeath roll 4 (“on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed”). lasts 'round' follows “applies to all units from your army with this ability until the end of the battle round”, and only units with the rule get them (dmArmyOf). Unbridled Bloodlust and Rage-fuelled Invigoration change no attack numbers."
+ },
+ "21ca6f0dc72eebc7": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Responsive Displacement; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly INTERCEPTOR SQUAD unit ends a fall-back move, if that INTERCEPTOR SQUAD unit is unengaged. TARGET: That INTERCEPTOR SQUAD unit. EFFECT: Your unit can make a normal move of up to D3+3\".” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "21d5822e15426e58": {
   "verdict": "ok",
@@ -4378,6 +4438,12 @@
   "by": "review:csm-2",
   "at": "2026-12-14",
   "why": "The result-csm fix for e6431600fb13afaf, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Shooting phase.\nTARGET: Up to two HERETIC ASTARTES units from your army that were set up using the Deep Strike ability this turn and have not been selected to shoot this phase.\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your units have the [IGNORES COVER] ability.”. Approved text: “up to two HERETIC ASTARTES units set up by Deep Strike this turn: ranged weapons get [IGNORES COVER]”."
+ },
+ "23efe22f7e3dad9b": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Sanctified Kill Zone; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Your Shooting phase or the Fight phase. TARGET: One GREY KNIGHTS unit from your army that has not been selected to shoot or fight this phase and that is wholly within your army’s Hallowed Ground. EFFECT: Until the end of the phase, each time a model in your unit makes an attack, re-roll a Wound roll of 1, or, re-roll the Wound roll instead if your unit is a PURIFIER SQUAD.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "23f2a1c484cce1f6": {
   "verdict": "ok",
@@ -4979,6 +5045,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Fight phase, when an enemy unit targets a friendly WAR DOG unit. TARGET: That WAR DOG unit. EFFECT: Your unit has Feel No Pain 5+.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "28d317c729eb11f6": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Strafing Run; Wahapedia, verify/.cache/waha, word for word after markup): “Each time this model makes a ranged attack that targets a unit that cannot FLY, add 1 to the Hit roll.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "28e959d796406a0f": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -5435,6 +5507,12 @@
   "at": "2026-10-17",
   "why": "The condition (“if this unit has not been selected to fight this phase”), the roll (“On a 3+”, “with +1 to the roll if your unit is riled up”) and the removal (“When this unit has fought, or at the end of the phase (whichever comes first)”) are the same. The def keeps the text’s “this unit” / “your unit” without saying which unit they mean."
  },
+ "2d23c9f5d3e268d2": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Mailed Fist; Wahapedia, verify/.cache/waha, word for word after markup): “Each time a GREY KNIGHTS VEHICLE unit from your army Advances, do not make an Advance roll for it; until the end of the phase, add 6\" to the Move characteristic of models in that unit, and until the end of the turn, ranged weapons equipped by models in that unit have the [ASSAULT] ability.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "2d26004c35b212d8": {
   "verdict": "ok",
   "by": "review:literal",
@@ -5494,6 +5572,12 @@
   "by": "review:custodes-detachments",
   "at": "2026-12-08",
   "why": "Round 2: “when a model of this unit is destroyed, if this unit has not been selected to fight this phase: on a 3+ (+1 for a CHARACTER model) that model is not removed until this unit has fought or the phase ends”. GW's “not been selected to fight” is kept as written (rule 47) and the back-reference is “that model” (rule 43). True to GW."
+ },
+ "2d7e36fcb2899395": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Aggressive Anticipation; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Shooting phase or the Fight phase. TARGET: One GREY KNIGHTS PSYKER unit from your army that has not been selected to shoot or fight this phase. EFFECT: Your unit’s attacks can re-roll hit rolls.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Text is the pack’s “Aggressive Anticipation Stratagem, Effect Section Change to: ‘Your unit's attacks can re-roll hit rolls.’” (lines 375-379)."
  },
  "2d8fd8f8df6abe9f": {
   "verdict": "ok",
@@ -6082,6 +6166,12 @@
   "by": "review:dec9-release",
   "at": "2026-12-12",
   "why": "same key the previous review approved in result-dec9-update.json; recorded here as \"ok\" because approve.js reads \"ok\"/\"fix\", not \"approved\". GW DA v1.7 Icon of Old Caliban. Unchanged words."
+ },
+ "323ff38c03ad572a": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Mailed Fist; Wahapedia, verify/.cache/waha, word for word after markup): “Each time a GREY KNIGHTS VEHICLE unit from your army Advances, do not make an Advance roll for it; until the end of the phase, add 6\" to the Move characteristic of models in that unit, and until the end of the turn, ranged weapons equipped by models in that unit have the [ASSAULT] ability.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. “+6\" Move instead” says what GW’s “do not make an Advance roll for it; … add 6\" to the Move characteristic” does, nothing added."
  },
  "3240bd8c3c42e9cd": {
   "verdict": "ok",
@@ -6971,6 +7061,12 @@
   "at": "2026-10-26",
   "why": "“Each time a model in this unit targets an enemy unit with a melee attack, re-roll a Wound roll of 1”: every melee attack. Right."
  },
+ "39ac64ebcdfb97cb": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Surge of Wrath; Wahapedia, verify/.cache/waha, word for word after markup): “Each time this model makes a melee attack that targets a MONSTER or VEHICLE unit, you can re-roll the Hit roll, you can re-roll the Wound roll and you can re-roll the Damage roll.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "39b3cd1e5450c1c7": {
   "verdict": "ok",
   "by": "review:ck",
@@ -7787,6 +7883,12 @@
   "at": "2026-12-09",
   "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumSt: “The bearer’s unit: +2\" Move”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
+ "3f4ec35fe9b1b98f": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Shadow of Anarch; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. TARGET: One GREY KNIGHTS PSYKER unit from your army that is within 8\" of that enemy unit and is not within Engagement Range of one or more enemy units. EFFECT: Your unit can make a Normal move of up to 6\" or, if it has the Deep Strike ability, it can be placed into Strategic Reserves.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. 8\" is the pack’s “Shadow of Anarch Stratagem, Target Section Change 9\" to 8\".” (line 384)."
+ },
  "3f5758aac63171fb": {
   "verdict": "ok",
   "by": "review:fellhammer-units",
@@ -7984,6 +8086,12 @@
   "by": "review:nerf-rules",
   "at": "2026-10-24",
   "why": "WHEN: “Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.” Fight only."
+ },
+ "413be16be09325a1": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Litanies of Sanctity; Wahapedia, verify/.cache/waha, word for word after markup): “Once per battle, at the start of any phase, you can select one friendly GREY KNIGHTS unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "414f9c27f36dbed4": {
   "verdict": "ok",
@@ -8501,6 +8609,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “TZAANGOR SHAMAN model only. While the bearer is leading a unit, each time an attack targets that unit, subtract 1 from the Hit roll.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "4497d93faf5b1b07": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Armoured Aegis; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Command phase. TARGET: One GREY KNIGHTS PSYKER VEHICLE unit from your army. EFFECT: One model in your unit regains up to 3 lost wounds.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "44a7f43462c4dee6": {
   "verdict": "ok",
   "by": "review:r9-pubstomper",
@@ -8608,6 +8722,12 @@
   "by": "review:csm",
   "at": "2026-12-14",
   "why": "GW: “Each time this unit makes a Dark Pact, until the end of the phase, each time a model in this unit makes an attack, you can re-roll the Hit roll.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “When this unit makes a Dark Pact: re-roll Hit rolls this phase”."
+ },
+ "46305c1c7fa42e72": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Champion of the Order of Purifiers; Wahapedia, verify/.cache/waha, word for word after markup): “While this model is leading a unit, add 1 to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. “models in that unit” kept; reader 1’s box (+1 A, leading, scope Purifying Flame) matches; not counted while AGREE b:[0]."
  },
  "4645be0303458666": {
   "verdict": "ok",
@@ -8890,6 +9010,12 @@
   "by": "review:defilers2",
   "at": "2026-10-26",
   "why": "“add 3 to the Attacks characteristic of melee weapons equipped by this model and improve the Armour Penetration … by 1”: melee, +3 A and +1 AP, only after it is used. The same footnote as before; only the source words changed (“If it does”)."
+ },
+ "48af3603eecebf19": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Psychic Celerity; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “TERMINATOR model only. This unit has +1 to charge rolls.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Text the pack’s with its full stop (line 45, hand file)."
  },
  "48b448a08e7f6bc3": {
   "verdict": "ok",
@@ -9509,6 +9635,12 @@
   "at": "2026-12-14",
   "why": "The result-csm fix for 84823064f76331ea, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Charge phase.\nTARGET: One HERETIC ASTARTES INFANTRY unit from your army.\nEFFECT: Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced.”. Approved text: “HERETIC ASTARTES INFANTRY: can charge after Advancing this phase”."
  },
+ "4e7e3fed4f2e787e": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Spiritsear; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Your Shooting phase, when a friendly PURGATION SQUAD unit has shot. TARGET: That PURGATION SQUAD unit. EFFECT: Select one battle-shocked enemy unit hit by those attacks. That enemy unit suffers D3+1 mortal wounds.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "4e80e1b646212a47": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -9683,6 +9815,12 @@
   "at": "2026-12-14",
   "why": "The result-csm fix for 823dca3d65e1dbe8, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “WHEN: Your Command phase.\nTARGET: One HERETIC ASTARTES unit from your army.\nEFFECT: One model in your unit regains up to 3 lost wounds. In addition, if your unit is a TZEENTCH unit below its Starting Strength, one destroyed model (excluding CHARACTER models) is returned to your unit with its full wounds remaining.”. Approved text: “a HERETIC ASTARTES unit: one model regains up to 3 lost wounds; a TZEENTCH unit below its Starting Strength also gets one destroyed model (not CHARACTER) back”."
  },
+ "4fd1c6f88de777ac": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Truesilver Channelling; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Fight phase. TARGET: One GREY KNIGHTS INFANTRY unit from your army that has not been selected to fight this phase. EFFECT: Until the end of the phase, Psychic weapons equipped by models in your unit have the [DEVASTATING WOUNDS] ability.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "4fdc1355f63320f8": {
   "verdict": "ok",
   "by": "review:order",
@@ -9826,6 +9964,12 @@
   "by": "review:defilers-and-friends (its fix)",
   "at": "2026-10-22",
   "why": "The gist drops the trigger that decides when it can be used: WHEN \"just after a mortal wound or attack is allocated to a model in an EMPEROR’S CHILDREN unit\" and TARGET \"That ... unit\". The row's time tag only says \"Any phase\", so the gist reads as usable at any moment beforehand. The effect part is literal."
+ },
+ "5158a0f6ab9d8849": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Chaos Bane; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Shooting phase. TARGET: One GREY KNIGHTS PSYKER unit from your army that has not been selected to shoot this phase. EFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the [ANTI-CHAOS 4+] ability.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "516259e246f9ef7f": {
   "verdict": "ok",
@@ -10066,6 +10210,12 @@
   "by": "review:knights-nids",
   "at": "2026-10-16",
   "why": "WHEN: \"Your Shooting phase or the Fight phase.\""
+ },
+ "53690ad80bd8b3ef": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Redirected Strike; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: End of your Command phase. TARGET: One GREY KNIGHTS PSYKER unit from your army that is not within Engagement Range of one or more enemy units. EFFECT: If your unit has the Deep Strike ability, it can be placed into Strategic Reserves. Designer’s Note: This Stratagem lets players utilise abilities that retain control of objective markers and react to their missions and objectives with this unit.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "536988900364d5bb": {
   "verdict": "ok",
@@ -10456,6 +10606,12 @@
   "by": "review:ec",
   "at": "2026-12-20",
   "why": "GW: “TARGET: One EMPEROR’S CHILDREN unit from your army that is wholly within 9\" of one or more battlefield edges and not within 3\" horizontally of one or more enemy units. EFFECT: Remove your unit from the battlefield and place it into Strategic Reserves.” Both conditions kept."
+ },
+ "5685c876bbe74735": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Spiritus Machina; Wahapedia, verify/.cache/waha, word for word after markup): “GREY KNIGHTS INFANTRY model only. In your Shooting phase, each time the bearer’s unit is selected to shoot, if the bearer’s unit disembarked from a TRANSPORT this turn, until the end of the phase, each time a model in the bearer’s unit makes an attack, you can re-roll the Wound roll.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "5689ce83b79d5934": {
   "verdict": "ok",
@@ -11933,6 +12089,12 @@
   "at": "2026-12-14",
   "why": "GW EFFECT: “Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” The approved “when targeted: attacks against this unit get …” form; the target (THOUSAND SONS or SCINTILLATING LEGIONS) is the stratagem’s needs (any of both), phase words the program’s (28). Approved text: “when targeted: attacks against this unit get −1 to Hit rolls”."
  },
+ "62f4583daf2f2d80": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Mirage of Echoes; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: The Reinforcements step of your opponent’s Movement phase, just after an enemy unit is set up. TARGET: One GREY KNIGHTS PSYKER unit from your army that is within 12\" of that enemy unit and is not within Engagement Range of one or more enemy units. EFFECT: If your unit has the Deep Strike ability, it can be placed into Strategic Reserves.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "6300d931facc5642": {
   "verdict": "ok",
   "by": "review:infernal-lance",
@@ -12707,6 +12869,12 @@
   "at": "2026-10-22",
   "why": "Doom · 2: “Each time this model makes an attack, if the target of that attack is Battle-shocked, add 1 to the Wound roll.” = kind all, +1 to wound rolls. Whether Doom is active and the target Battle-shocked are the player's ticks (“Doom active (Harbingers of Dread), the target Battle-shocked”); lasts 'battle' = “Any Dread abilities that have been selected are active until the end of the battle.” Nothing added."
  },
+ "69b363f7f8626a31": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Celerity; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Charge phase. TARGET: One GREY KNIGHTS PSYKER INFANTRY unit from your army. EFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "69b56852834dd4ce": {
   "verdict": "ok",
   "by": "review:fellhammer-units",
@@ -12748,6 +12916,12 @@
   "by": "review:reference-2",
   "at": "2026-10-28",
   "why": "unitById finds reference sheets."
+ },
+ "6a7c5e230dbe7ae8": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Radiant Champion; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “GREY KNIGHTS INFANTRY model only. The bearer’s melee weapons have the [PRECISION] ability, and while the bearer is wholly within your army’s Hallowed Ground, each time a melee attack made by the bearer scores a wound, the target of that attack suffers 1 mortal wound in addition to any normal damage.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "6a86f8bb5a6739e6": {
   "verdict": "ok",
@@ -12832,6 +13006,12 @@
   "by": "review:gists",
   "at": "2026-10-17",
   "why": "“That enemy unit must take a Battle-shock test and, until the end of the phase, each time a model in that enemy unit makes an attack that targets your unit, subtract 1 from the Hit roll. If that Battle-shock test was failed, subtract 1 from the Wound roll as well.” Same; “also” carries the same attacks and duration."
+ },
+ "6b43958f844711c4": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Channelled Force; Wahapedia, verify/.cache/waha, word for word after markup): “Each time a GREY KNIGHTS unit from your army is selected to fight, that unit can take a Leadership test. If that test is passed, select one of the following rules. Until the end of the phase, that unit has that rule. - Melee weapons equipped by models in this unit with the [psychic] ability also have the [sustained hits 1] ability. - Melee weapons equipped by models in this unit with the [psychic] ability also have the [LETHAL HITS] ability.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "6b4e3ab6feb039d7": {
   "verdict": "ok",
@@ -13247,6 +13427,12 @@
   "at": "2026-12-21",
   "why": "GW (Big an’ Stompy; Wahapedia, verify/.cache/waha, word for word after markup): “This unit’s melee attacks can re-roll hit rolls of 1.” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns."
  },
+ "6f0e08db7824fbc6": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Force Wave; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Movement phase or your Charge phase. TARGET: One GREY KNIGHTS VEHICLE unit from your army that has not been selected to move or charge this phase. EFFECT: Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "6f0f37a9d252f3f2": {
   "verdict": "ok",
   "by": "review:r9-knights",
@@ -13336,6 +13522,12 @@
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "NR: “1x Caladius Annihilator Grav-tank — Arachnus Blaze Carronade, Twin Lastrum Bolt Cannon, Armoured hull”; Wahapedia default loadout is the same (the Twin Lastrum Bolt Cannon not swapped)."
+ },
+ "6fd44cab90288096": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Boons of Deimos; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “PURGATION SQUAD unit only. This unit’s ranged attacks have +2 S.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "7003f716c433ab7e": {
   "verdict": "ok",
@@ -13541,6 +13733,12 @@
   "at": "2026-10-24",
   "why": "Ranged attacks: their Movement + your Shooting, as approved Total Obliteration."
  },
+ "71fd4f767c80a9fd": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Hallowed Ground; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “Certain areas of the battlefield are within your army’s Hallowed Ground, as follows: - Your deployment zone is always within your army’s Hallowed Ground. - The area of the battlefield within 6\" of one or more PURIFIER SQUAD units from your army is within your army’s Hallowed Ground. - At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Hallowed Ground. - At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Hallowed Ground. Each time a model in a GREY KNIGHTS unit from your army makes a ranged attack that targets a visible target or makes a melee attack, re-roll a Hit roll of 1. If that unit is a PURIFIER SQUAD and/or is wholly within your army’s Hallowed Ground, you can re-roll the Hit roll instead.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "7216fa448a775e9a": {
   "verdict": "ok",
   "by": "review:r9-pubstomper",
@@ -13660,6 +13858,12 @@
   "by": "review:lite-knights",
   "at": "2026-10-23",
   "why": "Any phase of either turn: either."
+ },
+ "7351619ddbdb8cc9": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Forewarned Evasion; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One GREY KNIGHTS WALKER unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "7360687db43c5ca9": {
   "verdict": "ok",
@@ -14951,6 +15155,12 @@
   "at": "2026-10-23",
   "why": "Wahapedia: the Shaman has Cabal of Sorcerers; Tzaangor Enlightened have no army rule."
  },
+ "7e3111e22d3917eb": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Repelling Sphere; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Start of your opponent’s Charge phase. TARGET: One GREY KNIGHTS INFANTRY unit from your army. EFFECT: Until the end of the phase, each time an enemy unit declares a charge and your unit is one of the targets of that charge, subtract 1 from the Charge roll, or subtract 2 instead if your unit is wholly within your army’s Hallowed Ground.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "7e367f46fff8c607": {
   "verdict": "ok",
   "by": "review:tzeentch-data",
@@ -15094,6 +15304,12 @@
   "by": "review:r11-purge-faction",
   "at": "2026-10-21",
   "why": "WHEN: “Your Command phase.”: your turn."
+ },
+ "7f6323a2cfc783d9": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Eye of Judgement; Wahapedia, verify/.cache/waha, word for word after markup): “Each time this model makes an attack, you can re-roll the Wound roll.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "7f7675245e4f55a2": {
   "verdict": "ok",
@@ -15611,6 +15827,12 @@
   "at": "2026-12-14",
   "why": "The result-csm fix for 026f3b6298840dfe, word for word (data.js and verify/sources/hand/catalog-chaos-space-marines.json hold it; the old text is gone from data.js). GW: “While a friendly HERETIC ASTARTES INFANTRY unit (excluding Battle-shocked units and DAMNED units) is within 6\" of this model, add 1 to the Objective Control characteristic of models in that unit.”. Approved text: “HERETIC ASTARTES INFANTRY within 6\" of Huron Blackheart (not Battle-shocked, not DAMNED): +1 OC”."
  },
+ "840fd821a7a3933a": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Force Edge; Wahapedia, verify/.cache/waha, word for word after markup): “Each time a model in this unit makes a melee attack that targets a unit (excluding MONSTERS and VEHICLES), improve the Armour Penetration characteristic of that attack by 1.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "84253725a7395636": {
   "verdict": "ok",
   "by": "review:r22-shields",
@@ -15797,6 +16019,12 @@
   "at": "2026-10-17",
   "why": "“Select one enemy unit hit by those attacks. That enemy unit is tethered until the start of your next Command phase: While a unit is tethered, that unit has -2\" M.” Same."
  },
+ "85aee704f2c118e3": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Point-Blank Purgation; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Shooting phase. TARGET: One GREY KNIGHTS INFANTRY unit from your army that has not been selected to shoot this phase. EFFECT: Until the end of the phase, storm bolter weapons equipped by models in your unit have the [PISTOL] and [TWIN-LINKED] abilities.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "85b025c4dd6e6e4d": {
   "verdict": "ok",
   "by": "review:r9-code",
@@ -15862,6 +16090,12 @@
   "by": "review:big-demons-baby",
   "at": "2026-10-23",
   "why": "\"TARGET: One BLOODLETTERS unit from your army that is in Reserves\": needs BLOODLETTERS; no unit of this list has it, so it is shown on none."
+ },
+ "862da064ef2f7673": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Appointed Hour; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Shooting phase or the Fight phase. TARGET: One GREY KNIGHTS PSYKER unit from your army that has not been selected to shoot or fight this phase. EFFECT: Until the end of the phase, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "8648eadf7ca312b8": {
   "verdict": "ok",
@@ -16199,6 +16433,12 @@
   "at": "2026-10-16",
   "why": "\"Your Movement phase\"."
  },
+ "892ea8fbb4771b26": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Astral Overlap; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “INTERCEPTOR SQUAD unit only. This unit has Stealth.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "89376fce25bc235b": {
   "verdict": "ok",
   "by": "review:custodes-rules",
@@ -16216,6 +16456,12 @@
   "by": "review:custodes-units",
   "at": "2026-10-24",
   "why": "Shield-Captain's own Praesidium Shield ('Attacks allocated to this model have -1 D'), distinct from the Sentinel Guard ability of the same name. He keeps the shield with the Paragon Blade option (GW wargear: only the Pyrithite Spear is replaced)."
+ },
+ "8981f8d3e8701815": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Guidance of the Ancients; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a GREY KNIGHTS model from your army makes an attack that targets that unit, add 1 to the Hit roll.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Rule 45: “the Venerable Dreadnought” for GW’s “this unit”."
  },
  "898a86126f67e4eb": {
   "verdict": "ok",
@@ -16259,11 +16505,23 @@
   "at": "2026-11-05",
   "why": "Unchanged since round 1; still right under rules 44–48 and in context in a render of 5d8657e. Now: sumAtk: When this unit shoots, if it uses this ability: ranged weapons gain [DEVASTATING WOUNDS] and [HAZARDOUS]"
  },
+ "89be14e5841cd652": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Sigil of Exigence; Wahapedia, verify/.cache/waha, word for word after markup): “GREY KNIGHTS model only. Once per battle, in your opponent’s Shooting phase, when the bearer’s unit is selected as the target of a ranged attack, you can remove the bearer’s unit from the battlefield and then set it back up again anywhere on the battlefield that is more than 8\" horizontally away from all enemy units. If the bearer’s unit is no longer an eligible target, your opponent can then select new targets for any attacks that had targeted the bearer’s unit.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. 8\" is the pack’s “Sigil of Exigence Enhancement Change 9\" to 8\".” (line 343)."
+ },
  "89c0927b9753e6dc": {
   "verdict": "ok",
   "by": "review:fellhammer-rules",
   "at": "2026-10-24",
   "why": "Touch of the Arkifane (GW p8 = Wahapedia = data.js): WHEN “Any phase.”; TARGET “One HERETIC ASTARTES unit from your army (excluding DAMNED units) that has not been selected to shoot or fight this phase.”; EFFECT “Until the end of the phase, if your unit is selected to make a Dark Pact, you can select both abilities for that unit’s weapons to gain.” “Any phase”: either turn."
+ },
+ "89c8b55b6e0cacbd": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Dauntless Champions; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “When a friendly PALADIN SQUAD unit is selected to fight, if the S of those attacks is lower than the T of the target, those attacks have +1 to wound rolls.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "89cc008d5da26aed": {
   "verdict": "ok",
@@ -16324,6 +16582,12 @@
   "by": "review:necrons",
   "at": "2026-10-28",
   "why": "Wahapedia ds/necrons_Canoptek-Reanimator.html: \"equipped with: 2 atomiser beams; Reanimator’s claws\" (singular profile Atomiser beam → ×2 is right); 12\" A3 4+ S6 -2 D1; claws A4 4+ S5 0 D1."
+ },
+ "8a2f497e49c52599": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Blades from the Beyond; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Fight phase, when a friendly INTERCEPTOR SQUAD unit that made a charge move this turn is selected to fight. TARGET: That INTERCEPTOR SQUAD unit. EFFECT: Your unit’s melee attacks have [LANCE].” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "8a2f94db8cbef53e": {
   "verdict": "ok",
@@ -16925,6 +17189,12 @@
   "at": "2026-10-21",
   "why": "Magnus W 16 (NR stats row); \"While this model has 1-6 wounds remaining\" = band 1-6."
  },
+ "8f454a1a3d5423a8": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Might of Titan; Wahapedia, verify/.cache/waha, word for word after markup): “Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, add 3 to the Attacks and Strength characteristics of melee weapons equipped by this model.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "8f49e020110e0e49": {
   "verdict": "ok",
   "by": "review:custodes-detachments",
@@ -17249,6 +17519,12 @@
   "at": "2026-12-13",
   "why": "The fix of result-next.json for adb1725d93009edc applied exactly as written (judgement equal to its fix, checked by script; data.js holds it, fingerprints pass). GW (Wahapedia Knight Defender): “While a model is affected by this ability, each time an attack is allocated to that model, subtract 1 from the Damage characteristic of that attack.” Rule 27 (never “it”); the approved form is “−1 Damage to attacks allocated to this model” (Praesidium Shield). Approved text: “While affected by Defender’s Duty: −1 Damage to attacks allocated to this model”."
  },
+ "9246e3d95a7f521a": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Shield of Prophecy; Wahapedia, verify/.cache/waha, word for word after markup): “GREY KNIGHTS model only. Once per battle, at the start of the battle round, the bearer can use this Enhancement. If it does, until the end of the battle round, add 2 to the Toughness characteristic of models in the bearer’s unit.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "924f9a79428c0948": {
   "verdict": "ok",
   "by": "review:csm",
@@ -17429,6 +17705,12 @@
   "at": "2026-10-16",
   "why": "Fight phase of either turn (a charge move can be made in either turn)."
  },
+ "93eaf96a99db23b9": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Techmarine; Wahapedia, verify/.cache/waha, word for word after markup): “While this model is within 3\" of one or more friendly GREY KNIGHTS VEHICLE units, this model has the Lone Operative ability.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Lone Operative as the defence placement, as precedent."
+ },
  "94158a2691a39972": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -17554,6 +17836,12 @@
   "by": "review:admech",
   "at": "2026-12-21",
   "why": "GW (Shroud Protocols): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One SKITARII INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
+ "9545454c8f4f9a3f": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Giants of the Battlefield; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Fight phase. TARGET: One GREY KNIGHTS TERMINATOR unit from your army that has not been selected to fight this phase. EFFECT: Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in your unit.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "955eab1872f7f729": {
   "verdict": "ok",
@@ -17867,6 +18155,12 @@
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “While a CHARACTER model is leading this unit, that CHARACTER has the Feel No Pain 5+ ability.…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "9808f585a5f01392": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Shining Resolve; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One GREY KNIGHTS INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "980ff948d3a100d1": {
   "verdict": "ok",
   "by": "review:gists",
@@ -18004,6 +18298,12 @@
   "by": "review:csm",
   "at": "2026-12-14",
   "why": "GW: “Each time an enemy unit within 18\" of this model targets this model, subtract 1 from the Hit roll and, until the end of the phase, that enemy unit’s ranged weapons have the [HAZARDOUS] ability.” Faithful: the conditions that decide it, its numbers, keywords and limits are GW’s; nothing added. Approved text: “Attacks by an enemy unit within 18\" that target this model: −1 to Hit rolls; that enemy unit’s ranged weapons get [HAZARDOUS] this phase”."
+ },
+ "98c1876270ceb7f3": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Soul-Locked; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Your Movement phase, when a friendly PURGATION SQUAD unit is selected to make a fall-back move. TARGET: That PURGATION SQUAD unit. EFFECT: That move does not prevent your unit from being eligible to shoot.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "98d2f70c1662129d": {
   "verdict": "ok",
@@ -18226,6 +18526,12 @@
   "by": "review:words",
   "at": "2026-10-31",
   "why": "Words now \"this model’s melee weapons\" (World Eaters page) instead of \"Slaughter and Carnage\", its only melee weapon; +2 A melee while 1-7 wounds remain: unchanged and right."
+ },
+ "9a7a8821beabd139": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Sanctic Reaper; Wahapedia, verify/.cache/waha, word for word after markup): “GREY KNIGHTS TERMINATOR model only. Add 3 to the Attacks characteristic of the bearer’s melee weapons.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "9a7e9830876f3ff1": {
   "verdict": "ok",
@@ -18508,6 +18814,12 @@
   "by": "review:necrons",
   "at": "2026-10-28",
   "why": "\"NECRONS TITANIC FLY\"."
+ },
+ "9cc82cd10bdf5be2": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Circle of Sanctuary; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Start of your opponent’s Movement phase. TARGET: One GREY KNIGHTS CHARACTER model from your army. EFFECT: Until the end of the phase, enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12\" horizontally of your model.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "9ce616cf6ff02da6": {
   "verdict": "ok",
@@ -19265,6 +19577,12 @@
   "at": "2026-10-16",
   "why": "Your Shooting phase."
  },
+ "a28996553817135b": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Necessary End; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Fight phase, just after an enemy unit has selected its targets. TARGET: One GREY KNIGHTS INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6. If the result is greater than the current battle round number, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "a299b4e3405368d4": {
   "verdict": "ok",
   "by": "review:nerf-rules",
@@ -19624,6 +19942,12 @@
   "by": "review:cooking",
   "at": "2026-10-16",
   "why": "The only BEAST SNAGGA units are Mozrog and the two Beastbosses, and all three are MONSTER + CHARACTER. Meganobz are not BEAST SNAGGA either, so the ability can never switch on."
+ },
+ "a6167e0c9ae67c21": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (By Thought Alone; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Your Shooting phase, when a friendly INTERCEPTOR SQUAD unit starts an action. TARGET: That INTERCEPTOR SQUAD unit. EFFECT: That action does not prevent your unit from being eligible to shoot.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "a620d1b143795dd4": {
   "verdict": "ok",
@@ -19991,6 +20315,12 @@
   "at": "2026-10-26",
   "why": "Errant’s Duty: ranged weapons of the model have [ASSAULT] (kind ranged, note [ASSAULT]). The re-roll of Advance rolls is not an attack effect, so leaving it out says nothing extra. The Bondsman army rule supplies the rest: the pick in your Command phase ('your Command phase' in when), one friendly ARMIGER model (needs Armiger, oneModel), until the start of your next Command phase (lasts:'round', which the app's dmLasts defines as exactly that). 'Faction: Imperial Knights' in needs is not in the words ('friendly ARMIGER model'), but only IMPERIAL KNIGHTS models have ARMIGER, so it narrows nothing. Optional, not required: 'within 12\"' could go in when, as Master of Mechanisms and Omnissiah’s Blessing say their 3\"; Clever Know-wotz, the precedent, leaves it out. Matches data.js and Wahapedia (verify/.cache/waha/ds) word for word. No list has an ARMIGER model today, so nothing shows (no snapshot changes, as expected). Note: readOf covers only the Duty text; changing the Bondsman army rule (e.g. its duration) does not make this reading stale (tested on a scratch copy)."
  },
+ "a98fac367699b3ef": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Truesilver Aegis; Wahapedia, verify/.cache/waha, word for word after markup): “While a friendly GREY KNIGHTS unit is wholly within 6\" of this unit, models in that unit have the Feel No Pain 6+ ability against mortal wounds.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "a9aa41aeb7dd564c": {
   "verdict": "ok",
   "by": "review:fellhammer-rules",
@@ -20092,6 +20422,12 @@
   "by": "review:catalog-custodes",
   "at": "2026-10-29",
   "why": "Read against GW’s words (Wahapedia faction page, the codex): {turn:opp} follows the WHEN/TARGET/rule text as derive.js reads it (Aquilan Shield · Rapid Reactions)."
+ },
+ "aad50954b1a9481a": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Might of Titan; Wahapedia, verify/.cache/waha, word for word after markup): “Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, add 3 to the Attacks and Strength characteristics of melee weapons equipped by this model.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "aae633f79726f457": {
   "verdict": "ok",
@@ -20429,6 +20765,12 @@
   "at": "2026-10-23",
   "why": "NR Categories: \"… Tzeentch, Battleline*, Rubric*, Rubric Marines*, Rubricae*, *from combined unit\" — the same four, the same note as approved for the previous build; it says where the keywords come from, it answers no rules question."
  },
+ "ad94f9aad689f664": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Focused Immolation; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Your Shooting phase, when a friendly PURGATION SQUAD unit is selected to shoot. TARGET: That PURGATION SQUAD unit. EFFECT: Select one enemy unit. Your unit’s ranged attacks that target that unit have: - [DEVASTATING WOUNDS]. - [SUSTAINED HITS 1].” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "ad96e0941df54001": {
   "verdict": "ok",
   "by": "review:exiled-units",
@@ -20579,6 +20921,12 @@
   "at": "2026-10-16",
   "why": "Warpflamer [IGNORES COVER, TORRENT] and warpflame pistol [IGNORES COVER, PISTOL, TORRENT] have it natively (BSData/datasheet); only Malefic Curse and the soulreaper cannon get it from \"Ranged weapons ... (excluding CHARACTERS) have the [IGNORES COVER] ability\". As written, losing the Icon bearer would wrongly strip it from the flamers."
  },
+ "ae9ef1d7fe3d4e87": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Mandulian Reliquary; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “GREY KNIGHTS model only. While the bearer’s unit is not Battle-shocked, add 3 to the bearer’s Objective Control characteristic.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "aeaac06c75e1870c": {
   "verdict": "ok",
   "by": "review:exiled-2",
@@ -20668,6 +21016,12 @@
   "by": "review:necrons",
   "at": "2026-10-28",
   "why": "\"NECRONS unit … (excluding TITANIC units)\": the Tesseract Vaults rightly lack it."
+ },
+ "af453735896b606e": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Grimoire of Conjunctions; Wahapedia, verify/.cache/waha, word for word after markup): “GREY KNIGHTS model only. Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, add 4 to the Strength characteristic of melee weapons equipped by the bearer.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. +4 S: the words’ own number (effects.js S domain now has 4); unconfirmed (AGREE b:[0])."
  },
  "af4677a8e1483126": {
   "verdict": "ok",
@@ -21275,6 +21629,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/ds/dark-angels_Incursor-Squad.html): “In your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot, you can use this ability. If you do, select one visible enemy unit within 18\" of this …”. “If used when a friendly ADEPTUS ASTARTES unit is selected to shoot: one visible enemy unit within 18\" of the Incursor Squad is scanned; ranged attacks vs it re-roll Hit rolls of 1” keeps the numbers and keywords 18\", the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
+ "b468ce508d81f580": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Truesilver Will; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Any phase, just after a GREY KNIGHTS PSYKER VEHICLE unit from your army suffers a mortal wound. TARGET: That GREY KNIGHTS PSYKER VEHICLE unit. EFFECT: Until the end of the phase, models in your unit have the Feel No Pain 4+ ability against mortal wounds.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "b47db1720f346a2f": {
   "verdict": "ok",
   "by": "review:oioioi",
@@ -21364,6 +21724,12 @@
   "by": "review:ts-2",
   "at": "2026-12-14",
   "why": "The result-ts fix for c0c1b635872bf5b9, word for word. GW: TARGET “One THOUSAND SONS PSYKER unit from your army that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic.” GW’s words and order. Approved text: “a THOUSAND SONS PSYKER unit that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic: ranged weapons have [IGNORES COVER]; after this unit has shot, one enemy unit this unit hit cannot have the Benefit of Cover this phase”."
+ },
+ "b4ffa6110bda251f": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Hexwrought Reprisal; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: End of any phase. TARGET: One GREY KNIGHTS PSYKER unit from your army that is on the battlefield and suffered one or more mortal wounds this phase. EFFECT: Select one enemy unit which inflicted one or more mortal wounds on your unit this phase, then roll a number of dice equal to the number of mortal wounds your unit suffered this phase: for each 2+, that enemy unit suffers one mortal wound (to a maximum of 6 mortal wounds). These mortal wounds are Psychic Attacks.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "b53cb9ac814e4f5c": {
   "verdict": "ok",
@@ -21694,6 +22060,12 @@
   "by": "review:r6-text",
   "at": "2026-10-17",
   "why": "EFFECT: \"Your unit can make a normal move of up to 6\", and must end that move within range of an objective.\" / \"Your unit is not eligible to declare a charge until the end of the turn.\" The gist keeps the move optional (\"can make\"), the 6\" limit and the end-within-range-of-an-objective requirement (\"ending within range\"). The charge ban stays a separate clause, not tied to the move. Trigger \"After shooting\" = \"when ... has shot\". Nothing added or dropped."
+ },
+ "b8fe2f2889802ad9": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Hallowed Beacon; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Reinforcements step of your Movement phase. TARGET: One GREY KNIGHTS INFANTRY unit (excluding TERMINATOR units) that is arriving using the Deep Strike ability this phase. EFFECT: Set up your unit wholly within your army’s Hallowed Ground and more than 6\" horizontally away from all enemy units.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "b901c9936b741507": {
   "verdict": "ok",
@@ -22138,6 +22510,12 @@
   "by": "review:orks",
   "at": "2026-12-21",
   "why": "GW (Rokkit Charge; Wahapedia, verify/.cache/waha, word for word after markup): “When this unit is selected to fight, if this unit made a charge move this turn, you can use this ability. If you do, this unit’s melee attacks have: - +1 A and S. - [HAZARDOUS].” Faithful: every condition, number and keyword of GW’s words kept, nothing added, no flavour nouns."
+ },
+ "bc784d1d7a41b91a": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Warding Chant; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One GREY KNIGHTS PSYKER unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, models in your unit have the Feel No Pain 5+ ability against attacks with an unmodified Damage characteristic of 1.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "bc8d90a98271ea5a": {
   "verdict": "ok",
@@ -23159,6 +23537,12 @@
   "at": "2026-11-05",
   "why": "Text unchanged (was: None means re-keyed or newly listed); still right under rules 44–51. Reads correctly in context in a single-list render of 189dbab. Now: sumOv: Pick one at the start of each round: Protector Imperative; Conqueror Imperative"
  },
+ "c5ea34dbd3361698": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Aegis Eternal; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One GREY KNIGHTS INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, models in your unit that are wholly within your Hallowed Ground have a 4+ invulnerable save.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "c5f7869785ecf857": {
   "verdict": "ok",
   "by": "review:csm",
@@ -23363,6 +23747,12 @@
   "at": "2026-10-16",
   "why": "Fight phase in either turn."
  },
+ "c7962a529a652669": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Paragon of Sanctity; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “GREY KNIGHTS model only. Once per battle, at the start of any phase, the bearer can select one friendly GREY KNIGHTS unit within 18\" of and visible to it. If it does, until the end of the phase, that unit is within your army’s Hallowed Ground.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "c7ac4e75b8833503": {
   "verdict": "ok",
   "by": "review:r11-purge-faction",
@@ -23488,6 +23878,12 @@
   "by": "review:custodes-rules",
   "at": "2026-10-24",
   "why": "TARGET 'That ADEPTUS CUSTODES unit.' verify/derive.js derives the same label from the text (identical in verify/out/derive.json)."
+ },
+ "c85ef75b66835647": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Redoubled Assault; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Movement phase, just after a GREY KNIGHTS VEHICLE unit from your army Falls Back. TARGET: That GREY KNIGHTS VEHICLE unit. EFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "c87796511cc649ba": {
   "verdict": "ok",
@@ -24143,6 +24539,12 @@
   "at": "2026-10-23",
   "why": "“WHEN: Your Movement phase”."
  },
+ "cdaa14219fbb5fb4": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Sanctity of Purpose; Wahapedia, verify/.cache/waha, word for word after markup): “Each time a model in this unit makes an attack, re-roll a Wound roll of 1. If the target is within range of an objective marker, you can re-roll the Wound roll instead.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. “you can re-roll the Wound roll instead” kept."
+ },
  "cdb38a605fd7bb0d": {
   "verdict": "ok",
   "by": "review:dark-angels",
@@ -24154,6 +24556,12 @@
   "by": "review:dec9-release",
   "at": "2026-12-12",
   "why": "The fix asked for, applied verbatim (a20173a, data.js Warptide rule; sumAtkOf aaf38a74 unchanged because it fingerprints GW’s text, which did not change). GW: “When a friendly LEGIONES DAEMONICA BATTLELINE unit is selected to make an advance move: - That unit’s ranged attacks have [ASSAULT] until the end of the turn. …” Approved text: “When this unit is selected to make an advance move: ranged attacks gain [ASSAULT] until the end of the turn”."
+ },
+ "cdcac9b7d0d62ba3": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Hammerhand; Wahapedia, verify/.cache/waha, word for word after markup): “While this model is leading a unit, melee weapons equipped by models in that unit have the [LETHAL HITS] ability.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "cddcf47f50871c03": {
   "verdict": "ok",
@@ -24184,6 +24592,12 @@
   "by": "review:order",
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key de800c55a093d64f, review:custodes-units); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
+ },
+ "ce32a58760ab4588": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Expeditious Exit; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: End of your opponent’s Fight phase. TARGET: One GREY KNIGHTS PSYKER INFANTRY unit from your army. EFFECT: If every model in your unit has the Deep Strike ability, remove your unit from the battlefield and place it into Strategic Reserves. Designer’s Note: This Stratagem allows you to remove a unit in addition to those removed using the Gate of Infinity rule, and it allows you to remove a unit within Engagement Range of one or more enemy units.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "ce3de89a1b242d24": {
   "verdict": "ok",
@@ -24322,6 +24736,12 @@
   "by": "review:catalog-chaos-daemons-2",
   "at": "2026-10-30",
   "why": "An exact, anchored, case-insensitive match on the weapon keyword “REVERBERATING SUMMONS” (doomsday bell). It opens the new RULES entry, and it is the same form as the Harpooned and Conversion aliases next to it. It matches nothing else."
+ },
+ "cf95487ef1ea3986": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Fires of Covenant; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Start of your opponent’s Movement phase. TARGET: One GREY KNIGHTS INFANTRY unit from your army. EFFECT: Until the end of the phase, each time an enemy unit is set up or ends a Normal, Advance or Fall Back move within 6\" of your unit, roll one D6, adding 2 to the result if your unit is wholly within your army’s Hallowed Ground: on a 4+, that enemy unit suffers D3 mortal wounds.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "cfb2d6897474842d": {
   "verdict": "ok",
@@ -24935,6 +25355,12 @@
   "at": "2026-10-30",
   "why": "Same judgement as approved fe6402b8b9c6a250 (review:readings, 2026-10-26) with only the retired Damage-tab fields removed (oneModel); every other field and the source text are byte-identical (diffed main 0ac28e3 against 4daa5e8). The reading kept ({\"kind\":\"ranged\",\"needs\":{\"all\":[\"Faction: Imperial Knights\",\"Armiger\"]},\"when\":\"Picked by a Knight Warden (Bondsman, your Command phase)\",\"note\":\"[IGNORES COVE…) is the one signed against GW’s words, unchanged: “Warden’s Duty, second half: 'ranged weapons … have [IGNORES COVER]', so kind ranged is right. The Bondsman army rule supplies the rest: the pick in your Command phase ('your Command phase' in when), o”"
  },
+ "d474c253c71aadeb": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Interceptor; Wahapedia, verify/.cache/waha, word for word after markup): “Each time this model makes a ranged attack that targets a unit that can FLY, add 1 to the Hit roll.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "d474d22b48703968": {
   "verdict": "ok",
   "by": "review:oioioi",
@@ -25036,6 +25462,12 @@
   "by": "review:r11-misc",
   "at": "2026-10-21",
   "why": "Robotic Bodyguard (Kastelan Robots): \"While a CYBERNETICA DATASMITH model is leading this unit, that model has the Feel No Pain 4+ ability\". The Datasmith's own Wahapedia datasheet gives it no FNP, so New Recruit's unit-wide \"Feel No Pain 4+\" comes only from that ability. Every unit in data.js whose rules list a Feel No Pain was checked: Mozrog Skragbad 5+, Beastboss on Squigosaur 5+, Norn Emissary (bare \"Feel No Pain\", which the regex never matched) and Cybernetica Datasmith 4+. The new test hides only the Datasmith's FNP 4+, because no other unit has an ability def that names its FNP value."
+ },
+ "d554cd365da4d3d9": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Attuned Onslaught; Wahapedia, verify/.cache/waha, word for word after markup): “Each time this unit makes a Charge move, until the end of the turn, add 1 to the Damage characteristic of melee weapons equipped by PALADIN SQUAD models in this unit.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "d5687d178d117fad": {
   "verdict": "ok",
@@ -25156,6 +25588,12 @@
   "by": "review:ui-a",
   "at": "2026-11-05",
   "why": "Rule 50: “is destroyed”. On the Karanak + Flesh Hounds sheet it reads “Granted by: Karanak - … this unit re-rolls …”, which is correct: GW says “a model in this model's unit”, and the unit is the combined one. Reads correctly in context in a single-list render of 189dbab. Now: sumAtk: Pick a target at start of round 1 (a new one when it is destroyed): this unit re-rolls Wound rolls vs that unit in melee"
+ },
+ "d600207cebc8de54": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Grind Them Underfoot; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Charge phase, just after a GREY KNIGHTS TERMINATOR unit from your army ends a Charge move. TARGET: That GREY KNIGHTS unit. EFFECT: Select one enemy unit within Engagement Range of your unit, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "d62c850c9fa747c9": {
   "verdict": "ok",
@@ -25306,6 +25744,12 @@
   "by": "review:dark-angels",
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Gauntlet Task Force)): “ADEPTUS ASTARTES INFANTRY model only. If this unit disembarked this turn: - This unit can re-roll charge rolls. - Enemy units cannot target this unit with snap shooting …”. “If this unit disembarked this turn: enemy units cannot target this unit with snap shooting attacks” keeps the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12). Re-written from “cannot target it” to “this unit” (rule 27; 963da9b’s optional polish); the re-roll of charge rolls is not a defence matter (rule 13)."
+ },
+ "d707a80ac8834aa7": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Foresight; Wahapedia, verify/.cache/waha, word for word after markup): “Each time this model makes an attack that targets a CHARACTER unit, you can re-roll the Hit roll.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "d7129f7d7fb2a542": {
   "verdict": "ok",
@@ -25840,6 +26284,12 @@
   "by": "review:necrons",
   "at": "2026-10-28",
   "why": "As item Phaeron of the Stars (who right; see the pickOptions code bug)."
+ },
+ "dbc11aada15c5e56": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Fire Focus; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly model that disembarked from this TRANSPORT this turn makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. The box (a|wsoo0g) has no reach, so the line is on the Razorback’s own sheet, where “this TRANSPORT” is the Razorback; unconfirmed (AGREE b:[0]), not counted."
  },
  "dbd2bec65620c703": {
   "verdict": "ok",
@@ -26405,6 +26855,12 @@
   "at": "2026-10-24",
   "why": "Skulltaker (GW): INFANTRY, CHARACTER, EPIC HERO, CHAOS, DAEMON, KHORNE, SKULLTAKER. Bloodletters: INFANTRY, BATTLELINE, CHAOS, DAEMON, KHORNE, BLOODLETTERS. Only BATTLELINE and BLOODLETTERS come from the bodyguard. SHADOW LEGION is rightly absent."
  },
+ "e0847f44dde7ccb7": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Duty Unending; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Movement phase, just after an enemy unit within Engagement Range of one or more GREY KNIGHTS units from your army Falls Back. TARGET: One of those GREY KNIGHTS units that is not within Engagement Range of one or more enemy units. EFFECT: If your unit has the Deep Strike ability, it can be placed into Strategic Reserves.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "e0850a91e341d1a0": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -26483,6 +26939,12 @@
   "at": "2026-10-28",
   "why": "canTarget in place of eligible(s).includes(u): same for every unit of a.units, adds reference sheets (my round-1 patch, applied as given)."
  },
+ "e12aa4492fe4acfb": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Inspiring Exemplar; Wahapedia, verify/.cache/waha, word for word after markup): “Each time this model destroys an enemy CHARACTER model in the Fight phase, you gain 1CP and until the end of the battle, add 1 to the Attacks characteristic of its Nemesis force weapon.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Reader 1’s box (a|ud5l23, +1 A Nemesis force weapon) has no condition although GW’s words have one; it is unconfirmed (AGREE b:[0]) and not counted, so the two-reader rule holds it; the summary keeps the condition."
+ },
  "e13e4e446ddbee89": {
   "verdict": "ok",
   "by": "review:fellhammer-units",
@@ -26542,6 +27004,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: \"Re-roll Hit and Wound rolls in melee vs CHARACTER\"). Against GW: “Each time this model makes a melee attack that targets a CHARACTER unit, you can re-roll the Hit roll and you can re-roll the Wound roll. Each time this model’s unit destroys a CHA…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "e2047c785c4304c5": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Precognitive Strategies; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. TARGET: One GREY KNIGHTS INFANTRY unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units. EFFECT: Your unit can make a Normal move of up to D6\".” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. 8\" is the pack’s “Precognitive Strategies Stratagem, Target Section Change 9\" to 8\".” (line 392)."
  },
  "e2134340373da12a": {
   "verdict": "ok",
@@ -26644,6 +27112,12 @@
   "by": "review:m1-code",
   "at": "2026-10-18",
   "why": "The new `who` filter keeps only the models lines whoOfLine gives to that part (a character's name for lines 0..n-1, else u.leads). So a part's 'per model' / 'every model' / 'none of these' claims cover just that part, and its sentences follow Select Weapons ('You can select one or more ranged weapons that model has'; 'You must select one melee weapon that model has'). Run in a harness against the live app.html. One character (Mek + Tankbustas): the Mek line is left out, giving 'Tankbusta w/ Two Busta Rokkit Launchas can shoot with one or both' and 'Nob picks one to fight with: Choppa or Smash Hammer. The others: one each'. Two characters (Bigboss + Warboss + Breaka Boyz): Bigboss and Warboss are each judged alone, and the bodyguard line is 'Nob picks one…' without the Warboss's Power Klaw. Made-up case, both characters with two melee weapons: each gets its own 'Pick one to fight with'. An enhancement on the 2nd character doesn't reach this function. When only one part has weapons of a kind, weaponRows passes who=null, and the other parts' lines are listed as 'none of these', which is true. Nothing goes beyond the rules. Latent, with no such unit in either list: (a) whoOfLine gives each character exactly one models line, but 19.04 speaks of 'The last model in that leader/support unit', so the 2nd line of a multi-model leader unit would be judged as bodyguard; (b) the part's sentence still gets the whole unit `u`, whose kw is the union, so useSentence's test for Close-quarters 'for each model in that unit (excluding MONSTER/VEHICLE models)' would give a MONSTER character's keyword to non-MONSTER bodyguard models; (c) a weapon `who` that isn't exactly u.name, also[].name or u.leads leaves `mine` empty, and the line silently disappears (check.js doesn't test this)."
+ },
+ "e2e858db6170553e": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Purgation Pattern; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Shooting phase. TARGET: One GREY KNIGHTS unit from your army that was set up using the Deep Strike ability this turn and has not been selected to shoot this phase. EFFECT: Until the end of the phase, weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "e2ea22e1a241babb": {
   "verdict": "ok",
@@ -26956,6 +27430,12 @@
   "by": "review:catalog-tyranids",
   "at": "2026-10-30",
   "why": "The units GW’s TARGET / rule names: {any:[Deathleaper,Lictor,Neurolictor,Von Ryan's Leapers]} (Ambush Predators · Counterpredation), read against the faction page."
+ },
+ "e58855b99af2c2ef": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Shining Veil; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets. TARGET: One GREY KNIGHTS unit that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, your unit has the Stealth ability.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "e5aa8dff5d47c375": {
   "verdict": "ok",
@@ -27485,6 +27965,12 @@
   "at": "2026-10-22",
   "why": "A Houndpack Lance Enhancement (Wahapedia “Panoply of the Cursed Knight 15 pts”); NR lists it on the Karnivore (160 = 145 + 15). Tag Enhancement. (The name differs between the sources; see the report.)"
  },
+ "ea147e85dbc3b23e": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Sanctuary; Wahapedia, verify/.cache/waha, word for word after markup): “- This unit has Stealth. - Melee attacks that target this unit have -1 to hit rolls.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Text is the pack’s Rules Update (“Change to:”, lines 416-419) with GW’s minus as \"-1\" (the pack prints U+2011; Wahapedia U+2010; hand file, decision gk-1221|sanctuary-minus)."
+ },
  "ea19b646eec9691e": {
   "verdict": "ok",
   "by": "review:admech",
@@ -27641,6 +28127,12 @@
   "at": "2026-10-16",
   "why": "WHEN: \"Fight phase\"."
  },
+ "eb095ddde76e3857": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Righteous Persecution; Wahapedia, verify/.cache/waha, word for word after markup): “In your Shooting phase, after this unit has shot, select one enemy unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks: until the start of your next turn, that enemy unit is pinned. While a unit is pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from Charge rolls made for it.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "eb0afd3d2c496221": {
   "verdict": "ok",
   "by": "review:csm-2",
@@ -27736,6 +28228,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "unchanged since round 1. Against GW: “WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES TERMINATOR unit. TARGET: That ADEPTUS ASTARTES TERMINATOR unit. EFFE…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "ebd6ee3749246c80": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Armoured Resilience; Wahapedia, verify/.cache/waha, word for word after markup): “Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "ebde5c5d5806936c": {
   "verdict": "ok",
@@ -28121,6 +28619,12 @@
   "at": "2026-10-26",
   "why": "Wahapedia (adeptus-custodes.txt, Emperor’s Chosen) and data.js agree: 'When a friendly ADEPTUS CUSTODES unit is selected to attack, that unit’s attacks can: Re-roll one hit roll. Re-roll one wound roll.' It has no condition beyond the ADEPTUS CUSTODES unit (the needs entry) and being selected to attack (shoot, fight, overwatch). The 'Favoured ka’tah: RENDAX' condition applies only to the Additional Effect's mortal wounds, which are not counted here. So always:true is right. One hit and one wound re-roll per unit matches 'that unit’s attacks can'. Over all 1098 unit×phase×target cases compared against 558a750, only ADEPTUS CUSTODES units in lite-knights and emperors-chosen change (plus the Despoiler for Seething Hatred)."
  },
+ "ef76ce397afbf8db": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Abominus-Class Targets; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Shooting phase or the Fight phase. TARGET: One GREY KNIGHTS unit from your army that has not been selected to shoot or fight this phase. EFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a MONSTER or VEHICLE unit, add 1 to the Wound roll.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
  "ef784575e7366eae": {
   "verdict": "ok",
   "by": "review:catalog-chaos-daemons",
@@ -28174,6 +28678,12 @@
   "by": "review:fellhammer-units",
   "at": "2026-10-24",
   "why": "Export: Predator autocannon, armoured tracks (WS 4+ per Faction Pack), 2 heavy bolters, combi-bolter, Havoc launcher. 145 pts."
+ },
+ "f003268184bee3de": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Aura of Vengeance; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: Fight phase, when an enemy unit targets a friendly PALADIN SQUAD unit. TARGET: That PALADIN SQUAD unit. EFFECT: That enemy unit’s melee attacks have [HAZARDOUS].” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "f01726367248296f": {
   "verdict": "ok",
@@ -28295,6 +28805,12 @@
   "at": "2026-10-30",
   "why": "Judgement identical to the one approved on main (key 0a51de81856a29e0, review:r23-army); only re-keyed because the unit's rows/keywords are now in GW datasheet order (verify/gw-order.js). Checked by script against main 2399c6e."
  },
+ "f150460293c08b6d": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Blessing of the Omnissiah; Wahapedia, verify/.cache/waha, word for word after markup): “In your Command phase, you can select one friendly GREY KNIGHTS VEHICLE model within 3\" of this model. That model regains up to D3 lost wounds and, until the start of your next Command phase, each time that VEHICLE model makes an attack, add 1 to the Hit roll. Each model can only be selected for this ability once per turn.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Rule 45: names the Techmarine, not “this model”; “each model once per turn” kept; GW’s optional “you can select” as an effect line is fine-print."
+ },
  "f155569f299b28dc": {
   "verdict": "ok",
   "by": "review:core-code",
@@ -28306,6 +28822,12 @@
   "by": "review:defence",
   "at": "2026-11-01",
   "why": "invRanged ('… against ranged attacks') and fnpPsy* ('… against Psychic Attacks') already say their kind, so the line does not repeat it. Every other id keeps its kind word. A melee box always shows 'Melee attacks' (Kaptaris, Doctrina Protector, Fluxmaster, Mischief Makers, Bladeguard). DL bites when the kind is not shown (my mutation)."
+ },
+ "f176b8bf036606a0": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Grimoire of Conjunctions; Wahapedia, verify/.cache/waha, word for word after markup): “GREY KNIGHTS model only. Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, add 4 to the Strength characteristic of melee weapons equipped by the bearer.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "f1809bc9c752ec50": {
   "verdict": "ok",
@@ -28558,6 +29080,12 @@
   "by": "review:necrons-3",
   "at": "2026-12-20",
   "why": "GW (Dispersion Shield): “The bearer has a 4+ invulnerable save.” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
+ },
+ "f39e68433de0458b": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Flames of Sanctity; GW’s Faction Pack Grey Knights 1.3 (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt), word for word after markup): “WHEN: End of the Fight phase. TARGET: One PURIFIER SQUAD unit from your army that was eligible to fight this phase. EFFECT: Roll one D6 for each enemy unit within 6\" of your unit, adding 1 to the result if your unit includes CASTELLAN CROWE: on a 4+, that enemy unit suffers D3 mortal wounds.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
  "f3b278734996b305": {
   "verdict": "ok",
@@ -29045,6 +29573,12 @@
   "at": "2026-12-09",
   "why": "Checked against verify/.cache (Wahapedia, GW) and docs/summaries.md 1–51: sumOv: “At the start of the first battle round, pick up to three friendly ENDLESS MULTITUDE units within 9\" of the bearer: Benefit of Cover vs ranged attacks for that battle round”. Conditions, picks, limits and every number are GW’s; conditions first (29/44), this unit/the bearer (27/45), Hit/Wound rolls in full (23), gist lower case (48); nothing interpreted."
  },
+ "f898dec570645df1": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Combat Manifestation; Wahapedia, verify/.cache/waha, word for word after markup): “WHEN: Your Movement phase. TARGET: One GREY KNIGHTS unit from your army that is arriving using the Deep Strike ability this phase. EFFECT: Set your unit up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units, but until the end of the turn, it is not eligible to declare a charge.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. 6\" is the pack’s “Combat Manifestation Stratagem, Effect Section Change 3\" to 6\".” (line 387), as Wahapedia prints it."
+ },
  "f89ab62573701259": {
   "verdict": "ok",
   "by": "review:ui-b",
@@ -29512,6 +30046,12 @@
   "by": "review:oioioi",
   "at": "2026-10-16",
   "why": "Crimson King ability of Magnus; Unearthly Power: \"select one of the abilities in the Crimson King section\" each battle round."
+ },
+ "fc718ab2743f6f4f": {
+  "verdict": "ok",
+  "by": "review:grey-knights",
+  "at": "2026-12-22",
+  "why": "GW (Ancient’s Banner; Wahapedia, verify/.cache/waha, word for word after markup): “Add 1 to the Objective Control characteristic of models in the bearer’s unit.” Faithful: every condition, number and keyword of GW’s words kept (“friendly”, “from your army”, ranges, limits), nothing added, no flavour nouns; fine print dropped only as rule 6 allows. Wargear ability of Paladin and Terminator Squads; builder.js reads its OC sentence as a not-counted +1 (checked: GW’s OC kept on the friend’s units)."
  },
  "fc76304f66f62b60": {
   "verdict": "ok",
