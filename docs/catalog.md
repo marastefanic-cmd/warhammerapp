@@ -185,8 +185,9 @@ Squad). The hand file: Sanctuary's minus ("‑1", Wahapedia's U+2010 hyphen, whi
 The Sixty-sixth Seal's New Recruit name ("Sixty-sixth Seal", `nr`). The pack's own Grey Knights Thunderhawk Gunship page over Wahapedia's (as Aggressive
 Impulse): Aerial Assault's "that unit is still eligible to declare a charge this turn." and its KEYWORDS without Wahapedia's FRAME; verify/texts.js
 finds a pack datasheet under a contents heading that names none ("Imperial Armour Datasheets 7") and fails one it cannot reach. That check reached the Knights'
-Cerastus Knight Lancer: its Shock Charge follows the pack, "the Tank Shock Stratagem", with a note quoting Wahapedia's "the Crushing Impact
-Stratagem" and the Core Rules' CRUSHING IMPACT (15.06) (the coordinator's ruling of 22 Dec 2026; the owner may rule Crushing Impact). Points are Wahapedia's (GW's codex costs as it transcribes them). Four
+Cerastus Knight Lancer: its Shock Charge keeps the pack's name literally, "the Tank Shock Stratagem", with a note quoting GW's rules site's update
+log first ("The Tank Shock Stratagem is the same as the Crushing Impact stratagem.") and Wahapedia's "the Crushing Impact Stratagem"; still not
+counted (the coordinator's ruling of 22 Dec 2026; the owner may rule Crushing Impact). Points are Wahapedia's (GW's codex costs as it transcribes them). Four
 WARGEAR OPTIONS forms are read (verify/waha-loadout.js): the Nemesis Dreadknights' "This model can be equipped with up to two of the following,
 but cannot take duplicates:" (each an addition, one each, two in all: pool), the Paladin and Purifier Squads' "For every 5 models in this unit,
 up to 2 Paladins can each have their …", "1 Terminator can have its storm bolter replaced with 1 Apothecary’s narthecium.", and the Terminators'

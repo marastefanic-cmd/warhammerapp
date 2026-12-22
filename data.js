@@ -11078,7 +11078,7 @@ const DATASHEETS = {
     { name:'sweep', group:'Cerastus shock lance', range:'Melee', A:'10', WS:'2+', S:'10', AP:'-2', D:'3', kw:[] }
   ],
   abilities:[
-    { name:'Shock Charge', note:'Wahapedia’s datasheet: “You can target this model with the Crushing Impact Stratagem for 0CP” GW’s Core Rules, core stratagems: “CRUSHING IMPACT 15.06”', text:'You can target this model with the **Tank Shock** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.' },
+    { name:'Shock Charge', note:'GW’s rules site, update log: “The Tank Shock Stratagem is the same as the Crushing Impact stratagem.” · Wahapedia’s datasheet: “You can target this model with the Crushing Impact Stratagem for 0CP”', text:'You can target this model with the **Tank Shock** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.' },
     { name:'Dark Fervour', tag:'Aura', text:'While a friendly **WAR DOG** model is within 6" of this model, ranged weapons equipped by that War Dog model have the **[ASSAULT]** ability.', sumAtk:'Within 6" of the Chaos Cerastus Knight Lancer: ranged weapons have [ASSAULT]', sumAtkOf:'aa9a9d49' },
     { name:'Damaged: 1-10 wounds remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
@@ -17735,7 +17735,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Lancer’s Duty', tag:'Bondsman', text:'While a model is affected by this ability, it is eligible to declare a charge in a turn in which it Advanced.' },
-    { name:'Shock Charge', note:'Wahapedia’s datasheet: “You can target this model with the Crushing Impact Stratagem for 0CP” GW’s Core Rules, core stratagems: “CRUSHING IMPACT 15.06”', text:'You can target this model with the **Tank Shock** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.' },
+    { name:'Shock Charge', note:'GW’s rules site, update log: “The Tank Shock Stratagem is the same as the Crushing Impact stratagem.” · Wahapedia’s datasheet: “You can target this model with the Crushing Impact Stratagem for 0CP”', text:'You can target this model with the **Tank Shock** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.' },
     { name:'Damaged: 1-10 Wounds Remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
   rules:['Deadly Demise D6+2','Code Chivalric','Strategic Commander','Super-heavy Walker','Assault','Sustained Hits','Lance'],

@@ -104,6 +104,12 @@
    "sha256": "820286a4e7346806991d5787d1be345fae19057f93e2dc4bbf00379afca1eacc"
   },
   {
+   "id": "gwlog:update-log",
+   "label": "GW rules site, update log",
+   "file": "verify/.cache/gw-site/update-log.txt",
+   "sha256": "7baad2424c898ec2e36823de995274ae6e0e026f570bf050a1a2f4524aa4aec5"
+  },
+  {
    "id": "gwsite:world-eaters-updates",
    "label": "GW rules site, world-eaters rules updates (9 Dec 2026)",
    "file": "verify/.cache/gw-site/world-eaters-updates.txt",
@@ -33670,18 +33676,18 @@
   {
    "item": "catalog / chaos-knights/chaos-cerastus-knight-lancer / ability:Shock Charge",
    "field": "note",
-   "text": "You can target this model with the Crushing Impact Stratagem for 0CP",
-   "doc": "waha:chaos-space-marines",
-   "where": "Wahapedia chaos-space-marines § Crusade Rules",
-   "sha256": "21d6a1a580f0aebbdaccf795a736f5b01702f7934def11f2c4d9e07540bca16e"
+   "text": "The Tank Shock Stratagem is the same as the Crushing Impact stratagem.",
+   "doc": "gwlog:update-log",
+   "where": "GW rules site update-log",
+   "sha256": "7baad2424c898ec2e36823de995274ae6e0e026f570bf050a1a2f4524aa4aec5"
   },
   {
    "item": "catalog / chaos-knights/chaos-cerastus-knight-lancer / ability:Shock Charge",
    "field": "note",
-   "text": "CRUSHING IMPACT 15.06",
-   "doc": "core",
-   "where": "PDF p56",
-   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+   "text": "You can target this model with the Crushing Impact Stratagem for 0CP",
+   "doc": "waha:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § Crusade Rules",
+   "sha256": "21d6a1a580f0aebbdaccf795a736f5b01702f7934def11f2c4d9e07540bca16e"
   },
   {
    "item": "catalog / emperors-children/noise-marines / ability:Terrifying Crescendo",
@@ -33702,18 +33708,18 @@
   {
    "item": "catalog / imperial-knights/cerastus-knight-lancer / ability:Shock Charge",
    "field": "note",
-   "text": "You can target this model with the Crushing Impact Stratagem for 0CP",
-   "doc": "waha:chaos-space-marines",
-   "where": "Wahapedia chaos-space-marines § Crusade Rules",
-   "sha256": "21d6a1a580f0aebbdaccf795a736f5b01702f7934def11f2c4d9e07540bca16e"
+   "text": "The Tank Shock Stratagem is the same as the Crushing Impact stratagem.",
+   "doc": "gwlog:update-log",
+   "where": "GW rules site update-log",
+   "sha256": "7baad2424c898ec2e36823de995274ae6e0e026f570bf050a1a2f4524aa4aec5"
   },
   {
    "item": "catalog / imperial-knights/cerastus-knight-lancer / ability:Shock Charge",
    "field": "note",
-   "text": "CRUSHING IMPACT 15.06",
-   "doc": "core",
-   "where": "PDF p56",
-   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+   "text": "You can target this model with the Crushing Impact Stratagem for 0CP",
+   "doc": "waha:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § Crusade Rules",
+   "sha256": "21d6a1a580f0aebbdaccf795a736f5b01702f7934def11f2c4d9e07540bca16e"
   },
   {
    "item": "healybois / the-swarmlord-tyrant-guard / ability:Malign Presence",

@@ -5,7 +5,7 @@
    "Shock Charge": {
     "from": "the **Crushing Impact** Stratagem",
     "to": "the **Tank Shock** Stratagem",
-    "why": "The coordinator's ruling (22 Dec 2026, review bf7b30f, decision gk-1222|pack-datasheets; not the owner's, who may later rule Crushing Impact): GW's Faction Pack (9 Dec 2026) prints the datasheet in full (Imperial Armour) with “Shock Charge: You can target this model with the Tank Shock Stratagem for 0CP, …” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 431-433); the newest GW text followed literally, never the name swapped. GW's Core Rules (1 Jun 2026) have no Tank Shock Stratagem: their core stratagem is CRUSHING IMPACT (15.06), and Wahapedia's datasheet prints “the Crushing Impact Stratagem”: both quoted in the ability's note, shown under it. Shock Charge stays uncounted (no box counts it)."
+    "why": "The coordinator's ruling (22 Dec 2026, review bf7b30f, decision gk-1222|pack-datasheets; not the owner's, who may later rule Crushing Impact): GW's Faction Pack (9 Dec 2026) prints the datasheet in full (Imperial Armour) with “Shock Charge: You can target this model with the Tank Shock Stratagem for 0CP, …” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 431-433); the newest GW text followed literally, never the name swapped. GW's rules site's update log says “The Tank Shock Stratagem is the same as the Crushing Impact stratagem.” (verify/.cache/gw-site/update-log.txt lines 115-116), and Wahapedia's datasheet prints “the Crushing Impact Stratagem”: both quoted in the ability's note (round 5, 22 Dec 2026), shown under it; the pack's name kept literally. Shock Charge stays uncounted (no box counts it)."
    }
   }
  },
@@ -13,10 +13,10 @@
   "chaos-knights/chaos-cerastus-knight-lancer": {
    "abilities": {
     "Shock Charge": {
-     "note": "Wahapedia’s datasheet: “You can target this model with the Crushing Impact Stratagem for 0CP” GW’s Core Rules, core stratagems: “CRUSHING IMPACT 15.06”"
+     "note": "GW’s rules site, update log: “The Tank Shock Stratagem is the same as the Crushing Impact stratagem.” · Wahapedia’s datasheet: “You can target this model with the Crushing Impact Stratagem for 0CP”"
     }
    },
-   "why": "The coordinator's ruling (22 Dec 2026, review bf7b30f, decision gk-1222|pack-datasheets; not the owner's, who may later rule Crushing Impact): GW's Faction Pack (9 Dec 2026) prints the datasheet in full (Imperial Armour) with “Shock Charge: You can target this model with the Tank Shock Stratagem for 0CP, …” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 431-433); the newest GW text followed literally, never the name swapped. GW's Core Rules (1 Jun 2026) have no Tank Shock Stratagem: their core stratagem is CRUSHING IMPACT (15.06), and Wahapedia's datasheet prints “the Crushing Impact Stratagem”: both quoted in the ability's note, shown under it. Shock Charge stays uncounted (no box counts it)."
+   "why": "The coordinator's ruling (22 Dec 2026, review bf7b30f, decision gk-1222|pack-datasheets; not the owner's, who may later rule Crushing Impact): GW's Faction Pack (9 Dec 2026) prints the datasheet in full (Imperial Armour) with “Shock Charge: You can target this model with the Tank Shock Stratagem for 0CP, …” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 431-433); the newest GW text followed literally, never the name swapped. GW's rules site's update log says “The Tank Shock Stratagem is the same as the Crushing Impact stratagem.” (verify/.cache/gw-site/update-log.txt lines 115-116), and Wahapedia's datasheet prints “the Crushing Impact Stratagem”: both quoted in the ability's note (round 5, 22 Dec 2026), shown under it; the pack's name kept literally. Shock Charge stays uncounted (no box counts it)."
   }
  },
  "detachmentTexts": {

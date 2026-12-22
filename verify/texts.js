@@ -328,6 +328,10 @@ function loadSite(id, slug, label) {
   makeDoc(id, label, f, [{ where: 'GW rules site ' + slug, lines: fs.readFileSync(f, 'utf8').split('\n') }], 'gw'); GWSITE_IDS.push(id);
 }
 loadSite('gwsite:core', 'core-rules', 'GW rules site, Core Rules (9 Dec 2026)');
+// (and its update log, a document of its own that only the note label “GW’s rules site, update log” reads (it repeats the factions' updates
+// pages, which stay where the other checks find GW's words): a note quotes GW's own statement there, “The Tank Shock Stratagem is the same
+// as the Crushing Impact stratagem.” (the Cerastus Knight Lancer's Shock Charge, 22 Dec 2026))
+{ const f = path.join(CACHE, 'gw-site', 'update-log.txt'); if (fs.existsSync(f)) makeDoc('gwlog:update-log', 'GW rules site, update log', f, [{ where: 'GW rules site update-log', lines: fs.readFileSync(f, 'utf8').split('\n') }], 'gw'); }
 // (and the pages gwSitePage names, the Dark Angels' Deathwatch page: its rules updates a GW document of the faction too)
 for (const slug of [...new Set(FACTIONS.flatMap(f => [(FJX[f] || {}).gwSite].concat(Object.values((FJX[f] || {}).gwSitePage || {}))).filter(Boolean))]) loadSite('gwsite:' + slug + '-updates', slug + '-updates', 'GW rules site, ' + slug + ' rules updates (9 Dec 2026)');
 for (const f of FACTIONS) loadWahaTxt(f);
@@ -1666,7 +1670,7 @@ function nearLine(n, src) {
 // verify/helpers.js; the words it puts in quotation marks (“…”) are rules text. Each quote is found word for word in GW's
 // documents or Wahapedia, a piece at a time where it leaves words out ("…"), or in the text of the item the note is on
 // (its rule or stratagem, the unit's abilities), which the other checks verify.
-const ALL_DOCS = GW_ALL.concat(WAHA_CORE, Object.keys(DOCS).filter(k => !GW_ALL.includes(k) && !WAHA_CORE.includes(k) && !k.startsWith('wahafaq:') && !k.startsWith('wahaerrata:')));   // GW's first
+const ALL_DOCS = GW_ALL.concat(WAHA_CORE, Object.keys(DOCS).filter(k => !GW_ALL.includes(k) && !WAHA_CORE.includes(k) && !k.startsWith('wahafaq:') && !k.startsWith('wahaerrata:') && !k.startsWith('gwlog:')));   // GW's first
 // (and, for a note on a unit's ability, the unit's Wahapedia datasheets: a Designer's Note GW prints under an ability, verify/.cache/waha/ds)
 // (a page is "<faction>_<Datasheet>.html" as verify/fetch.sh names it from sources/waha-datasheets.txt: the list's faction first, then
 // its Wahapedia id in sources/factions.json, then any other, an ally's)
@@ -1697,8 +1701,8 @@ const NOTE_LABELS = {
   'Designer’s Note (Faction Pack 1.2, Pink Horrors datasheet)': 'gw', 'Designer’s Note (Faction Pack 1.3, Pink Horrors datasheet)': 'gw',
   'FAQ (GW’s rules site, Adeptus Custodes v1.7)': 'gw',
   // (a Faction Pack datasheet's words the app follows literally where another source names a thing otherwise: the Cerastus Knight Lancer's
-  // Shock Charge, “the Tank Shock Stratagem”, with Wahapedia's datasheet words and the Core Rules' stratagem quoted, 22 Dec 2026)
-  'Wahapedia’s datasheet': 'waha', 'GW’s Core Rules, core stratagems': 'gw'
+  // Shock Charge, “the Tank Shock Stratagem”, with GW's rules site's update log and Wahapedia's datasheet words quoted, 22 Dec 2026)
+  'GW’s rules site, update log': 'gwlog', 'Wahapedia’s datasheet': 'waha'
 };
 // (and what the label says of its document, held to where its first quote is found (noteLabel): "Faction Pack 1.3" the pack's VERSION line;
 // "Pink Horrors datasheet" the quote on that datasheet: on its two pages, the page whose first line is its name and the next, as the
@@ -1728,6 +1732,8 @@ function labelGaps(label, r, n, docs) {
     else if (!/\bfaqs\b/.test(pre.slice(last.index))) out.push('its first quote is not under the "FAQs" heading of v' + sv[2]); }
   else if (/\bFAQ\b/.test(label) && !/\bq:\s*$/.test(before(40).trim() + ' ') && !/\bq:\s*\S*$/.test(before(12))) out.push('its first quote is no FAQ question ("Q:" before it)');
   if (/\berrata\b/.test(label) && !/errata/.test(before(250))) out.push('no "errata" right before its first quote');
+  // ("GW’s rules site, update log": its quote on that saved page, verify/.cache/gw-site/update-log.txt)
+  if (label === 'GW’s rules site, update log' && (!d || d.id !== 'gwlog:update-log')) out.push('its first quote is not on GW’s rules site update log');
   if (/^Wahapedia (?:FAQ|errata)$/.test(label) && !locate(n || '', faqDocs((docs || []).map(k => k.replace(/^waha:/, 'wahahtml:')))))
     out.push('its first quote is in no FAQ / errata of the Wahapedia pages it may come from');
   if (/Designer’s Note/.test(label) && !/designer'?s note/.test(before(400).replace(/[’]/g, "'"))) out.push('no "Designer\'s Note" right before its first quote');
@@ -1745,6 +1751,8 @@ function noteSegments(note) {
     while ((m = /^“([^”]+)”/.exec(t))) { qs.push(m[1]); t = t.slice(m[0].length); if (t.startsWith(' ')) t = t.slice(1); else break; }
     if (!qs.length) return { bad: L + ': ' + t.slice(0, 80) };
     out.push({ label: L, kind: NOTE_LABELS[L], qs });
+    // (segments may be set apart with " · ")
+    if (t.startsWith('· ')) t = t.slice(2);
   }
   return out.length ? { segs: out } : { bad: '(empty)' };
 }
@@ -1758,12 +1766,12 @@ function checkQuotes(army, unit, note, own, extra) {
       const n = norm(stripMarkup(piece)).replace(/^[\s.,;:]+|[\s,;:]+$/g, '');
       if (!/[a-z0-9]/.test(n)) continue;
       count('noteQuote');
-      const docs = seg.kind === 'gw' ? GW_ALL : WAHA_DOCS().concat(extra || []);
+      const docs = seg.kind === 'gw' ? GW_ALL : seg.kind === 'gwlog' ? ['gwlog:update-log'] : WAHA_DOCS().concat(extra || []);
       const r = locate(n, docs);
       if (r) { provRow(army + ' / ' + unit, 'note', r.d, r.off, { text: piece.trim().slice(0, 80) });
         if (q === seg.qs[0] && piece === q.split(/…|\.\.\./)[0]) { count('noteLabel'); for (const g of labelGaps(seg.label, r, n, docs)) fail('noteLabel', army, unit, 'note', seg.label, g + ' (' + ((typeof r.d === 'string' ? DOCS[r.d] : r.d) || {}).label + ')', ''); }
         continue; }
-      fail('noteQuote', army, unit, 'note', '“' + q.slice(0, 80) + '”', 'quoted words under “' + seg.label + '” not in ' + (seg.kind === 'gw' ? 'GW’s documents' : 'Wahapedia') + ': "' + piece.trim() + '"' + (nearest(n, docs).text ? ' | ' + nearest(n, docs).text : ''), '');
+      fail('noteQuote', army, unit, 'note', '“' + q.slice(0, 80) + '”', 'quoted words under “' + seg.label + '” not in ' + (seg.kind === 'gw' ? 'GW’s documents' : seg.kind === 'gwlog' ? 'GW’s rules site update log' : 'Wahapedia') + ': "' + piece.trim() + '"' + (nearest(n, docs).text ? ' | ' + nearest(n, docs).text : ''), '');
     }
   }
 }
