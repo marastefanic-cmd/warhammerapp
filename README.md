@@ -19,8 +19,9 @@ detachments and the core ones, each with a one-line gist, its timing and which o
 **Rules** (army and detachment rules, and which unit has which core rule, such as Lone Operative, quoting
 the ability when it is conditional; general rules are left out) · **Damage** (a damage calculator, set by hand: the owner's decision, 19 Dec 2026, "just a
 calculator … no presets, no rules to tick". It reads no list, unit or rule of the app and nothing reads it: each weapon one line of
-wheels (models, A, BS/WS, S, AP, D; A and D take dice: the common ones on the wheel, any other from 1-4 × D3 or D6 + 0-6 in a dice
-builder of three small wheels, opened by the die by the label or by tapping the value), "+ Weapon" for another; its abilities in a fold
+wheels (models, A, BS/WS, S, AP, D; A and D are two wheels each, read as one value: dice —, D3, D6, 2D3 … 6D6 and a number, the value
+itself with no dice (A 1-40, D 1-20) or what is added (+0…+10), e.g. 2D6+3; a value kept from before that the wheels lack is shown as it is
+and said), "+ Weapon" for another; its abilities in a fold
 whose line says what is on (Lethal Hits, Sustained Hits X, Devastating Wounds, Anti- Y+, Twin-linked, Torrent, Blast, Melta X, Precision,
 Ignores Cover, critical hits and critical wounds on X+, its own modifiers and re-rolls); the unit's rolls in a fold (hit and wound modifiers,
 whose total is kept within −1…+1 as Core Rules 02.02.01 says; BS/WS improved or worsened by any amount, kept within 2+…6+; re-roll 1s, failed

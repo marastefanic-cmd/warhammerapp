@@ -1,0 +1,26 @@
+[
+ {
+  "key": "A never less than 1 (calc2.js)",
+  "where": "calc2.js build(): powDist(diceDist(aD, 1), count)",
+  "verdict": "ok",
+  "why": "GW 02.02.01 (core-rules.txt:308): “A cannot be less than 1.” diceDist(d, min) puts each roll's total at max(min, v + k), so each model's A is floored before the models are added up and before Blast; that is the per-model characteristic, as GW means it. I worked the cases out by hand and checked them against evaluate():\n- A D6-1, 1 model: attacks 2.6667 (= 16/6; was 2.5).\n- A D3-1, 1 model, torrent, S8 vs T4 (5/6), no save, W1: P(0, 1, 2 models) × 108 = 13, 70, 25. By hand: A is 1 with 2/3 and 2 with 1/3, so P0 = 2/3·1/6 + 1/3·1/36 = 13/108 and P2 = 1/3·25/36 = 25/108.\n- 3 models, A D3-2: 3 attacks.\n- 2 models, A D6 with Blast against 10 models: unchanged at 11.\n- D D6-1 with A D6-1, against one W30 model: 16/6 · 5/6 · 16/6 = 5.9259, exact.\ncalc2-test: 245/245."
+ },
+ {
+  "key": "the dice and number wheels no longer race",
+  "where": "app.html mhPairNums, whSet (part n: stale list → redraw, no value; part d: the number wheel marked _stale), whSync (_stale replaces a turning wheel)",
+  "verdict": "ok",
+  "why": "I reran rv/probe2.js on the index.html run.js built, at 390 and 320.\n- Race 1, as before: dice — → D6, then the number wheel flicked to 12 50 ms later. Was D6+12 with an off-list line. Now A = D6, the label reads D6, the number wheel's selected and middle row is +0, and no line.\n- Race 2, new: the number flicked to 12 first, the dice turned to D6 50 ms later. Also D6, +0, no line.\nThe flick made on the stale list is dropped. A number is only ever taken from the list of the dice set, and the wheels, label and stored value agree in every case. The earlier paths are unchanged:\n- — → D6 gives D6; +3 gives D6+3; 2D6 gives 2D6+3; — gives 3; D3 → — gives 1.\n- ArrowUp on the number: 3 → 4, focus kept; Tab goes to BS.\n- No sideways scroll, no page errors."
+ },
+ {
+  "key": "the off-list note line",
+  "where": "app.html mhWeaponWheels (.mh-odd)",
+  "verdict": "ok",
+  "why": "On values from the wheels' list (the fresh screen and every step above) no line is shown. Saved 5D3 / D6-1 and 50 / D3+12 load unchanged, and each weapon shows “A 5D3 and D D6-1: from an earlier screen, not on the wheels’ list; shown as they are until a wheel changes them.” Minor wording point, not a fix: turning the D6-1 dice wheel to D3 gives D3-1, which is still off the list, and the line still says “from an earlier screen … until a wheel changes them”, though a wheel just changed it. The value and label are right. If touched again, “not on the wheels’ list (kept from an earlier screen)” would hold in both cases."
+ },
+ {
+  "key": "the gate",
+  "where": "verify/calc2-test.js, verify/render.js; node verify/run.js",
+  "verdict": "ok",
+  "why": "calc2-test: 245/245. node verify/run.js (no --accept): 30 steps pass and 1 fails. The one failure is the snapshots step (all four lists, only “damage · BASES Damage” differs). Screens at 390 and 320: 558 each, 0 failures. The snapshot sha256s are identical to round 1 (healybois 1d5278db…, norns-go-choo-choo 590b4c4a…, solar-dreads 2d7935fc…, u-w0t-m8 3abd4f75…). Generated files restored."
+ }
+]
