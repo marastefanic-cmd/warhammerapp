@@ -239,6 +239,15 @@ Anything left over makes the sentence unread. A partly read sentence is also unr
 - **Referents:** "your selected units" (the TARGET); "each time such a weapon targets …" (the weapons the sentence before named).
 - **Ignoring modifiers "to the following: … BS or WS …; the Hit roll; the Wound roll"** → `ignoreHitMods` and `ignoreWoundMods`.
 
+### 7c. Round 6: characteristic changes to weapons named by their name
+- "add 1 to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit" (Castellan Crowe), "improve the Armour
+  Penetration characteristic of storm bolters equipped by models in your unit by 1", "… of the <Name> equipped by <S>": the weapon is an
+  own `weapon` condition (the name without a trailing "weapons", as in "This unit's Scavenged Shivs weapons have …"); who S is and the
+  conditions are read as for a class of weapons. "<Name> weapons equipped by <S> have [X]" is read the same way.
+- Left unread: a weapon ability written as a class ("Rapid Fire weapons", "Torrent weapons", "Extra Attacks weapons"); a keyword before the
+  class ("PRIME TEST SUBJECT melee weapons"); "X and Y" or a list of names (one weapon or several?); "the <Name>" with no holder; referents
+  and counts ("those two weapons"). `weaponName` decides; its cases are in `test.js`.
+
 ### 8. Self-check: never looser than the sentence
 Every effect reading must carry the sentence's:
 

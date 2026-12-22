@@ -395,5 +395,54 @@ check('rapid fire is outside', say("This unit's Snazzgun weapons have [RAPID FIR
     { status:'read', fx:['ignoreHitMods', 'ignoreWoundMods'], duration:'end of the turn' });
 }
 
+/* ---- round 6: characteristic changes to weapons named by their name ---- */
+{
+  const { weaponName } = require('./reader2.js');
+  // Castellan Crowe, Champion of the Order of Purifiers (Grey Knights, Wahapedia datasheet): "While this model is leading a unit, add 1 to the
+  //    Attacks characteristic of Purifying Flame weapons equipped by models in that unit."
+  check('named weapons equipped by (Crowe)', say('While this model is leading a unit, add 1 to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit.'),
+    { status:'read', fx:['a:1'], attack:'any', side:'attack', reach:{ type:'ledUnit' }, cond:['leading', 'weapon:"purifying flame"'], duration:null });
+  // Grey Knights stratagem (Brother-Captain's page): "Until the end of the phase, improve the Armour Penetration characteristic of storm
+  //    bolters equipped by models in your unit by 1."
+  check('name without "weapons" equipped by', say('Until the end of the phase, improve the Armour Penetration characteristic of storm bolters equipped by models in your unit by 1.'),
+    { status:'read', fx:['ap:1'], reach:{ type:'unit', of:'stratagem target' }, cond:['weapon:"storm bolters"'], duration:'end of the phase' });
+  // "the <Name> equipped by <S>": the holder is stated
+  check('the <Name> equipped by', say('Add 1 to the Damage characteristic of the Blade of Antwyr equipped by this model.'),
+    { status:'read', fx:['d:1'], reach:{ type:'self' }, cond:['weapon:"blade of antwyr"'] });
+  // a hyphenated name keeps its "-weapons"
+  check('combi-weapons equipped by', say('Add 1 to the Attacks characteristic of combi-weapons equipped by models in this unit.'), { status:'read', fx:['a:1'], cond:['weapon:"combi-weapons"'] });
+  // "those weapons" after a named scope keeps the name
+  check('named, then those weapons', say('While this model is leading a unit, add 1 to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit and those weapons have the [LETHAL HITS] ability.'),
+    { status:'read', fx:['a:1', 'lethal'], reach:{ type:'ledUnit' }, cond:['leading', 'weapon:"purifying flame"'] });
+  // the "have" form (Grey Knights stratagem): "storm bolter weapons equipped by models in your unit have the [TWIN-LINKED] ability"
+  check('<Name> weapons equipped by … have', say('Until the end of the phase, storm bolter weapons equipped by models in your unit have the [TWIN-LINKED] ability.'),
+    { status:'read', fx:['twin'], reach:{ type:'unit', of:'stratagem target' }, cond:['weapon:"storm bolter"'], duration:'end of the phase' });
+  check('<Name> weapons equipped by … have +1 A', say('While this model is leading a unit, Purifying Flame weapons equipped by models in that unit have +1 A.'),
+    { status:'read', fx:['a:1'], reach:{ type:'ledUnit' }, cond:['leading', 'weapon:"purifying flame"'] });
+  // the class forms read as before
+  check('class still a class', say('Add 1 to the Strength characteristic of ranged psychic weapons equipped by the bearer.'), { status:'read', fx:['s:1'], attack:'psychic', reach:{ type:'bearer' }, cond:['weaponKind:"ranged"'] });
+  // negative: a weapon ability written as a class is not a name (Huron's Marauders, Hardened Killers; Let the Galaxy Burn)
+  check('Rapid Fire weapons: unread', say('Improve the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.'), { status:'unread', reason:'^unparsed' });
+  check('Torrent weapons set to 6: unread', say('Until the end of the phase, change the Attacks characteristic of Torrent weapons equipped by models in your unit to 6.'), { status:'unread' });
+  check('Extra Attacks weapons have: unread', say('Extra Attacks weapons equipped by models in this unit have the [LETHAL HITS] ability.'), { status:'unread' });
+  // negative: a keyword before the class (Paraneural Reactions)
+  check('keyword-qualified class: unread', say('Improve the Weapon Skill characteristic of **PRIME TEST SUBJECT** melee weapons equipped by this model by 1.'), { status:'unread' });
+  // negative: "X and Y" (one weapon, or two?) and a list of names
+  check('two names joined by and: unread', say('Add 1 to the Attacks characteristic of storm bolters and psilencers equipped by models in this unit.'), { status:'unread' });
+  check('a list of names: unread', say('Until the end of the turn, bolt pistols, boltguns and combi-bolters equipped by models in your unit have the [DEVASTATING WOUNDS] ability.'), { status:'unread' });
+  // negative: no holder stated ("the <Name>" alone)
+  check('the <Name> with no holder: unread', say('Add 1 to the Strength characteristic of the Purifying Flame.'), { status:'unread' });
+  // negative: referents and counts (Devoted to Destruction)
+  check('those two weapons: unread', say('If this model is equipped with two melee weapons in addition to its close combat weapon, add 2 to the Attacks characteristic of those two weapons.'), { status:'unread' });
+  check('those two weapons equipped by: unread', say('Add 1 to the Attacks characteristic of those two weapons equipped by this model.'), { status:'unread' });
+  // negative: lowering stays outside the vocabulary, named or not
+  check('lowering a named weapon: outside', say('While an enemy unit is within 6" of this model, subtract 1 from the Attacks characteristic of nemesis force weapons equipped by models in that unit.'), { status:'unread', reason:'^outside-vocabulary:lowering attacks' });
+  // weaponName itself
+  const wn = [['purifying flame weapons', 'purifying flame'], ['storm bolters', 'storm bolters'], ['combi-weapons', 'combi-weapons'], ['close combat weapons', 'close combat'],
+    ['ranged weapons', null], ['ranged psychic weapons', null], ['rapid fire weapons', null], ['torrent weapons', null], ['anti-infantry weapons', null], ['those weapons', null],
+    ['two weapons', null], ['storm bolters and psilencers', null], ['models in that unit', null], ["the bearer's weapons", null], ['', null]];
+  for(const [w, want] of wn){ try { assert.strictEqual(weaponName(w), want); pass++; } catch(e){ fail++; console.log('FAIL weaponName(' + JSON.stringify(w) + '): ' + e.message); } }
+}
+
 console.log(`${pass} passed, ${fail} failed`);
 if(fail) process.exitCode = 1;
