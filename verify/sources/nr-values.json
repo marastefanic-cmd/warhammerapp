@@ -1,5 +1,5 @@
 {
- "_about": "Values New Recruit prints otherwise than GW's datasheet, for catalogued datasheets no committed export or PDF of the owner's shows (those it does show are in verify/deviations-nr.json). An import that shows New Recruit's value here is built with GW's value and a note naming both (the owner's standing decision, as for points); any other unexplained value is refused. gw: GW's value, which must be the DATASHEETS row's (verify/build-index.js fails otherwise; verify/numbers.js holds the row to the Wahapedia datasheet page). nr: New Recruit's value, recorded before 22 Nov 2026 from New Recruit's data (once verify/deviations-bsdata.json, army catalog); it cannot be re-checked until an export of the owner's shows the datasheet, and an entry whose nr an export contradicts should be corrected from that export. One entry comes from an export that is not the owner’s: Lord Invocatus’s Bolt pistol BS, as the friend’s Murderband export prints it (verify/sources/nr-json/murderband.json); verify/nr.js checks an export-only list’s base sizes only, so a value of it is recorded here, with the export as its evidence.",
+ "_about": "Values New Recruit prints otherwise than GW's datasheet, for catalogued datasheets no committed export or PDF of the owner's shows (those it does show are in verify/deviations-nr.json). An import that shows New Recruit's value here is built with GW's value and a note naming both (the owner's standing decision, as for points); any other unexplained value is refused. gw: GW's value, which must be the DATASHEETS row's (verify/build-index.js fails otherwise; verify/numbers.js holds the row to the Wahapedia datasheet page). nr: New Recruit's value, recorded before 22 Nov 2026 from New Recruit's data (once verify/deviations-bsdata.json, army catalog); it cannot be re-checked until an export of the owner's shows the datasheet, and an entry whose nr an export contradicts should be corrected from that export. Three entries come from exports that are not the owner’s: Lord Invocatus’s Bolt pistol BS, as the friend’s Murderband export prints it (verify/sources/nr-json/murderband.json), and the Brotherhood Librarian’s and Brotherhood Chaplain’s Storm bolter BS, as a friend’s Grey Knights export prints them (verify/sources/import-friend/templars-of-titan.json, 21 Dec 2026); verify/nr.js checks an export-only list’s base sizes only, so a value of it is recorded here, with the export as its evidence.",
  "values": [
   {
    "datasheet": "adeptus-custodes/blade-champion",
@@ -152,6 +152,24 @@
    "nr": "12",
    "group": "Reaper chainsword",
    "evidence": "verify/sources/fixtures/nr-json/6-bigs.json (the owner’s export of 11 Dec 2026, a test fixture): “Reaper chainsword - sweep” A 12; GW’s Faction Pack Imperial Knights 1.3 (9 Dec 2026) changes it to A 15 (verify/sources/gw-dec9-datasheets.json)"
+  },
+  {
+   "datasheet": "grey-knights/brotherhood-librarian",
+   "kind": "ranged",
+   "row": "Storm bolter",
+   "field": "BS",
+   "gw": "2+",
+   "nr": "3+",
+   "evidence": "verify/.cache/waha/ds/grey-knights_Brotherhood-Librarian.html: RANGED WEAPONS Storm bolter BS 2+ (GW’s Faction Pack 1.3 changes its S and AP only, to S5 AP -1); a friend’s export (verify/sources/import-friend/templars-of-titan.json, not the owner’s) prints BS 3+"
+  },
+  {
+   "datasheet": "grey-knights/brotherhood-chaplain",
+   "kind": "ranged",
+   "row": "Storm bolter",
+   "field": "BS",
+   "gw": "2+",
+   "nr": "3+",
+   "evidence": "verify/.cache/waha/ds/grey-knights_Brotherhood-Chaplain.html: RANGED WEAPONS Storm bolter BS 2+ (GW’s Faction Pack 1.3 changes its S and AP only, to S5 AP -1); a friend’s export (verify/sources/import-friend/templars-of-titan.json, not the owner’s) prints BS 3+"
   }
  ]
 }

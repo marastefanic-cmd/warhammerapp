@@ -169,6 +169,35 @@ every attack that turn; Adrenaline Junkies' advance/fall-back move; Powers of da
 "for each model embarked", Beastscent's disembarking unit and Super Runts' Scavenged Shivs (the unit Zodgrod leads) not counted; Mow 'Em Down's
 "(e.g. [CLEAVE 1] becomes [CLEAVE 2])" no effect.
 
+**Grey Knights** (21 Dec 2026), from `verify/from-waha.js` at the 9 Dec 2026 text: 26 datasheets (the Grey Knights Thunderhawk Gunship, Forge
+World's, which GW's Faction Pack 1.3 prints and Wahapedia prices, included; the five the faction page marks Warhammer Legends left out:
+Brother-Captain Stern, Kaldor Draigo, Grey Knights Relic Razorback, Grey Knights Dreadnought, Servitors; and the four Daemon Primarchs its index
+links to other factions' pages) and 9 detachments, all read (`aiRead`): no detachment of it was in data.js before, so every gist and summary,
+and the rows', is in the hand file's `ai`. FACTIONS grey-knights is written by hand (no earlier one to restore): Gate of Infinity (Wahapedia's
+words, its last paragraph GW's Rules Update, its battle-size table one row to a line as the Necrons' Hyperphasing, declared in
+verify/deviations-texts.json with the update's "…, Last Paragraph" that verify/texts.js does not read) and Strategic Commander; `allies`:
+Assigned Agents, as the Imperial Knights' (an Imperial Agents unit is refused naming it: the app has no Imperial Agents datasheets);
+verify/catalog-write.js writes the detachments of a faction that has none of its own. GW's newest Grey Knights text is the Faction Pack 1.3 (9 Dec
+2026; GW's rules site has no Grey Knights page in the cache), whose Rules Updates Wahapedia already prints (the T, S and AP changes, Strategic
+Commander and Tactical Leader, Guardians of the Machine, Sanctuary, the Stormraven's M and keywords, the Stormtalon's and Stormhawk's, FRAME,
+the four "Change 9" to 8"" and "Change to:" detachment updates; its "Inceptor Squad" in the T5 and Storm Bolter rows is Wahapedia's Interceptor
+Squad). The hand file: Sanctuary's minus ("‑1", Wahapedia's U+2010 hyphen, which no reader reads as a number), Psychic Celerity's full stop,
+The Sixty-sixth Seal's New Recruit name ("Sixty-sixth Seal", `nr`). Points are Wahapedia's (GW's codex costs as it transcribes them). Four
+WARGEAR OPTIONS forms are read (verify/waha-loadout.js): the Nemesis Dreadknights' "This model can be equipped with up to two of the following,
+but cannot take duplicates:" (each an addition, one each, two in all: pool), the Paladin and Purifier Squads' "For every 5 models in this unit,
+up to 2 Paladins can each have their …", "1 Terminator can have its storm bolter replaced with 1 Apothecary’s narthecium.", and the Terminators'
+and Paladins' starred alternative "1 storm bolter and 1 Ancient’s banner*" under "* That model’s storm bolter cannot be replaced." (a swap of its
+own that keeps the storm bolter, sharing the sentence's one with the others: keep, pool); the other catalogues' rows are unchanged. New
+Recruit's names from a friend's export (verify/sources/import-friend/templars-of-titan.json, 21 Dec 2026): the Terminators' and Paladins' "…
+with Ancient's Banner", "… with Heavy Weapon", "… with Narthecium", "Purgator w/ incinerator", "Purifier w/ incinerator" (declared in
+verify/deviations-catalog.json as the Chaos Terminators' are), and the Purgation Squad's "Justicar" for GW's "1 Purgator Justicar" (a name that
+ends exactly one line's model, verify/from-waha.js lineOfShown). builder.js reads Ancient's Banner's "Add 1 to the Objective Control
+characteristic of models in the bearer’s unit." as Vexilla's +1 OC and Daemonic Icon's Ld are read: the export's OC is GW's with it, GW's value
+kept, its line under the profile. No built-in list. The friend's Templars of Titan (Argent Assault and Banishers, 2000 pts at GW's points) is
+legal and built once reader 2 agrees Castellan Crowe's Champion of the Order of Purifiers (the export's Purifying Flame A 4 and 2); until
+then it is refused at that value alone (import-test 7b-friend); its Librarian's and Chaplain's Storm bolter BS 3+ is New Recruit's (GW's 2+,
+verify/sources/nr-values.json).
+
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's
 `origin` says so, they are not rebuilt, and the gate step `catalog` holds every row to GW's pages (below).

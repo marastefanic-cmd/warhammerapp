@@ -93,7 +93,9 @@ function lineOfShown(m, lines) {
     || lines.find(l => s.endsWith(' ' + sing(l.model)))
     // (a name before its wargear, "Cultist w/ autopistol and brutal assault weapon": the end of the line's, GW's "Chaos Cultist")
     || (/ w\/ /.test(m.name) ? lines.find(l => sing(l.model).endsWith(' ' + sing(m.name.split(' w/ ')[0]))) : null)
-    || lines.find(l => [m.group, m.holder].some(g => g && (sing(g) === sing(l.model) || sing(g).endsWith(' ' + sing(l.model)))));
+    || lines.find(l => [m.group, m.holder].some(g => g && (sing(g) === sing(l.model) || sing(g).endsWith(' ' + sing(l.model)))))
+    // (a name that ends exactly one line's model, "Justicar" of GW's "1 Purgator Justicar" (a friend's Grey Knights export, 21 Dec 2026))
+    || (ls => ls.length === 1 ? ls[0] : undefined)(lines.filter(l => sing(l.model).endsWith(' ' + s)));
 }
 
 // ---------------------------------------------------------------- 1, 2: the catalogue, and the export of all of it

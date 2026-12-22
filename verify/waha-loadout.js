@@ -114,7 +114,8 @@ module.exports = function read(sheet, rows, opts) {
     // (an alternative of the sentence before, "one of the following:": "1 plasma cannon", or a name alone, "Castellan Axe" (one of it): a
     // line that is no sentence of its own, no "can" in it and no full stop)
     // (a line with "can" is a sentence of its own, "1 model can be equipped with 1 Chaos icon.", never an alternative)
-    if (sents.length && /following(?: \((?:duplicates are not allowed|you cannot select the same option more than once)\))?:$/.test(sents[sents.length - 1].t) && (/^\d+ /.test(l) || !/\.$/.test(l)) && !/\bcan\b/.test(l)) { sents[sents.length - 1].alts.push(/^\d+ /.test(l) ? l : '1 ' + l); continue; }
+    // (and after "This model can be equipped with up to two of the following, but cannot take duplicates:", the Grey Knights' Nemesis Dreadknights)
+    if (sents.length && /following(?: \((?:duplicates are not allowed|you cannot select the same option more than once)\)|, but cannot take duplicates)?:$/.test(sents[sents.length - 1].t) && (/^\d+ /.test(l) || !/\.$/.test(l)) && !/\bcan\b/.test(l)) { sents[sents.length - 1].alts.push(/^\d+ /.test(l) ? l : '1 ' + l); continue; }
     sents.push({ t: l, alts: [] });
   }
   const swaps = numbered.slice(), adds = numberedAdds.slice(), caps = {}, keptStar = new Set(); let starNote = false;
@@ -138,6 +139,13 @@ module.exports = function read(sheet, rows, opts) {
     if (/^\* Maximum 1 per model\.?$/.test(t)) { starNote = true; continue; }
     // ("* That model’s galvanic rifle cannot be replaced.": the starred alternatives of an addition that needs that item, which need holds)
     if ((m = /^\* That model’s (.+?) cannot be replaced\.?$/.exec(t)) && adds.some(a => a.starKeeps === itemName(m[1]))) { keptStar.add(itemName(m[1])); continue; }
+    // ("1 Terminator’s storm bolter can be replaced with one of the following: … 1 storm bolter and 1 Ancient’s banner*" with the footnote
+    // "* That model’s storm bolter cannot be replaced." (the Grey Knights' Brotherhood Terminator and Paladin Squads): the starred alternatives a
+    // swap of their own that keeps that item (keep), the others another, both within the sentence's number (pool))
+    if ((m = /^\* That model’s (.+?) cannot be replaced\.?$/.exec(t))) { const it = itemName(m[1]);
+      const hits = swaps.map((x, i) => [x, i, sents.find(y => y.t === x.text)]).filter(([x, , y]) => y && x.limit.kind === 'unit' && !x.pool && x.from.includes(it) && y.alts.length === x.to.length && y.alts.some(a => /\*\s*$/.test(a)));
+      if (hits.length === 1) { const [x, i, y] = hits[0], st = y.alts.map(a => /\*\s*$/.test(a)), pool = { text: x.text, n: x.limit.n };
+        if (x.to.every((a, k) => !st[k] || a.includes(it))) { swaps.splice(i, 1, Object.assign({}, x, { to: x.to.filter((a, k) => !st[k]), pool }), Object.assign({}, x, { to: x.to.filter((a, k) => st[k]), keep: [it], pool })); continue; } } }
     // a footnote's limits: "*This model cannot be equipped with both a X and a Y. This model cannot be equipped with more than 1 X, and it
     // cannot be equipped with more than 1 Y."
     if (/cannot be equipped with/.test(t)) {
@@ -171,6 +179,17 @@ module.exports = function read(sheet, rows, opts) {
       const dup = /\s*\((?:duplicates are not allowed|you cannot select the same option more than once)\)(?=:$)/.exec(tt); if (dup) tt = tt.replace(dup[0], '');
       const distinct = (o) => { if (!dup) return push(swaps, o); if (!['unit', 'per'].includes(o.limit.kind)) throw new Error('distinct');
         for (const alt of o.to) push(swaps, Object.assign({}, o, { to: [alt], limit: { kind: 'unit', n: 1 }, pool: Object.assign({ text: t }, o.limit.kind === 'per' ? { n: o.limit.n, every: o.limit.every } : { n: o.limit.n }, o.limit.size ? { size: o.limit.size } : {}) })); };
+      // ("This model can be equipped with up to two of the following, but cannot take duplicates:", the Grey Knights' Nemesis Dreadknights: each
+      // alternative an addition of its own, at most one each, the model taking at most that many of them (pool))
+      if ((m = /^This model can be equipped with up to (\d+|two|three) of the following, but cannot take duplicates:$/.exec(tt)) && s.alts.length) { const w = one ? lines[0].model : 'model', pool = { text: t, n: NUM[m[1]] || +m[1] };
+        for (const a of toOf('one of the following:', s.alts)) push(adds, { who: w, not: [], to: [flat(a)], limit: { kind: 'unit', n: 1 }, pool, text: t }); continue; }
+      // ("For every 5 models in this unit, up to 2 Paladins can each have their storm bolter replaced with one of the following:", the Grey
+      // Knights' Paladin and Purifier Squads: the models by their name, n for every <every> models; only with "one of the following:", the Raptors'
+      // sentences of this shape, one with a note in brackets, stay unread)
+      if (!dup && (m = /^For every (\d+) models in this unit, up to (\d+) (?!models\b)(.+?) can each have their (.+?) replaced with (one of the following:)$/.exec(tt)) && lineFor(who1(m[3])).length) { const w = who1(m[3]); push(swaps, { who: w, from: fromOf(m[4], w), to: toOf(m[5], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
+      // ("1 Terminator can have its storm bolter replaced with 1 Apothecary’s narthecium.", the Grey Knights' Brotherhood Terminator and Paladin
+      // Squads: that many of the line's models by their name)
+      if (!dup && (m = /^(\d+) (?!.*\bmodels?\b)(.+?) can have (?:their|its) (.+?) replaced with (.+)$/.exec(tt)) && lineFor(m[2]).length) { push(swaps, { who: m[2], from: fromOf(m[3], m[2]), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
       // ("For every 5 models in this unit, 1 Legionary’s boltgun can be replaced with one of the following (duplicates are not allowed):")
       if (dup && (m = /^For every (\d+) models in this unit, (\d+) (.+?)’s (.+?) can be replaced with (.+)$/.exec(tt))) { const w = who1(m[3]); distinct({ who: w, from: fromOf(m[4], w), to: toOf(m[5], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       // ("Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following:",

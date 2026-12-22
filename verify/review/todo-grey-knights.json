@@ -1,0 +1,1400 @@
+[
+ {
+  "key": "gk-1221|newest-gw-text",
+  "where": "GW's newest Grey Knights text (verify/sources/factions.json grey-knights)",
+  "decision": "GW's Faction Pack Grey Knights 1.3 (“Legal for matched play from 9th December 2026”, in the cache) is the newest GW text; GW's rules site has no Grey Knights page in verify/.cache/gw-site (its update log of 9 Dec prints the same Strategic Commander and Tactical Leader errata), so the datasheets, detachments and points are Wahapedia's pages (fetched 21 Dec 2026, verify/.cache/waha/grey-knights.html and ds/grey-knights_*.html), which already print every Rules Update of the pack: the T, S and AP rows, Strategic Commander (Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus), Tactical Leader, the Chaplain's Leader, Guardians of the Machine, Sanctuary, the Stormraven's M 14\" and no AIRCRAFT, the Stormtalon's and Stormhawk's M/OC '-' and no Hover, FRAME on the Land Raiders, Razorback and Rhino, Gate of Infinity's last paragraph, One Foot in the Future, Aggressive Anticipation, Eye of the Augurium, and the four “Change 9\" to 8\"”/“3\" to 6\"” values (the pack's applyPack found nothing left to change: packApplied empty). The pack's T5 row and Storm Bolter row name an “Inceptor Squad”, which no Grey Knights datasheet is: Wahapedia's Interceptor Squad prints T5 and its storm bolter S5 AP -1, and the app has Wahapedia's values (no GW text says otherwise).",
+  "source": {
+   "gw": "T5 … Inceptor Squad, Purgation Squad, Purifier Squad, Strike Squad",
+   "where": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt lines 336-425"
+  },
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|scope",
+  "where": "verify/sources/catalog/grey-knights.json (excluded), FACTIONS grey-knights detachments",
+  "decision": "26 datasheets: the 25 Codex datasheets Wahapedia's faction page lists as current and the Grey Knights Thunderhawk Gunship (Forge World; GW's Faction Pack 1.3 prints it under Imperial Armour Datasheets, not Legends; Wahapedia prices it), as the Orks' Gargantuan Squiggoth and the Necrons' Seraptek Heavy Construct. Left out: the five Wahapedia and the pack mark Warhammer Legends (Brother-Captain Stern, Kaldor Draigo, Grey Knights Relic Razorback, Grey Knights Dreadnought, Servitors) and the four Daemon Primarchs the index links to other factions' pages (Angron, Fulgrim, Magnus the Red, Mortarion). 9 detachments: the six of the codex and the pack's Argent Assault, Fires of Purgation, Immaterial Interdiction (Warpbane Task Force also the pack's); the page's Crusade Rules and Boarding Actions sections are not detachments and are not read.",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|allies",
+  "where": "FACTIONS grey-knights allies; verify/sources/restrictions.json alliesRules; verify/sources/factions.json allies",
+  "decision": "Precedent (Imperial Knights): Grey Knights' own army rules (Gate of Infinity, Strategic Commander) let in no other faction; GW's Imperial Agents army rule Assigned Agents lets AGENTS OF THE IMPERIUM units into an army “every model in your army has the IMPERIUM keyword” (every Grey Knights datasheet has IMPERIUM). So allies: { 'Imperial Agents': 'Assigned Agents' }, its count check copied (RETINUE/CHARACTER/REQUISITIONED per battle size, the IMPERIUM condition unchecked, as for the Imperial Knights). The app has no Imperial Agents datasheets, so such a unit is refused naming the rule (builder.js, unchanged). No other allies.",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|factions-by-hand",
+  "where": "data.js FACTIONS grey-knights; verify/catalog-write.js",
+  "decision": "No earlier FACTIONS grey-knights to restore: written by hand with its army rules. Gate of Infinity: Wahapedia's words, its last paragraph the pack's Rules Update (“Change to:”, the same words Wahapedia prints), its battle-size table one row to a line as the Necrons' Hyperphasing (declared in verify/deviations-texts.json: layout, and the update's “…, Last Paragraph” that verify/texts.js does not read); its labels (ph movement and fight, your turn, the Fight phase the opponent's) what verify/derive.js reads. Strategic Commander copied from the other factions (the same GW words, sumOv and its fingerprint). verify/catalog-write.js now writes (and rewrites) the detachments of a faction that has none of its own (no leading comma).",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|sanctuary-minus",
+  "where": "grey-knights/grand-master-voldus · Sanctuary (hand file texts)",
+  "decision": "Literal GW text: the pack's Rules Update (“Change to: … Melee attacks that target this unit have ‑1 to hit rolls.”) prints a minus; Wahapedia types a hyphen (U+2010), which the readers do not read as a number (LN failed the summary's “−1 to Hit rolls”). The app writes GW's minus as \"-1\" (hand file texts); verify/words.js compares dashes alike.",
+  "source": {
+   "gw": "Melee attacks that target this unit have ‑1 to hit rolls.",
+   "where": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt lines 416-419"
+  },
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|psychic-celerity",
+  "where": "Argent Assault · Psychic Celerity (hand file detachmentTexts)",
+  "decision": "The pack's words over Wahapedia's: its full stop (“This unit has +1 to charge rolls.”).",
+  "source": {
+   "gw": "TERMINATOR model only. This unit has +1 to charge rolls.",
+   "where": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt line 46"
+  },
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|sixty-sixth-seal",
+  "where": "Banishers · The Sixty-sixth Seal (nr)",
+  "decision": "Precedent (Instinctive Defense, Incandeum): New Recruit's “Sixty-sixth Seal” (the friend's export, 25 pts) is the enhancement's nr; its name and words stay GW's (Wahapedia's “The Sixty-sixth Seal”).",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|nr-names",
+  "where": "verify/from-waha.js lineOfShown; verify/deviations-catalog.json (grey-knights)",
+  "decision": "Precedent (the Chaos Space Marines' and World Eaters' Chaos Terminators, “Cultist w/ …”): New Recruit's model names learned from the friend's export (its catalogueName “Imperium - Grey Knights”, factions.json bsdata): “Terminator with Ancient's Banner / Heavy Weapon / Narthecium”, “Paladin with …” (the same three), “Purgator w/ incinerator”, “Purifier w/ incinerator” (groups of GW's line, GW's numbers), and the Purgation Squad's “Justicar” for GW's “1 Purgator Justicar” (a name that ends exactly one line's model: a new last fallback of lineOfShown; the line of one model takes New Recruit's name). Declared in deviations-catalog. Unit and weapon names: every unit and weapon name the export prints is GW's (Purifying Flame without New Recruit's “(Champion of the Order of Purifiers)”, as Twin Killsaw). Ability names follow GW: Castellan Crowe's “Foresight” (New Recruit: “Foesight”). The Brother-Captain datasheet keeps Wahapedia's heading “Brother-captain” (no export shows it; the import finds a datasheet by its name case aside, GW's “Brother-Captain” too).",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|wargear-forms",
+  "where": "verify/waha-loadout.js",
+  "decision": "Four WARGEAR OPTIONS forms read literally: (1) Nemesis Dreadknights' “This model can be equipped with up to two of the following, but cannot take duplicates:” → each alternative an addition, at most one each, two in all (pool); (2) Paladin and Purifier Squads' “For every 5 models in this unit, up to 2 Paladins can each have their storm bolter replaced with one of the following:” → a swap, 2 for every 5 models, the models by their name (only with “one of the following:”, so the Raptors' two sentences of that shape stay unread, the CSM catalogue byte for byte as before); (3) “1 Terminator can have its storm bolter replaced with 1 Apothecary’s narthecium.” → 1 model of the line; (4) “1 Terminator’s storm bolter can be replaced with one of the following: … 1 storm bolter and 1 Ancient’s banner*” with “* That model’s storm bolter cannot be replaced.” → the starred alternative a swap of its own that keeps the storm bolter (keep), the three others another, both within the sentence's 1 (pool). from-waha.js outputs of the other 13 factions compared byte for byte with HEAD's readers: identical.",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|ancient-banner-oc",
+  "where": "builder.js marksOf (sncOp)",
+  "decision": "Precedent (Vexilla's “This unit has +1 OC.”, Daemonic Icon's Ld 6+, 12 and 21 Dec 2026): the export's OC on the units whose Paladin/Terminator takes the Ancient's Banner (Justicar, Terminator 3; Paladin, Paragon 2; the Grand Master and Chaplain leading them 2) is GW's with “Add 1 to the Objective Control characteristic of models in the bearer’s unit.” (a not-counted stat sentence of the unit's wargear ability, the leader a model of the bearer's unit, Core Rules 19.04): GW's value kept, the ability's line under the profile; builder.js reads that third sentence shape (+N), only where it is the one such ability and GW's value with it is the export's.",
+  "source": {
+   "gw": "Ancient’s Banner: Add 1 to the Objective Control characteristic of models in the bearer’s unit.",
+   "where": "verify/.cache/waha/ds/grey-knights_Paladin-Squad.html, grey-knights_Brotherhood-Terminator-Squad.html"
+  },
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|storm-bolter-bs",
+  "where": "verify/sources/nr-values.json (Brotherhood Librarian, Brotherhood Chaplain)",
+  "decision": "Precedent (Lord Invocatus's Bolt pistol BS, a friend's export): the export's Storm bolter BS 3+ on the Librarian and the Chaplain is New Recruit's; GW's datasheets (Wahapedia) print 2+ and the pack changes only S and AP. GW's 2+ kept, New Recruit's 3+ recorded with the export as evidence: an import shows it in the note, no ‡.",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|champion-agree",
+  "where": "verify/import-test.js 7b-friend (Templars of Titan)",
+  "decision": "The two-reader rule: the export's Purifying Flame A (Castellan Crowe 4, the Purifiers 2; GW's 3 and 1) is Champion of the Order of Purifiers (“While this model is leading a unit, add 1 to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit.”), read by reader 1 as a box (a +1, leading, scope Purifying Flame) that counts only once reader 2 agrees (AGREE). Until verify/reader2 and agree are run (by the owner), the import is refused at that value alone, said so; import-test holds that refusal while the box is unconfirmed and the full build once it is confirmed, and builds the list with the box confirmed in a copy of data.js (it builds: 2000 pts).",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|friend-legality",
+  "where": "verify/sources/import-friend/templars-of-titan.json",
+  "decision": "Legal under GW's rules: Strike Force 2000 pts at GW's points (Wahapedia's costs: Crowe 105 + 10 Purifiers 290; Chaplain 60 + The Sixty-sixth Seal 25 + 8 Paladins 370 with 2 psycannons 10; Grand Master 100 + Psychic Celerity 15 + 8 Paladins 370; Librarian 85 + Pyresoul 20; 5 Brotherhood Terminators 185; 2 × 5 Strike Squad 125; 5 Purgation Squad 115 = 2000, the export's total); Argent Assault (1 DP) and Banishers (2 DP), 3 DP; Force Disposition Priority Assets (Argent Assault's); the Grand Master (TERMINATOR, Psychic Celerity's “TERMINATOR model only”) the Warlord; leaders as their LEADER sections allow; every unit's wargear within GW's WARGEAR OPTIONS (8 Paladins: 2 heavy weapons, a banner, a narthecium; 5 Terminators: 1 heavy weapon, a banner, a narthecium; 4 incinerators among 10 Purifiers; 4 among the Purgators). Before: refused, “faction Grey Knights is not in the app yet”. After: refused at the Purifying Flame A alone until reader 2 agrees (gk-1221|champion-agree), then built.",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|texts",
+  "where": "verify/texts.js; verify/deviations-texts.json; verify/deviations-keywords.json",
+  "decision": "verify/texts.js reads a value's “Change 9\" to 8\".” on an enhancement as it does on a stratagem (Sigil of Exigence: 8\" there, 9\" not). Declared: Gate of Infinity's table layout and the pack's “…, Last Paragraph” update (compared by hand); the Thunderhawk's name keyword THUNDERHAWK GUNSHIP (the name less “Grey Knights”, as the pack prints it).",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|effects-domain",
+  "where": "effects.js FX s (dom)",
+  "decision": "Grimoire of Conjunctions' “add 4 to the Strength characteristic of melee weapons equipped by the bearer” is a +4 S box (reader 1); the effect catalogue's S domain had 1, 2, 3, D3 (evidence G1 failed it). 4 added to the domain: the words' own number, counted as any other +S once agreed.",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "key": "gk-1221|no-built-in-list",
+  "where": "data.js ARMIES",
+  "decision": "No built-in list: the friend's export stays a test-only file (verify/sources/import-friend).",
+  "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
+ },
+ {
+  "where": "verify/from-waha.js",
+  "change": "lineOfShown: a last fallback, a name that ends exactly one line's model (“Justicar” of “Purgator Justicar”). The other 13 catalogues' outputs identical with and without it.",
+  "next": "a change to check (Grey Knights catalogue, 21 Dec 2026)"
+ },
+ {
+  "where": "verify/waha-loadout.js",
+  "change": "Four WARGEAR OPTIONS forms (gk-1221|wargear-forms); the other catalogues' rows identical.",
+  "next": "a change to check (Grey Knights catalogue, 21 Dec 2026)"
+ },
+ {
+  "where": "verify/catalog-write.js",
+  "change": "A faction written by hand with no detachment of its own: the first detachments written without a leading comma, and removed with the comma after them on a rewrite.",
+  "next": "a change to check (Grey Knights catalogue, 21 Dec 2026)"
+ },
+ {
+  "where": "verify/texts.js",
+  "change": "An enhancement's “Change X to Y.” Rules Update checked as a value (checkChangeValue), as a stratagem's.",
+  "next": "a change to check (Grey Knights catalogue, 21 Dec 2026)"
+ },
+ {
+  "where": "builder.js",
+  "change": "marksOf sncOp: “Add N to the <Leadership|Objective Control> characteristic of models in the bearer's unit.” (+N).",
+  "next": "a change to check (Grey Knights catalogue, 21 Dec 2026)"
+ },
+ {
+  "where": "effects.js",
+  "change": "FX s dom gains 4.",
+  "next": "a change to check (Grey Knights catalogue, 21 Dec 2026)"
+ },
+ {
+  "where": "verify/import-test.js",
+  "change": "Section 7: IN_APP has Grey Knights; 7b-friend: Templars of Titan's new expectation (refused at the Purifying Flame A while the box is unconfirmed, built once agreed, built with it confirmed in a copy), and a negative (three heavy weapons among 8 Paladins).",
+  "next": "a change to check (Grey Knights catalogue, 21 Dec 2026)"
+ },
+ {
+  "where": "verify/sources (factions.json, waha-datasheets.txt, catalog/grey-knights.json, hand/catalog-grey-knights.json, restrictions.json, nr-values.json), verify/deviations-*.json, docs/catalog.md",
+  "change": "The catalogue, its sources and declarations.",
+  "next": "a change to check (Grey Knights catalogue, 21 Dec 2026)"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/castellan-crowe · Champion of the Order of Purifiers",
+  "judgement": {
+   "sumAtk": "While leading: Purifying Flame weapons of models in that unit +1 A"
+  },
+  "source": {
+   "ability": "Champion of the Order of Purifiers",
+   "text": "While this model is leading a unit, add 1 to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit."
+  },
+  "key": "46305c1c7fa42e72"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/castellan-crowe · Foresight",
+  "judgement": {
+   "sumAtk": "This model’s attacks vs CHARACTER units: re-roll the Hit roll"
+  },
+  "source": {
+   "ability": "Foresight",
+   "text": "Each time this model makes an attack that targets a **CHARACTER** unit, you can re-roll the **Hit roll**."
+  },
+  "key": "d707a80ac8834aa7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · grey-knights/grand-master-voldus · Sanctuary",
+  "judgement": {
+   "sumDef": "Stealth; melee attacks against this unit get −1 to Hit rolls"
+  },
+  "source": {
+   "ability": "Sanctuary",
+   "text": "- This unit has **Stealth**.\n- Melee attacks that target this unit have -1 to **hit rolls**."
+  },
+  "key": "ea147e85dbc3b23e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/brother-captain · Hammerhand",
+  "judgement": {
+   "sumAtk": "While leading: melee weapons gain [LETHAL HITS]"
+  },
+  "source": {
+   "ability": "Hammerhand",
+   "text": "While this model is leading a unit, melee weapons equipped by models in that unit have the **[LETHAL HITS]** ability."
+  },
+  "key": "cdcac9b7d0d62ba3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/brother-captain · Eye of Judgement",
+  "judgement": {
+   "sumAtk": "This model’s attacks: re-roll the Wound roll"
+  },
+  "source": {
+   "ability": "Eye of Judgement",
+   "text": "Each time this model makes an attack, you can re-roll the **Wound roll**."
+  },
+  "key": "7f6323a2cfc783d9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/brotherhood-champion · Inspiring Exemplar",
+  "judgement": {
+   "sumAtk": "Each time this model destroys an enemy CHARACTER model in the Fight phase: gain 1CP, and its Nemesis force weapon has +1 A for the rest of the battle"
+  },
+  "source": {
+   "ability": "Inspiring Exemplar",
+   "text": "Each time this model destroys an enemy **CHARACTER** model in the Fight phase, you gain 1CP and until the end of the battle, add 1 to the Attacks characteristic of its Nemesis force weapon."
+  },
+  "key": "e12aa4492fe4acfb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · grey-knights/brotherhood-chaplain · Litanies of Sanctity",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of any phase: one Battle-shocked friendly GREY KNIGHTS unit within 12\" of this model is no longer Battle-shocked"
+  },
+  "source": {
+   "ability": "Litanies of Sanctity",
+   "text": "Once per battle, at the start of any phase, you can select one friendly **GREY KNIGHTS** unit that is **Battle-shocked** and within 12\" of this model. That unit is no longer Battle-shocked."
+  },
+  "key": "413be16be09325a1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · grey-knights/brotherhood-techmarine · Techmarine",
+  "judgement": {
+   "sumDef": "Within 3\" of one or more friendly GREY KNIGHTS VEHICLE units: Lone Operative"
+  },
+  "source": {
+   "ability": "Techmarine",
+   "text": "While this model is within 3\" of one or more friendly **GREY KNIGHTS VEHICLE** units, this model has the **Lone Operative** ability."
+  },
+  "key": "93eaf96a99db23b9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/brotherhood-techmarine · Blessing of the Omnissiah",
+  "judgement": {
+   "sumAtk": "In your Command phase, one friendly GREY KNIGHTS VEHICLE model within 3\" of the Techmarine regains up to D3 lost wounds and has +1 to Hit rolls until the start of your next Command phase (each model once per turn)"
+  },
+  "source": {
+   "ability": "Blessing of the Omnissiah",
+   "text": "In your Command phase, you can select one friendly **GREY KNIGHTS VEHICLE** model within 3\" of this model. That model regains up to D3 lost wounds and, until the start of your next Command phase, each time that **VEHICLE** model makes an attack, add 1 to the **Hit roll**. Each model can only be selected for this ability once per turn."
+  },
+  "key": "f150460293c08b6d"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/grand-master · Might of Titan",
+  "judgement": {
+   "sumAtk": "Once per battle, at the start of the Fight phase, if used: this model’s melee weapons +3 A and +3 S"
+  },
+  "source": {
+   "ability": "Might of Titan",
+   "text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, add 3 to the Attacks and Strength characteristics of melee weapons equipped by this model."
+  },
+  "key": "aad50954b1a9481a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumOv",
+  "where": "catalog · grey-knights/grand-master · Might of Titan",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of the Fight phase, if used: this model’s melee weapons +3 A and +3 S"
+  },
+  "source": {
+   "ability": "Might of Titan",
+   "text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, add 3 to the Attacks and Strength characteristics of melee weapons equipped by this model."
+  },
+  "key": "8f454a1a3d5423a8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/grand-master-in-nemesis-dreadknight · Surge of Wrath",
+  "judgement": {
+   "sumAtk": "Melee vs MONSTER/VEHICLE units: re-roll the Hit roll, the Wound roll and the Damage roll"
+  },
+  "source": {
+   "ability": "Surge of Wrath",
+   "text": "Each time this model makes a melee attack that targets a **MONSTER** or **VEHICLE** unit, you can re-roll the **Hit roll**, you can re-roll the **Wound roll** and you can re-roll the Damage roll."
+  },
+  "key": "39ac64ebcdfb97cb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/venerable-dreadnought · Guidance of the Ancients",
+  "judgement": {
+   "sumAtk": "In your Shooting phase, after the Venerable Dreadnought has shot: one enemy unit it hit; GREY KNIGHTS models from your army get +1 to Hit rolls vs that unit"
+  },
+  "source": {
+   "ability": "Guidance of the Ancients",
+   "text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a **GREY KNIGHTS** model from your army makes an attack that targets that unit, add 1 to the **Hit roll**."
+  },
+  "key": "8981f8d3e8701815"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/brotherhood-terminator-squad · Force Edge",
+  "judgement": {
+   "sumAtk": "Melee vs units (not MONSTERS/VEHICLES): +1 AP"
+  },
+  "source": {
+   "ability": "Force Edge",
+   "text": "Each time a model in this unit makes a melee attack that targets a unit (excluding **MONSTERS** and **VEHICLES**), improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "840fd821a7a3933a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumSt",
+  "where": "catalog · grey-knights/paladin-squad · Ancient’s Banner",
+  "judgement": {
+   "sumSt": "Models in the bearer’s unit: +1 OC"
+  },
+  "source": {
+   "ability": "Ancient’s Banner",
+   "text": "Add 1 to the Objective Control characteristic of models in the bearer’s unit."
+  },
+  "key": "fc718ab2743f6f4f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/razorback · Fire Focus",
+  "judgement": {
+   "sumAtk": "In your Shooting phase, after the Razorback has shot: one enemy unit it hit; friendly models that disembarked from this TRANSPORT this turn get +1 AP vs that unit this turn (each enemy unit once per turn)"
+  },
+  "source": {
+   "ability": "Fire Focus",
+   "text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly model that disembarked from this **TRANSPORT** this turn makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn."
+  },
+  "key": "dbc11aada15c5e56"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · grey-knights/rhino · Truesilver Aegis",
+  "judgement": {
+   "sumDef": "Friendly GREY KNIGHTS units wholly within 6\" of the Rhino: Feel No Pain 6+ vs mortal wounds"
+  },
+  "source": {
+   "ability": "Truesilver Aegis",
+   "text": "While a friendly **GREY KNIGHTS** unit is wholly within 6\" of this unit, models in that unit have the **Feel No Pain 6+** ability against **mortal wounds**."
+  },
+  "key": "a98fac367699b3ef"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/paladin-squad · Attuned Onslaught",
+  "judgement": {
+   "sumAtk": "Each time this unit makes a Charge move: melee weapons of its PALADIN SQUAD models +1 D until the end of the turn"
+  },
+  "source": {
+   "ability": "Attuned Onslaught",
+   "text": "Each time this unit makes a **Charge move**, until the end of the turn, add 1 to the Damage characteristic of melee weapons equipped by **PALADIN SQUAD** models in this unit."
+  },
+  "key": "d554cd365da4d3d9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumFoe",
+  "where": "catalog · grey-knights/purgation-squad · Righteous Persecution",
+  "judgement": {
+   "sumFoe": "In your Shooting phase, after this unit has shot: one enemy unit it hit (not MONSTERS/VEHICLES) is pinned until the start of your next turn: −2 Move and −2 to Charge rolls"
+  },
+  "source": {
+   "ability": "Righteous Persecution",
+   "text": "In your Shooting phase, after this unit has shot, select one enemy unit (excluding **MONSTERS** and **VEHICLES**) hit by one or more of those attacks: until the start of your next turn, that enemy unit is pinned. While a unit is pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from **Charge rolls** made for it."
+  },
+  "key": "eb095ddde76e3857"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/purifier-squad · Sanctity of Purpose",
+  "judgement": {
+   "sumAtk": "Re-roll Wound rolls of 1; vs a target within range of an objective marker, re-roll the Wound roll instead"
+  },
+  "source": {
+   "ability": "Sanctity of Purpose",
+   "text": "Each time a model in this unit makes an attack, re-roll a **Wound roll** of 1. If the target is within range of an objective marker, you can re-roll the Wound roll instead."
+  },
+  "key": "cdaa14219fbb5fb4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/stormhawk-interceptor · Interceptor",
+  "judgement": {
+   "sumAtk": "Ranged vs units that can FLY: +1 to Hit rolls"
+  },
+  "source": {
+   "ability": "Interceptor",
+   "text": "Each time this model makes a ranged attack that targets a unit that can **FLY**, add 1 to the **Hit roll**."
+  },
+  "key": "d474c253c71aadeb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumAtk",
+  "where": "catalog · grey-knights/stormtalon-gunship · Strafing Run",
+  "judgement": {
+   "sumAtk": "Ranged vs units that cannot FLY: +1 to Hit rolls"
+  },
+  "source": {
+   "ability": "Strafing Run",
+   "text": "Each time this model makes a ranged attack that targets a unit that cannot **FLY**, add 1 to the **Hit roll**."
+  },
+  "key": "28d317c729eb11f6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "ability-sumDef",
+  "where": "catalog · grey-knights/stormraven-gunship · Armoured Resilience",
+  "judgement": {
+   "sumDef": "−1 Damage to attacks allocated to this model"
+  },
+  "source": {
+   "ability": "Armoured Resilience",
+   "text": "Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack."
+  },
+  "key": "ebd6ee3749246c80"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Brotherhood Strike · Truesilver Channelling",
+  "judgement": {
+   "gist": "GREY KNIGHTS INFANTRY: Psychic weapons gain [DEVASTATING WOUNDS]"
+  },
+  "source": {
+   "stratagem": "Truesilver Channelling",
+   "text": "WHEN: Fight phase.\nTARGET: One **GREY KNIGHTS INFANTRY** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, Psychic weapons equipped by models in your unit have the **[DEVASTATING WOUNDS]** ability."
+  },
+  "key": "4fd1c6f88de777ac"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Brotherhood Strike · Combat Manifestation",
+  "judgement": {
+   "gist": "a GREY KNIGHTS unit arriving by Deep Strike is set up anywhere more than 6\" horizontally from all enemy units, but cannot declare a charge this turn"
+  },
+  "source": {
+   "stratagem": "Combat Manifestation",
+   "text": "WHEN: Your Movement phase.\nTARGET: One **GREY KNIGHTS** unit from your army that is arriving using the **Deep Strike** ability this phase.\nEFFECT: Set your unit up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units, but until the end of the turn, it is not eligible to declare a charge."
+  },
+  "key": "f898dec570645df1"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Brotherhood Strike · Purgation Pattern",
+  "judgement": {
+   "gist": "a GREY KNIGHTS unit set up by Deep Strike this turn: weapons gain [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "stratagem": "Purgation Pattern",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **GREY KNIGHTS** unit from your army that was set up using the **Deep Strike** ability this turn and has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, weapons equipped by models in your unit have the **[SUSTAINED HITS 1]** ability."
+  },
+  "key": "e2e858db6170553e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Brotherhood Strike · Duty Unending",
+  "judgement": {
+   "gist": "after an enemy unit Falls Back from GREY KNIGHTS units: one of them not within Engagement Range of enemy units, if it has Deep Strike, can be placed into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Duty Unending",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit within **Engagement Range** of one or more **GREY KNIGHTS** units from your army Falls Back.\nTARGET: One of those **GREY KNIGHTS** units that is not within Engagement Range of one or more enemy units.\nEFFECT: If your unit has the **Deep Strike** ability, it can be placed into **Strategic Reserves**."
+  },
+  "key": "e0847f44dde7ccb7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Brotherhood Strike · Shining Veil",
+  "judgement": {
+   "gist": "GREY KNIGHTS, when targeted: Stealth"
+  },
+  "source": {
+   "stratagem": "Shining Veil",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **GREY KNIGHTS** unit that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, your unit has the **Stealth** ability."
+  },
+  "key": "e58855b99af2c2ef"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Brotherhood Strike · Expeditious Exit",
+  "judgement": {
+   "gist": "a GREY KNIGHTS PSYKER INFANTRY unit whose every model has Deep Strike is removed from the battlefield and placed into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Expeditious Exit",
+   "text": "WHEN: End of your opponent’s Fight phase.\nTARGET: One **GREY KNIGHTS PSYKER INFANTRY** unit from your army.\nEFFECT: If every model in your unit has the **Deep Strike** ability, remove your unit from the battlefield and place it into **Strategic Reserves**.\n**Designer’s Note:** This Stratagem allows you to remove a unit in addition to those removed using the Gate of Infinity rule, and it allows you to remove a unit within **Engagement Range** of one or more enemy units."
+  },
+  "key": "ce32a58760ab4588"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Hallowed Conclave · Giants of the Battlefield",
+  "judgement": {
+   "gist": "GREY KNIGHTS TERMINATOR: melee weapons +1 A"
+  },
+  "source": {
+   "stratagem": "Giants of the Battlefield",
+   "text": "WHEN: Fight phase.\nTARGET: One **GREY KNIGHTS TERMINATOR** unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in your unit."
+  },
+  "key": "9545454c8f4f9a3f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Hallowed Conclave · Unending Fidelity",
+  "judgement": {
+   "gist": "GREY KNIGHTS INFANTRY, when targeted: a destroyed model that has not shot or fought this phase shoots or fights on a 4+, then is removed"
+  },
+  "source": {
+   "stratagem": "Unending Fidelity",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **GREY KNIGHTS INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not shot or fought this phase, roll one D6. On a 4+, do not remove the destroyed model from play; it can shoot or fight after the attacking unit has finished making its attacks, and is then removed from play."
+  },
+  "key": "083d60dbc4023a70"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Hallowed Conclave · Point-Blank Purgation",
+  "judgement": {
+   "gist": "GREY KNIGHTS INFANTRY: storm bolter weapons gain [PISTOL] and [TWIN-LINKED]"
+  },
+  "source": {
+   "stratagem": "Point-Blank Purgation",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **GREY KNIGHTS INFANTRY** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, storm bolter weapons equipped by models in your unit have the **[PISTOL]** and **[TWIN-LINKED]** abilities."
+  },
+  "key": "85aee704f2c118e3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Hallowed Conclave · Grind Them Underfoot",
+  "judgement": {
+   "gist": "after a GREY KNIGHTS TERMINATOR unit ends a Charge move: one enemy unit in Engagement Range; one D6 per model of this unit in Engagement Range of it, 1 mortal wound per 4+ (max 6)"
+  },
+  "source": {
+   "stratagem": "Grind Them Underfoot",
+   "text": "WHEN: Your Charge phase, just after a **GREY KNIGHTS TERMINATOR** unit from your army ends a **Charge move**.\nTARGET: That **GREY KNIGHTS** unit.\nEFFECT: Select one enemy unit within **Engagement Range** of your unit, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 **mortal wound** (to a maximum of 6 mortal wounds)."
+  },
+  "key": "d600207cebc8de54"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Hallowed Conclave · Precognitive Strategies",
+  "judgement": {
+   "gist": "an enemy unit ends a Normal, Advance or Fall Back move: a GREY KNIGHTS INFANTRY unit within 8\" of it, not within Engagement Range of enemy units, makes a Normal move of up to D6\""
+  },
+  "source": {
+   "stratagem": "Precognitive Strategies",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.\nTARGET: One **GREY KNIGHTS INFANTRY** unit from your army that is within 8\" of that enemy unit and not within **Engagement Range** of one or more enemy units.\nEFFECT: Your unit can make a **Normal move** of up to D6\"."
+  },
+  "key": "e2047c785c4304c5"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Hallowed Conclave · Shining Resolve",
+  "judgement": {
+   "gist": "GREY KNIGHTS INFANTRY, when targeted: attacks with S greater than this unit’s T get −1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Shining Resolve",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **GREY KNIGHTS INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the **Wound roll**."
+  },
+  "key": "9808f585a5f01392"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Hallowed Conclave · Sanctic Reaper",
+  "judgement": {
+   "sumAtk": "The bearer’s melee weapons: +3 A"
+  },
+  "source": {
+   "enhancement": "Sanctic Reaper",
+   "text": "**GREY KNIGHTS TERMINATOR** model only. Add 3 to the Attacks characteristic of the bearer’s melee weapons."
+  },
+  "key": "9a7a8821beabd139"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Grey Knights · Banishers rule · Channelled Force",
+  "judgement": {
+   "sumAtk": "When a GREY KNIGHTS unit is selected to fight, if it passes a Leadership test: pick one: [PSYCHIC] melee weapons gain [SUSTAINED HITS 1] or [LETHAL HITS]"
+  },
+  "source": {
+   "rule": "Channelled Force",
+   "text": "Each time a **GREY KNIGHTS** unit from your army is selected to fight, that unit can take a **Leadership test**. If that test is passed, select one of the following rules. Until the end of the phase, that unit has that rule.\n- Melee weapons equipped by models in this unit with the **[psychic]** ability also have the **[sustained hits 1]** ability.\n- Melee weapons equipped by models in this unit with the **[psychic]** ability also have the **[LETHAL HITS]** ability."
+  },
+  "key": "6b43958f844711c4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Banishers · Hexwrought Reprisal",
+  "judgement": {
+   "gist": "a GREY KNIGHTS PSYKER unit on the battlefield that suffered mortal wounds this phase: one enemy unit that inflicted them; roll one die per mortal wound suffered, one mortal wound per 2+ (max 6; Psychic Attacks)"
+  },
+  "source": {
+   "stratagem": "Hexwrought Reprisal",
+   "text": "WHEN: End of any phase.\nTARGET: One **GREY KNIGHTS PSYKER** unit from your army that is on the battlefield and suffered one or more **mortal wounds** this phase.\nEFFECT: Select one enemy unit which inflicted one or more mortal wounds on your unit this phase, then roll a number of dice equal to the number of mortal wounds your unit suffered this phase: for each 2+, that enemy unit suffers one mortal wound (to a maximum of 6 mortal wounds). These mortal wounds are **Psychic Attacks**."
+  },
+  "key": "b4ffa6110bda251f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Banishers · Warding Chant",
+  "judgement": {
+   "gist": "GREY KNIGHTS PSYKER, when targeted: Feel No Pain 5+ vs attacks with an unmodified Damage of 1"
+  },
+  "source": {
+   "stratagem": "Warding Chant",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **GREY KNIGHTS PSYKER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, models in your unit have the **Feel No Pain 5+** ability against attacks with an unmodified Damage characteristic of 1."
+  },
+  "key": "bc784d1d7a41b91a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Banishers · Chaos Bane",
+  "judgement": {
+   "gist": "GREY KNIGHTS PSYKER: ranged weapons gain [ANTI-CHAOS 4+]"
+  },
+  "source": {
+   "stratagem": "Chaos Bane",
+   "text": "WHEN: Your Shooting phase.\nTARGET: One **GREY KNIGHTS PSYKER** unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the **[ANTI-CHAOS 4+]** ability."
+  },
+  "key": "5158a0f6ab9d8849"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Banishers · Celerity",
+  "judgement": {
+   "gist": "GREY KNIGHTS PSYKER INFANTRY: can declare a charge in a turn in which it Advanced"
+  },
+  "source": {
+   "stratagem": "Celerity",
+   "text": "WHEN: Your Charge phase.\nTARGET: One **GREY KNIGHTS PSYKER INFANTRY** unit from your army.\nEFFECT: Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced."
+  },
+  "key": "69b363f7f8626a31"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Banishers · Circle of Sanctuary",
+  "judgement": {
+   "gist": "one GREY KNIGHTS CHARACTER model: enemy units cannot be set up as Reinforcements within 12\" horizontally of it"
+  },
+  "source": {
+   "stratagem": "Circle of Sanctuary",
+   "text": "WHEN: Start of your opponent’s Movement phase.\nTARGET: One **GREY KNIGHTS CHARACTER** model from your army.\nEFFECT: Until the end of the phase, enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12\" horizontally of your model."
+  },
+  "key": "9cc82cd10bdf5be2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Banishers · Shadow of Anarch",
+  "judgement": {
+   "gist": "an enemy unit ends a Normal, Advance or Fall Back move: a GREY KNIGHTS PSYKER unit within 8\" of it, not within Engagement Range of enemy units, makes a Normal move of up to 6\", or, if it has Deep Strike, is placed into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Shadow of Anarch",
+   "text": "WHEN: Your opponent’s Movement phase, just after an enemy unit ends a **Normal**, **Advance** or **Fall Back move**.\nTARGET: One **GREY KNIGHTS PSYKER** unit from your army that is within 8\" of that enemy unit and is not within **Engagement Range** of one or more enemy units.\nEFFECT: Your unit can make a **Normal move** of up to 6\" or, if it has the **Deep Strike** ability, it can be placed into **Strategic Reserves**."
+  },
+  "key": "3f4ec35fe9b1b98f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Banishers · Sigil of the Hunt",
+  "judgement": {
+   "sumAtk": "In your Shooting phase: models in the bearer’s unit re-roll Hit rolls of 1"
+  },
+  "source": {
+   "enhancement": "Sigil of the Hunt",
+   "text": "**GREY KNIGHTS** model only. In your Shooting phase, each time a model in the bearer’s unit makes an attack, re-roll a **Hit roll** of 1."
+  },
+  "key": "204b2e4e195e509f"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Banishers · The Sixty-sixth Seal",
+  "judgement": {
+   "sumAtk": "In your Shooting phase: attacks by models in the bearer’s unit +1 AP"
+  },
+  "source": {
+   "enhancement": "The Sixty-sixth Seal",
+   "text": "**GREY KNIGHTS** model only. In your Shooting phase, each time a model in the bearer’s unit makes an attack, improve the Armour Penetration characteristic of that attack by 1."
+  },
+  "key": "0fd81d7576f6dd57"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Grey Knights · Sanctic Spearhead rule · Mailed Fist",
+  "judgement": {
+   "sumAtk": "When a GREY KNIGHTS VEHICLE unit Advances: ranged weapons gain [ASSAULT] until the end of the turn"
+  },
+  "source": {
+   "rule": "Mailed Fist",
+   "text": "Each time a **GREY KNIGHTS VEHICLE** unit from your army Advances, do not make an **Advance roll** for it; until the end of the phase, add 6\" to the Move characteristic of models in that unit, and until the end of the turn, ranged weapons equipped by models in that unit have the **[ASSAULT]** ability."
+  },
+  "key": "2d23c9f5d3e268d2"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumSt",
+  "where": "Grey Knights · Sanctic Spearhead rule · Mailed Fist",
+  "judgement": {
+   "sumSt": "When a GREY KNIGHTS VEHICLE unit Advances: no Advance roll, +6\" Move instead"
+  },
+  "source": {
+   "rule": "Mailed Fist",
+   "text": "Each time a **GREY KNIGHTS VEHICLE** unit from your army Advances, do not make an **Advance roll** for it; until the end of the phase, add 6\" to the Move characteristic of models in that unit, and until the end of the turn, ranged weapons equipped by models in that unit have the **[ASSAULT]** ability."
+  },
+  "key": "323ff38c03ad572a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Sanctic Spearhead · Truesilver Will",
+  "judgement": {
+   "gist": "a GREY KNIGHTS PSYKER VEHICLE unit that just suffered a mortal wound: Feel No Pain 4+ vs mortal wounds"
+  },
+  "source": {
+   "stratagem": "Truesilver Will",
+   "text": "WHEN: Any phase, just after a **GREY KNIGHTS PSYKER VEHICLE** unit from your army suffers a **mortal wound**.\nTARGET: That **GREY KNIGHTS PSYKER VEHICLE** unit.\nEFFECT: Until the end of the phase, models in your unit have the **Feel No Pain 4+** ability against mortal wounds."
+  },
+  "key": "b468ce508d81f580"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Sanctic Spearhead · Abominus-Class Targets",
+  "judgement": {
+   "gist": "GREY KNIGHTS attacks vs MONSTER/VEHICLE units: +1 to Wound rolls"
+  },
+  "source": {
+   "stratagem": "Abominus-Class Targets",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **GREY KNIGHTS** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the **Wound roll**."
+  },
+  "key": "ef76ce397afbf8db"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Sanctic Spearhead · Armoured Aegis",
+  "judgement": {
+   "gist": "one model of a GREY KNIGHTS PSYKER VEHICLE unit regains up to 3 lost wounds"
+  },
+  "source": {
+   "stratagem": "Armoured Aegis",
+   "text": "WHEN: Your Command phase.\nTARGET: One **GREY KNIGHTS PSYKER VEHICLE** unit from your army.\nEFFECT: One model in your unit regains up to 3 lost wounds."
+  },
+  "key": "4497d93faf5b1b07"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Sanctic Spearhead · Redoubled Assault",
+  "judgement": {
+   "gist": "a GREY KNIGHTS VEHICLE unit that just Fell Back can shoot and declare a charge this turn"
+  },
+  "source": {
+   "stratagem": "Redoubled Assault",
+   "text": "WHEN: Your Movement phase, just after a **GREY KNIGHTS VEHICLE** unit from your army Falls Back.\nTARGET: That **GREY KNIGHTS VEHICLE** unit.\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
+  },
+  "key": "c85ef75b66835647"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Sanctic Spearhead · Force Wave",
+  "judgement": {
+   "gist": "GREY KNIGHTS VEHICLE: Normal, Advance and Charge moves can pass horizontally through terrain features"
+  },
+  "source": {
+   "stratagem": "Force Wave",
+   "text": "WHEN: Your Movement phase or your Charge phase.\nTARGET: One **GREY KNIGHTS VEHICLE** unit from your army that has not been selected to move or charge this phase.\nEFFECT: Until the end of the phase, each time your unit makes a **Normal**, **Advance** or **Charge move**, it can move horizontally through **terrain features**."
+  },
+  "key": "6f0e08db7824fbc6"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Sanctic Spearhead · Argent Wrath",
+  "judgement": {
+   "gist": "after a GREY KNIGHTS VEHICLE unit ends a Charge move: each enemy unit within 3\" of it takes a Battle-shock test, subtracting 1"
+  },
+  "source": {
+   "stratagem": "Argent Wrath",
+   "text": "WHEN: Your Charge phase, just after a **GREY KNIGHTS VEHICLE** unit from your army ends a **Charge move**.\nTARGET: That **GREY KNIGHTS VEHICLE** unit.\nEFFECT: Each enemy unit within 3\" of your unit must take a **Battle-shock test**, subtracting 1 from that test."
+  },
+  "key": "06815b2f79598612"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Sanctic Spearhead · Sigil of Exigence",
+  "judgement": {
+   "sumOv": "Once per battle, in your opponent’s Shooting phase, when the bearer’s unit is selected as the target of a ranged attack: remove it and set it up again more than 8\" horizontally from all enemy units; if it is no longer an eligible target, your opponent can select new targets"
+  },
+  "source": {
+   "enhancement": "Sigil of Exigence",
+   "text": "**GREY KNIGHTS** model only. Once per battle, in your opponent’s Shooting phase, when the bearer’s unit is selected as the target of a ranged attack, you can remove the bearer’s unit from the battlefield and then set it back up again anywhere on the battlefield that is more than 8\" horizontally away from all enemy units. If the bearer’s unit is no longer an eligible target, your opponent can then select new targets for any attacks that had targeted the bearer’s unit."
+  },
+  "key": "89be14e5841cd652"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Sanctic Spearhead · Spiritus Machina",
+  "judgement": {
+   "sumAtk": "In your Shooting phase, if the bearer’s unit disembarked from a TRANSPORT this turn: re-roll the Wound roll for attacks by models in the bearer’s unit"
+  },
+  "source": {
+   "enhancement": "Spiritus Machina",
+   "text": "**GREY KNIGHTS INFANTRY** model only. In your Shooting phase, each time the bearer’s unit is selected to shoot, if the bearer’s unit disembarked from a **TRANSPORT** this turn, until the end of the phase, each time a model in the bearer’s unit makes an attack, you can re-roll the **Wound roll**."
+  },
+  "key": "5685c876bbe74735"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Augurium Task Force · Aggressive Anticipation",
+  "judgement": {
+   "gist": "GREY KNIGHTS PSYKER: re-roll Hit rolls"
+  },
+  "source": {
+   "stratagem": "Aggressive Anticipation",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **GREY KNIGHTS PSYKER** unit from your army that has not been **selected to shoot** or fight this phase.\nEFFECT: Your unit’s attacks can re-roll **hit rolls**."
+  },
+  "key": "2d7e36fcb2899395"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Augurium Task Force · Appointed Hour",
+  "judgement": {
+   "gist": "GREY KNIGHTS PSYKER: Critical Hits on 5+"
+  },
+  "source": {
+   "stratagem": "Appointed Hour",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **GREY KNIGHTS PSYKER** unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, an unmodified **Hit roll** of 5+ scores a Critical Hit."
+  },
+  "key": "862da064ef2f7673"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Augurium Task Force · Forewarned Evasion",
+  "judgement": {
+   "gist": "GREY KNIGHTS WALKER, when targeted: −1 to Hit rolls for attacks on this unit"
+  },
+  "source": {
+   "stratagem": "Forewarned Evasion",
+   "text": "WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **GREY KNIGHTS WALKER** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the **Hit roll**."
+  },
+  "key": "7351619ddbdb8cc9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Augurium Task Force · Necessary End",
+  "judgement": {
+   "gist": "GREY KNIGHTS INFANTRY, when targeted: a destroyed model that has not fought this phase fights if one D6 is greater than the battle round number, then is removed"
+  },
+  "source": {
+   "stratagem": "Necessary End",
+   "text": "WHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One **GREY KNIGHTS INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6. If the result is greater than the current battle round number, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
+  },
+  "key": "a28996553817135b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Augurium Task Force · Redirected Strike",
+  "judgement": {
+   "gist": "a GREY KNIGHTS PSYKER unit not within Engagement Range of enemy units, if it has Deep Strike, can be placed into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Redirected Strike",
+   "text": "WHEN: End of your Command phase.\nTARGET: One **GREY KNIGHTS PSYKER** unit from your army that is not within **Engagement Range** of one or more enemy units.\nEFFECT: If your unit has the **Deep Strike** ability, it can be placed into **Strategic Reserves**.\n**Designer’s Note:** This Stratagem lets players utilise abilities that retain control of objective markers and react to their missions and objectives with this unit."
+  },
+  "key": "53690ad80bd8b3ef"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Augurium Task Force · Mirage of Echoes",
+  "judgement": {
+   "gist": "after an enemy unit is set up as Reinforcements: a GREY KNIGHTS PSYKER unit within 12\" of it, not within Engagement Range of enemy units, if it has Deep Strike, can be placed into Strategic Reserves"
+  },
+  "source": {
+   "stratagem": "Mirage of Echoes",
+   "text": "WHEN: The Reinforcements step of your opponent’s Movement phase, just after an enemy unit is set up.\nTARGET: One **GREY KNIGHTS PSYKER** unit from your army that is within 12\" of that enemy unit and is not within **Engagement Range** of one or more enemy units.\nEFFECT: If your unit has the **Deep Strike** ability, it can be placed into **Strategic Reserves**."
+  },
+  "key": "62f4583daf2f2d80"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Augurium Task Force · Grimoire of Conjunctions",
+  "judgement": {
+   "sumAtk": "Once per battle, at the start of the Fight phase, if used: the bearer’s melee weapons +4 S"
+  },
+  "source": {
+   "enhancement": "Grimoire of Conjunctions",
+   "text": "**GREY KNIGHTS** model only. Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, add 4 to the Strength characteristic of melee weapons equipped by the bearer."
+  },
+  "key": "af453735896b606e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Augurium Task Force · Grimoire of Conjunctions",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of the Fight phase, if used: the bearer’s melee weapons +4 S"
+  },
+  "source": {
+   "enhancement": "Grimoire of Conjunctions",
+   "text": "**GREY KNIGHTS** model only. Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, add 4 to the Strength characteristic of melee weapons equipped by the bearer."
+  },
+  "key": "f176b8bf036606a0"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Augurium Task Force · Shield of Prophecy",
+  "judgement": {
+   "sumDef": "Once per battle, at the start of the battle round, if used: models in the bearer’s unit +2 T until the end of the battle round"
+  },
+  "source": {
+   "enhancement": "Shield of Prophecy",
+   "text": "**GREY KNIGHTS** model only. Once per battle, at the start of the battle round, the bearer can use this Enhancement. If it does, until the end of the battle round, add 2 to the Toughness characteristic of models in the bearer’s unit."
+  },
+  "key": "9246e3d95a7f521a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Augurium Task Force · Shield of Prophecy",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of the battle round, if used: models in the bearer’s unit +2 T until the end of the battle round"
+  },
+  "source": {
+   "enhancement": "Shield of Prophecy",
+   "text": "**GREY KNIGHTS** model only. Once per battle, at the start of the battle round, the bearer can use this Enhancement. If it does, until the end of the battle round, add 2 to the Toughness characteristic of models in the bearer’s unit."
+  },
+  "key": "02ea02a1253aa43a"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Grey Knights · Warpbane Task Force rule · Hallowed Ground",
+  "judgement": {
+   "sumAtk": "GREY KNIGHTS units from your army, ranged attacks vs visible targets and melee attacks: re-roll Hit rolls of 1; a PURIFIER SQUAD, or a unit wholly within your army’s Hallowed Ground, re-rolls the Hit roll instead"
+  },
+  "source": {
+   "rule": "Hallowed Ground",
+   "text": "Certain areas of the battlefield are within your army’s Hallowed Ground, as follows:\n- Your deployment zone is always within your army’s Hallowed Ground.\n- The area of the battlefield within 6\" of one or more **PURIFIER SQUAD** units from your army is within your army’s Hallowed Ground.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Hallowed Ground.\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Hallowed Ground.\nEach time a model in a **GREY KNIGHTS** unit from your army makes a ranged attack that targets a **visible** target or makes a melee attack, re-roll a **Hit roll** of 1. If that unit is a **PURIFIER SQUAD** and/or is wholly within your army’s Hallowed Ground, you can re-roll the Hit roll instead."
+  },
+  "key": "71fd4f767c80a9fd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Warpbane Task Force · Sanctified Kill Zone",
+  "judgement": {
+   "gist": "a GREY KNIGHTS unit wholly within your army’s Hallowed Ground: re-roll Wound rolls of 1 (a PURIFIER SQUAD re-rolls the Wound roll instead)"
+  },
+  "source": {
+   "stratagem": "Sanctified Kill Zone",
+   "text": "WHEN: Your Shooting phase or the Fight phase.\nTARGET: One **GREY KNIGHTS** unit from your army that has not been selected to shoot or fight this phase and that is wholly within your army’s Hallowed Ground.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, re-roll a **Wound roll** of 1, or, re-roll the Wound roll instead if your unit is a **PURIFIER SQUAD**."
+  },
+  "key": "23efe22f7e3dad9b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Warpbane Task Force · Flames of Sanctity",
+  "judgement": {
+   "gist": "a PURIFIER SQUAD unit that was eligible to fight: one D6 per enemy unit within 6\" of it, adding 1 if it includes CASTELLAN CROWE; on a 4+, D3 mortal wounds"
+  },
+  "source": {
+   "stratagem": "Flames of Sanctity",
+   "text": "WHEN: End of the Fight phase.\nTARGET: One **PURIFIER SQUAD** unit from your army that was eligible to fight this phase.\nEFFECT: Roll one D6 for each enemy unit within 6\" of your unit, adding 1 to the result if your unit includes **CASTELLAN CROWE**: on a 4+, that enemy unit suffers D3 **mortal wounds**."
+  },
+  "key": "f39e68433de0458b"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Warpbane Task Force · Hallowed Beacon",
+  "judgement": {
+   "gist": "a GREY KNIGHTS INFANTRY unit (not TERMINATOR) arriving by Deep Strike is set up wholly within your army’s Hallowed Ground, more than 6\" horizontally from all enemy units"
+  },
+  "source": {
+   "stratagem": "Hallowed Beacon",
+   "text": "WHEN: Reinforcements step of your Movement phase.\nTARGET: One **GREY KNIGHTS INFANTRY** unit (excluding **TERMINATOR** units) that is arriving using the **Deep Strike** ability this phase.\nEFFECT: Set up your unit wholly within your army’s Hallowed Ground and more than 6\" horizontally away from all enemy units."
+  },
+  "key": "b8fe2f2889802ad9"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Warpbane Task Force · Fires of Covenant",
+  "judgement": {
+   "gist": "GREY KNIGHTS INFANTRY: each enemy unit set up or ending a Normal, Advance or Fall Back move within 6\" of it: one D6, adding 2 if this unit is wholly within your army’s Hallowed Ground; on a 4+, D3 mortal wounds"
+  },
+  "source": {
+   "stratagem": "Fires of Covenant",
+   "text": "WHEN: Start of your opponent’s Movement phase.\nTARGET: One **GREY KNIGHTS INFANTRY** unit from your army.\nEFFECT: Until the end of the phase, each time an enemy unit is set up or ends a **Normal**, **Advance** or **Fall Back move** within 6\" of your unit, roll one D6, adding 2 to the result if your unit is wholly within your army’s Hallowed Ground: on a 4+, that enemy unit suffers D3 **mortal wounds**."
+  },
+  "key": "cf95487ef1ea3986"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Warpbane Task Force · Aegis Eternal",
+  "judgement": {
+   "gist": "GREY KNIGHTS INFANTRY, when targeted: models wholly within your Hallowed Ground have a 4+ invulnerable save"
+  },
+  "source": {
+   "stratagem": "Aegis Eternal",
+   "text": "WHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One **GREY KNIGHTS INFANTRY** unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, models in your unit that are wholly within your Hallowed Ground have a 4+ invulnerable save."
+  },
+  "key": "c5ea34dbd3361698"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Warpbane Task Force · Repelling Sphere",
+  "judgement": {
+   "gist": "GREY KNIGHTS INFANTRY: enemy charges that target it subtract 1 from the Charge roll (2 if this unit is wholly within your army’s Hallowed Ground)"
+  },
+  "source": {
+   "stratagem": "Repelling Sphere",
+   "text": "WHEN: Start of your opponent’s Charge phase.\nTARGET: One **GREY KNIGHTS INFANTRY** unit from your army.\nEFFECT: Until the end of the phase, each time an enemy unit declares a charge and your unit is one of the targets of that charge, subtract 1 from the **Charge roll**, or subtract 2 instead if your unit is wholly within your army’s Hallowed Ground."
+  },
+  "key": "7e3111e22d3917eb"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Warpbane Task Force · Mandulian Reliquary",
+  "judgement": {
+   "sumSt": "While the bearer’s unit is not Battle-shocked: the bearer +3 OC"
+  },
+  "source": {
+   "enhancement": "Mandulian Reliquary",
+   "text": "**GREY KNIGHTS** model only. While the bearer’s unit is not **Battle-shocked**, add 3 to the bearer’s Objective Control characteristic."
+  },
+  "key": "ae9ef1d7fe3d4e87"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Warpbane Task Force · Radiant Champion",
+  "judgement": {
+   "sumAtk": "The bearer’s melee weapons gain [PRECISION]; wholly within your army’s Hallowed Ground, each melee attack of the bearer that scores a wound also inflicts 1 mortal wound on the target"
+  },
+  "source": {
+   "enhancement": "Radiant Champion",
+   "text": "**GREY KNIGHTS INFANTRY** model only. The bearer’s melee weapons have the **[PRECISION]** ability, and while the bearer is wholly within your army’s Hallowed Ground, each time a melee attack made by the bearer scores a wound, the target of that attack suffers 1 **mortal wound** in addition to any normal damage."
+  },
+  "key": "6a7c5e230dbe7ae8"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Warpbane Task Force · Phial of the Abyss",
+  "judgement": {
+   "sumDef": "Models in the bearer’s unit: Stealth"
+  },
+  "source": {
+   "enhancement": "Phial of the Abyss",
+   "text": "**GREY KNIGHTS INFANTRY** model only. Models in the bearer’s unit have the **Stealth** ability."
+  },
+  "key": "18da9919e3b572c4"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumOv",
+  "where": "Warpbane Task Force · Paragon of Sanctity",
+  "judgement": {
+   "sumOv": "Once per battle, at the start of any phase: one friendly GREY KNIGHTS unit within 18\" of and visible to the bearer is within your army’s Hallowed Ground until the end of the phase"
+  },
+  "source": {
+   "enhancement": "Paragon of Sanctity",
+   "text": "**GREY KNIGHTS** model only. Once per battle, at the start of any phase, the bearer can select one friendly **GREY KNIGHTS** unit within 18\" of and **visible** to it. If it does, until the end of the phase, that unit is within your army’s Hallowed Ground."
+  },
+  "key": "c7962a529a652669"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "rule-sumAtk",
+  "where": "Grey Knights · Argent Assault rule · Dauntless Champions",
+  "judgement": {
+   "sumAtk": "Friendly PALADIN SQUAD units, when selected to fight: attacks with S lower than the target’s T get +1 to Wound rolls"
+  },
+  "source": {
+   "rule": "Dauntless Champions",
+   "text": "When a friendly **PALADIN SQUAD** unit is **selected to fight**, if the **S** of those attacks is lower than the **T** of the target, those attacks have +1 to **wound rolls**."
+  },
+  "key": "89c8b55b6e0cacbd"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Argent Assault · Truesilver Aegis",
+  "judgement": {
+   "gist": "a friendly PALADIN SQUAD unit that suffers a mortal wound: Feel No Pain 4+ vs mortal wounds"
+  },
+  "source": {
+   "stratagem": "Truesilver Aegis",
+   "text": "WHEN: Any phase, when a friendly **PALADIN SQUAD** unit suffers a **mortal wound**.\nTARGET: That **PALADIN SQUAD** unit.\nEFFECT: Your unit has **Feel No Pain 4+** against **mortal wounds**."
+  },
+  "key": "097070abbdd684ad"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Argent Assault · A Threat Ended",
+  "judgement": {
+   "gist": "a friendly PALADIN SQUAD unit selected to fight: melee attacks gain [PRECISION]"
+  },
+  "source": {
+   "stratagem": "A Threat Ended",
+   "text": "WHEN: Fight phase, when a friendly **PALADIN SQUAD** unit is **selected to fight**.\nTARGET: That **PALADIN SQUAD** unit.\nEFFECT: Your unit’s melee attacks have **[PRECISION]**."
+  },
+  "key": "05cae2c179609897"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Argent Assault · Aura of Vengeance",
+  "judgement": {
+   "gist": "when an enemy unit targets a friendly PALADIN SQUAD unit: that enemy unit’s melee attacks gain [HAZARDOUS]"
+  },
+  "source": {
+   "stratagem": "Aura of Vengeance",
+   "text": "WHEN: Fight phase, when an enemy unit targets a friendly **PALADIN SQUAD** unit.\nTARGET: That **PALADIN SQUAD** unit.\nEFFECT: That enemy unit’s melee attacks have **[HAZARDOUS]**."
+  },
+  "key": "f003268184bee3de"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumSt",
+  "where": "Argent Assault · Psychic Celerity",
+  "judgement": {
+   "sumSt": "This unit: +1 to Charge rolls"
+  },
+  "source": {
+   "enhancement": "Psychic Celerity",
+   "text": "**TERMINATOR** model only. This unit has +1 to **charge rolls**."
+  },
+  "key": "48af3603eecebf19"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Fires of Purgation · Soul-Locked",
+  "judgement": {
+   "gist": "a friendly PURGATION SQUAD unit selected to make a fall-back move is still eligible to shoot"
+  },
+  "source": {
+   "stratagem": "Soul-Locked",
+   "text": "WHEN: Your Movement phase, when a friendly **PURGATION SQUAD** unit is selected to make a **fall-back move**.\nTARGET: That **PURGATION SQUAD** unit.\nEFFECT: That move does not prevent your unit from being **eligible to shoot**."
+  },
+  "key": "98c1876270ceb7f3"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Fires of Purgation · Focused Immolation",
+  "judgement": {
+   "gist": "a friendly PURGATION SQUAD unit selected to shoot: pick one enemy unit; ranged attacks vs it gain [DEVASTATING WOUNDS] and [SUSTAINED HITS 1]"
+  },
+  "source": {
+   "stratagem": "Focused Immolation",
+   "text": "WHEN: Your Shooting phase, when a friendly **PURGATION SQUAD** unit is **selected to shoot**.\nTARGET: That **PURGATION SQUAD** unit.\nEFFECT: Select one enemy unit. Your unit’s ranged attacks that target that unit have:\n- **[DEVASTATING WOUNDS]**.\n- **[SUSTAINED HITS 1]**."
+  },
+  "key": "ad94f9aad689f664"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Fires of Purgation · Spiritsear",
+  "judgement": {
+   "gist": "after a friendly PURGATION SQUAD unit has shot: one battle-shocked enemy unit it hit suffers D3+1 mortal wounds"
+  },
+  "source": {
+   "stratagem": "Spiritsear",
+   "text": "WHEN: Your Shooting phase, when a friendly **PURGATION SQUAD** unit has shot.\nTARGET: That **PURGATION SQUAD** unit.\nEFFECT: Select one **battle-shocked** enemy unit hit by those attacks. That enemy unit suffers D3+1 **mortal wounds**."
+  },
+  "key": "4e7e3fed4f2e787e"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumAtk",
+  "where": "Fires of Purgation · Boons of Deimos",
+  "judgement": {
+   "sumAtk": "This unit’s ranged attacks: +2 S"
+  },
+  "source": {
+   "enhancement": "Boons of Deimos",
+   "text": "**PURGATION SQUAD** unit only. This unit’s ranged attacks have +2 **S**."
+  },
+  "key": "6fd44cab90288096"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Immaterial Interdiction · Blades from the Beyond",
+  "judgement": {
+   "gist": "a friendly INTERCEPTOR SQUAD unit that made a charge move this turn, selected to fight: melee attacks gain [LANCE]"
+  },
+  "source": {
+   "stratagem": "Blades from the Beyond",
+   "text": "WHEN: Fight phase, when a friendly **INTERCEPTOR SQUAD** unit that made a **charge move** this turn is **selected to fight**.\nTARGET: That **INTERCEPTOR SQUAD** unit.\nEFFECT: Your unit’s melee attacks have **[LANCE]**."
+  },
+  "key": "8a2f497e49c52599"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Immaterial Interdiction · By Thought Alone",
+  "judgement": {
+   "gist": "a friendly INTERCEPTOR SQUAD unit that starts an action is still eligible to shoot"
+  },
+  "source": {
+   "stratagem": "By Thought Alone",
+   "text": "WHEN: Your Shooting phase, when a friendly **INTERCEPTOR SQUAD** unit **starts an action**.\nTARGET: That **INTERCEPTOR SQUAD** unit.\nEFFECT: That action does not prevent your unit from being **eligible to shoot**."
+  },
+  "key": "a6167e0c9ae67c21"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "strat-gist",
+  "where": "Grey Knights · Immaterial Interdiction · Responsive Displacement",
+  "judgement": {
+   "gist": "after an enemy unit that was engaged with a friendly INTERCEPTOR SQUAD unit ends a fall-back move, if that INTERCEPTOR SQUAD unit is unengaged: it makes a normal move of up to D3+3\""
+  },
+  "source": {
+   "stratagem": "Responsive Displacement",
+   "text": "WHEN: Your opponent’s Movement phase, when an enemy unit that was **engaged** with a friendly **INTERCEPTOR SQUAD** unit ends a **fall-back move**, if that **INTERCEPTOR SQUAD** unit is **unengaged**.\nTARGET: That **INTERCEPTOR SQUAD** unit.\nEFFECT: Your unit can make a **normal move** of up to D3+3\"."
+  },
+  "key": "21ca6f0dc72eebc7"
+ },
+ {
+  "next": "helper: an AI-written text to check (Grey Knights catalogue read, 21 Dec 2026)",
+  "army": "catalog",
+  "kind": "enhancement-sumDef",
+  "where": "Immaterial Interdiction · Astral Overlap",
+  "judgement": {
+   "sumDef": "This unit: Stealth"
+  },
+  "source": {
+   "enhancement": "Astral Overlap",
+   "text": "**INTERCEPTOR SQUAD** unit only. This unit has **Stealth**."
+  },
+  "key": "892ea8fbb4771b26"
+ }
+]

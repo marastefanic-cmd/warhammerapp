@@ -83,7 +83,7 @@ const FX = {
     dom:'anti', pats:[/\[anti-((?:non-)?[a-z][a-z /-]*? \d\+)\]/], str:true },
   // a characteristic added to or improved (one effect for each characteristic a sentence names)
   a:{ label:p => '+' + up(p) + ' A', mod:p => ({ a:v(p) }), dom:[1, 2, 3, 4, 5, 6, 'D3'], custom:[1], pats:[/\+(\d|d3) a\b/], ch:'attacks' },
-  s:{ label:p => '+' + up(p) + ' S', mod:p => ({ s:v(p) }), dom:[1, 2, 3, 'D3'], custom:[1], pats:[/\+(\d|d3) s\b/], ch:'strength' },
+  s:{ label:p => '+' + up(p) + ' S', mod:p => ({ s:v(p) }), dom:[1, 2, 3, 4, 'D3'], custom:[1], pats:[/\+(\d|d3) s\b/], ch:'strength' },
   ap:{ label:p => '+' + up(p) + ' AP', mod:p => ({ ap:+p }), dom:[1, 2], custom:[1], pats:[/\+(\d) ap\b/], ch:'armour penetration' },
   d:{ label:p => '+' + up(p) + ' D', mod:p => ({ d:+p }), dom:[1, 2, 3], custom:[1], pats:[/\+(\d) d\b/], ch:'damage' },
   aSet:{ label:p => 'A ' + p, mod:p => ({ set:{ A:String(p) } }), dom:[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12], pats:[/\bhas an attacks characteristic of (\d+)\b/] },

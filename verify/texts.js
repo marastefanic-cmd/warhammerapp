@@ -1097,7 +1097,8 @@ for (const fk of FACTIONS) {
       else if (e.pts !== we.pts) fail('detachment', army, I, 'pts', String(e.pts), we.pts + ' pts', W.where);
       if (we && norm(e.limit || '') !== norm(we.limit || '')) fail('detachment', army, I, 'limit', e.limit || '', we.limit ? '(' + we.limit + ') after its name' : 'no limit after its name', W.where);
       const eu = upd.find(x => titleN(x) === nameN(e.name + ' enhancement'));
-      if (eu) checkUpdate('detachment', army, I, 'text (Rules Updates)', e.text, eu);
+      // (a value's change, "Change 9" to 8"." (the Grey Knights' Sigil of Exigence): the new value there and the old one not, as a stratagem's)
+      if (eu && !checkChangeValue('detachment', army, I, 'text (Rules Updates)', e.text, eu)) checkUpdate('detachment', army, I, 'text (Rules Updates)', e.text, eu);
       count('detachment');
       if (pack && we && !suffixOf(we.body.map(l => l.text).join('\n'), se.body).ok)
         info.push({ army, unit: I, field: 'text', note: 'the Faction Pack and Wahapedia differ; the app is checked against the pack', wahapedia: joinNorm(we.body.map(l => l.text)) });

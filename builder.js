@@ -1888,10 +1888,12 @@ function marksOf(B, army, u, parts, P, rows, abil){
       // "This unit has +N <field>." (a not-counted stat sentence, snc: Vexilla's "This unit has +1 OC."), where GW's value with that +N
       // is exactly the export's, IRONBUILT's modified characteristic: GW's value is kept, its line says the rest (12 Dec 2026). And one whose
       // words read "Models in the bearer's unit have a Leadership characteristic of N+." (Daemonic Icon's, a wargear ability the export
-      // names: the bearer's unit, its leader with it, Core Rules 19.04), where N+ is exactly the export's: the same (21 Dec 2026))
-      if(!by.length && kind === 'stats' && how !== 'kw'){ const SNC_SET = /^models in the bearer's unit have an? ([a-z ]+) characteristic of (\d+\+?)\.?$/, SNC_NAME = { leadership:'Ld', 'objective control':'OC' };
-        const sncOp = s => { const q = plainN(((s.raw.snc || []).find(y => y.stat === f) || {}).quote), a = /^this unit has \+(\d+) [a-z]+\.?$/.exec(q), m = SNC_SET.exec(q);
-          return a ? { add:+a[1] } : m && SNC_NAME[m[1]] === f ? { set:m[2] } : null; };
+      // names: the bearer's unit, its leader with it, Core Rules 19.04), where N+ is exactly the export's: the same (21 Dec 2026). And "Add N to
+      // the Objective Control characteristic of models in the bearer's unit." (the Grey Knights' Ancient's Banner, a wargear ability the export
+      // names: +N, the same way, 21 Dec 2026))
+      if(!by.length && kind === 'stats' && how !== 'kw'){ const SNC_SET = /^models in the bearer's unit have an? ([a-z ]+) characteristic of (\d+\+?)\.?$/, SNC_ADD = /^add (\d+) to the ([a-z ]+) characteristic of models in the bearer's unit\.?$/, SNC_NAME = { leadership:'Ld', 'objective control':'OC' };
+        const sncOp = s => { const q = plainN(((s.raw.snc || []).find(y => y.stat === f) || {}).quote), a = /^this unit has \+(\d+) [a-z]+\.?$/.exec(q), m = SNC_SET.exec(q), b = SNC_ADD.exec(q);
+          return a ? { add:+a[1] } : m && SNC_NAME[m[1]] === f ? { set:m[2] } : b && SNC_NAME[b[2]] === f ? { add:+b[1] } : null; };
         const sn = src.filter(s => s.raw && (s.raw.snc || []).some(y => y.stat === f) && sncOp(s));
         if(sn.length === 1 && apply(x.row[f], sncOp(sn[0]), f) === changed[f]){ (B.notCounted = B.notCounted || []).push({ unit:nn(parts[x.part].name), row:x.row.name, field:f, export:changed[f], gw:x.row[f], by:sn[0].name }); continue; } }
       let names = uniq(by.map(y => y.s.name));

@@ -474,5 +474,13 @@
   "kw": "name",
   "reason": "No name keyword: Wahapedia's Codex: Orks page leaves name keywords out, no GW rule's or LEADER / SUPPORT section's bold keyword Wahapedia links to this page names it (verify/waha-catalog.js linkKeywords), no list of the owner's has this datasheet to give New Recruit's spelling, and BSData is not used (the owner's decision, 22 Nov 2026). The row has no name keyword until a list shows it.",
   "evidence": "verify/.cache/waha/ds/orks_Big-ed-Bossbunka.html: KEYWORDS \"VEHICLE; FORTIFICATION; FRAME; TRANSPORT\"."
+ },
+ {
+  "datasheet": "grey-knights/Grey Knights Thunderhawk Gunship",
+  "nameKeyword": "Thunderhawk Gunship",
+  "from": "page",
+  "reason": "A head match (the name less its faction's “Grey Knights”, THUNDERHAWK GUNSHIP), accepted: the page prints THUNDERHAWK GUNSHIP, as GW's Faction Pack 1.3 prints the datasheet (“KEYWORDS: Vehicle, Titanic, Fly, Transport, Imperium, Thunderhawk Gunship”); no keyword of its whole name.",
+  "evidence": "verify/.cache/waha/ds/grey-knights_Grey-Knights-Thunderhawk-Gunship.html: KEYWORDS \"VEHICLE; TITANIC; FLY; TRANSPORT; IMPERIUM; THUNDERHAWK GUNSHIP\"; verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt lines 308-309.",
+  "by": "wt-gk (to review: verify/review/todo-grey-knights.json)"
  }
 ]

@@ -1331,12 +1331,13 @@ if(L('6-bigs')){
 /* 7. the factions whose lists left the app (11 Dec 2026, the owner's "ship lists first") and have no catalogue yet: a phone import of any of them (WH_IMPORT.make on
    this data.js, the app's own path) refused with one message that names the faction and says it is not in the app yet; no crash, nothing
    built. Their exports are the test-only fixtures (verify/sources/fixtures/nr-json) */
-{ const IN_APP = 'Adeptus Custodes, Adeptus Mechanicus, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Imperial Knights, Necrons, Orks, Thousand Sons, Tyranids and World Eaters';
+{ const IN_APP = 'Adeptus Custodes, Adeptus Mechanicus, Chaos Daemons, Chaos Knights, Chaos Space Marines, Dark Angels, Emperor’s Children, Grey Knights, Imperial Knights, Necrons, Orks, Thousand Sons, Tyranids and World Eaters';
   ok(and(Object.values(DL.factions).map(f => f.name).sort()) === IN_APP, 'the factions the app imports are ' + IN_APP + ': got ' + and(Object.values(DL.factions).map(f => f.name).sort()));
   // (Emperor's Children back with its catalogue since 20 Dec 2026: its fixture export, defilers-and-friends, is held in 7b''''')
   // (Necrons back with its catalogue since 20 Dec 2026: its fixture export, u-w0t-m8, is held in 7b'''''' and is the built-in list again)
   // (Adeptus Mechanicus back with its catalogue since 20 Dec 2026: its fixture export, purge-goes-the-foe, is held in 7b''''''')
   // (Orks back with its catalogue since 21 Dec 2026: its fixture exports, shooty and simple-but-effective, are held in 7b'''''''')
+  // (Grey Knights with its catalogue since 21 Dec 2026, none of the owner's lists: a friend's export, templars-of-titan, is held in 7b-friend)
   for(const [id, fac] of [['nerf-when', 'Ultramarines']]){
     const want = ['faction ' + fac + ' is not in the app yet: the app imports ' + IN_APP + ' lists'];
     let r; try { r = I.make(JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/fixtures/nr-json', id + '.json'), 'utf8')), DL, { id:'local-test', date:DATE }); } catch(e){ r = { ok:false, errors:['crashed: ' + e.message] }; }
@@ -1849,7 +1850,7 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
 
 /* 7b-friend. a friend's four New Recruit exports of 21 Dec 2026 (verify/sources/import-friend, byte for byte, test-only; none a list of the
    app), imported on this data.js as the phone does (WH_IMPORT.make on the export's slim copy): the expected success, or the exact refusal.
-   Decisions: verify/review/todo-import-friend.json */
+   Decisions: verify/review/todo-import-friend.json; Templars of Titan since the Grey Knights catalogue: verify/review/todo-grey-knights.json */
 { const FRX = id => JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/sources/import-friend', id + '.json'), 'utf8'));
   const phone = j => { try { return I.make(I.slim(j), DL, { id:'local-test', date:DATE }); } catch(e){ return { ok:false, errors:['crashed: ' + e.message] }; } };
   const topF = (j, n, k) => j.roster.forces[0].selections.filter(s => s.name === n)[k || 0], kidF = (s, n) => s.selections.find(c => c.name === n);
@@ -1862,10 +1863,39 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
       && (U(r, 'overlord-immortals') || {}).warlord && ll && ll.enhancement === 'Veil of Darkness' && ll.pts === 290 && (U(r, 'plasmancer-royal-warden-immortals') || {}).pts === 230,
       'the friend’s Blade of the Triarchy: built at 1995 pts, 11 units, the Overlord the Warlord, Veil of Darkness on the Lokhust Lord: ' + got(r));
     report.push('accepted (a friend’s export): Blade of the Triarchy → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; '))); }
-  // (Templars of Titan, Grey Knights: no catalogue yet, refused with the one message that names the faction)
-  { const r = phone(FRX('templars-of-titan')), want = ['faction Grey Knights is not in the app yet: the app imports ' + and(Object.values(DL.factions).map(f => f.name).sort()) + ' lists'];
-    ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(want), 'the friend’s Templars of Titan (Grey Knights) refused, named: want ' + JSON.stringify(want) + ', got ' + got(r));
-    report.push('not in the app yet (a friend’s export): Templars of Titan → ' + (r.ok ? 'IMPORTED' : r.errors.join('; '))); }
+  // (Templars of Titan, Grey Knights in Argent Assault and Banishers, since the Grey Knights catalogue of 21 Dec 2026 (it was refused before,
+  // "faction Grey Knights is not in the app yet"): legal under GW's rules, 2000 pts at GW's points. Its Purifying Flame A, 4 on Castellan Crowe
+  // and 2 on the Purifiers he leads (GW's 3 and 1), is Crowe's Champion of the Order of Purifiers ("While this model is leading a unit, add 1
+  // to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit."), a box the app counts only once the second
+  // reader agrees (the two-reader rule): until then the list is refused there alone, said so; once agreed, built: the Ancient's Banner's +1 OC
+  // (the export's OC) GW's value kept with its line, and the Librarian's and Chaplain's Storm bolter BS GW's 2+ (New Recruit's 3+ declared,
+  // verify/sources/nr-values.json) in the note. Decisions: verify/review/todo-grey-knights.json)
+  { const r = phone(FRX('templars-of-titan')), crowe = U(r, 'castellan-crowe-purifier-squad'), gm = U(r, 'grand-master-paladin-squad'), ch = U(r, 'brotherhood-chaplain-paladin-squad');
+    const champ = DL.factions['grey-knights'] && Object.values(DL.datasheets).find(S => S.faction === 'grey-knights' && S.name === 'Castellan Crowe');
+    const ab = champ && (champ.abilities || []).find(a => a.name === 'Champion of the Order of Purifiers'), key = ab && 'a|' + require('./derive').ckHash(ab.name + '\n' + ab.text);
+    const agreed = !!key && ((((DL.agree || {}).boxes || {})[key] || {}).b || []).some(x => x === 'A' || x === 'V');
+    const pf = (u, k) => ((u && u.ranged) || []).filter(w => w.name === 'Purifying Flame')[k || 0] || {};
+    const wantNo = ['unit Castellan Crowe + Purifier Squad: Purifying Flame A is changed by a rule the app cannot name: not imported'];
+    if(agreed) ok(r.ok && r.army.pointsUsed === 2000 && !(r.army.gwPoints || []).length && JSON.stringify(r.army.detachments) === JSON.stringify(['argent-assault', 'banishers']) && r.army.disposition === 'Priority Assets'
+      && (gm || {}).warlord && (gm || {}).enhancement === 'Psychic Celerity' && (ch || {}).enhancement === 'The Sixty-sixth Seal' && (U(r, 'brotherhood-librarian') || {}).enhancement === 'Pyresoul (Psychic)'
+      && pf(crowe).A === '4' && (pf(crowe).from || {}).A === 'Champion of the Order of Purifiers' && pf(crowe, 1).A === '2' && (U(r, 'strike-squad') || {}).copies === 2
+      && st(gm, 'Paladin Squad').OC === '1' && ((gm || {}).abilities || []).some(a => a.name === 'Ancient’s Banner')
+      && JSON.stringify((r.army.gwValues || []).map(g => g.unit + ' ' + g.row + ' ' + g.field + ' ' + g.export + ' ' + g.gw)) === JSON.stringify(['Brotherhood Librarian Storm bolter BS 3+ 2+', 'Brotherhood Chaplain Storm bolter BS 3+ 2+']),
+      'the friend’s Templars of Titan (Grey Knights): built at 2000 pts, Argent Assault and Banishers, the Grand Master the Warlord, Purifying Flame A from Champion of the Order of Purifiers, the banners’ OC GW’s with their line, the two Storm bolters’ BS GW’s in the note: ' + got(r));
+    else ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(wantNo), 'the friend’s Templars of Titan (Grey Knights), Champion of the Order of Purifiers’ box not yet agreed: refused at its Purifying Flame A only: want ' + JSON.stringify(wantNo) + ', got ' + got(r));
+    report.push((r.ok ? 'accepted' : 'refused, the box not yet agreed') + ' (a friend’s export): Templars of Titan → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
+    // (the same with that box confirmed, as the two-reader rule will have it once reader 2 agrees: built, as above)
+    const DA = Object.assign({}, DL, { agree:Object.assign({}, DL.agree, { boxes:Object.assign({}, (DL.agree || {}).boxes, key ? { [key]:{ b:['A'] } } : {}) }) });
+    const ra = (() => { try { return I.make(I.slim(FRX('templars-of-titan')), DA, { id:'local-test', date:DATE }); } catch(e){ return { ok:false, errors:['crashed: ' + e.message] }; } })();
+    ok(ra.ok && ra.army.pointsUsed === 2000 && pf(ra.army.units.find(u => u.id === 'castellan-crowe-purifier-squad')).A === '4', 'Templars of Titan with Champion of the Order of Purifiers’ box confirmed: built at 2000 pts: ' + got(ra));
+    // (a third heavy weapon among the 8 Paladins of the Grand Master's squad: GW's "For every 5 models in this unit, up to 2 Paladins can each
+    // have their storm bolter replaced with one of the following:", 2 in a unit of 8)
+    const j3 = FRX('templars-of-titan'), pal = topF(j3, 'Paladin Squad'), m3 = kidF(pal, 'Paladin'); m3.number = 2; for(const x of m3.selections) x.number = 2;
+    const hv = clone(kidF(pal, 'Paladin with Heavy Weapon')); hv.id = 'friend-test-hv'; hv.number = 1; for(const x of hv.selections) x.number = 1; pal.selections.push(hv);
+    const r3 = (() => { try { return I.make(I.slim(j3), DA, { id:'local-test', date:DATE }); } catch(e){ return { ok:false, errors:['crashed: ' + e.message] }; } })();
+    ok(!r3.ok && r3.errors.length === 1 && /^unit Grand Master \+ Paladin Squad not imported: its wargear \(.*\) is more than GW’s datasheet Paladin Squad allows a unit of 8 models \(“For every 5 models in this unit, up to 2 Paladins can each have their storm bolter replaced with one of the following:”/.test(r3.errors[0]),
+      'Templars of Titan, three heavy weapons among 8 Paladins: refused, quoting GW’s options: ' + got(r3));
+    report.push('negative (a friend’s export changed): Templars of Titan, three heavy weapons among 8 Paladins → ' + (r3.ok ? 'IMPORTED' : r3.errors.join('; '))); }
   // (The Exiled Legion, Chaos Daemons in Blood Legion and Warptide: the export's Ld 6+ on the Bloodletters and Bloodcrushers with their
   // Daemonic Icon and on the leader in their unit is GW's "Daemonic Icon: Models in the bearer’s unit have a Leadership characteristic of
   // 6+.", which the app does not count: GW's 7+ kept, Daemonic Icon's line under the profile (as Vexilla's +1 OC). Built at 1995 pts)

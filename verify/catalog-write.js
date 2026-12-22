@@ -29,8 +29,11 @@ module.exports = function write(ROOT, faction, r, SRC) {
     for (;;) {
       const i = Math.max(...tails.map(t => d.indexOf(t))); if (i < 0) break;
       const s0 = d.lastIndexOf('\n' + mark, i), e0 = d.indexOf('\n      }', i) + '\n      }'.length;
-      // (with the comma before it)
-      const c = d.lastIndexOf(',', s0); d = d.slice(0, c) + d.slice(e0);
+      // (with the comma before it; the first detachment of a faction written by hand with none of its own (Grey Knights): with the comma
+      // after it, the detachments' opening brace kept)
+      const first = /detachments: \{\s*$/.test(d.slice(0, s0 + 1));
+      if (first) { const after = d.slice(e0).match(/^,?/)[0].length; d = d.slice(0, s0) + d.slice(e0 + after); }
+      else { const c = d.lastIndexOf(',', s0); d = d.slice(0, c) + d.slice(e0); }
     }
     fs.writeFileSync(DATA, d);
   }
@@ -50,9 +53,11 @@ module.exports = function write(ROOT, faction, r, SRC) {
       const fAt = d.indexOf("  '" + faction + "': {"), dAt = d.indexOf('    detachments: {\n', fAt);
       if (fAt < 0 || dAt < 0) throw new Error('data.js has no FACTIONS row ' + faction + ' with detachments');
       // after the faction's last detachment: the detachments object ends at the first line "    }" after its start, at this depth
-      const end = d.indexOf('\n    }', dAt + 19);
+      // (a faction written by hand with no detachment yet, "    detachments: {\n    }" (Grey Knights, 21 Dec 2026): the first ones, no comma)
+      const empty = d.startsWith('    detachments: {\n    }', dAt);
+      const end = empty ? dAt + 18 : d.indexOf('\n    }', dAt + 19);
       const text = objs.map(([id, x]) => block(id, x)).join(',\n');
-      d = d.slice(0, end) + ',\n' + text + d.slice(end);
+      d = d.slice(0, end) + (empty ? '\n' : ',\n') + text + d.slice(end);
       fs.writeFileSync(DATA, d);
       return text;
     };

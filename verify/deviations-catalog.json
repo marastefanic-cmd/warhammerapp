@@ -248,5 +248,61 @@
   "reason": "New Recruit holds GW’s line “4-9 Chaos Terminators” as model entries named by their wargear (Heavy weapon; Paired accursed weapons; Power fist and combi-bolter), in its group “4-9 Chaos Terminators”, as the World Eaters Chaos Terminators’ (the same declaration there); the catalogue keeps them in GW’s line’s group, with GW’s numbers (4-9 together), and builder.js holds their weapons to GW’s WARGEAR OPTIONS (loadout).",
   "evidence": "verify/.cache/waha/ds/chaos-space-marines_Chaos-Terminator-Squad.html: UNIT COMPOSITION \"- 1 Terminator Champion\", \"- 4-9 Chaos Terminators\"; verify/sources/import-friend/fellhammer-task-force.json: Chaos Terminator Squad model entries \"Heavy weapon\", \"Paired accursed weapons\", \"Power fist and combi-bolter\" (group \"4-9 Chaos Terminators\").",
   "by": "wt-imp (to review: verify/review/todo-import-friend.json)"
+ },
+ {
+  "datasheet": "grey-knights/brotherhood-terminator-squad",
+  "what": "composition Terminator with Ancient’s Banner",
+  "reason": "New Recruit holds GW’s line “3-9 Terminators” as model entries named by their wargear (Terminator with Ancient's Banner; Terminator with Heavy Weapon; Terminator with Narthecium), in its group “3-9 Terminators”, as the Chaos Space Marines’ and World Eaters’ Chaos Terminators (the same declaration there); the catalogue keeps them in GW’s line’s group, with GW’s numbers (3-9 together), and builder.js holds their weapons and wargear to GW’s WARGEAR OPTIONS (loadout).",
+  "evidence": "verify/.cache/waha/ds/grey-knights_Brotherhood-Terminator-Squad.html: UNIT COMPOSITION \"- 1 Justicar\", \"- 3-9 Terminators\"; verify/sources/import-friend/templars-of-titan.json: Brotherhood Terminator Squad model entries \"Terminator with Ancient's Banner\", \"Terminator with Heavy Weapon\", \"Terminator with Narthecium\" (group \"3-9 Terminators\").",
+  "by": "wt-gk (to review: verify/review/todo-grey-knights.json)"
+ },
+ {
+  "datasheet": "grey-knights/brotherhood-terminator-squad",
+  "what": "composition Terminator with Heavy Weapon",
+  "reason": "New Recruit holds GW’s line “3-9 Terminators” as model entries named by their wargear (Terminator with Ancient's Banner; Terminator with Heavy Weapon; Terminator with Narthecium), in its group “3-9 Terminators”, as the Chaos Space Marines’ and World Eaters’ Chaos Terminators (the same declaration there); the catalogue keeps them in GW’s line’s group, with GW’s numbers (3-9 together), and builder.js holds their weapons and wargear to GW’s WARGEAR OPTIONS (loadout).",
+  "evidence": "verify/.cache/waha/ds/grey-knights_Brotherhood-Terminator-Squad.html: UNIT COMPOSITION \"- 1 Justicar\", \"- 3-9 Terminators\"; verify/sources/import-friend/templars-of-titan.json: Brotherhood Terminator Squad model entries \"Terminator with Ancient's Banner\", \"Terminator with Heavy Weapon\", \"Terminator with Narthecium\" (group \"3-9 Terminators\").",
+  "by": "wt-gk (to review: verify/review/todo-grey-knights.json)"
+ },
+ {
+  "datasheet": "grey-knights/brotherhood-terminator-squad",
+  "what": "composition Terminator with Narthecium",
+  "reason": "New Recruit holds GW’s line “3-9 Terminators” as model entries named by their wargear (Terminator with Ancient's Banner; Terminator with Heavy Weapon; Terminator with Narthecium), in its group “3-9 Terminators”, as the Chaos Space Marines’ and World Eaters’ Chaos Terminators (the same declaration there); the catalogue keeps them in GW’s line’s group, with GW’s numbers (3-9 together), and builder.js holds their weapons and wargear to GW’s WARGEAR OPTIONS (loadout).",
+  "evidence": "verify/.cache/waha/ds/grey-knights_Brotherhood-Terminator-Squad.html: UNIT COMPOSITION \"- 1 Justicar\", \"- 3-9 Terminators\"; verify/sources/import-friend/templars-of-titan.json: Brotherhood Terminator Squad model entries \"Terminator with Ancient's Banner\", \"Terminator with Heavy Weapon\", \"Terminator with Narthecium\" (group \"3-9 Terminators\").",
+  "by": "wt-gk (to review: verify/review/todo-grey-knights.json)"
+ },
+ {
+  "datasheet": "grey-knights/paladin-squad",
+  "what": "composition Paladin with Ancient’s Banner",
+  "reason": "New Recruit holds GW’s line “3-9 Paladins” as model entries named by their wargear (Paladin with Ancient's Banner; Paladin with Heavy Weapon; Paladin with Narthecium), in its group “3-9 Paladins”, as the Chaos Space Marines’ and World Eaters’ Chaos Terminators (the same declaration there); the catalogue keeps them in GW’s line’s group, with GW’s numbers (3-9 together), and builder.js holds their weapons and wargear to GW’s WARGEAR OPTIONS (loadout).",
+  "evidence": "verify/.cache/waha/ds/grey-knights_Paladin-Squad.html: UNIT COMPOSITION \"- 1 Paragon\", \"- 3-9 Paladins\"; verify/sources/import-friend/templars-of-titan.json: Paladin Squad model entries \"Paladin with Ancient's Banner\", \"Paladin with Heavy Weapon\", \"Paladin with Narthecium\" (group \"3-9 Paladins\").",
+  "by": "wt-gk (to review: verify/review/todo-grey-knights.json)"
+ },
+ {
+  "datasheet": "grey-knights/paladin-squad",
+  "what": "composition Paladin with Heavy Weapon",
+  "reason": "New Recruit holds GW’s line “3-9 Paladins” as model entries named by their wargear (Paladin with Ancient's Banner; Paladin with Heavy Weapon; Paladin with Narthecium), in its group “3-9 Paladins”, as the Chaos Space Marines’ and World Eaters’ Chaos Terminators (the same declaration there); the catalogue keeps them in GW’s line’s group, with GW’s numbers (3-9 together), and builder.js holds their weapons and wargear to GW’s WARGEAR OPTIONS (loadout).",
+  "evidence": "verify/.cache/waha/ds/grey-knights_Paladin-Squad.html: UNIT COMPOSITION \"- 1 Paragon\", \"- 3-9 Paladins\"; verify/sources/import-friend/templars-of-titan.json: Paladin Squad model entries \"Paladin with Ancient's Banner\", \"Paladin with Heavy Weapon\", \"Paladin with Narthecium\" (group \"3-9 Paladins\").",
+  "by": "wt-gk (to review: verify/review/todo-grey-knights.json)"
+ },
+ {
+  "datasheet": "grey-knights/paladin-squad",
+  "what": "composition Paladin with Narthecium",
+  "reason": "New Recruit holds GW’s line “3-9 Paladins” as model entries named by their wargear (Paladin with Ancient's Banner; Paladin with Heavy Weapon; Paladin with Narthecium), in its group “3-9 Paladins”, as the Chaos Space Marines’ and World Eaters’ Chaos Terminators (the same declaration there); the catalogue keeps them in GW’s line’s group, with GW’s numbers (3-9 together), and builder.js holds their weapons and wargear to GW’s WARGEAR OPTIONS (loadout).",
+  "evidence": "verify/.cache/waha/ds/grey-knights_Paladin-Squad.html: UNIT COMPOSITION \"- 1 Paragon\", \"- 3-9 Paladins\"; verify/sources/import-friend/templars-of-titan.json: Paladin Squad model entries \"Paladin with Ancient's Banner\", \"Paladin with Heavy Weapon\", \"Paladin with Narthecium\" (group \"3-9 Paladins\").",
+  "by": "wt-gk (to review: verify/review/todo-grey-knights.json)"
+ },
+ {
+  "datasheet": "grey-knights/purgation-squad",
+  "what": "composition Justicar",
+  "reason": "New Recruit names the model of GW’s line “1 Purgator Justicar” “Justicar” (its export's model entry, group “Justicar”); the line is one model, so the catalogue names it as New Recruit does (verify/from-waha.js: a line of one model whose name an export shows otherwise takes that name; New Recruit's “Justicar” ends GW's line's name), GW's numbers (1) kept. Model names follow New Recruit.",
+  "evidence": "verify/.cache/waha/ds/grey-knights_Purgation-Squad.html: UNIT COMPOSITION \"- 1 Purgator Justicar\", \"- 4-9 Purgators\"; verify/sources/import-friend/templars-of-titan.json: Purgation Squad model entry \"Justicar\" (group \"Justicar\").",
+  "by": "wt-gk (to review: verify/review/todo-grey-knights.json)"
+ },
+ {
+  "datasheet": "grey-knights/purgation-squad",
+  "what": "composition Purgator Justicar",
+  "reason": "GW’s line “1 Purgator Justicar” is the catalogue’s line “Justicar”, New Recruit’s name of its one model (the declaration “composition Justicar”, the same line): its numbers GW’s (1).",
+  "evidence": "verify/.cache/waha/ds/grey-knights_Purgation-Squad.html: UNIT COMPOSITION \"- 1 Purgator Justicar\", \"- 4-9 Purgators\"; verify/sources/import-friend/templars-of-titan.json: Purgation Squad model entry \"Justicar\" (group \"Justicar\").",
+  "by": "wt-gk (to review: verify/review/todo-grey-knights.json)"
  }
 ]

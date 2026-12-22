@@ -1021,5 +1021,25 @@
   "source": "orks psyker units with this ability have a psyker level of 1 or higher, specified in that unit's abilities. each psychic ability has a psychic level of 1 or higher, specified in that ability's name. in a battle round, a friendly orks psyker unit can use a number of psychic abilities whose total psychic level does not exceed that psyker unit's psyker level. example: in a battle round, a psyker level 3 psyker unit could use three psychic level 1abilities, or one psychic level 1 ability and one psychic level 2 ability, or one psychic level 3 ability. | differs at \"…ould use three psychic level 1[ abilities, or one psychic level 1 abili…]\" vs source \"…ould use three psychic level 1[abilities, or one psychic level 1 abilit…]\"",
   "reason": "Typo fixed: Wahapedia’s Orks army rules print “three **psychic level 1**abilities” with no space before “abilities” (verify/.cache/waha/orks.txt line 17); the app writes the space. The same rule’s sentence on Wahapedia’s Dark Angels page (Librarius) prints it with the space (verify/.cache/waha/dark-angels.txt line 25). No other word differs; no GW document in the cache prints the Orks rule.",
   "evidence": "verify/.cache/waha/orks.txt line 17; verify/.cache/waha/dark-angels.txt line 25."
+ },
+ {
+  "army": "grey-knights",
+  "unit": "armyRule:Gate of Infinity",
+  "field": "text",
+  "app": "If your Army Faction is **GREY KNIGHTS**, at the end of your opponent’s Fight phase, you can select a number of units (see below) from your army that are on the battlefield (excluding units that are within **Engagement Range** of one or more enemy units), provided every model in those units has this ability. The maximum number of units you can select depends on the battle size, as follows:\n**BATTLE SIZE NUMBER OF UNITS**\n- **Incursion** Up to 2 units\n- **Strike Force** Up to 3 units\n- **Onslaught** Up to 4 units\n- Place those units in **strategic reserves**.\n- Those units can make an **ingress move** in your next Movement phase (including in your first turn).",
+  "source": "if your army faction is grey knights, at the end of your opponent's fight phase, you can select a number of units (see below) from your army that are on the battlefield (excluding units that are within engagement range of one or more enemy units), provided every model in those units has this ability. the maximum number of units you can select depends on the battle size, as follows: battle sizenumber of units incursionup to 2 units strike forceup to 3 units onslaughtup to 4 units place those units in strategic reserves. those units can make an ingress move in your next movement phase (including in your first turn). | differs at \"… size, as follows: battle size[ number of units incursion up to 2 units…]\" vs source \"… size, as follows: battle size[number of units incursionup to 2 units s…]\"",
+  "where": "Wahapedia grey-knights § Army Rules (Gate of Infinity)",
+  "reason": "Layout: Gate of Infinity's battle-size table one row to a line, the battle size in bold, as the app writes the Necrons' Hyperphasing table (“**BATTLE SIZE NUMBER OF UNITS**” / “- **Incursion** Up to 2 units” …); Wahapedia's text runs the cells together (“BATTLE SIZENUMBER OF UNITS”, “IncursionUp to 2 units”). Every word Wahapedia's, in its order, nothing added; the last paragraph (the two bullets) is GW's Faction Pack 1.3 Rules Update's words (“Change to:”), which Wahapedia prints too.",
+  "evidence": "verify/.cache/waha/grey-knights.txt lines 19-28 (Army Rules, Gate of Infinity); verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt lines 354-360 (Gate of Infinity Army Rule, Last Paragraph, Change to:)."
+ },
+ {
+  "army": "grey-knights",
+  "unit": "rulesUpdate",
+  "field": "ARMY RULES / Gate of Infinity Army Rule, Last Paragraph",
+  "app": "",
+  "source": "this Rules Update concerns the list but no app text was matched to it: Change to: ▪ Place those units in strategic reserves.\n▪\nThose units can make an ingress move in your next Movement\nphase (including in your first turn).",
+  "where": "GW Faction Pack Grey Knights PDF p9, Rules Updates: ARMY RULES / Gate of Infinity Army Rule, Last Paragraph",
+  "reason": "verify/texts.js reads a whole rule's “Change to:” and its “Change first paragraph to:”, not “…, Last Paragraph”. Compared by hand: the app's Gate of Infinity ends with the update's two bullets word for word (“- Place those units in **strategic reserves**.” / “- Those units can make an **ingress move** in your next Movement phase (including in your first turn).”), as Wahapedia prints them (its errata box shows the same update).",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt lines 354-360; verify/.cache/waha/grey-knights.txt lines 19-33; data.js FACTIONS grey-knights armyRules Gate of Infinity."
  }
 ]
