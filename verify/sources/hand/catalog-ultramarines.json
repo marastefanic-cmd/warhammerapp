@@ -1,0 +1,1295 @@
+{
+ "_about": "What verify/from-waha.js ultramarines cannot take from Wahapedia’s pages as they are, each with its reason (docs/catalog.md). aiRead: the catalogue’s AI layers are written (its detachments’ gists, its rows’ summaries: ai), so a phone import of any of its datasheets shows complete sheets; verify/catalog-armies.js places them for the gate. The summaries and gists of a datasheet or detachment the Dark Angels’ catalogue has with the same GW words are the Dark Angels’ word for word (data.js DATASHEETS dark-angels/<id>, FACTIONS dark-angels); those of the Ultramarines’ own datasheets the removed Nerf when list’s (verify/sources/rows/ultramarines.json before ee70581) where GW’s words are the same, else written for this catalogue.",
+ "aiRead": true,
+ "ai": {
+  "datasheets": {
+   "ultramarines/watch-captain-artemis": {
+    "Unstoppable Champion": {
+     "sumDef": "Once per battle (per army): at the end of a phase in which this model is destroyed, on a 2+ it is set back up with 3 wounds remaining",
+     "sumDefOf": "ec398d2a",
+     "sumOv": "Once per battle (per army): at the end of a phase in which this model is destroyed, on a 2+ it is set back up as close as possible, unengaged, with 3 wounds remaining",
+     "sumOvOf": "ec398d2a"
+    },
+    "Tactical Instinct": {
+     "sumAtk": "[SUSTAINED HITS 1]",
+     "sumAtkOf": "87dcfda7"
+    }
+   },
+   "ultramarines/ancient": {
+    "Honour of the Company": {
+     "sumSt": "+1 OC",
+     "sumStOf": "a07526ef"
+    }
+   },
+   "ultramarines/ancient-in-terminator-armour": {
+    "Never Shall the Standard Fall": {
+     "sumDef": "Within range of an objective, vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "sumDefOf": "394c6aaa"
+    }
+   },
+   "ultramarines/apothecary-biologis": {
+    "Vivispectral Analysis Targeting": {
+     "sumAtk": "[LETHAL HITS: non-VEHICLE]",
+     "sumAtkOf": "c9efce51"
+    }
+   },
+   "ultramarines/bladeguard-ancient": {
+    "Deeds of Legend": {
+     "sumAtk": "Within range of an objective: +1 A in melee",
+     "sumAtkOf": "a2611196"
+    }
+   },
+   "ultramarines/captain": {
+    "Finest Hour": {
+     "sumAtk": "Once per battle, if used, when this unit is selected to fight: this model gets +3 A and [DEVASTATING WOUNDS] in melee",
+     "sumAtkOf": "6b5cbcaf",
+     "sumOv": "Once per battle, when this unit is selected to fight: this model’s melee attacks get +3 A and [DEVASTATING WOUNDS]",
+     "sumOvOf": "6b5cbcaf"
+    },
+    "Relic Shield": {
+     "sumSt": "+1 W",
+     "sumStOf": "09ab09df"
+    }
+   },
+   "ultramarines/captain-in-gravis-armour": {
+    "Refuse to Yield": {
+     "sumDef": "−1 Damage to attacks allocated to this model",
+     "sumDefOf": "ddf26d05"
+    }
+   },
+   "ultramarines/captain-with-jump-pack": {
+    "Angel’s Wrath": {
+     "sumSt": "+1 to Advance and Charge rolls",
+     "sumStOf": "e5cd0d0b"
+    },
+    "Relic Shield": {
+     "sumSt": "+1 W",
+     "sumStOf": "09ab09df"
+    }
+   },
+   "ultramarines/chaplain": {
+    "Litany of Hate": {
+     "sumAtk": "Melee attacks gain [LANCE]",
+     "sumAtkOf": "14875961"
+    }
+   },
+   "ultramarines/chaplain-in-terminator-armour": {
+    "Litany of Hate": {
+     "sumAtk": "Melee attacks gain [LANCE]",
+     "sumAtkOf": "14875961"
+    },
+    "Zealous Fortitude": {
+     "sumDef": "Feel No Pain 4+ vs mortal wounds",
+     "sumDefOf": "b39ad448"
+    },
+    "Relic Shield": {
+     "sumSt": "+1 W",
+     "sumStOf": "09ab09df"
+    }
+   },
+   "ultramarines/chaplain-with-jump-pack": {
+    "Litany of Hate": {
+     "sumAtk": "Melee attacks gain [LANCE]",
+     "sumAtkOf": "14875961"
+    },
+    "Exhortation of Rage": {
+     "sumAtk": "If this unit is at or Below Half-strength: re-roll Wound rolls in melee",
+     "sumAtkOf": "bb7490f4"
+    }
+   },
+   "ultramarines/librarian": {
+    "Force Dome": {
+     "sumDef": "In your Movement phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): 4+ invulnerable save",
+     "sumDefOf": "18748e37"
+    },
+    "Psychic Hood": {
+     "sumDef": "Feel No Pain 4+ vs Psychic Attacks",
+     "sumDefOf": "3eefcb3b"
+    }
+   },
+   "ultramarines/librarian-in-phobos-armour": {
+    "Shrouding": {
+     "sumDef": "When targeted, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): −1 to Hit rolls vs attacks on this unit",
+     "sumDefOf": "c99822c4"
+    },
+    "Soul Sight": {
+     "sumAtk": "In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks gain [IGNORES COVER] vs one visible enemy unit",
+     "sumAtkOf": "a4058129"
+    },
+    "Psychic Hood": {
+     "sumDef": "Feel No Pain 4+ vs Psychic Attacks",
+     "sumDefOf": "3eefcb3b"
+    }
+   },
+   "ultramarines/librarian-in-terminator-armour": {
+    "Might of Heroes": {
+     "sumAtk": "In the Fight phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): +2 S in melee",
+     "sumAtkOf": "66e0f8df"
+    },
+    "Thunderous Force": {
+     "sumAtk": "In your Shooting phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): ranged attacks get +6\" range",
+     "sumAtkOf": "f61d8889"
+    },
+    "Psychic Hood": {
+     "sumDef": "Feel No Pain 4+ vs Psychic Attacks",
+     "sumDefOf": "3eefcb3b"
+    }
+   },
+   "ultramarines/lieutenant": {
+    "Tactical Precision": {
+     "sumAtk": "[LETHAL HITS: non-MONSTER/VEHICLE]",
+     "sumAtkOf": "edbd6bc3"
+    },
+    "Storm Shield": {
+     "sumDef": "This model: 4+ invulnerable save",
+     "sumDefOf": "a1b10cce"
+    }
+   },
+   "ultramarines/lieutenant-in-phobos-armour": {
+    "Tactical Precision": {
+     "sumAtk": "[LETHAL HITS: non-MONSTER/VEHICLE]",
+     "sumAtkOf": "edbd6bc3"
+    }
+   },
+   "ultramarines/lieutenant-with-combi-weapon": {
+    "Priority Target Identified": {
+     "sumOv": "Once per battle, in your Command phase: one visible terrain feature is identified; enemy units within it get +3\" detection range",
+     "sumOvOf": "9cb9b228"
+    }
+   },
+   "ultramarines/techmarine": {
+    "Techmarine": {
+     "sumDef": "Within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit: this model has Lone Operative",
+     "sumDefOf": "0466894f"
+    },
+    "Blessings of the Omnissiah": {
+     "sumAtk": "If the Techmarine picks this VEHICLE model in your Movement phase (within 3\" of the Techmarine): attacks ignore modifiers to Hit rolls and Wound rolls",
+     "sumAtkOf": "56009492"
+    }
+   },
+   "ultramarines/watch-master": {
+    "Strategic Knowledge": {
+     "sumAtk": "Ranged attacks gain [ASSAULT]; Advance moves do not stop charges; Fall Back moves do not stop shooting or charges",
+     "sumAtkOf": "91e8df64"
+    },
+    "Watch Master": {
+     "sumAtk": "This model vs CHARACTER units: re-roll Hit rolls of 1 and Wound rolls of 1",
+     "sumAtkOf": "637842db"
+    },
+    "Purgatus Quarry": {
+     "sumAtk": "vs this unit’s hunted (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1",
+     "sumAtkOf": "5b8adfd6",
+     "sumOv": "Start of the first battle round: pick up to one enemy unit as this unit’s hunted (a new one when it is destroyed); re-roll Wound rolls of 1 vs it",
+     "sumOvOf": "5b8adfd6"
+    }
+   },
+   "ultramarines/captain-on-bike": {
+    "Into the Fray": {
+     "sumAtk": "If this unit made a charge move this turn: [CLEAVE 1] in melee",
+     "sumAtkOf": "edb08d51"
+    }
+   },
+   "ultramarines/chaplain-on-bike": {
+    "Litany of Hate": {
+     "sumAtk": "Melee attacks gain [LANCE]",
+     "sumAtkOf": "14875961"
+    },
+    "Catechism of Fire": {
+     "sumAtk": "Pick a visible enemy unit when this unit is selected to shoot: [DEVASTATING WOUNDS] vs it",
+     "sumAtkOf": "e7212f68"
+    }
+   },
+   "ultramarines/assault-intercessor-squad": {
+    "Targeted Intercession": {
+     "sumAtk": "If this unit made a charge move this turn: +1 S and +1 AP in melee",
+     "sumAtkOf": "0020b58a"
+    }
+   },
+   "ultramarines/heavy-intercessor-squad": {
+    "Unyielding in the Face of the Foe": {
+     "sumDef": "While controlling an objective: +1 to save rolls",
+     "sumDefOf": "4c01a4b4"
+    }
+   },
+   "ultramarines/intercessor-squad": {
+    "Bolter Discipline": {
+     "sumAtk": "In your Shooting phase, if this unit or the target is within range of an objective: +1 to Hit rolls",
+     "sumAtkOf": "4a2325b9"
+    }
+   },
+   "ultramarines/deathwatch-veterans": {
+    "Death to the Alien": {
+     "sumAtk": "Re-roll Hit rolls of 1; vs a target without IMPERIUM/CHAOS: re-roll Hit rolls",
+     "sumAtkOf": "17905021"
+    },
+    "Storm Shield": {
+     "sumDef": "This model: 4+ invulnerable save",
+     "sumDefOf": "a1b10cce"
+    }
+   },
+   "ultramarines/decimus-kill-team": {
+    "Death to the Alien": {
+     "sumAtk": "Re-roll Hit rolls of 1; vs a target without IMPERIUM/CHAOS: re-roll Hit rolls",
+     "sumAtkOf": "17905021"
+    },
+    "Storm Shield": {
+     "sumDef": "This model: 4+ invulnerable save",
+     "sumDefOf": "a1b10cce"
+    }
+   },
+   "ultramarines/impulsor": {
+    "Shield Dome": {
+     "sumDef": "5+ invulnerable save",
+     "sumDefOf": "5b20f326"
+    }
+   },
+   "ultramarines/aggressor-squad": {
+    "Close-quarters Firestorm": {
+     "sumAtk": "vs enemy units within 9\" of this unit: +1 S",
+     "sumAtkOf": "60bfcb6a"
+    }
+   },
+   "ultramarines/bladeguard-veteran-squad": {
+    "Bladeguard": {
+     "sumAtk": "Fight phase, if picked: +1 to Hit rolls in melee",
+     "sumAtkOf": "7366a778",
+     "sumDef": "Fight phase, if picked: −1 to Hit rolls vs attacks on this unit",
+     "sumDefOf": "7366a778"
+    }
+   },
+   "ultramarines/company-heroes": {
+    "Command Squad": {
+     "sumDef": "−1 to Wound rolls vs attacks on this unit",
+     "sumDefOf": "f413a004"
+    }
+   },
+   "ultramarines/damned-legionnaires": {
+    "Combat Squads": {
+     "sumOv": "In the Declare Battle Formations step, if used: this unit splits into two units, as equal in number of models as possible",
+     "sumOvOf": "77099ef8"
+    }
+   },
+   "ultramarines/desolation-squad": {
+    "Targeter Optics": {
+     "sumAtk": "Ranged vs visible enemy units: [IGNORES COVER]",
+     "sumAtkOf": "08e1ff7b"
+    }
+   },
+   "ultramarines/eliminator-squad": {
+    "Chameleoline Cloaks": {
+     "sumDef": "−3\" detection range",
+     "sumDefOf": "acd6d59d"
+    },
+    "Special-issue Optics and Ammunition": {
+     "sumAtk": "Pick one when this unit is selected to shoot: ranged [IGNORES COVER], or one enemy unit within 24\" gets +6\" detection range until this unit has shot",
+     "sumAtkOf": "003c5489"
+    }
+   },
+   "ultramarines/eradicator-squad-with-heavy-bolters": {
+    "Overlapping Destruction": {
+     "sumAtk": "Pick one enemy unit in your Shooting phase: Heavy Bolter weapons get [BLAST 1] vs it",
+     "sumAtkOf": "c71b4635"
+    }
+   },
+   "ultramarines/eradicator-squad-with-melta-rifles": {
+    "Total Obliteration": {
+     "sumAtk": "Ranged attacks: re-roll Damage rolls",
+     "sumAtkOf": "93294bcf"
+    }
+   },
+   "ultramarines/inceptor-squad": {
+    "Meteoric Descent": {
+     "sumAtk": "If this unit made an ingress move this turn: ranged +1 to Hit rolls",
+     "sumAtkOf": "63091bf5"
+    }
+   },
+   "ultramarines/incursor-squad": {
+    "Divinator-class Auspexes": {
+     "sumAtk": "If used when a friendly ADEPTUS ASTARTES unit is selected to shoot: one visible enemy unit within 18\" of the Incursor Squad is scanned; ranged attacks vs it re-roll Hit rolls of 1",
+     "sumAtkOf": "5942aaa8"
+    },
+    "Haywire Mine": {
+     "sumOv": "Once per battle, in your Shooting phase: one visible enemy unit within 6\" suffers D3 mortal wounds on a 2+ (2D3 if a VEHICLE)",
+     "sumOvOf": "2a1297fb"
+    }
+   },
+   "ultramarines/infernus-squad": {
+    "Driven from Cover": {
+     "sumAtk": "After the Infernus Squad has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy unit it hit gain [IGNORES COVER]",
+     "sumAtkOf": "f85e5c49"
+    }
+   },
+   "ultramarines/deathwatch-terminator-squad": {
+    "Teleport Homer": {
+     "sumOv": "Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3\" of the token and not within 8\" of enemies",
+     "sumOvOf": "85320f57"
+    },
+    "Storm Shield": {
+     "sumSt": "+1 W",
+     "sumStOf": "09ab09df"
+    }
+   },
+   "ultramarines/fortis-kill-team": {
+    "Fortis Doctrines": {
+     "sumAtk": "vs a unit Below Starting Strength: +1 to Hit rolls; vs a unit at or Below Half-strength: +1 to Hit rolls and Wound rolls",
+     "sumAtkOf": "8ee01a06"
+    }
+   },
+   "ultramarines/indomitor-kill-team": {
+    "Indomitor Doctrines": {
+     "sumAtk": "Ranged vs the closest eligible enemy unit: +1 S; if this unit made a charge move this turn: +1 S in melee",
+     "sumAtkOf": "13759b27"
+    }
+   },
+   "ultramarines/talonstrike-kill-team": {
+    "Talonstrike Doctrines": {
+     "sumAtk": "In a turn this unit was set up on the battlefield: +1 AP; melee attacks gain [LANCE]",
+     "sumAtkOf": "7871017e"
+    }
+   },
+   "ultramarines/sternguard-veteran-squad": {
+    "Veteran Marksmen": {
+     "sumAtk": "Ranged: re-roll Hit rolls of 1",
+     "sumAtkOf": "b7c965e0"
+    }
+   },
+   "ultramarines/terminator-assault-squad": {
+    "Teleport Homer": {
+     "sumOv": "Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3\" of the token and not within 8\" of enemies",
+     "sumOvOf": "85320f57"
+    },
+    "Terminatus Assault": {
+     "sumAtk": "If this unit made a charge move this turn: Lightning Claws weapons get [SUSTAINED HITS 1: non-MONSTER/VEHICLE]; Thunder Hammer weapons get [SUSTAINED HITS 1: MONSTER/VEHICLE]",
+     "sumAtkOf": "feb2140d"
+    },
+    "Storm Shield": {
+     "sumSt": "+1 W",
+     "sumStOf": "09ab09df"
+    }
+   },
+   "ultramarines/terminator-squad": {
+    "Teleport Homer": {
+     "sumOv": "Start of the battle: place a Teleport Homer; Rapid Ingress onto the token costs −1CP, set up within 3\" of the token and not within 8\" of enemies",
+     "sumOvOf": "85320f57"
+    },
+    "Fury of the First": {
+     "sumAtk": "vs units within 9\" of this unit: +1 AP",
+     "sumAtkOf": "e232b68e"
+    }
+   },
+   "ultramarines/vanguard-veteran-squad-with-jump-packs": {
+    "Vanguard Assault": {
+     "sumAtk": "If this unit made a charge move this turn: +1 A in melee",
+     "sumAtkOf": "5a0804ed"
+    },
+    "Combat Shield": {
+     "sumDef": "This model: 5+ invulnerable save",
+     "sumDefOf": "5b101018"
+    }
+   },
+   "ultramarines/reiver-squad": {
+    "Terror Troops": {
+     "sumFoe": "Enemy models within 3\": −1 OC",
+     "sumFoeOf": "06bb9e88"
+    }
+   },
+   "ultramarines/outrider-squad": {
+    "Full-throttle Assault": {
+     "sumAtk": "If this unit made a charge move this turn: Thunder Hammer weapons get +1 to Hit rolls and [SUSTAINED HITS 1]; other melee weapons get +1 D and [SUSTAINED HITS 1]",
+     "sumAtkOf": "932adddc"
+    }
+   },
+   "ultramarines/invader-atvs": {
+    "Aggressive Reconnaissance": {
+     "sumAtk": "In your Shooting phase, vs an enemy unit not within 6\" of any other enemy units: ranged +1 to Wound rolls",
+     "sumAtkOf": "b2810a9f"
+    }
+   },
+   "ultramarines/corvus-blackstar": {
+    "Auspex Array": {
+     "sumAtk": "Ranged attacks gain [IGNORES COVER]",
+     "sumAtkOf": "8207c371"
+    }
+   },
+   "ultramarines/land-raider": {
+    "Power of the Machine Spirit": {
+     "sumAtk": "Ranged: re-roll one Hit roll and one Wound roll",
+     "sumAtkOf": "38ba514a"
+    }
+   },
+   "ultramarines/land-raider-crusader": {
+    "Fury of the Machine Spirit": {
+     "sumAtk": "Ranged vs units within 12\" of this unit: [LETHAL HITS]",
+     "sumAtkOf": "ff078cf8"
+    }
+   },
+   "ultramarines/land-raider-redeemer": {
+    "Wrath of the Machine Spirit": {
+     "sumAtk": "Ranged vs units within 12\" of this unit: [DEVASTATING WOUNDS: non-MONSTER/VEHICLE]",
+     "sumAtkOf": "5097d174"
+    }
+   },
+   "ultramarines/repulsor-executioner": {
+    "Executioner": {
+     "sumAtk": "Ranged vs units not Below Half-strength: +1 to Hit rolls",
+     "sumAtkOf": "c4628a1e"
+    }
+   },
+   "ultramarines/ballistus-dreadnought": {
+    "Ballistus Strike": {
+     "sumAtk": "Ranged vs enemy units within 24\" of this unit: [SUSTAINED HITS 1]",
+     "sumAtkOf": "5274270d"
+    }
+   },
+   "ultramarines/redemptor-dreadnought": {
+    "Duty Eternal": {
+     "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+     "sumDefOf": "15a3c4f8"
+    }
+   },
+   "ultramarines/storm-speeder-hailstrike": {
+    "Hailstrike": {
+     "sumAtk": "After the Storm Speeder Hailstrike has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy unit it hit gain [IGNORES COVER]",
+     "sumAtkOf": "f85e5c49"
+    }
+   },
+   "ultramarines/storm-speeder-hammerstrike": {
+    "Hammerstrike": {
+     "sumAtk": "Ranged vs enemy units within a terrain area: [SUSTAINED HITS 1]",
+     "sumAtkOf": "40ac9043"
+    }
+   },
+   "ultramarines/storm-speeder-thunderstrike": {
+    "Thunderstrike": {
+     "sumAtk": "Ranged vs MONSTER/VEHICLE units: +1 to Wound rolls",
+     "sumAtkOf": "21de7c30"
+    },
+    "Shattered Defences": {
+     "sumAtk": "After the Storm Speeder Thunderstrike has shot in your Shooting phase: ADEPTUS ASTARTES ranged attacks vs one enemy MONSTER/VEHICLE unit it hit get +1 AP",
+     "sumAtkOf": "0e01dd0c"
+    }
+   },
+   "ultramarines/astraeus": {
+    "Suppression Fire": {
+     "sumDef": "If the attacker is suppressed (one enemy unit picked after the Astraeus’s Twin Macro-accelerator Cannon hit it in your Shooting phase): −1 to Hit rolls",
+     "sumDefOf": "0d6a1541"
+    }
+   },
+   "ultramarines/gladiator-lancer": {
+    "Aquilon Optics": {
+     "sumAtk": "Ranged vs MONSTER/VEHICLE units: re-roll one Hit roll, one Wound roll and one Damage roll",
+     "sumAtkOf": "6069966f"
+    }
+   },
+   "ultramarines/gladiator-reaper": {
+    "Reaping Tally": {
+     "sumAtk": "Ranged vs units other than MONSTER/VEHICLE: +1 AP",
+     "sumAtkOf": "ce52d897"
+    }
+   },
+   "ultramarines/gladiator-valiant": {
+    "Priority Target Acquisition": {
+     "sumAtk": "Ranged vs units within 12\" of this unit: +1 S",
+     "sumAtkOf": "5085b6fe"
+    }
+   },
+   "ultramarines/invictor-tactical-warsuit": {
+    "Forward Assault Warsuit": {
+     "sumAtk": "vs this unit’s mark (picked at the start of the first battle round, a new one when it is destroyed): re-roll Wound rolls of 1",
+     "sumAtkOf": "e144324f",
+     "sumOv": "Start of the first battle round: pick an enemy unit as this unit’s mark (a new one when it is destroyed); re-roll Wound rolls of 1 vs it",
+     "sumOvOf": "e144324f"
+    }
+   },
+   "ultramarines/marneus-calgar": {
+    "Thunderhawk Insertion": {
+     "sumOv": "At Declare Battle Formations: one friendly GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike",
+     "sumOvOf": "8ccb73ba"
+    }
+   },
+   "ultramarines/roboute-guilliman": {
+    "Primarch of the XIII": {
+     "sumAtk": "Friendly ADEPTUS ASTARTES within 6\" of Roboute Guilliman: re-roll Hit rolls of 1 and Wound rolls of 1",
+     "sumAtkOf": "83d4b7b8"
+    },
+    "Leader of Astartes": {
+     "sumDef": "Within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative",
+     "sumDefOf": "21019393"
+    }
+   },
+   "ultramarines/wardens-of-ultramar": {
+    "Strategium Command": {
+     "sumOv": "After deployment: redeploy up to 3 friendly ADEPTUS ASTARTES units, Strategic Reserves allowed",
+     "sumOvOf": "c305f966"
+    }
+   },
+   "ultramarines/captain-titus": {
+    "Press the Attack": {
+     "sumAtk": "Melee attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] ([SUSTAINED HITS 1] with the assault doctrine)",
+     "sumAtkOf": "5f002fae"
+    },
+    "Righteous Fury": {
+     "sumAtk": "Once per battle (per army), if used in the Fight phase: +1 S in melee",
+     "sumAtkOf": "d30cd4f3",
+     "sumOv": "Once per battle (per army), in the Fight phase: +1 S in melee; when this unit has fought, this model heals D3 wounds (2D3 if it destroyed an enemy model this phase)",
+     "sumOvOf": "d30cd4f3"
+    },
+    "Honour of Ultramar": {
+     "sumDef": "In the Fight phase, if this unit has not been selected to fight: when this model is destroyed, it stays on a 2+ until this unit has fought or the phase ends",
+     "sumDefOf": "85c2c452"
+    }
+   },
+   "ultramarines/chief-librarian-tigurius": {
+    "Prescience": {
+     "sumSt": "In your Movement phase, if not Battle-shocked and it uses this ability (Battle-shocked on a 1): +1 Sv until the start of your next turn",
+     "sumStOf": "ccec1a29"
+    },
+    "Hood of Hellfire": {
+     "sumDef": "Feel No Pain 4+ vs Psychic Attacks and mortal wounds",
+     "sumDefOf": "1b0ee2b0"
+    }
+   },
+   "ultramarines/kaius-konorius": {
+    "Veteran Bodyguard": {
+     "sumDef": "While attached: other CHARACTER models in this unit have Feel No Pain 4+",
+     "sumDefOf": "753eb7c2"
+    },
+    "Calgar’s Champion": {
+     "sumAtk": "This model vs CHARACTER units: re-roll Hit rolls of 1 and Wound rolls of 1",
+     "sumAtkOf": "637842db"
+    }
+   },
+   "ultramarines/victrix-honour-guard": {
+    "Honour Guard of Macragge": {
+     "sumDef": "−1 to Wound rolls vs attacks on this unit",
+     "sumDefOf": "f413a004"
+    },
+    "Banner of Macragge": {
+     "sumAtk": "Once per battle (per army), if used, when this unit is selected to fight: +1 A and +1 S in melee",
+     "sumAtkOf": "e8b09060",
+     "sumOv": "Once per battle (per army), when this unit is selected to fight: +1 A and +1 S in melee",
+     "sumOvOf": "e8b09060"
+    }
+   }
+  },
+  "detachments": {
+   "gladius-task-force": {
+    "enhancements": {
+     "Standard of the Emperor Ascendant": {
+      "sumAtk": "Once per battle (per army), if used, when this unit is selected to fight: +1 A in melee",
+      "sumAtkOf": "c4f0a4de",
+      "sumDef": "This model: Feel No Pain 5+",
+      "sumDefOf": "c4f0a4de",
+      "sumOv": "Once per battle (per army), when this unit is selected to fight: Ancient Exhortation, +1 A in melee",
+      "sumOvOf": "c4f0a4de"
+     },
+     "Laurels of Triumph": {
+      "sumAtk": "This model: +1 S and +1 AP in melee (+2 S and +2 AP with the assault doctrine)",
+      "sumAtkOf": "1358fce0"
+     },
+     "Artificer Armour": {
+      "sumDef": "This model: 2+ Sv; Feel No Pain 5+",
+      "sumDefOf": "eed55f77"
+     }
+    },
+    "stratagems": {
+     "Armour of Contempt": {
+      "gist": "attacks against this unit get −1 AP",
+      "gistOf": "d40ab81e"
+     },
+     "A Worthy Death": {
+      "gist": "when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ until this unit has fought or the phase ends",
+      "gistOf": "fb162376"
+     },
+     "Might of Angels": {
+      "gist": "melee attacks gain [LANCE]",
+      "gistOf": "e30ea25c"
+     },
+     "Adaptive Strategy": {
+      "gist": "one ADEPTUS ASTARTES unit gets one combat doctrine active until your next Command phase",
+      "gistOf": "a4399b58"
+     },
+     "Storm of Devastation": {
+      "gist": "ranged attacks gain [IGNORES COVER]",
+      "gistOf": "b56e46ab"
+     },
+     "Responsive Tactics": {
+      "gist": "an enemy ends a move within 8\": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D6\"",
+      "gistOf": "bf2ec6c7"
+     }
+    }
+   },
+   "assault-brethren": {
+    "enhancements": {
+     "Furious Assault": {
+      "sumAtk": "Melee vs non-MONSTER/VEHICLE: [SUSTAINED HITS 1]",
+      "sumAtkOf": "26e2ebaf"
+     }
+    },
+    "stratagems": {
+     "Armour of Contempt": {
+      "gist": "attacks against this unit get −1 AP",
+      "gistOf": "d40ab81e"
+     },
+     "Gene-Wrought Might": {
+      "gist": "melee attacks gain [LANCE] (and +1 AP with the assault doctrine)",
+      "gistOf": "f8229239"
+     },
+     "Duty in Death": {
+      "gist": "when targeted: if this unit has not been selected to fight, a destroyed model stays on a 4+ (+1 with the assault doctrine) until this unit has fought or the phase ends",
+      "gistOf": "aaca68f5"
+     }
+    }
+   },
+   "tactical-brethren": {
+    "stratagems": {
+     "Armour of Contempt": {
+      "gist": "attacks against this unit get −1 AP",
+      "gistOf": "d40ab81e"
+     },
+     "Domination Fire": {
+      "gist": "after this unit has shot: one enemy unit it hit is suppressed until the start of your next turn, its attacks −1 to Hit rolls",
+      "gistOf": "1f079687"
+     },
+     "Masterful Tactics": {
+      "gist": "an enemy ends a move within 8\": an unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D6\" (up to 6\" with the tactical doctrine)",
+      "gistOf": "d2a2db8a"
+     }
+    }
+   },
+   "devastator-brethren": {
+    "enhancements": {
+     "Master-forged Firearms": {
+      "sumAtk": "This model’s ranged attacks (not [PSYCHIC]): +1 A, +1 S, +1 AP and +1 D",
+      "sumAtkOf": "a6d4ff8d"
+     },
+     "Honour of Vigilance": {
+      "sumAtk": "Ranged attacks gain [LETHAL HITS]",
+      "sumAtkOf": "b6bf147d"
+     }
+    },
+    "stratagems": {
+     "Armour of Contempt": {
+      "gist": "attacks against this unit get −1 AP",
+      "gistOf": "d40ab81e"
+     },
+     "Storm of Fire": {
+      "gist": "ranged attacks gain [IGNORES COVER] (and +1 AP with the devastator doctrine)",
+      "gistOf": "b9e6103e"
+     },
+     "Hail of Vengeance": {
+      "gist": "after an enemy unit’s attacks destroyed a model of this unit: this unit shoots, only at that enemy unit",
+      "gistOf": "ee3e1b1b"
+     }
+    }
+   },
+   "terminator-storm-force": {
+    "rules": {
+     "Death Blow": {
+      "sumSt": "ADEPTUS ASTARTES TERMINATOR units: +1 to Charge rolls",
+      "sumStOf": "2cad976b"
+     }
+    },
+    "enhancements": {
+     "Champion of the First Company": {
+      "sumAtk": "Melee attacks gain [LETHAL HITS]",
+      "sumAtkOf": "4ed58237"
+     }
+    },
+    "stratagems": {
+     "Tactical Dreadnought Fortitude": {
+      "gist": "attacks against this TERMINATOR unit get −1 Damage",
+      "gistOf": "45bccdf8"
+     },
+     "Merciless Veterans": {
+      "gist": "a TERMINATOR unit’s ranged attacks gain [LETHAL HITS] and [SUSTAINED HITS 1]",
+      "gistOf": "f957f56d"
+     },
+     "Gunship Extraction": {
+      "gist": "an unengaged ADEPTUS ASTARTES TERMINATOR unit is placed in Strategic Reserves",
+      "gistOf": "ec24cfb9"
+     }
+    }
+   },
+   "tacticus-attack-force": {
+    "enhancements": {
+     "Martial Paragon": {
+      "sumAtk": "Re-roll one Hit roll and one Wound roll",
+      "sumAtkOf": "27703b3d"
+     }
+    },
+    "stratagems": {
+     "Relentless Assault": {
+      "gist": "a TACTICUS unit’s attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] or [LETHAL HITS: MONSTER/VEHICLE] (pick one)",
+      "gistOf": "f40fd8c9"
+     },
+     "Transhuman Swiftness": {
+      "gist": "after an enemy unit has fought: a TACTICUS unit within range of an objective has Fights First and fights next",
+      "gistOf": "16850238"
+     },
+     "Tactical Focus": {
+      "gist": "a TACTICUS unit’s consolidation move can be up to D3+3\"",
+      "gistOf": "fd0e04ce"
+     }
+    }
+   },
+   "tacticus-firestorm-force": {
+    "rules": {
+     "Codex Fire-patterns": {
+      "sumAtk": "TACTICUS [RAPID FIRE] attacks get the [RAPID FIRE] bonus up to their maximum range",
+      "sumAtkOf": "2571a91b"
+     }
+    },
+    "enhancements": {
+     "Cyber-familiar": {
+      "sumOv": "After deployment: redeploy up to three ADEPTUS ASTARTES INFANTRY units, Strategic Reserves allowed whatever their number",
+      "sumOvOf": "3015fbab"
+     }
+    },
+    "stratagems": {
+     "For the Emperor!": {
+      "gist": "a TACTICUS unit within range of an objective gets +1 OC",
+      "gistOf": "7101b253"
+     },
+     "Relentless Assault": {
+      "gist": "a TACTICUS unit’s attacks gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE] or [LETHAL HITS: MONSTER/VEHICLE] (pick one)",
+      "gistOf": "f40fd8c9"
+     },
+     "Point-Blank Brutality": {
+      "gist": "an engaged TACTICUS unit’s ranged attacks (not [BLAST]) gain [CLOSE-QUARTERS] and [IGNORES COVER]",
+      "gistOf": "0c9c05ac"
+     }
+    }
+   },
+   "phobos-shadow-force": {
+    "enhancements": {
+     "Venator Omni-auspex": {
+      "sumAtk": "vs hidden units: re-roll Wound rolls of 1 (1 and 2 with the assault doctrine)",
+      "sumAtkOf": "b7da9983"
+     }
+    },
+    "stratagems": {
+     "Strike from the Shadows": {
+      "gist": "a hidden PHOBOS unit’s attacks get +1 S and [LETHAL HITS]",
+      "gistOf": "11c150fc"
+     },
+     "Mortis Snares": {
+      "gist": "an unengaged PHOBOS/SCOUT SQUAD unit controlling an objective snares it: when an enemy unit ends a move within range of it, on a 2+ that unit suffers D6 mortal wounds; the objective is then no longer snared",
+      "gistOf": "54e07e1f"
+     },
+     "Tactical Withdrawal": {
+      "gist": "an unengaged PHOBOS/SCOUT SQUAD unit is placed in Strategic Reserves",
+      "gistOf": "7655599e"
+     }
+    }
+   },
+   "phobos-shock-force": {
+    "rules": {
+     "Vanguard Ambushers": {
+      "sumAtk": "If this PHOBOS unit is hidden at the end of your Movement phase: re-roll Wound rolls of 1",
+      "sumAtkOf": "ee136d6d"
+     }
+    },
+    "enhancements": {
+     "Seal of Shrouding": {
+      "sumDef": "Enemy units cannot target this unit with snap shooting attacks",
+      "sumDefOf": "cae01914"
+     },
+     "Venator Omni-auspex": {
+      "sumAtk": "vs hidden units: re-roll Wound rolls of 1 (1-2 with the assault doctrine)",
+      "sumAtkOf": "c38ff125"
+     }
+    },
+    "stratagems": {
+     "Strike from the Shadows": {
+      "gist": "a hidden PHOBOS unit’s attacks get +1 S and [LETHAL HITS]",
+      "gistOf": "11c150fc"
+     },
+     "Transhuman Reactions": {
+      "gist": "an enemy ends a move within 8\": an unengaged PHOBOS unit makes a Normal move of up to D6\" (up to 6\" with the tactical doctrine)",
+      "gistOf": "e801c100"
+     },
+     "Umbral Evasion": {
+      "gist": "ranged attacks against this PHOBOS unit get −1 to Hit rolls",
+      "gistOf": "c7c70b50"
+     }
+    }
+   },
+   "gravis-linebreaker-force": {
+    "rules": {
+     "Walking Fortress": {
+      "sumAtk": "In a turn this GRAVIS unit made a Normal move: ranged attacks lose [HEAVY] and get +1 to Hit rolls",
+      "sumAtkOf": "aa9bd168"
+     }
+    },
+    "enhancements": {
+     "Indefatigable Fortitude": {
+      "sumDef": "vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+      "sumDefOf": "49f7499d"
+     }
+    },
+    "stratagems": {
+     "Annihilating Force": {
+      "gist": "a GRAVIS unit’s attacks gain [LETHAL HITS]",
+      "gistOf": "64abc314"
+     },
+     "Purgation Push": {
+      "gist": "after a GRAVIS unit has shot: if unengaged, a Normal move of up to 5\" ending within range of an objective; no charge or embarking this turn",
+      "gistOf": "6c378c59"
+     },
+     "Armoured Impact": {
+      "gist": "after a GRAVIS unit ends a charge move: pick one engaged enemy unit, a D6 per engaged model, 1 mortal wound per 3+",
+      "gistOf": "605b62df"
+     }
+    }
+   },
+   "gravis-siege-force": {
+    "rules": {
+     "Indomitable Defence": {
+      "sumDef": "GRAVIS within range of an objective, vs attacks with S greater than this unit’s T: −1 to Wound rolls",
+      "sumDefOf": "41e8c38e"
+     }
+    },
+    "enhancements": {
+     "Immovable Conquerors": {
+      "sumSt": "+1 OC",
+      "sumStOf": "71ce0d13"
+     }
+    },
+    "stratagems": {
+     "Annihilating Force": {
+      "gist": "a GRAVIS unit’s attacks gain [LETHAL HITS]",
+      "gistOf": "64abc314"
+     },
+     "Stand Unyielding": {
+      "gist": "a GRAVIS unit secures one objective it controls",
+      "gistOf": "5c3bc94b"
+     },
+     "Suppression Volleys": {
+      "gist": "after a GRAVIS unit has shot: one enemy unit it hit makes a Battle-shock roll at −1",
+      "gistOf": "26ce3a45"
+     }
+    }
+   },
+   "stormlance-task-force": {
+    "rules": {
+     "Lightning-fast Strike": {
+      "sumSt": "ADEPTUS ASTARTES MOUNTED/SPEEDER units: +2\" Move",
+      "sumStOf": "3239b89e"
+     }
+    },
+    "stratagems": {
+     "Wind-Swift Evasion": {
+      "gist": "end of the Fight phase: an ADEPTUS ASTARTES MOUNTED unit that was eligible to fight makes a Normal move if unengaged, or a Fall Back move if engaged",
+      "gistOf": "357f1690"
+     },
+     "Sudden Onslaught": {
+      "gist": "an ADEPTUS ASTARTES MOUNTED/SPEEDER unit making an Advance move can change its Advance rolls to a 6",
+      "gistOf": "0646acc6"
+     },
+     "Hurtling Targets": {
+      "gist": "ranged attacks against this MOUNTED/SPEEDER unit get −1 to Hit rolls",
+      "gistOf": "bbcb76ac"
+     }
+    }
+   },
+   "ironclad-champions": {
+    "rules": {
+     "Enduring Vengeance": {
+      "sumAtk": "ADEPTUS ASTARTES DREADNOUGHT units: re-roll Hit rolls of 1",
+      "sumAtkOf": "f056ee21"
+     }
+    },
+    "enhancements": {
+     "Artificer Sarcophagus": {
+      "sumDef": "−1 Damage to attacks on this unit",
+      "sumDefOf": "659664bd"
+     },
+     "Venerable Champion (Aura)": {
+      "sumAtk": "ADEPTUS ASTARTES INFANTRY/MOUNTED within 6\" of the bearer: re-roll Hit rolls of 1",
+      "sumAtkOf": "cfd7bae4"
+     }
+    },
+    "stratagems": {
+     "Adamantine Terror": {
+      "gist": "start of the Fight phase: each enemy unit engaged with a DREADNOUGHT makes a Battle-shock roll at −1",
+      "gistOf": "55544c2e"
+     },
+     "Mercy Is Weakness": {
+      "gist": "a DREADNOUGHT’s attacks gain [LETHAL HITS] or [SUSTAINED HITS 1] (pick one)",
+      "gistOf": "db8dd719"
+     },
+     "Upstoppable Advance": {
+      "gist": "a DREADNOUGHT selected to move or charge has MOBILE",
+      "gistOf": "ef912f4f"
+     }
+    }
+   },
+   "gauntlet-task-force": {
+    "rules": {
+     "Combined Deployment": {
+      "sumAtk": "vs an assailed enemy unit (one hit by a friendly ADEPTUS ASTARTES TRANSPORT in your Shooting phase), if this unit disembarked this turn: [SUSTAINED HITS 1]",
+      "sumAtkOf": "62e14ff0"
+     }
+    },
+    "enhancements": {
+     "Linebreaker Onslaught": {
+      "sumDef": "If this unit disembarked this turn: enemy units cannot target this unit with snap shooting attacks",
+      "sumDefOf": "25fe5d36"
+     }
+    },
+    "stratagems": {
+     "Aggressive Disembarkation": {
+      "gist": "a unit disembarking from a TRANSPORT can set up each model within the set-up distance, not wholly within it",
+      "gistOf": "0fb94d90"
+     },
+     "Duty Is Never Done": {
+      "gist": "end of the Fight phase: an unengaged ADEPTUS ASTARTES INFANTRY unit that was eligible to fight, wholly within 6\" of a TRANSPORT it can embark in, embarks",
+      "gistOf": "4a402fbf"
+     },
+     "Storm and Secure": {
+      "gist": "an ADEPTUS ASTARTES TRANSPORT with an ADEPTUS ASTARTES BATTLELINE unit embarked secures one objective it controls",
+      "gistOf": "cc1a4faf"
+     }
+    }
+   },
+   "ironstorm-spearhead": {
+    "rules": {
+     "Ironstorm Auto-targeters": {
+      "sumAtk": "ADEPTUS ASTARTES VEHICLE (not WALKER) ranged attacks: re-roll one Hit roll and one Wound roll",
+      "sumAtkOf": "4e768952"
+     }
+    },
+    "enhancements": {
+     "Redoubtable Machine Spirit": {
+      "sumDef": "5+ invulnerable save",
+      "sumDefOf": "b92b059a"
+     },
+     "Gunnery Honours": {
+      "sumAtk": "Ranged attacks gain [HEAVY]",
+      "sumAtkOf": "7c092084"
+     }
+    },
+    "stratagems": {
+     "Layered Ceramite": {
+      "gist": "when an ADEPTUS ASTARTES VEHICLE suffers a mortal wound: Feel No Pain 5+ vs mortal wounds",
+      "gistOf": "3ecfffb3"
+     },
+     "Might of the Machine Spirit": {
+      "gist": "an ADEPTUS ASTARTES VEHICLE (not DEDICATED TRANSPORT/FLY/WALKER) ignores modifiers to M, BS, Hit rolls and Wound rolls until your next Command phase",
+      "gistOf": "c64a36e5"
+     },
+     "Headhunter Doctrine": {
+      "gist": "an ADEPTUS ASTARTES VEHICLE’s ranged attacks gain [LETHAL HITS: MONSTER/VEHICLE]",
+      "gistOf": "551857e3"
+     }
+    }
+   },
+   "deathwatch-support": {
+    "rules": {
+     "Mission Tactics": {
+      "sumAtk": "Furor Tactics ⇒ If the devastator doctrine is active: [SUSTAINED HITS 1]\nMalleus Tactics ⇒ If the tactical doctrine is active: [LETHAL HITS]\nPurgatus Tactics ⇒ If the assault doctrine is active, vs enemy units within 9\" of this unit: [PRECISION]",
+      "sumAtkOf": "0027c777"
+     }
+    },
+    "stratagems": {
+     "Kraken Rounds": {
+      "gist": "a KILL TEAM unit’s ranged attacks get +6\" range and +1 S",
+      "gistOf": "0ec4f7bb"
+     },
+     "Dragonfire Rounds": {
+      "gist": "a KILL TEAM unit’s ranged attacks re-roll Wound rolls of 1 and gain [IGNORES COVER]",
+      "gistOf": "a2eb55d2"
+     },
+     "Hellfire Rounds": {
+      "gist": "a KILL TEAM unit’s ranged attacks (not [DEVASTATING WOUNDS]) gain [ANTI-non-VEHICLE 4+]",
+      "gistOf": "be854996"
+     },
+     "Blackstar Extraction": {
+      "gist": "an unengaged KILL TEAM unit is placed in Strategic Reserves",
+      "gistOf": "22f956b5"
+     }
+    }
+   },
+   "blade-of-ultramar": {
+    "enhancements": {
+     "Armour of Antoninus": {
+      "sumDef": "This model: 2+ Sv; Feel No Pain 5+",
+      "sumDefOf": "eed55f77"
+     },
+     "Oath of Macragge": {
+      "sumAtk": "This model: +1 S and +1 AP in melee (+2 S and +2 AP with the assault doctrine)",
+      "sumAtkOf": "1358fce0"
+     },
+     "Veteran of Behemoth": {
+      "sumAtk": "Ranged attacks gain [SUSTAINED HITS 1]",
+      "sumAtkOf": "a4c73c85"
+     }
+    },
+    "stratagems": {
+     "Armour of Contempt": {
+      "gist": "attacks against this unit get −1 AP",
+      "gistOf": "d40ab81e"
+     },
+     "Exemplary Vigilance": {
+      "gist": "ranged attacks gain [IGNORES COVER]",
+      "gistOf": "b56e46ab"
+     },
+     "Ultramarian Adaptivity": {
+      "gist": "one ADEPTUS ASTARTES unit gets one combat doctrine active until your next Command phase",
+      "gistOf": "a4399b58"
+     },
+     "Courage and Honour!": {
+      "gist": "melee attacks gain [LANCE]",
+      "gistOf": "e30ea25c"
+     },
+     "Practical Tactics": {
+      "gist": "an enemy unit ends a move within 8\": a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3\"",
+      "gistOf": "ecf012f6"
+     },
+     "Tactical Foresight": {
+      "gist": "attacks against this unit with S greater than its T get −1 to Wound rolls",
+      "gistOf": "b077bdf2"
+     }
+    }
+   }
+  }
+ },
+ "nrNames": {
+  "_about": "New Recruit’s names of a weapon or a model’s profile GW’s datasheet names otherwise (verify/from-waha.js nrNames): the row’s values stay GW’s; each entry’s New Recruit profile checked against GW’s newest one (verify/review/todo-ultramarines.json, round 2).",
+  "ultramarines/roboute-guilliman": {
+   "weapons": [
+    {
+     "kind": "melee",
+     "gw": "Emperor’s Sword",
+     "nr": {
+      "name": "The Emperor's Sword"
+     }
+    }
+   ],
+   "why": "New Recruit’s “The Emperor's Sword” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A10 WS2+ S10 AP-3 D2, Cleave 2, Devastating Wounds), GW’s Emperor’s Sword with the same values and keywords"
+  },
+  "ultramarines/librarian-in-phobos-armour": {
+   "weapons": [
+    {
+     "kind": "melee",
+     "gw": "Force Weapon",
+     "nr": {
+      "name": "Force weapon [Psychic]"
+     }
+    }
+   ],
+   "profiles": [
+    {
+     "gw": "Librarian in Phobos Armour",
+     "nr": "Librarian in Phobos Armor"
+    }
+   ],
+   "why": "New Recruit’s “Force weapon [Psychic]” and profile “Librarian in Phobos Armor” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A4 WS3+ S6 AP-2 D2, Psychic; M8\" T4 Sv3+ W4 Ld6+ OC1), GW’s Force Weapon and Librarian in Phobos Armour profiles with the same values and keywords"
+  },
+  "ultramarines/marneus-calgar": {
+   "weapons": [
+    {
+     "kind": "melee",
+     "gw": "Gauntlets of Ultramar",
+     "nr": {
+      "group": "Gauntlets of Ultramar",
+      "name": "Gauntlets of Ultramar"
+     }
+    },
+    {
+     "kind": "melee",
+     "gw": "Gauntlets of Ultramar - Overhead Smash",
+     "nr": {
+      "group": "Gauntlets of Ultramar",
+      "name": "Gauntlets of Ultramar (Overhead Smash)"
+     }
+    }
+   ],
+   "why": "New Recruit’s “➤ Gauntlets of Ultramar” and “➤ Gauntlets of Ultramar (Overhead Smash)”, one pick-one weapon (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A6 WS2+ S10 AP-3 D3 and A1 WS2+ S14 AP-3 D3+3, Twin-linked (and Extra Attacks), with Sustained Hits 1: non-Monster/Vehicle, which is the list’s Furious Assault on the attached Bladeguard Veteran Squad, not the weapon’s), GW’s Gauntlets of Ultramar melee profiles with the same values and keywords"
+  },
+  "ultramarines/bladeguard-veteran-squad": {
+   "weapons": [
+    {
+     "kind": "melee",
+     "gw": "Master-crafted Power Sword",
+     "nr": {
+      "name": "Master-crafted power weapon"
+     }
+    }
+   ],
+   "why": "New Recruit’s “Master-crafted power weapon” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A4 WS3+ S5 AP-2 D2, with Sustained Hits 1: non-Monster/Vehicle, the list’s Furious Assault on this unit), GW’s Master-crafted Power Sword with the same values and no keyword: the Bladeguard’s one melee weapon, which GW names otherwise"
+  },
+  "ultramarines/eradicator-squad-with-melta-rifles": {
+   "weapons": [
+    {
+     "kind": "ranged",
+     "gw": "Bolt Pistol",
+     "nr": {
+      "name": "Bolt pistol"
+     }
+    },
+    {
+     "kind": "ranged",
+     "gw": "Melta Rifle - Melta Rifle",
+     "nr": {
+      "group": "Melta rifle",
+      "name": "Melta Rifle"
+     }
+    },
+    {
+     "kind": "ranged",
+     "gw": "Melta Rifle - Hunter",
+     "nr": {
+      "group": "Melta rifle",
+      "name": "Melta Rifle HUNTER:Monster/Vehicle"
+     }
+    },
+    {
+     "kind": "ranged",
+     "gw": "Multi-melta - Hunter",
+     "nr": {
+      "group": "Multi-melta",
+      "name": "Multi-melta HUNTER:Monster/Vehicle"
+     }
+    }
+   ],
+   "profiles": [
+    {
+     "gw": "Eradicator",
+     "nr": "Eradicator Squad"
+    }
+   ],
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/eradicator-squad-with-melta-rifles, from The Risen’s export) and the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026) (Melta Rifle HUNTER:Monster/Vehicle 18\" A1 BS2+ S12 AP-3 D3+2 Melta 2; Multi-melta HUNTER:Monster/Vehicle A2 BS2+ S12 AP-3 D3+2 Melta 3; profile Eradicator Squad M5\" T6 Sv3+ W3 Ld6+ OC1): GW’s values and keywords"
+  },
+  "ultramarines/deathwatch-terminator-squad": {
+   "weapons": [
+    {
+     "kind": "melee",
+     "gw": "Chainfist - Hunter",
+     "nr": {
+      "group": "Chainfist",
+      "name": "Hunter: Monster/Vehicle"
+     }
+    }
+   ],
+   "why": "New Recruit’s “➤ Chainfist - Hunter: Monster/Vehicle” (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): Melee A3 WS3+ S12 AP-2 D3), GW’s Chainfist Hunter profile with the same values"
+  },
+  "ultramarines/heavy-intercessor-squad": {
+   "profiles": [
+    {
+     "gw": "Heavy Intercessor",
+     "nr": "Heavy intercessor Squad"
+    }
+   ],
+   "why": "New Recruit’s profile “Heavy intercessor Squad” of the Heavy Intercessors (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): M5\" T6 Sv3+ W3 Ld6+ OC2), GW’s Heavy Intercessor profile with the same values"
+  },
+  "ultramarines/reiver-squad": {
+   "profiles": [
+    {
+     "gw": "Reiver",
+     "nr": "Reiver Squad"
+    }
+   ],
+   "why": "New Recruit’s profile “Reiver Squad” of the Reivers (the Nerf when fixture export (verify/sources/fixtures/nr-json/nerf-when.json, the owner’s list of 11 Dec 2026): M8\" T4 Sv3+ W2 Ld6+ OC1), GW’s Reiver profile with the same values"
+  },
+  "ultramarines/intercessor-squad": {
+   "weapons": [
+    {
+     "kind": "ranged",
+     "gw": "Bolt Pistol",
+     "nr": {
+      "name": "Bolt pistol"
+     }
+    },
+    {
+     "kind": "melee",
+     "gw": "Power Fist",
+     "nr": {
+      "name": "Power fist"
+     }
+    }
+   ],
+   "profiles": [
+    {
+     "gw": "Intercessor",
+     "nr": "Intercessor Squad"
+    }
+   ],
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/intercessor-squad, from The Risen’s export): GW’s values"
+  },
+  "ultramarines/assault-intercessors-with-jump-packs": {
+   "weapons": [
+    {
+     "kind": "ranged",
+     "gw": "Plasma Pistol - Standard",
+     "nr": {
+      "group": "Plasma pistol",
+      "name": "Plasma pistol (Standard)"
+     }
+    },
+    {
+     "kind": "ranged",
+     "gw": "Plasma Pistol - Supercharge",
+     "nr": {
+      "group": "Plasma pistol",
+      "name": "Plasma pistol (Supercharge)"
+     }
+    },
+    {
+     "kind": "melee",
+     "gw": "Power Fist",
+     "nr": {
+      "name": "Power fist"
+     }
+    }
+   ],
+   "profiles": [
+    {
+     "gw": "Assault Intercessor with Jump Pack",
+     "nr": "Assault Intercessors with Jump Packs"
+    }
+   ],
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/assault-intercessors-with-jump-packs, from The Risen’s export): GW’s values"
+  },
+  "ultramarines/apothecary": {
+   "weapons": [
+    {
+     "kind": "ranged",
+     "gw": "Absolvor Bolt Pistol",
+     "nr": {
+      "name": "Absolvor bolt pistol"
+     }
+    }
+   ],
+   "why": "New Recruit’s name, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/apothecary, from The Risen’s export): GW’s values"
+  },
+  "ultramarines/scout-squad": {
+   "weapons": [
+    {
+     "kind": "ranged",
+     "gw": "Bolt Pistol",
+     "nr": {
+      "name": "Bolt pistol"
+     }
+    }
+   ],
+   "profiles": [
+    {
+     "gw": "Scout",
+     "nr": "Scout Squad"
+    }
+   ],
+   "why": "New Recruit’s names, as the Dark Angels’ row of the same datasheet (data.js DATASHEETS dark-angels/scout-squad, from The Risen’s export): GW’s values"
+  },
+  "ultramarines/wardens-of-ultramar": {
+   "profiles": [
+    {
+     "gw": "Dainal Komelius",
+     "nr": "Dainal Kornelius"
+    }
+   ],
+   "why": "New Recruit’s profile “Dainal Kornelius” (the Nerf when fixture export: M6\" T3 Sv4+ W3 Ld6+ OC1), GW’s Dainal Komelius profile with the same values; GW’s own Wardens of Ultramar page prints “Dainal Kornelius” in its UNIT COMPOSITION (“1 Dainal Kornelius model”) and wargear line (“Dainal Kornelius is equipped with: 1 Astropathic Blast; 1 Force Stave.”), Komelius only on the profile header, the base line and “Dainal Komelius: PSYKER”; GW’s base size guide says Kornelius too"
+  }
+ }
+}

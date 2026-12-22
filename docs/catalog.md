@@ -200,6 +200,26 @@ legal and built once Castellan Crowe's Champion of the Order of Purifiers is agr
 (22 Dec 2026) does not read a weapon named by its name, so it is refused at that value alone, the ability named and GW's words quoted
 (builder.js: the one unconfirmed reading that gives the export's value; import-test 7b-friend); its Librarian's and Chaplain's Storm bolter BS 3+ is New Recruit's (GW's 2+,
 verify/sources/nr-values.json).
+**Ultramarines** (21 Dec 2026), from `verify/from-waha.js` as the Dark Angels (Wahapedia's Space Marines page filtered to the Ultramarines,
+`waha` space-marines/ultramarines, each datasheet page's Ultramarines variant, `wahaChapter` UL; the ADEPTUS ASTARTES and ULTRAMARINES rows,
+`catalogFactions`): 88 datasheets (the Space Marines codex's, the eight Ultramarines ones, the Deathwatch's that Deathwatch Support lets in, Forge
+World's Thunderhawk Gunship and Astraeus; the 28 the page marks Warhammer Legends left out) and 17 detachments (the codex's fifteen, Blade of
+Ultramar, Deathwatch Support), all read (`aiRead`). Its datasheet pages were fetched on 21 Dec 2026, when Wahapedia had GW's Space Marines Faction
+Updates v1.7 of 9 Dec 2026 written in but for two errata, which verify/sources/gw-dec9-datasheets.json applies (the Chaplain on Bike's Twin Bolt Rifle
+[ASSAULT], the Talonstrike Kill Team's composition, as the Dark Angels'); GW's Printed Product Updates 1.1 (14 Oct 2026) is in Wahapedia's words.
+The Dark Angels' work is reused, not written again: a summary or gist the Dark Angels' catalogue has for the same GW words is copied word for word
+into the hand file (its fingerprint and its approval are the words', so both carry over), BOXES are keyed by a rule's name and words (the Dark
+Angels' boxes are the Ultramarines' too), and the Dark Angels' base, composition and keyword declarations are repeated for the same rows; the
+Ultramarines' own summaries are the removed Nerf when list's where GW's words are the same, else written for it (verify/review/todo-ultramarines.json).
+A stratagem id the Dark Angels' detachment of the same name already has takes the faction after it (`armour-of-contempt-gladius-task-force-ultramarines`;
+verify/from-waha.js, verify/tables.js stratIds). Blade of Ultramar's Restrictions are an `exclude` entry, as Wrath of the Rock's, Deathwatch Support's units excepted (below); Deathwatch Support and
+Space Marine Chapters as the Dark Angels'. The Victrix Honour Guard's page has no WARGEAR OPTIONS of its own: the "WARGEAR OPTIONS / per Banner of
+Macragge / 15" lines of its costs are a cost, not an option (verify/waha-catalog.js). New Recruit's names (the owner's rule) where GW's datasheet
+names a weapon or profile otherwise with the same values: learned from the Nerf when fixture export ("The Emperor's Sword", "Force weapon [Psychic]",
+the Gauntlets of Ultramar's "(Overhead Smash)", the Bladeguard's "Master-crafted power weapon", the HUNTER profiles, "Heavy intercessor Squad") and
+the Dark Angels' rows of the same datasheets, the hand file's `nrNames` (verify/from-waha.js: the row's values stay GW's). Nerf when (2140 pts at GW's
+points) stays a fixture, recognised in full and refused naming Deathwatch Support's words (import-test 7b'''''''''). The four Space Marines v1.7
+errata Wahapedia's 13 Dec pages lacked are applied to the Dark Angels' rows too (verify/sources/gw-dec9-datasheets.json).
 
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired
 `verify/from-bsdata.js`, from New Recruit's data with GW over it. Their committed rows are now the source of record: the file's
@@ -383,8 +403,11 @@ stands on) and naming the offending units:
 
 - **Space Marine Chapters** (Dark Angels, Ultramarines): "You cannot include units from more than one Chapter in your army." (`chapters`:
   a unit's Chapter is the Faction keyword its datasheet has besides ADEPTUS ASTARTES, GW's own definition in the rule). Deathwatch Support
-  ("This an exception to the Space Marine Chapters Army Rules.") lets its DEATHWATCH units in; Wrath of the Rock's own Restrictions still
-  refuse them there (the owner's decision, "Refuse (strict)").
+  ("This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.", GW's
+  Deathwatch faction updates v1.7, 9 Dec 2026, "Change to:") lets its DEATHWATCH units in, and through the Chapter detachments' own Restrictions
+  too (Wrath of the Rock, Darkflight Pursuit, Inner Circle Task Force, Blade of Ultramar: an `except` on their `exclude` entries, read by
+  builder.js and held by verify/build-index.js as an army rule's). The 8 Dec 2026 ruling "Refuse (strict)" read the older words ("This an
+  exception to the Space Marine Chapters Army Rules."); the newest GW text, followed literally, supersedes it (21 Dec 2026).
 - **Anathema Psykana** (Adeptus Custodes): "You cannot select ANATHEMA PSYKANA as your army faction." (`armyFaction`) and "You cannot
   select an ANATHEMA PSYKANA model to be your WARLORD." (`warlord`), "unless otherwise stated": Null Maiden Vigil ("you can select a
   friendly ANATHEMA PSYKANA CHARACTER model to be your WARLORD") is the exception, only in a list that has it.

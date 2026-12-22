@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <style>:root{padding-top:env(safe-area-inset-top,0px)}img{max-width:100%}</style>
 <title>Kunnin’ Kodex</title>
-<script>window.WH_BUILD = '47516e41ab';</script>
+<script>window.WH_BUILD = 'ddb2949318';</script>
 </head>
 <body>
 <style>
@@ -776,10 +776,6 @@ html.lt{--mh-s1:#257de0; --mh-s2:#f47230; --mh-s3:#00b894; --mh-s4:#f2a600; --mh
 .dws{display:grid; grid-template-columns:repeat(6, minmax(0, 1fr)); gap:5px}
 .dw{display:grid; align-content:end; gap:2px; min-width:0}
 .dwl{font:600 11px/1.15 var(--f-head); letter-spacing:.06em; text-transform:uppercase; color:var(--muted); text-align:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-/* (A and D: the label is the dice builder's button, 32px tall for a thumb, the line's height unchanged) */
-button.dwl.dwd{display:flex; align-items:center; justify-content:center; gap:3px; height:32px; margin:-10px 0 -9px; padding:0; border-radius:7px; color:var(--fg2); position:relative}
-button.dwl.dwd svg{width:12px; height:12px; flex:none; color:var(--accent)}
-button.dwl.dwd:active{background:var(--surface2)}
 .dwb{position:relative; border-radius:10px; background:var(--surface2)}
 .dwb::after{content:''; position:absolute; left:3px; right:3px; top:36px; height:36px; border-radius:7px; box-shadow:inset 0 0 0 2px var(--accent); pointer-events:none}
 .dwb.one{height:108px; display:grid; place-items:center; font:700 20px/1 var(--f-head); color:var(--muted)}
@@ -790,6 +786,14 @@ button.dwl.dwd:active{background:var(--surface2)}
 .dwp{display:block; height:36px}
 .dwi{display:grid; place-items:center; height:36px; scroll-snap-align:center; font:700 20px/1 var(--f-head); font-variant-numeric:tabular-nums; color:var(--muted); cursor:pointer; user-select:none; -webkit-user-select:none; white-space:nowrap}
 .dwi.sm{font-size:15px; letter-spacing:-.01em}
+/* A and D: two wheels joined in one box (the dice, the number), one highlight across both, the value they make in the label */
+.dwb.pair{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.dwb.pair .dwv + .dwv{box-shadow:inset 1px 0 0 var(--line)}
+.dwb.pair .dwv:focus-visible{box-shadow:0 0 0 2px var(--fg)}
+.dwpair .dwl{text-transform:none; letter-spacing:.03em; color:var(--muted)}
+.dwpair .dwl b{color:var(--accent); font-weight:700}
+.dws.ad{grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,2fr)}
+.mh-odd{margin:4px 2px 0; font-size:11.5px; line-height:1.35; color:var(--fg2)}
 .dwi.cur{color:var(--fg)}
 /* folds: a weapon's abilities, the unit's rolls, the target's rules; the line says what is on */
 details.mh-fold{margin-top:4px}
@@ -906,13 +910,6 @@ details.mh-box2 > summary h3{margin:0; flex:1}
 .mh-grid button.off{font-size:15px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
 .mh-grid button.on.off{color:var(--accent-ink)}
 .mh-grid button:active{transform:scale(.96)}
-.mh-db{max-width:360px; margin:0 auto}
-.mh-dprev{text-align:center; font:700 44px/1.1 var(--f-head); font-variant-numeric:tabular-nums; letter-spacing:.02em; color:var(--accent); margin:2px 0 8px}
-.dws.three{grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px}
-.mh-db .dwb{background:var(--surface2)}
-.mh-dnote{margin:8px 0 0; padding:6px 9px; border-radius:8px; background:var(--surface2); font-size:12.5px; line-height:1.35; color:var(--fg)}
-.mh-dbtns{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px}
-.mh-btn.pri{background:var(--accent); color:var(--accent-ink); box-shadow:none}
 @media (max-width:359px){
   .dws{gap:3px}
   .dwi{font-size:18px} .dwi.sm{font-size:13px}
@@ -1116,12 +1113,12 @@ a.btn.askclaude{display:inline-flex; align-items:center; justify-content:center;
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="verified.js?v=47516e41ab"></script>
-<script src="data.js?v=47516e41ab"></script>
-<script src="calc2.js?v=47516e41ab"></script>
-<script src="effects.js?v=47516e41ab"></script>
-<script src="builder.js?v=47516e41ab"></script>
-<script src="import.js?v=47516e41ab"></script>
+<script src="verified.js?v=ddb2949318"></script>
+<script src="data.js?v=ddb2949318"></script>
+<script src="calc2.js?v=ddb2949318"></script>
+<script src="effects.js?v=ddb2949318"></script>
+<script src="builder.js?v=ddb2949318"></script>
+<script src="import.js?v=ddb2949318"></script>
 <script>
 'use strict';
 const D = window.WH_DATA;
@@ -2407,15 +2404,12 @@ const MH_ICON = {
    around the wheels (mhRedraw: mhMorph), so one still turning is never interrupted. (The Damage tab's wheels before 19 Dec 2026.) ---- */
 const WH_ROW = 36;   // px: one row of a wheel (.dwi)
 const mhRange = (a, b) => Array.from({ length:b - a + 1 }, (x, i) => a + i);
-const MH_DICE = ['D3', 'D3+1', 'D3+2', 'D3+3', 'D6', 'D6+1', 'D6+2', 'D6+3', '2D3', '2D6', '3D3', '3D6'];
 // each wheel: [label, what it is, values, text of a value]
 const MH_WH = {
   count:['Models', 'Models with this weapon', mhRange(1, 30).concat([40, 50, 60])],
-  A:['A', 'Attacks', mhRange(1, 10).concat([12, 15, 20]).map(String).concat(MH_DICE)],
   skill:['BS', 'Ballistic Skill', mhRange(2, 6), v => v + '+'],
   S:['S', 'Strength', mhRange(1, 24)],
   AP:['AP', 'Armour Penetration', mhRange(0, 6).map(v => -v), mhApTxt],
-  D:['D', 'Damage', mhRange(1, 10).concat([12]).map(String).concat(MH_DICE)],
   n:['Models', 'Models in this group', mhRange(1, 30).concat([40, 50, 60])],
   T:['T', 'Toughness', mhRange(1, 20)],
   Sv:['Sv', 'Save', [2, 3, 4, 5, 6, 7], mhSvTxt],
@@ -2423,70 +2417,62 @@ const MH_WH = {
   W:['W', 'Wounds', mhRange(1, 30).concat([36, 40, 50, 60])],
   fnp:['FNP', 'Feel No Pain', [0, 2, 3, 4, 5, 6], mhSvTxt]
 };
-// the values of a wheel for a value now set: one the wheel lacks (built with the dice builder, or kept from an earlier screen) is put in
-// its place (a number among the numbers, dice after the dice)
+// the values of a wheel for a value now set: one the wheel lacks (kept from an earlier screen) is put in its place
 function mhWhVals(key, v){
   const vals = MH_WH[key][2].slice();
   if(vals.some(x => String(x) === String(v))) return vals;
-  if(typeof vals[0] === 'number'){ const x = +v; let i = vals.findIndex(y => key === 'AP' ? y < x : y > x); if(i < 0) i = vals.length; vals.splice(i, 0, x); }
-  else vals.push(String(v));
+  const x = +v; let i = vals.findIndex(y => key === 'AP' ? y < x : y > x); if(i < 0) i = vals.length; vals.splice(i, 0, x);
   return vals;
 }
 const mhWhTxt = (key, v) => MH_WH[key][3] ? MH_WH[key][3](v) : String(v);
-// one wheel column: its label (or a button in its place), the column (role spinbutton); dice: the A and D wheels, whose selected row
-// tapped (or Enter) opens the dice builder
-const whCol = (id, labelHtml, vals, texts, i, aria, dice) => '<div class="dw">' + labelHtml + '<div class="dwb"><div class="dwv" role="spinbutton" tabindex="0" data-k="' + esc(id) + '" data-wh="' + esc(id) + '" data-i="' + i + '" data-vals="' + esc(JSON.stringify(vals)) + '"' + (dice ? ' data-dice="1"' : '') + ' aria-label="' + esc(aria) + '" aria-valuemin="0" aria-valuemax="' + (texts.length - 1) + '" aria-valuenow="' + i + '" aria-valuetext="' + esc(texts[i]) + '">' +
-  '<i class="dwp"></i>' + texts.map((t, j) => '<span class="dwi' + (j === i ? ' cur' : '') + (t.length > 3 ? ' sm' : '') + '" aria-hidden="true">' + esc(t) + '</span>').join('') + '<i class="dwp"></i></div></div></div>';
-const MH_DIE_ICON = '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="1.5" width="13" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="5.3" cy="5.3" r="1.4" fill="currentColor"/><circle cx="10.7" cy="10.7" r="1.4" fill="currentColor"/><circle cx="8" cy="8" r="1.4" fill="currentColor"/></svg>';
+// one wheel (role spinbutton), and a column of one: its label, the wheel
+const whV = (id, vals, texts, i, aria) => '<div class="dwv" role="spinbutton" tabindex="0" data-k="' + esc(id) + '" data-wh="' + esc(id) + '" data-i="' + i + '" data-vals="' + esc(JSON.stringify(vals)) + '" aria-label="' + esc(aria) + '" aria-valuemin="0" aria-valuemax="' + (texts.length - 1) + '" aria-valuenow="' + i + '" aria-valuetext="' + esc(texts[i]) + '">' +
+  '<i class="dwp"></i>' + texts.map((t, j) => '<span class="dwi' + (j === i ? ' cur' : '') + (t.length > 3 ? ' sm' : '') + '" aria-hidden="true">' + esc(t) + '</span>').join('') + '<i class="dwp"></i></div>';
+const whCol = (id, label, vals, texts, i, aria) => '<div class="dw"><span class="dwl" aria-hidden="true">' + esc(label) + '</span><div class="dwb">' + whV(id, vals, texts, i, aria) + '</div></div>';
 function whHtml(id, key, o, label, aria){
-  const vals = mhWhVals(key, o[key]), i = Math.max(0, vals.findIndex(x => String(x) === String(o[key]))), texts = vals.map(v => mhWhTxt(key, v)), dice = key === 'A' || key === 'D';
-  return whCol(id, dice ? '<button class="dwl dwd" data-mh="dice" data-wh="' + esc(id) + '" aria-label="' + esc(aria) + ': dice (D3 or D6, plus a number)">' + esc(label) + MH_DIE_ICON + '</button>' : '<span class="dwl" aria-hidden="true">' + esc(label) + '</span>',
-    vals, texts, i, aria + (dice ? '; Enter: dice' : ''), dice);
+  const vals = mhWhVals(key, o[key]), i = Math.max(0, vals.findIndex(x => String(x) === String(o[key])));
+  return whCol(id, label, vals, vals.map(v => mhWhTxt(key, v)), i, aria);
 }
-// a wheel stopped on row i: the value set (a wheel of the dice builder: its part of the dice, the preview)
+/* ---- A and D: two wheels side by side, read as one value: the dice [—, D3, D6, 2D3 … 6D6] and a number. With dice “—” the number is
+   the value (A 1…40, D 1…20); with dice it is what is added (+0…+10): D6, D6+3, 2D6+2 … every A and D on GW's datasheets in the
+   catalogues (flat up to 30; D3, D3+1…+3, D3+6, D6, D6+1…+4, D6+6, D6+8, 2D3, 2D6, 2D6+2, 3D3, 3D6, 3D6+3) and more. A value the wheels
+   lack (kept from an earlier screen: 5D3, D6-1, D3+12, 50) is put on them as it is and said under the weapon: never changed unasked ---- */
+const MH_PD = ['—', 'D3', 'D6', '2D3', '2D6', '3D3', '3D6', '4D6', '5D6', '6D6'];
+const MH_PFLAT = { A:mhRange(1, 40), D:mhRange(1, 20) }, MH_PPLUS = mhRange(0, 10);
+// a value → [dice, number]; [dice, number] → the value as calc2.js writes it (diceText: D6, 2D6+3, D6-1)
+function mhSplit(v){ const d = Calc2.parseDice(v) || { n:0, f:0, k:1 }; return d.n ? [(d.n > 1 ? d.n : '') + 'D' + d.f, d.k] : ['—', d.k]; }
+function mhJoin(t, n){ if(t === '—') return String(Math.max(1, n)); const d = Calc2.parseDice(t); return d ? Calc2.diceText({ n:d.n, f:d.f, k:n }) : String(Math.max(1, n)); }
+const mhPlusTxt = n => n < 0 ? '−' + -n : '+' + n;
+// a value the two wheels do not offer as it is (it is then put on them, and said)
+const mhOdd = (key, v) => { const [t, n] = mhSplit(v); return !MH_PD.includes(t) || !(t === '—' ? MH_PFLAT[key] : MH_PPLUS).includes(n); };
+// the number wheel's values for dice t and number n (a number the list lacks put in its place)
+const mhPairNums = (key, t, n) => { const base = t === '—' ? MH_PFLAT[key] : MH_PPLUS; return base.includes(n) ? base : base.concat([n]).sort((a, b) => a - b); };
+function whPair(w, key, label, aria){
+  const id = 'w:' + w.id + ':' + key, [t, n] = mhSplit(w[key]), expr = mhJoin(t, n);
+  const dv = MH_PD.includes(t) ? MH_PD : MH_PD.concat([t]), nv = mhPairNums(key, t, n);
+  return '<div class="dw dwpair"><span class="dwl" aria-hidden="true">' + esc(label) + ' <b>' + esc(expr) + '</b></span><div class="dwb pair">' +
+    whV(id + ':d', dv, dv, dv.indexOf(t), aria + ', dice (— for none)') + whV(id + ':n', nv, nv.map(x => t === '—' ? String(x) : mhPlusTxt(x)), nv.indexOf(n), aria + (t === '—' ? ', the number' : ', added to the dice')) + '</div></div>';
+}
+// a wheel stopped on row i: the value set (A or D: its dice or its number, the other part kept: from no dice to dice the number becomes
+// +0, from dice to none the number added becomes the value, at least 1)
 function whSet(el, i){
   const vals = JSON.parse(el.dataset.vals || '[]'), v = vals[i];
   if(v === undefined) return;
-  if(el.dataset.wh.startsWith('dice:')){ el.dataset.i = i; if(mhDiceB){ mhDiceB[el.dataset.wh.slice(5)] = v; mhDicePreview(); } return; }
-  const [kind, id, key] = el.dataset.wh.split(':'), o = (kind === 'w' ? mhS.weapons : mhS.defender.groups).find(x => x.id === id);
+  const [kind, id, key, part] = el.dataset.wh.split(':'), o = (kind === 'w' ? mhS.weapons : mhS.defender.groups).find(x => x.id === id);
   if(!o) return;
+  if(part){ let [t, n] = mhSplit(o[key]);
+    // (a number wheel still showing the list of the dice before, turned while the dice changed: its row is no value now; drawn again)
+    if(part === 'n' && el.dataset.vals !== JSON.stringify(mhPairNums(key, t, n))){ el._stale = true; mhRedraw(); return; }
+    el.dataset.i = i;
+    if(part === 'd'){ const was = JSON.stringify(mhPairNums(key, t, n)); if(t === '—' && v !== '—') n = 0; else if(t !== '—' && v === '—') n = Math.max(1, n); t = v;
+      // the dice changed: the number wheel beside it is drawn again with the new list now, even if it is turning (its row is no value
+      // with the other dice), so a number is only ever taken from the list of the dice set
+      const nw = document.querySelector('#mhIn .dwv[data-wh="' + CSS.escape(kind + ':' + id + ':' + key + ':n') + '"]'); if(nw && was !== JSON.stringify(mhPairNums(key, t, n))) nw._stale = true; }
+    else n = +v;
+    o[key] = mhJoin(t, n);
+    mhRedraw(); return; }
   el.dataset.i = i; o[key] = mhVal(key, v);
   mhRedraw();
-}
-/* ---- the dice builder (A and D): how many dice, D3 or D6, plus what: three small wheels and the value they make, Done or Cancel. Flat
-   numbers stay on the weapon's wheel. It gives what calc2.js parseDice reads: "D6", "2D3+1" … (verify/calc2-test.js: every one) ---- */
-let mhDiceB = null;
-const MH_DB = { n:[1, 2, 3, 4], f:[3, 6], k:mhRange(0, 6) };
-const mhDiceTxt = b => Calc2.diceText({ n:b.n, f:b.f, k:b.k });
-function mhDicePreview(){ const p = $('#mhDPrev'); if(p && mhDiceB) p.textContent = mhDiceTxt(mhDiceB); }
-function mhDiceOpen(wh){
-  const [kind, id, key] = String(wh).split(':'), o = kind === 'w' && mhS.weapons.find(x => x.id === id);
-  if(!o || !['A', 'D'].includes(key)) return;
-  const d = Calc2.parseDice(o[key]), dice = d && d.n;
-  mhDiceB = { wh, key, n:dice ? Math.max(1, Math.min(4, d.n)) : 1, f:dice ? d.f : 6, k:dice ? Math.max(0, Math.min(6, d.k)) : 0 };
-  // (dice the builder cannot make, kept from an earlier screen: D6-1, 5D3: said, so Done is not a surprise)
-  const cant = dice && Calc2.diceText(d) !== mhDiceTxt(mhDiceB) ? Calc2.diceText(d) : '';
-  const col = (p, label, texts) => whCol('dice:' + p, '<span class="dwl" aria-hidden="true">' + label + '</span>', MH_DB[p], texts, MH_DB[p].indexOf(mhDiceB[p]), label);
-  openSheet('Damage calculator', (key === 'A' ? 'Attacks' : 'Damage') + ': dice', '<div class="mh-db">' +
-    '<div class="mh-dprev" id="mhDPrev" aria-live="polite">' + esc(mhDiceTxt(mhDiceB)) + '</div>' +
-    '<div class="dws three" role="group" aria-label="Dice">' + col('n', 'Dice', MH_DB.n.map(String)) + col('f', 'Die', ['D3', 'D6']) + col('k', 'Plus', MH_DB.k.map(v => '+' + v)) + '</div>' +
-    (cant ? '<p class="mh-dnote">' + esc(cant) + ' can’t be built here; Done replaces it, Cancel keeps it.</p>' : '') +
-    '<p class="mh-psub">D3: a D6 halved, rounding up (1-2, 3-4, 5-6). A plain number: on the weapon’s wheel.</p>' +
-    '<div class="mh-dbtns"><button class="mh-btn" data-close>Cancel</button><button class="mh-btn pri" data-mh="diceDone">Done</button></div></div>');
-  // (one way to discard: Cancel, not also the popup's Close; Escape and a swipe down close it too. openSheet and hideSheet show Close again)
-  const ft = $('#sheet .sh-foot'); if(ft) ft.hidden = true;
-  whInit($('#sheetIn'));
-}
-// Done: what the builder's wheels show now, each its nearest row (one still turning included: the row in the middle, as the preview);
-// then focus back on the weapon's A or D wheel (drawn again with the new value)
-function mhDiceDone(){
-  const b = mhDiceB; mhDiceB = null; if(!b) return closeSheet();
-  for(const p of ['n', 'f', 'k']){ const el = document.querySelector('#sheetIn .dwv[data-wh="dice:' + p + '"]'); if(!el) continue;
-    const vals = MH_DB[p], i = Math.max(0, Math.min(vals.length - 1, Math.round(el.scrollTop / WH_ROW))); b[p] = vals[i]; }
-  const [, id, key] = b.wh.split(':'), o = mhS.weapons.find(x => x.id === id);
-  if(o) o[key] = mhDiceTxt(b);
-  closeSheet(); mhRedraw();
-  const w = document.querySelector('#mhIn .dwv[data-k="' + CSS.escape(b.wh) + '"]'); if(w) w.focus({ preventScroll:true });
 }
 function whInit(root){
   for(const el of (root || document).querySelectorAll('.dwv[data-wh]')){
@@ -2495,8 +2481,7 @@ function whInit(root){
     el.scrollTop = (+el.dataset.i) * WH_ROW;
     let t = null, held = false, shown = +el.dataset.i;
     const mark = () => { const i = at(); if(i === shown) return; rows[shown] && rows[shown].classList.remove('cur'); rows[i].classList.add('cur'); shown = i;
-      el.setAttribute('aria-valuenow', i); el.setAttribute('aria-valuetext', rows[i].textContent);
-      if(mhDiceB && el.dataset.wh.startsWith('dice:')){ mhDiceB[el.dataset.wh.slice(5)] = JSON.parse(el.dataset.vals)[i]; mhDicePreview(); } };   // (the dice builder's preview: the row in the middle, while it turns)
+      el.setAttribute('aria-valuenow', i); el.setAttribute('aria-valuetext', rows[i].textContent); };
     // (a wheel no longer on the screen, drawn away while its column was still settling, changes nothing)
     const settle = () => { el._moving = false; if(held || !el.isConnected) return; const i = at(); if(Math.abs(el.scrollTop - i * WH_ROW) > 1){ el.scrollTo({ top:i * WH_ROW, behavior:'smooth' }); return; }
       if(i !== +el.dataset.i) whSet(el, i); };
@@ -2508,15 +2493,13 @@ function whInit(root){
     el.addEventListener('keydown', e => { const d = { ArrowUp:1, ArrowRight:1, ArrowDown:-1, ArrowLeft:-1, PageUp:5, PageDown:-5 }[e.key];   // (the old wheels' keys: up goes to the next value)
       let i = at(); if(e.key === 'Home') i = 0; else if(e.key === 'End') i = rows.length - 1; else if(d) i = Math.max(0, Math.min(rows.length - 1, i + d)); else return;
       e.preventDefault(); el.scrollTo({ top:i * WH_ROW, behavior:'smooth' }); later(400); });
-    if(el.dataset.dice) el.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); mhDiceOpen(el.dataset.wh); } });
-    el.addEventListener('click', e => { const r = e.target.closest('.dwi'); if(!r) return; const j = rows.indexOf(r);
-      if(j === at() && j === +el.dataset.i && el.dataset.dice && !el._moving){ mhDiceOpen(el.dataset.wh); return; }   // (A or D: the value set, tapped: the dice builder)
-      el.scrollTo({ top:j * WH_ROW, behavior:'smooth' }); later(400); });
+    el.addEventListener('click', e => { const r = e.target.closest('.dwi'); if(r){ el.scrollTo({ top:rows.indexOf(r) * WH_ROW, behavior:'smooth' }); later(400); } });
   }
 }
 // a wheel kept through a redraw takes the value the state has now, unless it is turning; its rows changed (a value typed): drawn again
 function whSync(o, f){
-  if(o._moving) return o;
+  if(o._moving && !o._stale) return o;
+  o._stale = false;
   if(o.dataset.vals !== f.dataset.vals){ o.replaceWith(f); return f; }
   if(o.dataset.i !== f.dataset.i){ o.dataset.i = f.dataset.i; o.scrollTop = +f.dataset.i * WH_ROW; }
   return o;
@@ -2568,6 +2551,14 @@ function mhWeaponOn(w){
   if(w.rrHit !== 'unit') on.push('re-roll hits: ' + (MH_RRTXT[w.rrHit] || 'none')); if(w.rrWound !== 'unit') on.push('re-roll wounds: ' + (MH_RRTXT[w.rrWound] || 'none'));
   return on;
 }
+// the weapon's wheels: Models, A (dice and number), BS/WS, S, AP, D (dice and number) in one row; a value A or D's wheels lack, said
+function mhWeaponWheels(w, i, id, sk){
+  const nm = mhWName(w, i), one = k => whHtml(id + k, k, w, k === 'skill' ? sk : MH_WH[k][0], (k === 'skill' ? (w.melee ? 'Weapon Skill' : 'Ballistic Skill') : MH_WH[k][1]) + ', ' + nm);
+  const A = whPair(w, 'A', 'A', 'Attacks, ' + nm), D = whPair(w, 'D', 'D', 'Damage, ' + nm);
+  const odd = ['A', 'D'].filter(k => mhOdd(k, w[k]));
+  const note = odd.length ? '<p class="mh-odd">' + odd.map(k => k + ' ' + esc(mhJoin(...mhSplit(w[k])))).join(' and ') + ': from an earlier screen, not on the wheels’ list; shown as ' + (odd.length > 1 ? 'they are' : 'it is') + ' until a wheel changes ' + (odd.length > 1 ? 'them' : 'it') + '.</p>' : '';
+  return '<div class="dws ad" data-k="ws" role="group" aria-label="' + esc(nm) + '">' + one('count') + A + one('skill') + one('S') + one('AP') + D + '</div>' + note;
+}
 function mhWeaponLine(w, i){
   const n = mhS.weapons.length, at = 'data-i="' + i + '"', id = 'w:' + w.id + ':', sk = w.melee ? 'WS' : 'BS';
   const ab = [
@@ -2598,7 +2589,7 @@ function mhWeaponLine(w, i){
     (i ? '<button class="mh-mini" data-mh="wUp" ' + at + ' aria-label="Resolve earlier">' + MH_ICON.up + '</button>' : '') +
     '<button class="mh-mini" data-mh="wCopy" ' + at + ' aria-label="Duplicate">' + MH_ICON.copy + '</button>' +
     (n > 1 ? '<button class="mh-mini" data-mh="wDel" ' + at + ' aria-label="Remove">' + MH_ICON.del + '</button>' : '') + '</div>' +
-    '<div class="dws" data-k="ws" role="group" aria-label="' + esc(mhWName(w, i)) + '">' + ['count', 'A', 'skill', 'S', 'AP', 'D'].map(k => whHtml(id + k, k, w, k === 'skill' ? sk : MH_WH[k][0], (k === 'skill' ? (w.melee ? 'Weapon Skill' : 'Ballistic Skill') : MH_WH[k][1]) + ', ' + mhWName(w, i))).join('') + '</div>' +
+    mhWeaponWheels(w, i, id, sk) +
     mhFold('w:' + w.id, 'Abilities', mhWeaponOn(w), body) + '</div>';
 }
 function mhGroupLine(g, i){
@@ -2920,8 +2911,6 @@ function mhFixRefs(){ const A = mhS.attacker, Df = mhS.defender; if(!['off', 'au
 function mhClick(el){
   const ds = el.dataset, a = ds.mh, i = +ds.i, key = ds.key, W = mhS.weapons, G = mhS.defender.groups;
   if(a === 'sheetPick') return mhPickDone(ds.val);
-  if(a === 'dice') return mhDiceOpen(ds.wh);
-  if(a === 'diceDone') return mhDiceDone();
   if(a === 'pickAb'){ const w = W[i]; mhPicker(key, w[key], v => { w[key] = mhVal(key, v); }); return; }
   // [ANTI]: off → on at 4+; on → its Y+ (or Off) picked
   if(a === 'anti'){ const w = W[i]; if(!w.anti){ w.anti = 4; return mhRedraw(); } mhPicker('anti', w.anti, v => { w.anti = +v; }); return; }
@@ -5002,7 +4991,6 @@ function openSheet(label, title, html, popped){
   if(!nested){ sheetReturn = document.activeElement; sheetStack.length = 0; }
   else if(!popped && sheetNow) sheetStack.push(sheetNow);
   sheetNow = [label, title, html];
-  { const ft = $('#sheet .sh-foot'); if(ft) ft.hidden = false; }
   const prev = sheetStack[sheetStack.length - 1];
   $('#sheetIn').innerHTML = '<div class="grab" aria-hidden="true"></div>' + (prev ? '<button class="sback" data-sback>‹ ' + esc(prev[1]) + '</button>' : '') +
     (label ? '<p class="lbl">' + label + '</p>' : '') + '<h2 id="sheetTitle">' + esc(title) + '</h2>' + html;
@@ -5018,7 +5006,6 @@ function openSheet(label, title, html, popped){
 }
 function hideSheet(){
   if($('#sheetHost').hidden) return;
-  { const ft = $('#sheet .sh-foot'); if(ft) ft.hidden = false; }   // (a popup that hid its Close: the dice builder's)
   sheetStack.length = 0; sheetNow = null;
   $('#sheetHost').hidden = true;
   $('#sheet').style.removeProperty('--drag');
@@ -5104,7 +5091,7 @@ function showEnhancement(key){
 (() => {
   const sh = $('#sheet');
   let y0 = null, dy = 0;
-  sh.addEventListener('touchstart', e => { y0 = $('#sheetIn').scrollTop <= 0 && !e.target.closest('.dwv') ? e.touches[0].clientY : null; dy = 0; }, { passive:true });   // (a wheel in the popup, the dice builder's, turns; it does not drag the popup)
+  sh.addEventListener('touchstart', e => { y0 = $('#sheetIn').scrollTop <= 0 ? e.touches[0].clientY : null; dy = 0; }, { passive:true });
   sh.addEventListener('touchmove', e => {
     if(y0 == null) return;
     dy = e.touches[0].clientY - y0;

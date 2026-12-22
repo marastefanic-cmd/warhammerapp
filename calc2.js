@@ -192,7 +192,8 @@ function build(input){
     const dD = parseDice(w.D) || { n:0, f:0, k:1 };
     const blastX = w.blast === true ? 1 : clamp(int(w.blast, 0), 0, 10);
     const blastAdd = blastX ? Math.floor(totalModels / 5) * blastX : 0;   // per weapon, 24.05
-    let nDist = prune(powDist(diceDist(aD, 0), count));
+    // each model's A rolled, never less than 1 (02.02.01: "A cannot be less than 1"; D3-1 rolled 1 or 2 is 1)
+    let nDist = prune(powDist(diceDist(aD, 1), count));
     if(nDist.length - 1 + (w.blast ? 0 : 0) > 600) throw new Error((w.name || 'Weapon ' + (k + 1)) + ': more than 600 attack dice is beyond this calculator.');
     if(blastAdd){ const s = new Float64Array(nDist.length + blastAdd * count); for(let i = 0; i < nDist.length; i++) s[i + blastAdd * count] = nDist[i]; nDist = s; }
     // cover (13.08: worsen BS by 1, ranged attacks only); Stealth (24.33) gives it; [IGNORES COVER] (24.18, as changed on

@@ -1307,6 +1307,12 @@
   "at": "2026-10-21",
   "why": "“When an enemy unit targets this unit with ranged attacks … when this unit makes a save roll: On an unmodified 6, that enemy unit suffers 1 mortal wound after that enemy unit has shot.” This is Faction Pack v1.4’s Rules Update wording, and the line says the same, shorter."
  },
+ "0a696e442bd55c60": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “ADEPTUS ASTARTES model only. This model has: 2+ Sv. Feel No Pain 5+.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Word for word the approved Artificer Armour sumDef, whose GW text is identical. Box a|1cwmjmb fnp 5 with no model scope, but AGREE d[0], so it is GW’s words and not counted for the unit. Unchanged since round 1 (same judgement and source words)."
+ },
  "0a6e479af6c5fc3a": {
   "verdict": "ok",
   "by": "review:healybois",
@@ -1750,6 +1756,12 @@
   "by": "review:cooking",
   "at": "2026-10-16",
   "why": "\"In your Movement phase, you can select…\": your Movement phase only. [restored: the same judgement on the same text, signed off for an earlier list]"
+ },
+ "0db6bb912dc3cf26": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "Re-edited gist (round 3). GW (ultramarines.html, Blade of Ultramar): “WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit. … EFFECT: Your unit can make a normal move of up to D3+3\".” The gist “an enemy unit ends a move within 8\": a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit makes a Normal move of up to D3+3\"” keeps every condition (friendly, unengaged, the keywords, 8\"), the number and “up to”. It starts in lower case (rule 48). Faithful, nothing added."
  },
  "0dbf63cff785777b": {
   "verdict": "ok",
@@ -2777,6 +2789,12 @@
   "at": "2026-12-03",
   "why": "GW (verify/.cache/waha/dark-angels.html (Gravis Linebreaker Force)): “GRAVIS model only. Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.”. “vs attacks with S greater than this unit’s T: −1 to Wound rolls” keeps the numbers and keywords −1, the conditions that decide whether it applies (rule 3), conditions first (rules 29, 44), and adds nothing GW does not say (rule 12)."
  },
+ "177ae2d0340fc8d4": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Chief-Librarian-Tigurius.html, word for word after markup): “In your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked. This unit has +1 Sv until the start of your next turn.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Both bullets happen on any roll, and the summary says so. Box a|1f55d5b is snc (Sv not counted from a datasheet ability), so no number is drawn as counted. Unchanged since round 1 (same judgement and source words)."
+ },
  "177d3443fc3f5686": {
   "verdict": "ok",
   "by": "review:lite-knights",
@@ -3725,6 +3743,12 @@
   "at": "2026-10-21",
   "why": "Listed in NR's \"Crimson King\" sub-table of Magnus (one model)."
  },
+ "1f1811f71dac7f89": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "Re-edited (round 3). GW (ultramarines_Wardens-of-Ultramar-1.html): “When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.” The summary “After deployment: redeploy up to 3 friendly ADEPTUS ASTARTES units, Strategic Reserves allowed” keeps “friendly” and “up to” (rule 47). It has the owner-approved Alien Cunning form (“Redeploy up to 3 TYRANIDS units after deployment, Strategic Reserves allowed”). Faithful."
+ },
  "1f1c1ad63d0bfbe5": {
   "verdict": "ok",
   "by": "review:howto-3",
@@ -4546,6 +4570,12 @@
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "Text (NR, BSData profile *Invulnerable Save): “This model has a 5+ invulnerable save against ranged attacks.” Wahapedia's War Dog datasheets print “INSV* 5+ * Against ranged attacks only”, so the def's “only” is Wahapedia's word, not an addition. Same text and def on the Brigand and Executioner (same key). Same wording as the approved Armiger 5+* defs."
+ },
+ "257f7736e97e9d60": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “ADEPTUS ASTARTES model only. This unit’s ranged attacks have [Sustained Hits 1].” Faithful: every condition, number and keyword of GW’s words kept, nothing added. The unit’s, as GW says (no model scope). Box a|zed9d4 sus 1 ranged, AGREE b[A]. Unchanged since round 1 (same judgement and source words)."
  },
  "258046ad94ca1dc1": {
   "verdict": "ok",
@@ -5423,6 +5453,12 @@
   "at": "2026-11-05",
   "why": "changed (was: \"A destroyed GRETCHIN unit returns in Strategic Reserves at Starting Strength with full wounds\"). Against GW: “WHEN: Any phase, when an enemy unit has attacked. TARGET: One friendly GRETCHIN unit that was just destroyed. You can target that unit with this stratagem even though that unit was…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
  },
+ "2d507a94c1fa66c5": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “ADEPTUS ASTARTES model only. This model’s melee attacks have: +1 S and AP. Or: If the assault doctrine is active for this unit, +2 S and AP.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Word for word the approved Laurels of Triumph sumAtk, whose GW text is identical. Box a|5vxgez pick, scope model, AGREE b[0]. Unchanged since round 1 (same judgement and source words)."
+ },
  "2d576a790d4e5be6": {
   "verdict": "ok",
   "by": "review:dec9-release",
@@ -5974,6 +6010,12 @@
   "by": "review:ui-b",
   "at": "2026-11-05",
   "why": "changed (was: \"A BLOOD LEGIONS unit within 6\\\" of a WORLD EATERS unit gets back 1 MOUNTED, D3 BEAST or D6 INFANTRY models (not CHARACTERS of Attached units)\"). Against GW: “WHEN: Your Command phase. TARGET: One WORLD EATERS unit from your army. EFFECT: Select one friendly BLOOD LEGIONS unit within 6\" of your unit. One destroyed MOUNTED model, up to D3…”: numbers, keywords and deciding conditions are GW’s; rules 44–48 and the crit wording hold."
+ },
+ "31d94fce3252dcd9": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Captain-Titus.html, word for word after markup): “Righteous Fury (Once per battle, per army): In the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 S, and when this unit has fought: …” This is GW’s v1.6 “Change to:” text (space-marines-updates.txt), which Wahapedia now prints. Faithful: every condition, number and keyword of GW’s words kept, nothing added. Attack half only (the heals are in its sumOv). Box a|1rsn7p0 +1 S melee, oncePerBattle/used, AGREE b[0] (GW’s words). Unchanged since round 1 (same judgement and source words)."
  },
  "31e3b6f271b4d4f7": {
   "verdict": "ok",
@@ -8351,6 +8393,12 @@
   "at": "2026-10-21",
   "why": "\"WORLD EATERS model only. Each time an attack is allocated to the bearer, subtract 1 from the Damage characteristic of that attack.\" The bearer is the one-model Daemon Prince of Khorne (Faction: World Eaters), and nothing conditions it, so defAlways is right."
  },
+ "43fa6b4ee1f04810": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “EFFECT: Attacks that target your unit with a S greater than this unit’s T have -1 to wound rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Box s|1z0kolr woundMinus 1 with sOverT, AGREE d[A]. Wording nit, not a fault: house examples read “vs attacks with S greater than this unit’s T: −1 to Wound rolls”, and “its T” uses “it”. The approved Hardy Bioniks sumDef has the same form (“Attacks against this unit with S greater than its T: …”), so it is accepted. Unchanged since round 1 (same judgement and source words)."
+ },
  "4403b59c1636db67": {
   "verdict": "ok",
   "by": "review:csm",
@@ -9125,6 +9173,12 @@
   "at": "2026-12-20",
   "why": "GW (Image of Death): “WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets. TARGET: One DESTROYER CULT unit from your army that was selected as the target of one or more of the attacking unit’s attacks. EFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the …” Faithful: every condition and number of GW’s words kept, nothing added, no flavour nouns; fine print dropped only as rule 6 allows."
  },
+ "4ae55d9d2f3027a8": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Kaius-Konorius.html, word for word after markup): “While this model is attached to a unit, other CHARACTER models in this unit have Feel No Pain 4+.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Box a|v5xmlt has no model scope, but AGREE d[0], so it is drawn as GW’s words, never counted for the whole unit. Unchanged since round 1 (same judgement and source words)."
+ },
  "4b2539c2b4f454db": {
   "verdict": "ok",
   "by": "review:r9-code",
@@ -9208,6 +9262,12 @@
   "by": "review:r14-cond",
   "at": "2026-10-21",
   "why": "\"Each time this model makes a Charge move, until the end of the turn, its hellforged weapons have the [DEVASTATING WOUNDS] ability\" (BSData wording; Wahapedia says \"melee weapons\"): the effect holds for the rest of the turn once a charge move is made, which is exactly \"made a charge move this turn\", so cond charged is right."
+ },
+ "4bee6b8ac3b1e1be": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Victrix-Honour-Guard.html, word for word after markup): “(Once per battle, per army) When this unit is selected to fight, you can use this ability. If you do, this unit’s melee attacks have +1 A and S.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Same Overview form as the approved Standard of the Emperor Ascendant’s “Once per battle (per army), when this unit is selected to fight: Ancient Exhortation, +1 A in melee”. Unchanged since round 1 (same judgement and source words)."
  },
  "4bf42da02de84158": {
   "verdict": "ok",
@@ -9892,6 +9952,12 @@
   "by": "review:hyper",
   "at": "2026-11-09",
   "why": "This item comes from the LO commit (8e4918b) but is missing from todo-hyper.json; the gate's helpers step lists it. The leader's When targeted line asks modelOnly about all of its items, not the first only. The drawn text is unchanged on all 26 lists: the same 19 marks as main. Mutations show the mark follows the items. Marking every leader line gives 40 LO failures (reverse check). A wrong model name gives 19. A mixed When targeted line (Fluxmaster data mutation) fails LO even when modelOnly is reverted to the first item only or to some()."
+ },
+ "52584a022e76711c": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Victrix-Honour-Guard.html, word for word after markup): “(Once per battle, per army) When this unit is selected to fight, you can use this ability. If you do, this unit’s melee attacks have +1 A and S.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Rule 38 “if used”. Box a|ucm1ed a+1 s+1 melee, oncePerBattle/used, AGREE b[0] (GW’s words). The objective-secured bullet has no attack effect. Unchanged since round 1 (same judgement and source words)."
  },
  "5259c8834fd3690e": {
   "verdict": "ok",
@@ -15941,6 +16007,12 @@
   "at": "2026-10-27",
   "why": "Faithful, the Flux option kept."
  },
+ "87a124ba60f4b745": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "Re-edited (round 3). GW (ultramarines_Marneus-Calgar.html): “Thunderhawk Insertion: In the Declare Battle Formations step, you can select one friendly GRAVIS/PHOBOS/TACTICUS unit. That unit has Deep Strike.” The summary “At Declare Battle Formations: one friendly GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike” now keeps “friendly”. Faithful: every condition, number and keyword kept, nothing added. Box a|13tyxa7 is n only (nothing counted)."
+ },
  "87acdc950cb3d834": {
   "verdict": "ok",
   "by": "review:shooty",
@@ -17782,6 +17854,12 @@
   "by": "review:howto-3 (its fix)",
   "at": "2026-10-29",
   "why": "The judgement is right: the quote is in fluxmaster-pink-horrors's \"Split\" word for word (checked against data.js). But the item's source is {\"missing\":\"nothing in the data is named Split\"}, because cited() looks in the reference sheet's own abilities, not those of the ref.by unit. So the key does not hold the rule text, and a change to that text would not void the sign-off. Apply the unit-ref fix in helpers.js (code item 484c49a360a79ac2); this same judgement then gets a new key, which approve.js approves as this fix."
+ },
+ "97da3116348b5c31": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "Re-edited (round 3): this is my round-1 fix. GW (ultramarines_Roboute-Guilliman.html): “While this unit is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative.” The summary “Within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit: Lone Operative” is word for word Lion El’Jonson’s Dark Angels Bodyguard, whose GW sentence is the same. Faithful. Box a|1l0et8j loneOp nearFriendly 3 adeptus astartes infantry, AGREE d[A]."
  },
  "97e585ff613e5f98": {
   "verdict": "ok",
@@ -20183,6 +20261,12 @@
   "at": "2026-12-13",
   "why": "GW (Wahapedia Lords of Dread): “… once per battle, in your Charge phase, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer’s unit is eligible to declare a charge in a turn in which it Advanced.” Limit, phase and “if used” (rule 38) kept. Approved text: “Once per battle, in your Charge phase, if used: the bearer’s unit can declare a charge in a turn in which it Advanced”."
  },
+ "ac5c658dff41816e": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Captain-Titus.html, word for word after markup): “In the fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6: On a 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Rule 47’s “not been selected to fight” as written; same form as the approved A Worthy Death gist. Box a|7vrvzy dnc/ox only (nothing counted). Unchanged since round 1 (same judgement and source words)."
+ },
  "ac6912071d75c877": {
   "verdict": "ok",
   "by": "review:m6-krumpas",
@@ -20440,6 +20524,12 @@
   "by": "review:healybois",
   "at": "2026-10-28",
   "why": "GW's EFFECT shortened (\"over it\" for \"over that objective marker\"), WHEN/TARGET kept, nothing added."
+ },
+ "ae274c8a8276012f": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “EFFECT: Your unit’s melee attacks have [Lance].” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Word for word the approved Might of Angels gist. Box s|1hacx2t lance, AGREE b[A]. Unchanged since round 1 (same judgement and source words)."
  },
  "ae3d67e5a7464e45": {
   "verdict": "ok",
@@ -22372,6 +22462,12 @@
   "by": "review:nerf-3",
   "at": "2026-10-24",
   "why": "Wahapedia's Wardens of Ultramar prints \"KEYWORDS – ALL MODELS: INFANTRY; EPIC HERO; EXPLOSIVES; IMPERIUM; TACTICUS / Dainal Komelius: PSYKER\". Calgar's own sheet has no PSYKER, and the Bladeguard sheet has none either. kwOnly { Psyker:'Dainal Kornelius' } names the stats row and model line of that name (Wahapedia's \"Komelius\" is its misprint), and Psyker stays in kw. The kwNote no longer names Psyker. This is the same form as the approved Exalted Sorcerer and Scarab Occult entries (kwOnly Psyker, left out of the \"come from\" note), and it is the previous review's fix exactly."
+ },
+ "bf4b320a60d38a9c": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Chief-Librarian-Tigurius.html, word for word after markup): “This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Box a|1jpc2by fnpPsyMortal 4, AGREE d[A], same number. Unchanged since round 1 (same judgement and source words)."
  },
  "bf581f6f827895a7": {
   "verdict": "ok",
@@ -25073,6 +25169,12 @@
   "at": "2026-12-03",
   "why": "Code identical to the version reviewed at 963da9b (key c6ed7b1b09fa2031); only its source line now names “select up to <number> of the abilities in the X section”, as the regex does. Every text main’s regex matched matches the same way (first duration in its words), so other factions’ pick cover is unchanged: main’s BOXES and AGREE are all on the branch unchanged (compared one by one against 76fd7c7)."
  },
+ "d62ebeeb8bc381b7": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Captain-Titus.html, word for word after markup): “This unit’s melee attacks have: [Sustained Hits 1: non-Monster/vehicle]. Or: If the assault doctrine is active for this unit, [Sustained Hits 1].” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Same pick-one form as Laurels of Triumph’s approved “(+2 S and +2 AP with the assault doctrine)”. Box a|utx6b4 is a pick, AGREE b[0]: drawn as GW’s words, nothing counted. Unchanged since round 1 (same judgement and source words)."
+ },
  "d63e1a6b6dfcf031": {
   "verdict": "ok",
   "by": "review:order",
@@ -27347,6 +27449,12 @@
   "at": "2026-10-21",
   "why": "\"select one friendly ADEPTUS MECHANICUS model within 3\" … if it is a VEHICLE model, until the start of your next Command phase, that model has the Feel No Pain 5+ ability.\" needs AdMech + Vehicle, one model only, kind all (it lasts through both turns) and calc {fnp:5} match; the pick is the player’s, so unticked is right."
  },
+ "e9d80980ca9a0936": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “EFFECT: Your unit’s ranged attacks have [IGNORES COVER].” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Word for word the Dark Angels’ approved Storm of Devastation gist for the same EFFECT. Box s|17y9sru ignoresCover, AGREE b[A]. Unchanged since round 1 (same judgement and source words)."
+ },
  "e9f3236c2856365a": {
   "verdict": "ok",
   "by": "review:reference",
@@ -27424,6 +27532,12 @@
   "by": "review:woof-woof",
   "at": "2026-10-22",
   "why": "Final Howl (Aura): “While a friendly War Dog model is within 6\" of the bearer, each time that model makes an attack, re-roll a Wound roll of 1.” = needs WAR DOG, kind all, re-roll wound rolls of 1, within 6\" of the bearer (the player's tick). selfAlways/“Own aura”: the bearer is a WAR DOG, and Core Rules 22.01 “While a model with an aura ability is on the battlefield, it is always within range of its own aura ability.” Same form as Ghazghkull's and the Hive Tyrant's approved auras."
+ },
+ "ea543885a6dd1f2d": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "Re-edited (round 3). GW (ultramarines_Roboute-Guilliman.html): “Primarch of the XIII (Aura): While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit’s attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.” The summary “Friendly ADEPTUS ASTARTES within 6\" of Roboute Guilliman: re-roll Hit rolls of 1 and Wound rolls of 1” keeps “friendly” and puts the condition first (rule 44). It names the giver, not “this unit” (rule 45), and uses Hit/Wound rolls in full (rule 23). Faithful. Box a|exlwqq aura 6 rrHit1/rrWound1, reach Adeptus Astartes, AGREE b[A]: the same numbers."
  },
  "ea54a34d79ae5ad4": {
   "verdict": "ok",
@@ -28433,6 +28547,12 @@
   "at": "2026-10-30",
   "why": "The units GW’s TARGET / rule names: {all:[Endless Multitude]} (Unending Swarm rule · Insurmountable Odds), read against the faction page."
  },
+ "f398a2c22c7dd02c": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Kaius-Konorius.html, word for word after markup): “This model’s attacks that target a CHARACTER unit can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Box a|jr282i rrHit1/rrWound1, targetKw Character, scope model, AGREE b[A]: it matches GW’s words. Unchanged since round 1 (same judgement and source words)."
+ },
  "f398bc70eecf7cbd": {
   "verdict": "ok",
   "by": "review:necrons-3",
@@ -28486,6 +28606,12 @@
   "by": "review:next",
   "at": "2026-12-13",
   "why": "GW (Wahapedia Dominus Foebreakers): “EFFECT: Your unit has +2\" M.” Faithful. Approved text: “+2\" Move”."
+ },
+ "f40b10a71c7031c4": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Captain-Titus.html, word for word after markup): “In the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 S, and when this unit has fought: This model heals D3 wounds. Or: If this model destroyed an enemy model this phase, this model heals 2D3 wounds.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. The heading’s “(Once per battle, per army)” kept (rule 49); no “if used”, as the approved Bladeguard Ancient’s Overview line “Once per battle (per army), when this unit is selected to fight: …”. Unchanged since round 1 (same judgement and source words)."
  },
  "f40fcf70ed93b105": {
   "verdict": "ok",
@@ -28558,6 +28684,12 @@
   "by": "review:literal",
   "at": "2026-10-17",
   "why": "Verbatim from the FAQ printed under Shadow in the Warp on Wahapedia’s Tyranids page: “Q:Can units targeted by the Shadow in the Warp army rule use the Insane Bravery Stratagem? A: No. Insane Bravery can only be used in your Command phase.” It is attributed to Wahapedia and adds no conclusion of the app’s own."
+ },
+ "f4b68e416f2ac93a": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia ultramarines.html, Blade of Ultramar): “TARGET: One friendly ADEPTUS ASTARTES unit. EFFECT: Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Word for word the approved Adaptive Strategy gist for the identical TARGET and EFFECT (data.js dark-angels gladius-task-force). Unchanged since round 1 (same judgement and source words)."
  },
  "f4bccf0906ed56c1": {
   "verdict": "ok",
@@ -29434,6 +29566,12 @@
   "by": "review:r5-text",
   "at": "2026-10-17",
   "why": "WHEN: \"when an enemy unit has shot\"; TARGET: \"One friendly FLASH GITZ/TANKBUSTAS unit hit by those attacks\"; EFFECT: \"Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit.\" The gist puts the trigger first, shortened (the phase is left out, as in the allowed \"After shooting:\" example). \"hit yours\" comes from the TARGET, and \"only at that enemy unit\" = \"can only target that enemy unit\". Nothing added."
+ },
+ "fccf744129023ac5": {
+  "verdict": "ok",
+  "by": "review:ultramarines-2",
+  "at": "2026-12-22",
+  "why": "GW (Wahapedia, verify/.cache/waha/ds/ultramarines_Victrix-Honour-Guard.html, word for word after markup): “Attacks that target this unit have -1 to wound rolls.” Faithful: every condition, number and keyword of GW’s words kept, nothing added. Box a|1tw6egy woundMinus 1, AGREE d[A]. Unchanged since round 1 (same judgement and source words)."
  },
  "fce594ee62eae82d": {
   "verdict": "ok",

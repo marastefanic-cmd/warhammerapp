@@ -853,7 +853,11 @@ function restrictionErrors(D, fac, dets, battleSize, parts){
     }
     if(c.kind === 'exclude'){
       const other = p => (p.dsKw || []).filter(k => /^Faction: /.test(k) && !(c.factions || []).some(f => kwBare(f) === kwBare(k)));
-      const bad = parts.filter(p => (c.all || []).every(k => kwHas(p.dsKw, k)) && other(p).length);
+      // (a part an exception in force names is let through: GW's Deathwatch Support, 9 Dec 2026, "This is an exception to the Space Marine
+      // Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.", its DEATHWATCH units, whose number its own
+      // entries hold)
+      const excused = p => exc.some(x => (x.units || []).every(k => kwHas(uniq((p.dsKw || []).concat(allKw(p))), k)));
+      const bad = parts.filter(p => (c.all || []).every(k => kwHas(p.dsKw, k)) && other(p).length && !excused(p));
       const names = uniq(bad.map(p => p.name + ' (' + KW(other(p).map(kwBare)) + ')'));
       if(bad.length) out.push(say + ': the list includes ' + and(names));
     } else if(c.kind === 'none' && d != null){

@@ -768,7 +768,10 @@ function build(R){
     }
     if(s.catalog === 'only' || (s.catFilled && (s.catFilled.has('kw') || s.catFilled.has('rules')))) GWO().catalogSheet(s.ds, s.id, [...s.rows.abilities.values()].map(R => R.ds));
     // (and its Rules line: every weapon ability of all its weapon options, weaponRules)
-    if(Array.isArray(s.ds.rules)) s.ds.rules = withWeaponRules(R.D, s.ds.rules, ['ranged', 'melee'].flatMap(k => [...s.rows[k].values()].map(x => x.ds)));
+    // (and the weapon abilities a datasheet ability always gives its attacks, abilityWeaponKw: "This unit’s attacks have [SUSTAINED HITS 1]."
+    // (Watch Captain Artemis' Tactical Instinct), Press the Attack's first bullet; the owner's rule, a Rules line lists every weapon ability
+    // the unit carries, a rule's included)
+    if(Array.isArray(s.ds.rules)) s.ds.rules = withWeaponRules(R.D, s.ds.rules, ['ranged', 'melee'].flatMap(k => [...s.rows[k].values()].map(x => x.ds)).concat(abilityWeaponKw([...s.rows.abilities.values()].map(x => x.ds))));
   }
   // comments on rows: on the datasheet's row when every place that shows it has the same; else on the lists' rows
   const SC = {}, AC = {};
@@ -1244,6 +1247,22 @@ function weaponRules(D, weapons){
   }
   return out;
 }
+// the weapon abilities a datasheet ability gives its unit's (or model's) attacks with no condition: a line of the ability's words that is
+// all of it, "This unit’s [ranged|melee] attacks have **[X]**." (as the first line, or as a bullet of an ability that is bullets only:
+// Nazdreg’s Know-wotz, Strategic Knowledge), or a plain bullet "- **[X]**." under the ability's first line "This unit’s melee attacks have:"
+// (Press the Attack's first bullet; not "- Or: If …", not "- If …"); an ability with a tag (once per battle, …) or any other wording
+// (a condition before or after: "If this unit made a charge move …", "… if any of the following apply:") gives none. As weapons for
+// weaponRules: [{ kw:[X] }]
+const abilityWeaponKw = abilities => {
+  const out = [], GR = /^(?:- )?This (?:unit|model)[’']s (?:(?:ranged|melee) )?attacks have \*\*\[([^\]]+)\]\*\*\.$/i, HEAD = /^This (?:unit|model)[’']s (?:(?:ranged|melee) )?attacks have:$/i, BUL = /^- \*\*\[([^\]]+)\]\*\*\.$/;
+  for(const a of abilities || []){
+    if(!a || a.tag || !a.text) continue;
+    const L = String(a.text).split('\n').map(l => l.trim()).filter(Boolean), allBullets = L.every(l => /^- /.test(l));
+    L.forEach((l, i) => { const m = GR.exec(l); if(m && (i === 0 || allBullets)) out.push({ kw:[m[1]] }); });
+    if(HEAD.test(L[0] || '')) for(const l of L.slice(1)){ const m = BUL.exec(l); if(m) out.push({ kw:[m[1]] }); }
+  }
+  return out;
+};
 const withWeaponRules = (D, rules, weapons) => { const lcN = x => String(x).toLowerCase().replace(/[’‘]/g, "'"), has = r => (rules || []).some(x => lcN(x) === lcN(r));
   const add = weaponRules(D, weapons).filter(r => !has(r)); return add.length ? (rules || []).concat(add) : rules; };
 // data.js in table form, from data.js in any form
@@ -1692,7 +1711,9 @@ const references = (file, keys) => { const code = fs.readFileSync(path.join(ROOT
 function stratIds(D){
   const seen = new Set(D.coreStratagems.map(x => x.id)), out = [];
   for(const [fk, f] of Object.entries(D.factions)) for(const [dk, d] of Object.entries(f.detachments || {})) for(const x of d.stratagems || []){
-    const want = seen.has(slug(x.name)) ? slug(x.name) + '-' + dk : slug(x.name);
+    // (and, where that id is another faction's detachment of the same name's too, a Space Marines Chapter's Gladius Task Force: the faction's
+    // after it, as verify/from-waha.js writes it)
+    const w0 = seen.has(slug(x.name)) ? slug(x.name) + '-' + dk : slug(x.name), want = seen.has(w0) ? w0 + '-' + fk : w0;
     if(x.id !== want) out.push('the stratagem id of ' + fk + ' · ' + d.name + ' · ' + x.name + ' is "' + x.id + '", its name gives "' + want + '"');
     seen.add(x.id); }
   return out;
@@ -1848,7 +1869,7 @@ function report(t){
   return lines.join('\n') + '\n';
 }
 
-module.exports = { weaponRules, withWeaponRules, keptRows, ledgerFails, writeLedger, returnMembers, pageScripts, ruleAbilities, ruleAbilitiesFull, ruleAbilityFails, ruleGiven, meetsTo, codeRefs, screenJudgements, screenReads, screenColumns, scanFixtures, derivers, keysOf, references, gateRuns, wholeReads, dataTables, readSources, readFp, readingStats, RESOLVER, resolveArmies, read, build, tableForm, oldForm, evaluate, stable, eq, fp, sites, columnsInData, FINGERPRINT, FP_KEYS, READ, READ_FP, READ_BY, READ_COLS, readSource, ROWS, DS_UNIT, MARK };
+module.exports = { weaponRules, withWeaponRules, abilityWeaponKw, keptRows, ledgerFails, writeLedger, returnMembers, pageScripts, ruleAbilities, ruleAbilitiesFull, ruleAbilityFails, ruleGiven, meetsTo, codeRefs, screenJudgements, screenReads, screenColumns, scanFixtures, derivers, keysOf, references, gateRuns, wholeReads, dataTables, readSources, readFp, readingStats, RESOLVER, resolveArmies, read, build, tableForm, oldForm, evaluate, stable, eq, fp, sites, columnsInData, FINGERPRINT, FP_KEYS, READ, READ_FP, READ_BY, READ_COLS, readSource, ROWS, DS_UNIT, MARK };
 
 if(require.main === module){
   let src = fs.readFileSync(DATA, 'utf8');

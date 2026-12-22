@@ -97,7 +97,8 @@ function rowDiffs(S, R, opts) {
   if ('rules' in S) {
     // (a weapon ability of the row's weapons the catalogue's line leaves out: the row names every weapon ability of its weapon options, the
     // owner's decision of 19 Dec 2026, verify/tables.js weaponRules; a difference of order and of these only, as a list's)
-    const wr = new Set(require('./tables').weaponRules(rowDiffs.D || {}, [].concat(S.ranged || [], S.melee || [])).map(lc));
+    // (and one a datasheet ability always gives its attacks, verify/tables.js abilityWeaponKw: Press the Attack's [SUSTAINED HITS 1: …])
+    const T0 = require('./tables'), wr = new Set(T0.weaponRules(rowDiffs.D || {}, [].concat(S.ranged || [], S.melee || []).concat(T0.abilityWeaponKw(S.abilities))).map(lc));
     const miss = S.rules.filter(r => !(R.rules || []).some(x => lc(x) === lc(r)) && !wr.has(lc(r)));
     put(miss.length ? 'other' : stable(S.rules) === stable(R.rules) ? 'same' : 'rules', 'rules', S.rules, R.rules);
   } else if (!opts.listUnit && R.rules) put('fill', 'rules', null, R.rules);
