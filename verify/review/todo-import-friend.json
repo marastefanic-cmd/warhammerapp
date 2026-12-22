@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "fixtures",
+  "where": "verify/sources/import-friend: blade-of-the-triarchy.json, the-exiled-legion.json, fellhammer-task-force.json, templars-of-titan.json",
+  "judgement": {
+   "decision": "A friend's four New Recruit exports (21 Dec 2026), byte for byte, kept beside the friend's Murderband (precedent: verify/sources/import-friend, section 6), not in fixtures/nr-json: import-test section 2 matches a fixture export to the 11 Dec fixture data.js by its list name, and the friend's \"The Exiled Legion\" has the name of the owner's fixture list the-exiled-legion (a different export), so it would be diffed against the owner's list. None is a built-in list. verify/from-waha.js shown() now also reads import-friend exports by catalogue name (to learn New Recruit's model names, as it does the fixtures').",
+   "check": "sha256: blade-of-the-triarchy 2291c440…, the-exiled-legion 0e8f55e8…, fellhammer-task-force ed4e036b…, templars-of-titan da5b21d0… (in full in verify/sources/README.md); copied unchanged from the uploads."
+  }
+ },
+ {
+  "kind": "import-result",
+  "where": "Blade of the Triarchy (Necrons, Awakened Dynasty, Take and Hold)",
+  "judgement": {
+   "before": "imported",
+   "after": "imported, unchanged: 11 units, 1995 pts, no GW price differences",
+   "spot-check": "Every unit's points equal the export's selection totals (C'tan Deceiver 330, Void Dragon 345, Szeras 175, Nekrosor Ammentar 195, Lokhust Lord 100 + Lokhust Destroyers 190, Overlord 90 + 5 Immortals 65, Plasmancer 60 + Royal Warden 50 + 10 Immortals 120, Ophydian Destroyers 80 (with the Plasmacyte), Triarch Praetorians 80, Scarab Swarms 40, Reanimator 75); Overlord the Warlord; Veil of Darkness on the Lokhust Lord; wargear as exported (Overlord's blade and tachyon arrow, Resurrection orb, Nullstone field generator, Royal Warden's relic gauss blaster, Tesla carbines, Gauss cannons, Atomiser beam). import-test 7b-friend holds the total, units, Warlord and enhancement."
+  }
+ },
+ {
+  "kind": "import-result",
+  "where": "Templars of Titan (Grey Knights)",
+  "judgement": {
+   "before": "refused: faction Grey Knights is not in the app yet: the app imports <the 13 factions> lists",
+   "after": "the same, held exactly by import-test 7b-friend (the faction list computed from data.js, so a new catalogue merged later keeps it right). The message names the faction and says it is not in the app yet: clear. A Grey Knights catalogue is a separate task."
+  }
+ },
+ {
+  "kind": "import-decision",
+  "where": "The Exiled Legion (Chaos Daemons, Blood Legion + Warptide): Ld 6+ on Skulltaker + Bloodletters, Bloodmaster + Bloodletters, Skullmaster + Bloodcrushers",
+  "judgement": {
+   "before": "refused: 6 × \"<model> Ld is changed by a rule the app cannot name: not imported\"",
+   "found": "GW's datasheets give Skulltaker, Bloodmaster, Skullmaster, Bloodletters and Bloodcrushers Ld 7+. The export's 6+ is on exactly the units whose Bloodletters/Bloodcrushers take the Daemonic Icon (both Bloodletters and the Bloodcrushers do; the Flesh Hounds, Karanak and the Rendmasters, without it, are at 7+). GW: \"Daemonic Icon: Models in the bearer’s unit have a Leadership characteristic of 6+.\" (Wahapedia Bloodletters / Bloodcrushers WARGEAR ABILITIES; the 9 Dec Chaos Daemons Faction Pack prints the same). An attached leader is a model of the bearer's unit (Core Rules 19.04), so its 6+ is GW's too. No detachment rule or leader ability changes Ld (Murdercall, Blood Tainted, Shudderblink; Lord of Decapitations, Bloodmaster, Skullmaster’s Fury read).",
+   "decision": "Precedent (builder.js marksOf, 12 Dec 2026, Vexilla's \"This unit has +1 OC.\"): a characteristic the app does not count (BOXES reads Daemonic Icon's sentence as snc Ld: \"the lines under a profile count only from army and detachment rules\") whose value in the export is exactly what the unit's own ability's words give is accepted: GW's value kept on the row (Ld 7+), the ability's line (its approved summary \"Ld 6+\") under the unit, never the export's number silently. builder.js now reads a second sentence shape for that: \"Models in the bearer's unit have a <Leadership|Objective Control> characteristic of N+.\" (a set, not +N), only where it is the one such ability of the unit and N+ equals the export's value; the ability is the unit's only where the export names the Daemonic Icon (the wargear-ability rule).",
+   "after": "imported: 10 units, 1995 pts (GW's); Ld 7+ on those rows with Daemonic Icon among the unit's abilities.",
+   "negatives": "the first Bloodletters without the icon at Ld 6+: refused as before (both models named); with the icon at Ld 5+: refused (import-test 7b-friend)."
+  },
+  "source": {
+   "gw": "Daemonic Icon: Models in the bearer’s unit have a Leadership characteristic of 6+.",
+   "where": "verify/.cache/waha/ds/chaos-daemons_Bloodletters.html, chaos-daemons_Bloodcrushers.html; verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-….txt lines 848, 899"
+  },
+  "note": "The owner's own fixture the-exiled-legion.json (an earlier export of the same list) was refused the same way and now imports too (section 7c only checks recognition)."
+ },
+ {
+  "kind": "import-decision",
+  "where": "Fellhammer Task Force: Mark of Nurgle on the Heretic Astartes Daemon Prince (Cabal of Chaos + Fellhammer Siege-host)",
+  "judgement": {
+   "before": "refused: \"option Mark of Nurgle … not imported: a Mark of Chaos, which only Pactbound Zealots’ Marks of Chaos has a unit select (…)\"",
+   "found": "GW's Heretic Astartes Daemon Prince datasheet (Wahapedia, current): \"Daemonic Allegiance: When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below. … Nurgle: Add 1 to its Toughness characteristic.\" Cabal of Chaos and Fellhammer Siege-host have no Marks of Chaos rule; the CSM Faction Pack (9 Dec) changes only the prince's abilities (Lord of Chaos). New Recruit notes the prince's Allegiance as the selection \"Mark of Nurgle\" (group \"Mark of Chaos\") plus the category Nurgle; the export's T 11 is GW's 10 with Nurgle's +1.",
+   "decision": "Literal GW text: the datasheet itself has the prince select NURGLE, so that selection is the Allegiance's note, not a Mark of Chaos. builder.js accepts a \"Mark of <god>\" mark note only on a datasheet with an Allegiance (allegianceOf) and only where its god is exactly the one god the export notes for that part's Allegiance (allegianceSels: an Allegiance-group selection or the god category); otherwise the quoted Pactbound Zealots refusal stands. The prince gets NURGLE and T 11 \"from Daemonic Allegiance\" (existing allegianceMod).",
+   "negatives": "\"Mark of Khorne\" with the category Nurgle: refused with the Pactbound Zealots quote (import-test 7b-friend)."
+  }
+ },
+ {
+  "kind": "import-decision",
+  "where": "Fellhammer Task Force: New Recruit model names (Chosen w/ boltgun; Chosen w/ paired accursed weapons and plasma pistol; Chosen w/ power fist and bolt pistol; Biker w/ meltagun; Chaos Terminator Squad's Heavy weapon, Paired accursed weapons, Power fist and combi-bolter)",
+  "judgement": {
+   "before": "\"model … not recognized\" for each, and the units refused for 0 Chosen / Chaos Biker / Chaos Terminator models",
+   "decision": "Precedent (docs/catalog.md, Chaos Space Marines: \"Cultist w/ …\" learned from the fixture export; World Eaters Chaos Terminators' wargear-named entries): verify/from-waha.js chaos-space-marines learns them from the friend's export (shown() now reads verify/sources/import-friend too); each is a New Recruit entry of GW's line in a group with GW's numbers (4-9 Chosen, 2-5 Chaos Bikers, 4-9 Chaos Terminators). The three Terminator names (no \"w/\") are declared in verify/deviations-catalog.json as the World Eaters ones are. Only the three rows' composition, options and loadout (and the catalogue's unread list) were taken from the regenerated catalogue into verify/sources/catalog/chaos-space-marines.json: a full --write would also have carried unrelated drift already present on main (Huron Blackheart's and the Red Corsairs Reave-Captain's LEADER lists, the Daemon Prince's abilities, the Defiler's wargear-cost name case, the detachments and handApplied lists), which is left for its own task. data.js from verify/tables.js --write (only those three rows change).",
+   "check": "verify/catalog.js passes (composition no wider than GW's)."
+  }
+ },
+ {
+  "kind": "loadout-reading",
+  "where": "chaos-space-marines/chosen WARGEAR OPTIONS",
+  "judgement": {
+   "before": "unread: the unit refused unless at GW's default",
+   "reading": "swap Accursed weapon → Power fist, any model, limit 1 for every 5 models (per), need Boltgun (the model must still have its boltgun after its other swaps), keep Boltgun (still carried once every swap is made: \"That model’s boltgun cannot be replaced.\"). builder.js legalLoadout gained the keep check.",
+   "export": "10 models: Champion (bolt pistol, boltgun, power fist), 6 × default, 2 × paired accursed weapons + plasma pistol, 1 × bolt pistol + boltgun + power fist, Chaos icon: 2 power fists (limit 2), 2 paired (limit 2), 2 plasma pistols (limit 4): legal; 260 pts (GW's 10 models).",
+   "negatives": "a power-fist Chosen without a boltgun: refused; a third power fist: refused, quoting the options."
+  },
+  "source": { "gw": "For every 5 models in this unit, 1 model equipped with a boltgun can have its accursed weapon replaced with 1 power fist. That model’s boltgun cannot be replaced.", "where": "verify/.cache/waha/ds/chaos-space-marines_Chosen.html" }
+ },
+ {
+  "kind": "loadout-reading",
+  "where": "chaos-space-marines/chaos-bikers WARGEAR OPTIONS",
+  "judgement": {
+   "before": "unread: the unit refused unless at GW's default",
+   "reading": "\"Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following: 1 flamer; 1 meltagun; 1 plasma gun\": a swap (combi-bolter → combi-weapon) and an addition (flamer | meltagun | plasma gun, the combi-bolter kept: \"equipped with\" adds), Chaos Biker models only (not the Biker Champion), each at most 2, both in one pool of 2 (the models taking either, \"Up to 2\"), and a model takes one or the other, not both (or). builder.js legalLoadout gained the or check; pool is the existing mechanism.",
+   "export": "2 × Biker w/ meltagun (combi-bolter kept, bolt pistol → Astartes chainsword by \"Any number of Chaos Bikers …\"), Champion bolt pistol → power fist, Chaos icon: legal; 75 pts each.",
+   "negatives": "two Bikers each with a combi-weapon and a meltagun: refused; three with a meltagun: refused, quoting the options. A Biker with a combi-weapon and another with a meltagun: built."
+  },
+  "source": { "gw": "Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following: 1 flamer 1 meltagun 1 plasma gun", "where": "verify/.cache/waha/ds/chaos-space-marines_Chaos-Bikers.html" },
+  "note": "Only Chosen and Chaos Bikers among all cached datasheets print these two sentence shapes (grep of verify/.cache/waha/ds), so no other catalogue reads differently. Raptors and Red Corsairs Raiders stay unread."
+ },
+ {
+  "kind": "import-result",
+  "where": "Fellhammer Task Force (Chaos Space Marines)",
+  "judgement": {
+   "before": "refused: 12 messages (the Daemon Prince's mark, 3 Terminator and 3 Chosen model names and their counts, the Biker name and count, Chosen and Bikers WARGEAR OPTIONS not read)",
+   "after": "imported: 9 units (Chaos Bikers × 2), 2000 pts, GW's prices; Abaddon leading the Chosen (560), the Sorcerer in Terminator Armour leading the Chaos Terminator Squad (485), Kravek Morne leading the Mutilators (295), the Daemon Prince NURGLE T 11 with Ironbound Enmity (170)."
+  }
+ },
+ {
+  "kind": "damage-boxes",
+  "where": "reader2 / agree",
+  "judgement": {
+   "note": "No change to what reader2/agree reads: no ability or rule text, no BOXES, no AGREE entry changed; data.js changes only the three CSM rows' composition, options and loadout."
+  }
+ }
+]

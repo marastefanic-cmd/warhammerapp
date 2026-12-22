@@ -245,5 +245,26 @@
   "what": "composition Flash Gitz",
   "reason": "New Recruit names the Flash Git models “Flash Gitz” (its export's model entries and the unit's one profile, “Flash Gitz”); GW’s UNIT COMPOSITION names them Flash Git (the same 4-9 models). Model names follow New Recruit: the line's New Recruit name, beside GW's (the catalogue row's composition and loadout names).",
   "evidence": "verify/.cache/waha/ds/orks_Flash-Gitz.html: UNIT COMPOSITION \"1 Kaptin model\", \"4-9 Flash Git models\"; verify/sources/fixtures/nr-json/shooty.json: Flash Gitz unit, \"model 9 Flash Gitz\", profile \"Flash Gitz\" (Unit)."
+ },
+ {
+  "datasheet": "chaos-space-marines/chaos-terminator-squad",
+  "what": "composition Heavy weapon",
+  "reason": "New Recruit holds GW’s line “4-9 Chaos Terminators” as model entries named by their wargear (Heavy weapon; Paired accursed weapons; Power fist and combi-bolter), in its group “4-9 Chaos Terminators”, as the World Eaters Chaos Terminators’ (the same declaration there); the catalogue keeps them in GW’s line’s group, with GW’s numbers (4-9 together), and builder.js holds their weapons to GW’s WARGEAR OPTIONS (loadout).",
+  "evidence": "verify/.cache/waha/ds/chaos-space-marines_Chaos-Terminator-Squad.html: UNIT COMPOSITION \"- 1 Terminator Champion\", \"- 4-9 Chaos Terminators\"; verify/sources/import-friend/fellhammer-task-force.json: Chaos Terminator Squad model entries \"Heavy weapon\", \"Paired accursed weapons\", \"Power fist and combi-bolter\" (group \"4-9 Chaos Terminators\").",
+  "by": "wt-imp (to review: verify/review/todo-import-friend.json)"
+ },
+ {
+  "datasheet": "chaos-space-marines/chaos-terminator-squad",
+  "what": "composition Paired accursed weapons",
+  "reason": "New Recruit holds GW’s line “4-9 Chaos Terminators” as model entries named by their wargear (Heavy weapon; Paired accursed weapons; Power fist and combi-bolter), in its group “4-9 Chaos Terminators”, as the World Eaters Chaos Terminators’ (the same declaration there); the catalogue keeps them in GW’s line’s group, with GW’s numbers (4-9 together), and builder.js holds their weapons to GW’s WARGEAR OPTIONS (loadout).",
+  "evidence": "verify/.cache/waha/ds/chaos-space-marines_Chaos-Terminator-Squad.html: UNIT COMPOSITION \"- 1 Terminator Champion\", \"- 4-9 Chaos Terminators\"; verify/sources/import-friend/fellhammer-task-force.json: Chaos Terminator Squad model entries \"Heavy weapon\", \"Paired accursed weapons\", \"Power fist and combi-bolter\" (group \"4-9 Chaos Terminators\").",
+  "by": "wt-imp (to review: verify/review/todo-import-friend.json)"
+ },
+ {
+  "datasheet": "chaos-space-marines/chaos-terminator-squad",
+  "what": "composition Power fist and combi-bolter",
+  "reason": "New Recruit holds GW’s line “4-9 Chaos Terminators” as model entries named by their wargear (Heavy weapon; Paired accursed weapons; Power fist and combi-bolter), in its group “4-9 Chaos Terminators”, as the World Eaters Chaos Terminators’ (the same declaration there); the catalogue keeps them in GW’s line’s group, with GW’s numbers (4-9 together), and builder.js holds their weapons to GW’s WARGEAR OPTIONS (loadout).",
+  "evidence": "verify/.cache/waha/ds/chaos-space-marines_Chaos-Terminator-Squad.html: UNIT COMPOSITION \"- 1 Terminator Champion\", \"- 4-9 Chaos Terminators\"; verify/sources/import-friend/fellhammer-task-force.json: Chaos Terminator Squad model entries \"Heavy weapon\", \"Paired accursed weapons\", \"Power fist and combi-bolter\" (group \"4-9 Chaos Terminators\").",
+  "by": "wt-imp (to review: verify/review/todo-import-friend.json)"
  }
 ]

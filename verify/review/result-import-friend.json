@@ -1,0 +1,72 @@
+[
+ {
+  "key": "import-friend|fixtures",
+  "where": "fixtures · verify/sources/import-friend: blade-of-the-triarchy.json, the-exiled-legion.json, fellhammer-task-force.json, templars-of-titan.json",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "sha256 of each committed file equals the upload's (06cd39ef… → 2291c440…, b6087b43… → 0e8f55e8…, e9fc3f70… → ed4e036b…, fe091f25… → da5b21d0…), byte for byte, and README's full hashes match. Kept out of fixtures/nr-json for the stated reason (the owner's fixture the-exiled-legion has the same list name). from-waha.js shown() now also reads import-friend by catalogueName; a fresh `node verify/from-waha.js chaos-space-marines` uses it (Chosen/Biker/Terminator names) and nothing else of that folder matches CSM."
+ },
+ {
+  "key": "import-friend|necrons",
+  "where": "import-result · Blade of the Triarchy (Necrons, Awakened Dynasty, Take and Hold)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Imported on 0db9f2c already and unchanged here (WH_IMPORT.read → make, run in node). Built 1995 pts = export roster total; no gwPoints. Unit by unit against the export's selection costs: C’tan Deceiver 330, Void Dragon 345, Szeras 175, Ammentar 195 (Nullstone field generator), Lokhust Lord 80+20 Veil of Darkness + 6 Lokhust Destroyers 190 = 290, Overlord 90 (Warlord) + 5 Immortals 65 = 155, Plasmancer 60 + Royal Warden 50 + 10 Immortals 120 = 230, Ophydian Destroyers 80 (Plasmacyte ability on the unit), Triarch Praetorians 80, Scarab Swarms 40, Reanimator 75: 11 units. Wargear as exported (Overlord’s blade + Tachyon arrow, Resurrection orb, Relic gauss blaster, Tesla carbines, Gauss cannons, Atomiser beam ×2 per GW’s composition). Detachment awakened-dynasty."
+ },
+ {
+  "key": "import-friend|grey-knights",
+  "where": "import-result · Templars of Titan (Grey Knights)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Refused with exactly one message: “faction Grey Knights is not in the app yet: the app imports Adeptus Custodes, …, Tyranids and World Eaters lists” (13 factions, from data.js). Clear and correct: data.js has no Grey Knights faction. 7b-friend computes the list from DL.factions, so it stays right when a catalogue is added. The catalogue itself is a separate task."
+ },
+ {
+  "key": "import-friend|exiled-legion-ld",
+  "where": "import-decision · The Exiled Legion: Ld 6+ on Skulltaker + Bloodletters, Bloodmaster + Bloodletters, Skullmaster + Bloodcrushers",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW: “Daemonic Icon: Models in the bearer’s unit have a Leadership characteristic of 6+.” — verify/.cache/waha/ds/chaos-daemons_Bloodletters.html and _Bloodcrushers.html, and the 9 Dec Chaos Daemons Faction Pack txt lines 848 and 899 (WARGEAR ABILITIES), identical. Leaders: Core Rules 19.01 “An attached unit is a single unit for all rules purposes.” and 19.04 “abilities/rules that affect a unit (or models in it) apply to every model in an attached unit” (eng_01-06 core rules txt lines 3117-3186), so Skulltaker/Bloodmaster/Skullmaster at 6+ is GW's. Same pattern as Vexilla (builder.js marksOf): an snc stat sentence of the unit's own ability whose result equals the export's value → GW's Ld 7+ kept on the row, the ability's line under it, recorded in notCounted; only the sentence shape is new (a set N+ rather than +N), and in data.js only Daemonic Icon (12 ability rows and its one BOXES entry) prints it. Run: 1995 pts, Ld 7+ on the rows, Daemonic Icon among the three units' abilities, Flesh Hounds/Karanak/Rendmasters 7+ without it. Negatives hold: icon removed at 6+ → the two “Ld is changed by a rule the app cannot name” refusals; icon at 5+ → refused. On 0db9f2c the six refusals were exactly the ones listed."
+ },
+ {
+  "key": "import-friend|daemon-prince-mark",
+  "where": "import-decision · Fellhammer Task Force: Mark of Nurgle on the Heretic Astartes Daemon Prince",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (verify/.cache/waha/ds/chaos-space-marines_Heretic-Astartes-Daemon-Prince.html): “Daemonic Allegiance: When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below. … Nurgle: Add 1 to its Toughness characteristic.” Profile T 10 (dsCharValue), data.js T:'10'; built T '11' with from {T:'Daemonic Allegiance'} and keyword Nurgle, matching the export's T 11. algNote is narrow: only a datasheet with an Allegiance, and only when allegianceSels (Allegiance-group selections or the part's categories; the “Mark of …” selection itself is not counted, its group is “Mark of Chaos”) returns exactly that one god; “Mark of Khorne” with category Nurgle stays refused with the Pactbound Zealots quote. The DP's 170 = 155 + Ironbound Enmity 15."
+ },
+ {
+  "key": "import-friend|csm-model-names",
+  "where": "import-decision · Fellhammer Task Force: New Recruit model names (Chosen w/ …, Biker w/ meltagun, Terminator Heavy weapon / Paired accursed weapons / Power fist and combi-bolter)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Follows docs/catalog.md's precedent (Cultist w/ … learned from an export; World Eaters Chaos Terminators' wargear-named models declared in deviations-catalog). The three new deviations-catalog entries mirror the World Eaters ones and their evidence is right: the export's group is “4-9 Chaos Terminators” for the three names, the cached GW UNIT COMPOSITION is 1 Terminator Champion, 4-9 Chaos Terminators. The “w/” names (groups “4-9 Chosen”, “2-5 Bikers::Up to two”) need no declaration, as with the Cultists. Composition keeps GW's numbers through group 4-9 / 2-5. verify/sources/catalog/chaos-space-marines.json differs from 0db9f2c only in chaos-terminator-squad, chosen and chaos-bikers (composition, options, loadout, their loadout.unread) and the catalogue's top-level unread list (Chosen and Bikers left it; Raptors and Red Corsairs Raiders remain). data.js: three hunks, those rows only. A fresh from-waha chaos-space-marines differs from the committed catalogue only in Huron Blackheart's and the Reave-Captain's Leader text, the Daemon Prince's Lord of Chaos wording, the Defiler's wargear-cost name case, the Pactbound Zealots dispositions order and handApplied, and a fresh run on 0db9f2c shows exactly the same six differences, so they predate this commit. Follow-up only: in the shipped app the two LEADER lists and Lord of Chaos are GW's 9 Dec Faction Pack wording (declared in deviations-words; pack lines 1638-1641), not wrong."
+ },
+ {
+  "key": "import-friend|chosen-loadout",
+  "where": "loadout-reading · chaos-space-marines/chosen WARGEAR OPTIONS",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (cached Chosen page): “For every 5 models in this unit, 1 model equipped with a boltgun can have its accursed weapon replaced with 1 power fist. That model’s boltgun cannot be replaced.” Read as a swap Accursed weapon → Power fist, both lines (Champion and Chosen: “1 model”), per 5 limit 1, need + keep Boltgun. My cases on the export (read→make): legal and built: 2 power fists on two Chosen in 10; a power fist with a plasma pistol; power fists on different models from 2 combi-weapons or 2 paired accursed weapons; a 5-model unit with the Champion's fist. Refused (no mix): power fist + combi-weapon on one model (keep), power fist + paired accursed weapons, power fist with no boltgun, power fist added beside the accursed weapon; refused (more than allowed): 3 fists in 10, 2 in 5. No over- or under-permission found."
+ },
+ {
+  "key": "import-friend|bikers-loadout",
+  "where": "loadout-reading · chaos-space-marines/chaos-bikers WARGEAR OPTIONS",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "GW (cached Chaos Bikers page): “Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following: 1 flamer 1 meltagun 1 plasma gun”. Read literally: a swap to combi-weapon or an addition (combi-bolter kept, “equipped with”), Chaos Biker line only, one pool of 2, one or the other per model. My cases: built: 1 meltagun + 1 plasma gun; 1 combi-weapon + 1 flamer; default; 6-model unit with 1 combi-weapon + 1 meltagun; 6-model unit with 5 chainswords and 2 flamers. Refused: flamer + meltagun on one Biker; combi-weapon + flamer on one; meltagun in place of the combi-bolter; two meltaguns on one; a meltagun on the Biker Champion (“no choice its WARGEAR OPTIONS give it”); 2 combi-weapons + 1 meltagun, 3 meltaguns, 3 combi-weapons in a 6-model unit. The new regex matches no other cached datasheet (the other “or can be equipped with” hits are “Infractor/Sorcerer can be equipped with”)."
+ },
+ {
+  "key": "import-friend|fellhammer",
+  "where": "import-result · Fellhammer Task Force (Chaos Space Marines)",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "Base 0db9f2c gives the listed refusals. Here: built 2000 pts, GW's prices, detachments cabal-of-chaos + fellhammer-siege-host. Units: Cypher 90; Abaddon 300 (Warlord) + 10 Chosen 260 = 560 (Champion's fist, 2 paired + plasma pistols, Chaos icon); Kravek Morne 130 + 3 Mutilators 165 = 295; Daemon Prince 155 + Ironbound Enmity 15 = 170 (Nurgle, T 11); Sorcerer in Terminator Armour 85 + Iron Artifice 10 + 10 Terminators 390 = 485 (2 Reaper autocannons + chainfists, 2 paired, 5 power fist + combi-bolter); Cultist Mob 50; Chaos Rhino 75; Havocs 125; Chaos Bikers ×2 at 75 (Biker Champion power fist, 2 × meltagun + chainsword, Chaos icon). Sum 2000 = export total."
+ },
+ {
+  "key": "import-friend|damage-boxes",
+  "where": "damage-boxes · reader2 / agree",
+  "verdict": "ok",
+  "status": "approved",
+  "why": "data.js changes only in three hunks (Chaos Terminator Squad, Chosen, Chaos Bikers: composition, options, loadout). No ability text, BOXES or AGREE entry changed, so nothing for reader2/agree to read again."
+ }
+]

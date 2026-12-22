@@ -378,8 +378,12 @@ function buildUnit(B, g, err){
       if(e.upgrade) u.upgrade = e.name; else { u.enhancement = e.name; if(i > 0 && i < parts.length - 1) u.enhOn = pName(p); } u._enh = (u._enh || []).concat({ e, i }); }
     if(isWarlord(c)){ u.warlord = true; u._wl = i; if(i > 0 && i < parts.length - 1) u.warlordOn = pName(p); }
     // (a Mark of Chaos noted in a list whose detachments have no Marks of Chaos: GW's rule has it selected only in Pactbound Zealots; refused,
-    // naming the rule, never dropped)
-    if(isMarkNote(c) && !markRule(B.dets)){ const MR0 = markRule(Object.values(B.F.detachments || {}));
+    // naming the rule, never dropped. But a datasheet whose own Allegiance has its model select that god (the Heretic Astartes Daemon Prince's
+    // Daemonic Allegiance, "you must select one of the keywords below", NURGLE among them): New Recruit's "Mark of Nurgle" notes that choice
+    // where the export notes the same god for the part (allegianceSels, its category), and is no Mark of Chaos (21 Dec 2026))
+    const algNote = () => { const S0 = B.S[keys[i]], g = String(c.name || '').trim().replace(/^Mark of /i, '').toLowerCase(), got = allegianceSels(S0, p);
+      return !!allegianceOf(S0) && got.length === 1 && got[0].toLowerCase() === g; };
+    if(isMarkNote(c) && !markRule(B.dets) && !algNote()){ const MR0 = markRule(Object.values(B.F.detachments || {}));
       err('option ' + nn(c.name) + ' on unit ' + where + ' not imported: a Mark of Chaos' + (MR0 ? ', which only ' + MR0.det + (/s$/.test(MR0.det) ? '’ ' : '’s ') + MR0.rule + ' has a unit select (“' + MR0.text + '”), and the list’s detachments are not ' + MR0.det : ', which no detachment of the list has a unit select')); }
     dfs(c); } }; dfs(p); });
   // (a datasheet whose model must select one of its Allegiance's keywords, and has none of them of its own: one the export notes, else the
@@ -524,9 +528,12 @@ function legalLoadout(S, p, where, err, skip){
     const mine = acts.map((a, i) => [a, i]).filter(([a]) => (a.lines || []).includes(l.model)), out = [];
     const target = have.filter(x => !ignore(l).includes(lc(x)));
     const go = (k, cur, uses) => {
-      if(k === mine.length){ if(same(cur, target) && Object.entries(L.caps || {}).every(([it, n]) => (cnt(cur)[lc(it)] || 0) <= n) && !(L.excl || []).some(([x, y]) => cur.some(z => lc(z) === lc(x)) && cur.some(z => lc(z) === lc(y)))) out.push(uses); return; }
+      // (an item a swap's model keeps, "That model’s boltgun cannot be replaced." (Chosen, keep): still carried once every swap is made)
+      if(k === mine.length){ if(same(cur, target) && Object.entries(L.caps || {}).every(([it, n]) => (cnt(cur)[lc(it)] || 0) <= n) && !(L.excl || []).some(([x, y]) => cur.some(z => lc(z) === lc(x)) && cur.some(z => lc(z) === lc(y))) && uses.every(j => (acts[j].keep || []).every(x => cur.some(z => lc(z) === lc(x))))) out.push(uses); return; }
       go(k + 1, cur, uses);
       const [a, i] = mine[k];
+      // (one of a sentence's choices a model, "… replaced with 1 combi-weapon, or can be equipped with one of the following:" (Chaos Bikers, or))
+      if(a.or && uses.some(j => acts[j].or === a.or)) return;
       // (an addition only a model equipped with an item can take, "1 model equipped with a storm bolter can be equipped with …", "If this
       // model is equipped with 1 X, it can be equipped with …": that item among what it carries after its swaps)
       if((a.need || []).some(x => !cur.some(z => lc(z) === lc(x)))) return;
@@ -1883,10 +1890,14 @@ function marksOf(B, army, u, parts, P, rows, abil){
       if(!by.length && how !== 'kw' && !couldTouch(kind, f, how, x)){ (B.gwValues = B.gwValues || []).push({ unit:nn(parts[x.part].name), row:x.row.name, field:f, export:changed[f], gw:x.row[f] }); gwx[f] = changed[f]; continue; }
       // (a characteristic the app does not count but shows as its rule's line under the profile, an ability of the unit whose words read
       // "This unit has +N <field>." (a not-counted stat sentence, snc: Vexilla's "This unit has +1 OC."), where GW's value with that +N
-      // is exactly the export's, IRONBUILT's modified characteristic: GW's value is kept, its line says the rest (12 Dec 2026))
-      if(!by.length && kind === 'stats' && how !== 'kw'){ const sn = src.filter(s => s.raw && (s.raw.snc || []).some(y => y.stat === f) && /^this unit has \+\d+ [a-z]+\.?$/.test(plainN(((s.raw.snc || []).find(y => y.stat === f) || {}).quote)));
-        const adds = sn.map(s => +/\+(\d+)/.exec(plainN(s.raw.snc.find(y => y.stat === f).quote))[1]);
-        if(sn.length === 1 && apply(x.row[f], { add:adds[0] }, f) === changed[f]){ (B.notCounted = B.notCounted || []).push({ unit:nn(parts[x.part].name), row:x.row.name, field:f, export:changed[f], gw:x.row[f], by:sn[0].name }); continue; } }
+      // is exactly the export's, IRONBUILT's modified characteristic: GW's value is kept, its line says the rest (12 Dec 2026). And one whose
+      // words read "Models in the bearer's unit have a Leadership characteristic of N+." (Daemonic Icon's, a wargear ability the export
+      // names: the bearer's unit, its leader with it, Core Rules 19.04), where N+ is exactly the export's: the same (21 Dec 2026))
+      if(!by.length && kind === 'stats' && how !== 'kw'){ const SNC_SET = /^models in the bearer's unit have an? ([a-z ]+) characteristic of (\d+\+?)\.?$/, SNC_NAME = { leadership:'Ld', 'objective control':'OC' };
+        const sncOp = s => { const q = plainN(((s.raw.snc || []).find(y => y.stat === f) || {}).quote), a = /^this unit has \+(\d+) [a-z]+\.?$/.exec(q), m = SNC_SET.exec(q);
+          return a ? { add:+a[1] } : m && SNC_NAME[m[1]] === f ? { set:m[2] } : null; };
+        const sn = src.filter(s => s.raw && (s.raw.snc || []).some(y => y.stat === f) && sncOp(s));
+        if(sn.length === 1 && apply(x.row[f], sncOp(sn[0]), f) === changed[f]){ (B.notCounted = B.notCounted || []).push({ unit:nn(parts[x.part].name), row:x.row.name, field:f, export:changed[f], gw:x.row[f], by:sn[0].name }); continue; } }
       let names = uniq(by.map(y => y.s.name));
       // (a weapon keyword several rules of the list could give, where exactly one of them gives it for certain: a box of its whose every
       // condition is a fact of the list (none an option or state of the battle, "opt"). A keyword given twice is the same keyword, so the row

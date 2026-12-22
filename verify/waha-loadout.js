@@ -173,8 +173,13 @@ module.exports = function read(sheet, rows, opts) {
         for (const alt of o.to) push(swaps, Object.assign({}, o, { to: [alt], limit: { kind: 'unit', n: 1 }, pool: Object.assign({ text: t }, o.limit.kind === 'per' ? { n: o.limit.n, every: o.limit.every } : { n: o.limit.n }, o.limit.size ? { size: o.limit.size } : {}) })); };
       // ("For every 5 models in this unit, 1 Legionary’s boltgun can be replaced with one of the following (duplicates are not allowed):")
       if (dup && (m = /^For every (\d+) models in this unit, (\d+) (.+?)’s (.+?) can be replaced with (.+)$/.exec(tt))) { const w = who1(m[3]); distinct({ who: w, from: fromOf(m[4], w), to: toOf(m[5], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
+      // ("Up to 2 Chaos Bikers can each have their combi-bolter replaced with 1 combi-weapon, or can be equipped with one of the following:",
+      // Chaos Bikers: each of those models the swap or the addition, not both (or), the models taking either at most that many (pool))
+      if (!dup && (m = /^Up to (\d+|two|three|four|five) (?!.*\bmodels\b)(.+?) can each have their (.+?) replaced with (.+?),? or can be equipped with (.+)$/.exec(tt)) && !/ or /.test(m[4])) { const w = who1(m[2]), n = NUM[m[1]] || +m[1], pool = { text: t, n };
+        push(swaps, { who: w, from: fromOf(m[3], w), to: toOf(m[4], []).map(a => flat(a)), limit: { kind: 'unit', n }, pool, or: t, text: t });
+        push(adds, { who: w, not: [], to: toOf(m[5], s.alts).map(a => flat(a)), limit: { kind: 'unit', n }, pool, or: t, text: t }); continue; }
       // ("Up to four Legionaries can each have their boltgun replaced with …", "Up to 2 Raptors can each …": the models by their name)
-      // (not "… replaced with 1 combi-weapon, or can be equipped with one of the following:", Chaos Bikers: a swap or an addition, not read)
+      // (not "… replaced with 1 combi-weapon, or can be equipped with one of the following:", Chaos Bikers: read above)
       if ((m = /^Up to (\d+|two|three|four|five) (?!.*\bmodels\b)(.+?) can each have their (.+?) replaced with (.+)$/.exec(tt)) && !/,? or can\b/.test(m[4])) { const w = who1(m[2]); distinct({ who: w, from: fromOf(m[3], w), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: NUM[m[1]] || +m[1] }, text: t }); continue; }
       // ("Up to 3 models can each have their accursed weapon replaced with 1 power fist.", Emperor's Children Chaos Terminators: any model of the
       // unit; "Up to 2 Noise Marines can each replace their sonic blaster with 1 blastmaster.": GW's other verb, the models by their name)
@@ -190,6 +195,9 @@ module.exports = function read(sheet, rows, opts) {
       // Veteran model can have their …", "For every 5 models in this unit, 1 Scout model can have their …", "… up to 2 Deathwatch Veteran
       // models can each have their …", "All Eliminator models in this unit can each have their …"
       if ((m = /^The (.+?) can have their (.+?) replaced with (.+)$/.exec(tt))) { push(swaps, { who: m[1], from: fromOf(m[2], m[1]), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: 1 }, text: t }); continue; }
+      // ("For every 5 models in this unit, 1 model equipped with a boltgun can have its accursed weapon replaced with 1 power fist. That
+      // model’s boltgun cannot be replaced.", Chosen: a swap for a model that has that item after its swaps, need, which it keeps, keep)
+      if ((m = /^For every (\d+) models in this unit, (\d+) model equipped with (?:an? |1 )(.+?) can have its (.+?) replaced with (.+?)\. That model’s (.+?) cannot be replaced\.?$/.exec(tt)) && itemName(m[3]) === itemName(m[6])) { push(swaps, { who: 'model', from: fromOf(m[4], 'model'), to: toOf(m[5], s.alts).map(a => flat(a)), need: [itemName(m[3])], keep: [itemName(m[3])], limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       if ((m = /^For every (\d+) models in this unit, (?:up to )?(\d+) (?:(.+?) )?models? can (?:each )?have their (.+?) replaced with (.+)$/.exec(tt))) { const w = m[3] || 'model'; push(swaps, { who: w, from: fromOf(m[4], w), to: toOf(m[5], s.alts).map(a => flat(a)), limit: { kind: 'per', every: +m[1], n: +m[2] }, text: t }); continue; }
       if ((m = /^Up to (\d+) (.+?) models can each have their (.+?) replaced with (.+)$/.exec(tt))) { push(swaps, { who: m[2], from: fromOf(m[3], m[2]), to: toOf(m[4], s.alts).map(a => flat(a)), limit: { kind: 'unit', n: +m[1] }, text: t }); continue; }
       if ((m = /^All (.+?) models in this unit can each have their (.+?) replaced with (.+)$/.exec(tt))) { push(swaps, { who: m[1], from: fromOf(m[2], m[1]), to: toOf(m[3], s.alts).map(a => flat(a)), limit: { kind: 'each' }, text: t }); continue; }
@@ -261,7 +269,7 @@ module.exports = function read(sheet, rows, opts) {
     x.lines = ls.map(l => l.model);
   }
   const ok = x => !x.bad;
-  const clean = x => { const o = { lines: x.lines, from: x.from, to: x.to, limit: x.limit, text: x.text }; if (!x.from) delete o.from; if (x.not && x.not.length) o.not = x.not; if (x.need && x.need.length) o.need = x.need; if (x.per) o.per = x.per; if (x.pool) o.pool = x.pool; return o; };
+  const clean = x => { const o = { lines: x.lines, from: x.from, to: x.to, limit: x.limit, text: x.text }; if (!x.from) delete o.from; if (x.not && x.not.length) o.not = x.not; if (x.need && x.need.length) o.need = x.need; if (x.per) o.per = x.per; if (x.pool) o.pool = x.pool; if (x.keep) o.keep = x.keep; if (x.or) o.or = x.or; return o; };
   const loadout = { lines: lines.map(l => Object.assign({ model: l.model, names: l.names, default: l.default }, l.wargear.length ? { wargear: l.wargear } : {})), swaps: swaps.filter(ok).map(clean), adds: adds.filter(ok).map(clean) };
   if (Object.keys(caps).length) loadout.caps = caps;
   if (excl.length) loadout.excl = excl;
