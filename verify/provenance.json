@@ -590,6 +590,18 @@
    "sha256": "e59f9d71f447cc09fb401cdfe35cbf68913832f8bdc69a759ad9a0b4aac18322"
   },
   {
+   "id": "wahafaq:wahads:chaos-knights_Chaos-Cerastus-Knight-Lancer",
+   "label": "Wahapedia datasheet Chaos-Cerastus-Knight-Lancer (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/chaos-knights_Chaos-Cerastus-Knight-Lancer.html",
+   "sha256": "b3f90dbe8b26511be8c242a92fadacf7c00649d72b0bf195b28b9dfeac55237f"
+  },
+  {
+   "id": "wahads:chaos-knights_Chaos-Cerastus-Knight-Lancer",
+   "label": "Wahapedia datasheet Chaos-Cerastus-Knight-Lancer",
+   "file": "verify/.cache/waha/ds/chaos-knights_Chaos-Cerastus-Knight-Lancer.html",
+   "sha256": "b3f90dbe8b26511be8c242a92fadacf7c00649d72b0bf195b28b9dfeac55237f"
+  },
+  {
    "id": "wahafaq:wahads:emperors-children_Noise-Marines",
    "label": "Wahapedia datasheet Noise-Marines (its FAQ and errata)",
    "file": "verify/.cache/waha/ds/emperors-children_Noise-Marines.html",
@@ -600,6 +612,18 @@
    "label": "Wahapedia datasheet Noise-Marines",
    "file": "verify/.cache/waha/ds/emperors-children_Noise-Marines.html",
    "sha256": "c9bf9aac7487a66121084c52e918f8dfee7f5a58552c79a525063406f268ba77"
+  },
+  {
+   "id": "wahafaq:wahads:imperial-knights_Cerastus-Knight-Lancer",
+   "label": "Wahapedia datasheet Cerastus-Knight-Lancer (its FAQ and errata)",
+   "file": "verify/.cache/waha/ds/imperial-knights_Cerastus-Knight-Lancer.html",
+   "sha256": "8e05bedcbed9d73ef949fc56944b29200acd84e924edf6250279b62551c0a7ce"
+  },
+  {
+   "id": "wahads:imperial-knights_Cerastus-Knight-Lancer",
+   "label": "Wahapedia datasheet Cerastus-Knight-Lancer",
+   "file": "verify/.cache/waha/ds/imperial-knights_Cerastus-Knight-Lancer.html",
+   "sha256": "8e05bedcbed9d73ef949fc56944b29200acd84e924edf6250279b62551c0a7ce"
   },
   {
    "id": "wahafaq:wahads:tyranids_Tyrant-Guard",
@@ -33644,6 +33668,22 @@
    "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
   },
   {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-lancer / ability:Shock Charge",
+   "field": "note",
+   "text": "You can target this model with the Crushing Impact Stratagem for 0CP",
+   "doc": "waha:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § Crusade Rules",
+   "sha256": "21d6a1a580f0aebbdaccf795a736f5b01702f7934def11f2c4d9e07540bca16e"
+  },
+  {
+   "item": "catalog / chaos-knights/chaos-cerastus-knight-lancer / ability:Shock Charge",
+   "field": "note",
+   "text": "CRUSHING IMPACT 15.06",
+   "doc": "core",
+   "where": "PDF p56",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
    "item": "catalog / emperors-children/noise-marines / ability:Terrifying Crescendo",
    "field": "note",
    "text": "Can the same enemy unit be affected by Noise Marines’ Terrifying Crescendo abili",
@@ -33657,6 +33697,22 @@
    "text": "Yes.",
    "doc": "core",
    "where": "PDF p88",
+   "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-lancer / ability:Shock Charge",
+   "field": "note",
+   "text": "You can target this model with the Crushing Impact Stratagem for 0CP",
+   "doc": "waha:chaos-space-marines",
+   "where": "Wahapedia chaos-space-marines § Crusade Rules",
+   "sha256": "21d6a1a580f0aebbdaccf795a736f5b01702f7934def11f2c4d9e07540bca16e"
+  },
+  {
+   "item": "catalog / imperial-knights/cerastus-knight-lancer / ability:Shock Charge",
+   "field": "note",
+   "text": "CRUSHING IMPACT 15.06",
+   "doc": "core",
+   "where": "PDF p56",
    "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
   },
   {

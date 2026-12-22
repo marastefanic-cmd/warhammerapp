@@ -2696,7 +2696,8 @@
    "abilities": [
     {
      "name": "Shock Charge",
-     "text": "You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase."
+     "note": "Wahapedia’s datasheet: “You can target this model with the Crushing Impact Stratagem for 0CP” GW’s Core Rules, core stratagems: “CRUSHING IMPACT 15.06”",
+     "text": "You can target this model with the **Tank Shock** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase."
     },
     {
      "name": "Dark Fervour",
@@ -5002,6 +5003,20 @@
    "app": "{\"A\":\"10\",\"WS\":\"3+\",\"S\":\"10\",\"AP\":\"-2\",\"D\":\"2\"}",
    "why": "GW’s 9 Dec 2026 change (eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 971-974)",
    "by": "verify/gw-dec9-rows.js"
+  },
+  {
+   "id": "chaos-knights/chaos-cerastus-knight-lancer",
+   "field": "ability[Shock Charge].text",
+   "app": "You can target this model with the **Tank Shock** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+   "was": "You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+   "why": "The coordinator's ruling (22 Dec 2026, review bf7b30f, decision gk-1222|pack-datasheets; not the owner's, who may later rule Crushing Impact): GW's Faction Pack (9 Dec 2026) prints the datasheet in full (Imperial Armour) with “Shock Charge: You can target this model with the Tank Shock Stratagem for 0CP, …” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 431-433); the newest GW text followed literally, never the name swapped. GW's Core Rules (1 Jun 2026) have no Tank Shock Stratagem: their core stratagem is CRUSHING IMPACT (15.06), and Wahapedia's datasheet prints “the Crushing Impact Stratagem”: both quoted in the ability's note, shown under it. Shock Charge stays uncounted (no box counts it)."
+  },
+  {
+   "id": "chaos-knights/chaos-cerastus-knight-lancer",
+   "field": "ability[Shock Charge].note",
+   "app": "Wahapedia’s datasheet: “You can target this model with the Crushing Impact Stratagem for 0CP” GW’s Core Rules, core stratagems: “CRUSHING IMPACT 15.06”",
+   "was": null,
+   "why": "The coordinator's ruling (22 Dec 2026, review bf7b30f, decision gk-1222|pack-datasheets; not the owner's, who may later rule Crushing Impact): GW's Faction Pack (9 Dec 2026) prints the datasheet in full (Imperial Armour) with “Shock Charge: You can target this model with the Tank Shock Stratagem for 0CP, …” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 431-433); the newest GW text followed literally, never the name swapped. GW's Core Rules (1 Jun 2026) have no Tank Shock Stratagem: their core stratagem is CRUSHING IMPACT (15.06), and Wahapedia's datasheet prints “the Crushing Impact Stratagem”: both quoted in the ability's note, shown under it. Shock Charge stays uncounted (no box counts it)."
   }
  ],
  "modelNames": [],

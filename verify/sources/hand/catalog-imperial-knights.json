@@ -1,5 +1,24 @@
 {
  "_about": "What verify/from-waha.js imperial-knights cannot take from Wahapedia's pages as they are, each with its reason (docs/catalog.md). modelsOf: a datasheet GW prices only as a model of another's unit. detachmentTexts: GW's words where its Faction Pack prints a detachment otherwise than Wahapedia. aiRead: the catalogue’s AI layers are written (ai: its rows’ summaries, its new detachments’ gists; AI text, each a review item).",
+ "texts": {
+  "imperial-knights/cerastus-knight-lancer": {
+   "Shock Charge": {
+    "from": "the **Crushing Impact** Stratagem",
+    "to": "the **Tank Shock** Stratagem",
+    "why": "The coordinator's ruling (22 Dec 2026, review bf7b30f, decision gk-1222|pack-datasheets; not the owner's, who may later rule Crushing Impact): GW's Faction Pack (9 Dec 2026) prints the datasheet in full (Imperial Armour) with “Shock Charge: You can target this model with the Tank Shock Stratagem for 0CP, …” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 500-502); the newest GW text followed literally, never the name swapped. GW's Core Rules (1 Jun 2026) have no Tank Shock Stratagem: their core stratagem is CRUSHING IMPACT (15.06), and Wahapedia's datasheet prints “the Crushing Impact Stratagem”: both quoted in the ability's note, shown under it. Shock Charge stays uncounted (no box counts it)."
+   }
+  }
+ },
+ "rows": {
+  "imperial-knights/cerastus-knight-lancer": {
+   "abilities": {
+    "Shock Charge": {
+     "note": "Wahapedia’s datasheet: “You can target this model with the Crushing Impact Stratagem for 0CP” GW’s Core Rules, core stratagems: “CRUSHING IMPACT 15.06”"
+    }
+   },
+   "why": "The coordinator's ruling (22 Dec 2026, review bf7b30f, decision gk-1222|pack-datasheets; not the owner's, who may later rule Crushing Impact): GW's Faction Pack (9 Dec 2026) prints the datasheet in full (Imperial Armour) with “Shock Charge: You can target this model with the Tank Shock Stratagem for 0CP, …” (verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 500-502); the newest GW text followed literally, never the name swapped. GW's Core Rules (1 Jun 2026) have no Tank Shock Stratagem: their core stratagem is CRUSHING IMPACT (15.06), and Wahapedia's datasheet prints “the Crushing Impact Stratagem”: both quoted in the ability's note, shown under it. Shock Charge stays uncounted (no box counts it)."
+  }
+ },
  "modelsOf": {
   "Sir Hekhtur": {
    "unit": "Canis Rex",

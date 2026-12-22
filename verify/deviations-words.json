@@ -226,5 +226,29 @@
    "file": "eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.txt",
    "quote": "that unit is still eligible to declare a charge this turn."
   }
+ },
+ {
+  "page": "imperial-knights_Cerastus-Knight-Lancer.html",
+  "ability": "Shock Charge",
+  "app": "You can target this model with the **Tank Shock** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+  "waha": "You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+  "reason": "The coordinator's ruling (22 Dec 2026, review bf7b30f, decision gk-1222|pack-datasheets in verify/review/todo-grey-knights.json; not the owner's, who may later rule Crushing Impact): GW's Faction Pack (9 Dec 2026) prints this datasheet in full with “the Tank Shock Stratagem”, the newest GW text, followed literally. GW's Core Rules (1 Jun 2026) have no Tank Shock Stratagem (their core stratagem is CRUSHING IMPACT, 15.06) and Wahapedia prints “the Crushing Impact Stratagem”: both quoted in the ability's note, never the name swapped. Shock Charge is not counted.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 500-502; verify/.cache/gw/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.txt line 2698; verify/.cache/waha/ds/imperial-knights_Cerastus-Knight-Lancer.html (Shock Charge).",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt",
+   "quote": "You can target this model with the Tank Shock"
+  }
+ },
+ {
+  "page": "chaos-knights_Chaos-Cerastus-Knight-Lancer.html",
+  "ability": "Shock Charge",
+  "app": "You can target this model with the **Tank Shock** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+  "waha": "You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+  "reason": "The coordinator's ruling (22 Dec 2026, review bf7b30f, decision gk-1222|pack-datasheets in verify/review/todo-grey-knights.json; not the owner's, who may later rule Crushing Impact): GW's Faction Pack (9 Dec 2026) prints this datasheet in full with “the Tank Shock Stratagem”, the newest GW text, followed literally. GW's Core Rules (1 Jun 2026) have no Tank Shock Stratagem (their core stratagem is CRUSHING IMPACT, 15.06) and Wahapedia prints “the Crushing Impact Stratagem”: both quoted in the ability's note, never the name swapped. Shock Charge is not counted.",
+  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 431-433; verify/.cache/gw/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.txt line 2698; verify/.cache/waha/ds/chaos-knights_Chaos-Cerastus-Knight-Lancer.html (Shock Charge).",
+  "gw": {
+   "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt",
+   "quote": "You can target this model with the Tank Shock"
+  }
  }
 ]

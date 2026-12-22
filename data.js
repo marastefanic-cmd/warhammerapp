@@ -11078,7 +11078,7 @@ const DATASHEETS = {
     { name:'sweep', group:'Cerastus shock lance', range:'Melee', A:'10', WS:'2+', S:'10', AP:'-2', D:'3', kw:[] }
   ],
   abilities:[
-    { name:'Shock Charge', text:'You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.' },
+    { name:'Shock Charge', note:'Wahapedia’s datasheet: “You can target this model with the Crushing Impact Stratagem for 0CP” GW’s Core Rules, core stratagems: “CRUSHING IMPACT 15.06”', text:'You can target this model with the **Tank Shock** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.' },
     { name:'Dark Fervour', tag:'Aura', text:'While a friendly **WAR DOG** model is within 6" of this model, ranged weapons equipped by that War Dog model have the **[ASSAULT]** ability.', sumAtk:'Within 6" of the Chaos Cerastus Knight Lancer: ranged weapons have [ASSAULT]', sumAtkOf:'aa9a9d49' },
     { name:'Damaged: 1-10 wounds remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
@@ -17735,7 +17735,7 @@ const DATASHEETS = {
   ],
   abilities:[
     { name:'Lancer’s Duty', tag:'Bondsman', text:'While a model is affected by this ability, it is eligible to declare a charge in a turn in which it Advanced.' },
-    { name:'Shock Charge', text:'You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.' },
+    { name:'Shock Charge', note:'Wahapedia’s datasheet: “You can target this model with the Crushing Impact Stratagem for 0CP” GW’s Core Rules, core stratagems: “CRUSHING IMPACT 15.06”', text:'You can target this model with the **Tank Shock** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.' },
     { name:'Damaged: 1-10 Wounds Remaining', damaged:'1-10', text:'While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.' }
   ],
   rules:['Deadly Demise D6+2','Code Chivalric','Strategic Commander','Super-heavy Walker','Assault','Sustained Hits','Lance'],
@@ -26724,7 +26724,6 @@ const BOXES = {
   "a|1jjy11u":{"ox":[{"quote":"That enemy unit has +6\" **detection range** until this unit has shot.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Eye of Oblivion"},
   "a|1jlwto6":{"n":"Explorator Dispensation"},
   "a|1jpc2by":{"d":[{"quote":"This unit has **Feel No Pain 4+** against **psychic attacks** and **mortal wounds**.","df":[["fnpPsyMortal",4]],"on":[],"kind":"all"}],"n":"Hood of Hellfire"},
-  "a|1jsf0qa":{"ox":[{"quote":"You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.","why":"Command points or a stratagem's cost"}],"n":"Shock Charge"},
   "a|1jvdsgq":{"ox":[{"quote":"When you target this unit with the **Fire Overwatch**/**Heroic Intervention** stratagem, that use is -1 **CP**.","why":"Command points or a stratagem's cost"}],"n":"Ancestral Overbleed"},
   "a|1jwog48":{"n":"Kaptin’s Hat"},
   "a|1jxi9d3":{"n":"Cut Off Their Escape"},
@@ -27680,6 +27679,7 @@ const BOXES = {
   "a|xt1xvf":{"n":"Objective Ravaged"},
   "a|xv10x1":{"n":"Raid Leader"},
   "a|xwfllq":{"n":"Split"},
+  "a|xwv6yr":{"ox":[{"quote":"You can target this model with the **Tank Shock** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.","why":"Command points or a stratagem's cost"}],"n":"Shock Charge"},
   "a|xycudx":{"ox":[{"quote":"If you do, increase the CP cost of that use of that **stratagem** by 1CP.","why":"Command points or a stratagem's cost"}],"n":"Mirror of Fates"},
   "a|xzfhld":{"ox":[{"quote":"In your Shooting phase, after this unit has shot, if it is not within **Engagement Range** of one or more enemy units, it can make a **Normal move** of up to 6\" as if it were your Movement phase.","why":"a move, setting up or embarking (not a characteristic)"}],"n":"Personal Teleporters"},
   "a|y0y01a":{"b":[{"quote":"Each time this model makes an attack that targets an enemy unit, if there are no other units from your opponent’s army within 6\" of that target, add 1 to the **Wound roll**.","fx":[["wound",1]],"on":[["q","if there are no other units from your opponent's army within 6\" of that target"]],"kind":"all","scope":{"models":"model"}}],"n":"Stalker"},

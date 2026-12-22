@@ -1695,7 +1695,10 @@ const NOTE_LABELS = {
   'Designer’s Note (Wahapedia’s datasheet, under the codex wording)': 'waha',
   'FAQ (Faction Pack 1.2)': 'gw', 'Faction Pack datasheets': 'gw', 'FAQ (Faction Pack 1.3)': 'gw', 'FAQ (Faction Pack 1.4)': 'gw', 'FAQ (Faction Pack 1.5)': 'gw', 'Faction Pack FAQ': 'gw',
   'Designer’s Note (Faction Pack 1.2, Pink Horrors datasheet)': 'gw', 'Designer’s Note (Faction Pack 1.3, Pink Horrors datasheet)': 'gw',
-  'FAQ (GW’s rules site, Adeptus Custodes v1.7)': 'gw'
+  'FAQ (GW’s rules site, Adeptus Custodes v1.7)': 'gw',
+  // (a Faction Pack datasheet's words the app follows literally where another source names a thing otherwise: the Cerastus Knight Lancer's
+  // Shock Charge, “the Tank Shock Stratagem”, with Wahapedia's datasheet words and the Core Rules' stratagem quoted, 22 Dec 2026)
+  'Wahapedia’s datasheet': 'waha', 'GW’s Core Rules, core stratagems': 'gw'
 };
 // (and what the label says of its document, held to where its first quote is found (noteLabel): "Faction Pack 1.3" the pack's VERSION line;
 // "Pink Horrors datasheet" the quote on that datasheet: on its two pages, the page whose first line is its name and the next, as the

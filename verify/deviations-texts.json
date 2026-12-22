@@ -1044,26 +1044,6 @@
  },
  {
   "army": "catalog",
-  "unit": "chaos-knights/chaos-cerastus-knight-lancer",
-  "field": "ability:Shock Charge",
-  "app": "You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
-  "source": "…matches up to \"you can target this model with the \" then source has: \"tank shock stratagem for 0cp, and can do so even if you have already targeted a different unit with that stratagem this \"",
-  "where": "GW Faction Pack Chaos Knights PDF p11-12 (Chaos Cerastus Knight Lancer datasheet)",
-  "reason": "Found by verify/texts.js's packDatasheet check since 22 Dec 2026 (an Imperial Armour datasheet under a contents heading that names none, which it skipped before, silently). The Faction Pack (9 Dec 2026) prints Shock Charge with “the Tank Shock Stratagem”, a name the 11th edition Core Rules (1 Jun 2026) do not have: their core stratagem is CRUSHING IMPACT (15.06), the app's coreStratagems crushing-impact, and Wahapedia's datasheet prints “the Crushing Impact Stratagem”. The app keeps Wahapedia's words, which name the core stratagem that exists; declared for the owner's review (verify/review/todo-grey-knights.json gk-1222|pack-datasheets), not decided by the Grey Knights work.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.txt lines 431-433 (“Shock Charge: You can target this model with the Tank Shock / Stratagem for 0CP …”); verify/.cache/gw/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.txt line 2698 (“CRUSHING IMPACT 15.06 … CORE STRATAGEM”); data.js CORE_STRATAGEMS crushing-impact."
- },
- {
-  "army": "catalog",
-  "unit": "imperial-knights/cerastus-knight-lancer",
-  "field": "ability:Shock Charge",
-  "app": "You can target this model with the **Crushing Impact** Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
-  "source": "…matches up to \"you can target this model with the \" then source has: \"tank shock stratagem for 0cp, and can do so even if you have already targeted a different unit with that stratagem this \"",
-  "where": "GW Faction Pack Imperial Knights PDF p13-14 (Cerastus Knight Lancer datasheet)",
-  "reason": "Found by verify/texts.js's packDatasheet check since 22 Dec 2026 (an Imperial Armour datasheet under a contents heading that names none, which it skipped before, silently). The Faction Pack (9 Dec 2026) prints Shock Charge with “the Tank Shock Stratagem”, a name the 11th edition Core Rules (1 Jun 2026) do not have: their core stratagem is CRUSHING IMPACT (15.06), the app's coreStratagems crushing-impact, and Wahapedia's datasheet prints “the Crushing Impact Stratagem”. The app keeps Wahapedia's words, which name the core stratagem that exists; declared for the owner's review (verify/review/todo-grey-knights.json gk-1222|pack-datasheets), not decided by the Grey Knights work.",
-  "evidence": "verify/.cache/gw/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.txt lines 500-502 (“Shock Charge: You can target this model with the Tank Shock / Stratagem for 0CP …”); verify/.cache/gw/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.txt line 2698 (“CRUSHING IMPACT 15.06 … CORE STRATAGEM”); data.js CORE_STRATAGEMS crushing-impact."
- },
- {
-  "army": "catalog",
   "unit": "imperial-knights/questoris-knight-styrix",
   "field": "ability:Damaged: 1-9 wounds remaining",
   "app": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the **Hit roll**.",
