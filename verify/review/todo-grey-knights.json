@@ -112,6 +112,21 @@
   "next": "a decision to check (Grey Knights catalogue, 21 Dec 2026; decided by the order given: existing precedent, else the literal newest GW text, else a quoted refusal)"
  },
  {
+  "next": "a decision to check (Grey Knights round 2, 22 Dec 2026, after reader2 and agree, a5a5936)",
+  "key": "gk-1222|champion-reader2",
+  "where": "Castellan Crowe · Champion of the Order of Purifiers; builder.js marksOf; verify/import-test.js 7b-friend",
+  "decision": "Why the readers disagree: reader 2 (verify/reader2/readings2.json, ds:grey-knights/castellan-crowe|Champion of the Order of Purifiers|0) leaves the sentence unread, “unparsed:add 1 to the attacks characteristic of purifying flame weapons equipped by models in that unit”: it reads a characteristic added to a class of weapons (melee, ranged, psychic: Rage Embodied, Battle Protocols, Arcane Might read) and not to weapons named by their name. Reader 1's box (+1 A, while leading, scope the Purifying Flame) is GW's words exactly and over-reaches nothing (“models in that unit” is the attached unit, Crowe a model of it, Core Rules 19.04), so it is kept, unconfirmed, and not counted (the two-reader rule). The friend's list stays refused at that value; builder.js now names the one rule of the list whose unconfirmed reading gives exactly the export's value and quotes its GW words instead of “a rule the app cannot name” (only where exactly one such reading matches the export; no other test's refusal changed). import-test holds that exact refusal while the box is unconfirmed, the build once it is confirmed, and the build with it confirmed in a copy.",
+  "source": {
+   "gw": "Champion of the Order of Purifiers: While this model is leading a unit, add 1 to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit.",
+   "where": "verify/.cache/waha/ds/grey-knights_Castellan-Crowe.html"
+  }
+ },
+ {
+  "next": "a change to check (Grey Knights round 2, 22 Dec 2026)",
+  "where": "builder.js marksOf",
+  "change": "A value no counted rule changes, where exactly one rule of the list has an unconfirmed box whose effect gives exactly the export's value: refused as “<row> <field> is <export> in the export: GW’s <value> with <rule> (“<GW's words>”), whose reading the app does not count yet (not confirmed by a second reading of GW’s words): not imported”. import-test 7b-friend's expectation updated; every other import-test expectation unchanged."
+ },
+ {
   "where": "verify/from-waha.js",
   "change": "lineOfShown: a last fallback, a name that ends exactly one line's model (“Justicar” of “Purgator Justicar”). The other 13 catalogues' outputs identical with and without it.",
   "next": "a change to check (Grey Knights catalogue, 21 Dec 2026)"

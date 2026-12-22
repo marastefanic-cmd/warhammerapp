@@ -1906,6 +1906,11 @@ function marksOf(B, army, u, parts, P, rows, abil){
       // (several rules of the list that each add to the value, every one of them at work on the row: the value is GW's with all of them,
       // as the list's row names them, Berzerker Glaive and Relentless Rage on a Daemon Prince's A; else the list is refused)
       const allAdd = names.length > 1 && how !== 'kw' && by.every(y => y.ops.every(o => o && o.add !== undefined));
+      // (no rule of the list counted, but exactly one whose reading of GW's words, not yet confirmed by the second reader (the two-reader
+      // rule), gives exactly the export's value: refused naming it and quoting GW's words, never silently counted (Castellan Crowe's Champion of
+      // the Order of Purifiers, 22 Dec 2026))
+      if(!names.length && how !== 'kw'){ const un = src.filter(s => s.raw && s.raw !== s.box).map(s => ({ s, ops:opOf(s, kind, f, x, true) })).filter(y => y.ops && y.ops.length === 1 && y.ops[0] !== 'kw' && apply(x.row[f], y.ops[0], f) === changed[f]);
+        if(un.length === 1){ B.err(label(f, how) + ' is ' + changed[f] + ' in the export: GW’s ' + x.row[f] + ' with ' + un[0].s.name + ' (“' + String(un[0].s.text || '').replace(/\*\*/g, '').replace(/\s*\n\s*/g, ' ').trim() + '”), whose reading the app does not count yet (not confirmed by a second reading of GW’s words): not imported'); continue; } }
       if(names.length !== 1 && !(allAdd && apply(x.row[f], { add:by.flatMap(y => y.ops).reduce((t, o) => t + o.add, 0) }, f) === changed[f])){ B.err(label(f, how) + ' is changed by ' + (names.length ? 'more than one rule of the list (' + and(names) + ')' : 'a rule the app cannot name') + ': not imported'); continue; }
       const ops = by.filter(y => names.length > 1 || y.s.name === names[0]).flatMap(y => y.ops);
       let want = null;

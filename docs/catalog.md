@@ -194,8 +194,9 @@ verify/deviations-catalog.json as the Chaos Terminators' are), and the Purgation
 ends exactly one line's model, verify/from-waha.js lineOfShown). builder.js reads Ancient's Banner's "Add 1 to the Objective Control
 characteristic of models in the bearer’s unit." as Vexilla's +1 OC and Daemonic Icon's Ld are read: the export's OC is GW's with it, GW's value
 kept, its line under the profile. No built-in list. The friend's Templars of Titan (Argent Assault and Banishers, 2000 pts at GW's points) is
-legal and built once reader 2 agrees Castellan Crowe's Champion of the Order of Purifiers (the export's Purifying Flame A 4 and 2); until
-then it is refused at that value alone (import-test 7b-friend); its Librarian's and Chaplain's Storm bolter BS 3+ is New Recruit's (GW's 2+,
+legal and built once Castellan Crowe's Champion of the Order of Purifiers is agreed (the export's Purifying Flame A 4 and 2); reader 2
+(22 Dec 2026) does not read a weapon named by its name, so it is refused at that value alone, the ability named and GW's words quoted
+(builder.js: the one unconfirmed reading that gives the export's value; import-test 7b-friend); its Librarian's and Chaplain's Storm bolter BS 3+ is New Recruit's (GW's 2+,
 verify/sources/nr-values.json).
 
 **Three catalogues were built before 22 Nov 2026** (Adeptus Custodes, Tyranids, Chaos Daemons), by the retired

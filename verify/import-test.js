@@ -1867,7 +1867,8 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
   // "faction Grey Knights is not in the app yet"): legal under GW's rules, 2000 pts at GW's points. Its Purifying Flame A, 4 on Castellan Crowe
   // and 2 on the Purifiers he leads (GW's 3 and 1), is Crowe's Champion of the Order of Purifiers ("While this model is leading a unit, add 1
   // to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit."), a box the app counts only once the second
-  // reader agrees (the two-reader rule): until then the list is refused there alone, said so; once agreed, built: the Ancient's Banner's +1 OC
+  // reader agrees (the two-reader rule): until then the list is refused there alone, naming the ability and quoting GW's words (reader 2,
+  // a5a5936, does not read a weapon named by its name, "Purifying Flame weapons", and leaves the box unconfirmed); once agreed, built: the Ancient's Banner's +1 OC
   // (the export's OC) GW's value kept with its line, and the Librarian's and Chaplain's Storm bolter BS GW's 2+ (New Recruit's 3+ declared,
   // verify/sources/nr-values.json) in the note. Decisions: verify/review/todo-grey-knights.json)
   { const r = phone(FRX('templars-of-titan')), crowe = U(r, 'castellan-crowe-purifier-squad'), gm = U(r, 'grand-master-paladin-squad'), ch = U(r, 'brotherhood-chaplain-paladin-squad');
@@ -1875,14 +1876,15 @@ const impOn = (DX, j) => { try { return I.make(I.slim(j), DX, { id:'local-test',
     const ab = champ && (champ.abilities || []).find(a => a.name === 'Champion of the Order of Purifiers'), key = ab && 'a|' + require('./derive').ckHash(ab.name + '\n' + ab.text);
     const agreed = !!key && ((((DL.agree || {}).boxes || {})[key] || {}).b || []).some(x => x === 'A' || x === 'V');
     const pf = (u, k) => ((u && u.ranged) || []).filter(w => w.name === 'Purifying Flame')[k || 0] || {};
-    const wantNo = ['unit Castellan Crowe + Purifier Squad: Purifying Flame A is changed by a rule the app cannot name: not imported'];
+    const CQ = '(“While this model is leading a unit, add 1 to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit.”), whose reading the app does not count yet (not confirmed by a second reading of GW’s words): not imported';
+    const wantNo = ['unit Castellan Crowe + Purifier Squad: Purifying Flame A is 4 in the export: GW’s 3 with Champion of the Order of Purifiers ' + CQ, 'unit Castellan Crowe + Purifier Squad: Purifying Flame A is 2 in the export: GW’s 1 with Champion of the Order of Purifiers ' + CQ];
     if(agreed) ok(r.ok && r.army.pointsUsed === 2000 && !(r.army.gwPoints || []).length && JSON.stringify(r.army.detachments) === JSON.stringify(['argent-assault', 'banishers']) && r.army.disposition === 'Priority Assets'
       && (gm || {}).warlord && (gm || {}).enhancement === 'Psychic Celerity' && (ch || {}).enhancement === 'The Sixty-sixth Seal' && (U(r, 'brotherhood-librarian') || {}).enhancement === 'Pyresoul (Psychic)'
       && pf(crowe).A === '4' && (pf(crowe).from || {}).A === 'Champion of the Order of Purifiers' && pf(crowe, 1).A === '2' && (U(r, 'strike-squad') || {}).copies === 2
       && st(gm, 'Paladin Squad').OC === '1' && ((gm || {}).abilities || []).some(a => a.name === 'Ancient’s Banner')
       && JSON.stringify((r.army.gwValues || []).map(g => g.unit + ' ' + g.row + ' ' + g.field + ' ' + g.export + ' ' + g.gw)) === JSON.stringify(['Brotherhood Librarian Storm bolter BS 3+ 2+', 'Brotherhood Chaplain Storm bolter BS 3+ 2+']),
       'the friend’s Templars of Titan (Grey Knights): built at 2000 pts, Argent Assault and Banishers, the Grand Master the Warlord, Purifying Flame A from Champion of the Order of Purifiers, the banners’ OC GW’s with their line, the two Storm bolters’ BS GW’s in the note: ' + got(r));
-    else ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(wantNo), 'the friend’s Templars of Titan (Grey Knights), Champion of the Order of Purifiers’ box not yet agreed: refused at its Purifying Flame A only: want ' + JSON.stringify(wantNo) + ', got ' + got(r));
+    else ok(!r.ok && JSON.stringify(r.errors) === JSON.stringify(wantNo), 'the friend’s Templars of Titan (Grey Knights), Champion of the Order of Purifiers’ box not yet agreed: refused at its Purifying Flame A only, GW’s words quoted: want ' + JSON.stringify(wantNo) + ', got ' + got(r));
     report.push((r.ok ? 'accepted' : 'refused, the box not yet agreed') + ' (a friend’s export): Templars of Titan → ' + (r.ok ? r.army.units.length + ' units, ' + r.army.pointsUsed + ' pts' : r.errors.join('; ')));
     // (the same with that box confirmed, as the two-reader rule will have it once reader 2 agrees: built, as above)
     const DA = Object.assign({}, DL, { agree:Object.assign({}, DL.agree, { boxes:Object.assign({}, (DL.agree || {}).boxes, key ? { [key]:{ b:['A'] } } : {}) }) });
