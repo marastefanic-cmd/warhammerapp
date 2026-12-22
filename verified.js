@@ -1,9 +1,9 @@
 // written by verify/run.js: the last verification of this app.html + data.js
 window.WH_VERIFIED = {
  "ok": true,
- "build": "9ad8210fd3",
- "data": "2026-12-21.4",
- "date": "21 Dec 2026",
+ "build": "e9e1b08827",
+ "data": "2026-12-22.1",
+ "date": "22 Dec 2026",
  "checks": [
   {
    "label": "Your New Recruit lists:",
