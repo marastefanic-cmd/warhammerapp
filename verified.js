@@ -1,8 +1,8 @@
 // written by verify/run.js: the last verification of this app.html + data.js
 window.WH_VERIFIED = {
  "ok": true,
- "build": "e9e1b08827",
- "data": "2026-12-22.1",
+ "build": "ddb2949318",
+ "data": "2026-12-22.2",
  "date": "22 Dec 2026",
  "checks": [
   {
@@ -11,7 +11,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop’s datasheets,",
-   "detail": "as Wahapedia transcribes them: every stat and weapon number (19257 numbers), every keyword and every ability text."
+   "detail": "as Wahapedia transcribes them: every stat and weapon number (23425 numbers), every keyword and every ability text."
   },
   {
    "label": "Granted values:",
@@ -19,7 +19,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Games Workshop’s rules text:",
-   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (8787 texts)."
+   "detail": "every rule, enhancement and stratagem is the wording of GW’s newest official document, or Wahapedia where GW has none (9362 texts)."
   },
   {
    "label": "Rules logic:",
@@ -27,7 +27,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "The app’s own notes:",
-   "detail": "1808 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
+   "detail": "1831 footnotes, phase tags and summaries, each read against its rule and signed off; a changed rule voids its sign-off."
   },
   {
    "label": "Every screen:",
@@ -45,7 +45,7 @@ window.WH_VERIFIED = {
   },
   {
    "label": "Wahapedia:",
-   "detail": "faction pages for World Eaters, Tyranids, Adeptus Custodes, Chaos Daemons, Dark Angels, Imperial Knights, Chaos Knights, Thousand Sons, Chaos Space Marines, Emperor’s Children, Necrons, Adeptus Mechanicus, Orks and the errata and FAQs they list (the only source for Orks: no GW Faction Pack yet)."
+   "detail": "faction pages for World Eaters, Tyranids, Adeptus Custodes, Chaos Daemons, Dark Angels, Imperial Knights, Chaos Knights, Thousand Sons, Chaos Space Marines, Emperor’s Children, Necrons, Adeptus Mechanicus, Orks, Ultramarines and the errata and FAQs they list (the only source for Orks: no GW Faction Pack yet)."
   }
  ],
  "tables": {
