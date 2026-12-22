@@ -18731,7 +18731,7 @@
    "source": "Shock Charge",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "You can target this model with the Crushing Impact Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+   "text": "You can target this model with the Tank Shock Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
    "status": "unread",
    "reason": "outside-vocabulary:command points",
    "gw": "found"
@@ -34327,7 +34327,7 @@
    "source": "Shock Charge",
    "sourceKind": "ability",
    "idx": 0,
-   "text": "You can target this model with the Crushing Impact Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+   "text": "You can target this model with the Tank Shock Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
    "status": "unread",
    "reason": "outside-vocabulary:command points",
    "gw": "found"
