@@ -784,7 +784,8 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
   //   element, and its value taken
   // - calc-dice: A and D are two wheels each (dice — D3 … 6D6, and a number): 2D6 then +3 tapped gives A 2D6+3, the engine's input too, the
   //   value in the label, the answer calc2.js's; — then 12 gives a flat 12; ArrowUp 13; values kept from an earlier screen (5D3, D6-1) load
-  //   unchanged over a reload, shown on the wheels as they are, and said under the weapon; D3+7 is on the wheels (no note)
+  //   unchanged over a reload, shown on the wheels as they are, and said under the weapon; D3+7 is on the wheels (no note); the dice changed
+  //   while the number wheel turns: the number is taken from the new dice' list only (no D6+12, no note)
   // - calc-migrate: a state kept by the earlier screen (two weapons, a +2 hit modifier, no critical thresholds) loads with its weapons, the
   //   modifier within −1…+1 and criticals on 6+; one that is not a state this screen wrote loads the fresh one
   // - calc-chip: an ability chip tapped is pressed (aria-pressed), and the answer changes; tapped again, the answer is back; the −1 Damage chip
@@ -863,13 +864,24 @@ const HELPER_SEL = ['.mod', '.def', '.rem', '.use', '.dsl', '.varc', '.note', '.
       await page.waitForFunction(() => mhS.weapons[0].A === '13', null, { timeout:10000, polling:50 }).catch(() => {}); await settle();
       const r3 = await read();
       if(r3.A !== '13') fail('calc-dice', A, 'A arrow up from 12', JSON.stringify(r3));
+      // the dice changed while the number wheel turns (— 13 to D6, the number turning on 12 meanwhile): the number wheel is drawn again
+      // with the new list, so A is a value of the wheels (D6 … D6+10), never D6+12 with the line for values from an earlier screen
+      await page.evaluate(([d, n]) => { navAt = -1e9; const dw = document.querySelector(d), nw = document.querySelector(n);
+        const di = [...dw.querySelectorAll('.dwi')].findIndex(r => r.textContent === 'D6'), ni = [...nw.querySelectorAll('.dwi')].findIndex(r => r.textContent === '12');
+        // (the number wheel kept turning on 12 of the flat list, a scroll every 15 ms, while the dice wheel stops on D6; then it stops on 12.
+        // Before the fix this gave D6+12)
+        let j = 0; const iv = setInterval(() => { nw.scrollTop = ni * WH_ROW + (j++ % 2 ? 2 : 0); }, 15);
+        dw.scrollTop = di * WH_ROW; setTimeout(() => { clearInterval(iv); nw.scrollTop = ni * WH_ROW; }, 400); }, [wheel('A:d'), wheel('A:n')]);
+      await page.waitForTimeout(1500); await settle(); await still(wheel('A:n'));
+      const rr = await read();
+      if(!/^D6(\+([1-9]|10))?$/.test(rr.A) || rr.labA !== rr.A || rr.odd || rr.Ad !== 'D6' || rr.An !== (rr.A === 'D6' ? '+0' : rr.A.slice(2))) fail('calc-dice', A, 'dice changed while the number turns', JSON.stringify(rr));
       // legacy values (typed at 7d256a3, or odd): loaded unchanged over a reload, shown as they are on the wheels, said under the weapon
       await page.evaluate(() => { mhS.weapons[0].A = '5D3'; mhS.weapons[0].D = 'D6-1'; mhSave(); });
       await page.reload(); await page.evaluate(() => document.fonts.ready);
       await page.evaluate(A => { hideSheet(); go({ s:'damage', army:A }); }, A); await settle();
       const r4 = await read();
       if(r4.A !== '5D3' || r4.D !== 'D6-1' || r4.inA !== '5D3' || r4.inD !== 'D6-1' || r4.labA !== '5D3' || r4.labD !== 'D6-1' || r4.Ad !== '5D3' || r4.An !== '+0' || r4.Dd !== 'D6' || r4.Dn !== '−1' ||
-        !/A 5D3 and D D6-1: kept as they are/.test(r4.odd) || r4.big !== r4.want) fail('calc-dice', A, 'legacy 5D3, D6-1', JSON.stringify(r4));
+        !/A 5D3 and D D6-1: from an earlier screen, not on the wheels’ list; shown as they are/.test(r4.odd) || r4.big !== r4.want) fail('calc-dice', A, 'legacy 5D3, D6-1', JSON.stringify(r4));
       await page.evaluate(() => { mhS.weapons[0].A = 'D3+7'; mhS.weapons[0].D = '1'; mhRedraw(); }); await settle();
       const r5 = await read();
       if(r5.A !== 'D3+7' || r5.labA !== 'D3+7' || r5.Ad !== 'D3' || r5.An !== '+7' || r5.odd) fail('calc-dice', A, 'D3+7', JSON.stringify(r5));

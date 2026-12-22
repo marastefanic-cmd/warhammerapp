@@ -2430,10 +2430,11 @@ function mhJoin(t, n){ if(t === '—') return String(Math.max(1, n)); const d = 
 const mhPlusTxt = n => n < 0 ? '−' + -n : '+' + n;
 // a value the two wheels do not offer as it is (it is then put on them, and said)
 const mhOdd = (key, v) => { const [t, n] = mhSplit(v); return !MH_PD.includes(t) || !(t === '—' ? MH_PFLAT[key] : MH_PPLUS).includes(n); };
+// the number wheel's values for dice t and number n (a number the list lacks put in its place)
+const mhPairNums = (key, t, n) => { const base = t === '—' ? MH_PFLAT[key] : MH_PPLUS; return base.includes(n) ? base : base.concat([n]).sort((a, b) => a - b); };
 function whPair(w, key, label, aria){
   const id = 'w:' + w.id + ':' + key, [t, n] = mhSplit(w[key]), expr = mhJoin(t, n);
-  const dv = MH_PD.includes(t) ? MH_PD : MH_PD.concat([t]);
-  const base = t === '—' ? MH_PFLAT[key] : MH_PPLUS, nv = base.includes(n) ? base : base.concat([n]).sort((a, b) => a - b);
+  const dv = MH_PD.includes(t) ? MH_PD : MH_PD.concat([t]), nv = mhPairNums(key, t, n);
   return '<div class="dw dwpair"><span class="dwl" aria-hidden="true">' + esc(label) + ' <b>' + esc(expr) + '</b></span><div class="dwb pair">' +
     whV(id + ':d', dv, dv, dv.indexOf(t), aria + ', dice (— for none)') + whV(id + ':n', nv, nv.map(x => t === '—' ? String(x) : mhPlusTxt(x)), nv.indexOf(n), aria + (t === '—' ? ', the number' : ', added to the dice')) + '</div></div>';
 }
@@ -2444,11 +2445,18 @@ function whSet(el, i){
   if(v === undefined) return;
   const [kind, id, key, part] = el.dataset.wh.split(':'), o = (kind === 'w' ? mhS.weapons : mhS.defender.groups).find(x => x.id === id);
   if(!o) return;
-  el.dataset.i = i;
   if(part){ let [t, n] = mhSplit(o[key]);
-    if(part === 'd'){ if(t === '—' && v !== '—') n = 0; else if(t !== '—' && v === '—') n = Math.max(1, n); t = v; } else n = +v;
-    o[key] = mhJoin(t, n); }
-  else o[key] = mhVal(key, v);
+    // (a number wheel still showing the list of the dice before, turned while the dice changed: its row is no value now; drawn again)
+    if(part === 'n' && el.dataset.vals !== JSON.stringify(mhPairNums(key, t, n))){ el._stale = true; mhRedraw(); return; }
+    el.dataset.i = i;
+    if(part === 'd'){ const was = JSON.stringify(mhPairNums(key, t, n)); if(t === '—' && v !== '—') n = 0; else if(t !== '—' && v === '—') n = Math.max(1, n); t = v;
+      // the dice changed: the number wheel beside it is drawn again with the new list now, even if it is turning (its row is no value
+      // with the other dice), so a number is only ever taken from the list of the dice set
+      const nw = document.querySelector('#mhIn .dwv[data-wh="' + CSS.escape(kind + ':' + id + ':' + key + ':n') + '"]'); if(nw && was !== JSON.stringify(mhPairNums(key, t, n))) nw._stale = true; }
+    else n = +v;
+    o[key] = mhJoin(t, n);
+    mhRedraw(); return; }
+  el.dataset.i = i; o[key] = mhVal(key, v);
   mhRedraw();
 }
 function whInit(root){
@@ -2475,7 +2483,8 @@ function whInit(root){
 }
 // a wheel kept through a redraw takes the value the state has now, unless it is turning; its rows changed (a value typed): drawn again
 function whSync(o, f){
-  if(o._moving) return o;
+  if(o._moving && !o._stale) return o;
+  o._stale = false;
   if(o.dataset.vals !== f.dataset.vals){ o.replaceWith(f); return f; }
   if(o.dataset.i !== f.dataset.i){ o.dataset.i = f.dataset.i; o.scrollTop = +f.dataset.i * WH_ROW; }
   return o;
@@ -2532,7 +2541,7 @@ function mhWeaponWheels(w, i, id, sk){
   const nm = mhWName(w, i), one = k => whHtml(id + k, k, w, k === 'skill' ? sk : MH_WH[k][0], (k === 'skill' ? (w.melee ? 'Weapon Skill' : 'Ballistic Skill') : MH_WH[k][1]) + ', ' + nm);
   const A = whPair(w, 'A', 'A', 'Attacks, ' + nm), D = whPair(w, 'D', 'D', 'Damage, ' + nm);
   const odd = ['A', 'D'].filter(k => mhOdd(k, w[k]));
-  const note = odd.length ? '<p class="mh-odd">' + odd.map(k => k + ' ' + esc(mhJoin(...mhSplit(w[k])))).join(' and ') + ': kept as ' + (odd.length > 1 ? 'they are' : 'it is') + ' (not on the wheels’ list; turning a wheel changes it).</p>' : '';
+  const note = odd.length ? '<p class="mh-odd">' + odd.map(k => k + ' ' + esc(mhJoin(...mhSplit(w[k])))).join(' and ') + ': from an earlier screen, not on the wheels’ list; shown as ' + (odd.length > 1 ? 'they are' : 'it is') + ' until a wheel changes ' + (odd.length > 1 ? 'them' : 'it') + '.</p>' : '';
   return '<div class="dws ad" data-k="ws" role="group" aria-label="' + esc(nm) + '">' + one('count') + A + one('skill') + one('S') + one('AP') + D + '</div>' + note;
 }
 function mhWeaponLine(w, i){

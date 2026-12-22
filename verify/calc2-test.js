@@ -298,6 +298,12 @@ const ev = (weapons, groups, att, def) => C.evaluate({ weapons, attacker:att || 
     }
     ok(!bad.length && n0 === 9 * 11 + 40, 'A/D wheels: all ' + n0 + ' values parse and give their mean: ' + bad.join(', ')); }
   // values kept from an earlier screen that the wheels show as they are: 5D3, D6-1, D3+12 parse to themselves and their mean
+  // A never less than 1 (02.02.01: "A cannot be less than 1"), each roll: D6-1 is 1, 1, 2, 3, 4, 5 attacks: 16/6; D3-1 is 1, 1, 2: one
+  // model, torrent, S8 v T4 (2+: 5/6), no save, W1: 1 attack (2/3) or 2 (1/3): none destroyed 2/3 × 1/6 + 1/3 × 1/36 = 13/108, two 1/3 × 25/36
+  near(ev([W({ torrent:true, S:8, A:'D6-1' })], [G({ n:10 })]).pools[0].attacks, 16 / 6, 1e-12, 'A D6-1: at least 1 attack per roll');
+  { const r = ev([W({ torrent:true, S:8, A:'D3-1' })], [G({ n:10 })]);
+    near(r.models[0], 13 / 108, 1e-12, 'A D3-1: none'); near(r.models[2], 25 / 108, 1e-12, 'A D3-1: two'); near(r.models[1], 70 / 108, 1e-12, 'A D3-1: one');
+    near(ev([W({ torrent:true, S:8, A:'D3-1', count:3 })], [G({ n:10 })]).pools[0].attacks, 3 * 4 / 3, 1e-12, 'A D3-1, 3 models: each roll at least 1'); }
   // (as D: D never less than 1, 02.02.01, so D6-1 is 1, 1, 2, 3, 4, 5: 16/6)
   for(const [t, m] of [['5D3', 10], ['D6-1', 16 / 6], ['D3+12', 14]]){ const d = C.parseDice(t); ok(d && C.diceText(d) === t, 'kept value parses: ' + t);
     near(C.summarize(ev([W({ torrent:true, S:8, D:t })], [G({ n:3, W:40, T:4 })])).weapons[0].dmgMean, m, 1e-9, 'kept value as D: ' + t); }
@@ -335,7 +341,7 @@ function sim(input, plan, N, seed){
       const rrH = own(w.rrHit, A.rrHit), rrW0 = own(w.rrWound, A.rrWound), rrW = rrW0 === 'crit' ? 'crit' : w.twin ? 'all' : rrW0;
       const cH = w.critHit >= 2 && w.critHit <= 6 ? w.critHit : 6;
       const again = (rr, o, x) => rr === 'crit' ? o !== 'C' : o === 'F' && (rr === 'all' || (rr === '1s' && x === 1));
-      let n = 0; const aR = dice(w.A || 1); for(let i = 0; i < (w.count || 1); i++) n += aR() + (w.blast ? Math.floor(total / 5) * w.blast : 0);
+      let n = 0; const aR = dice(w.A || 1); for(let i = 0; i < (w.count || 1); i++) n += Math.max(1, aR()) + (w.blast ? Math.floor(total / 5) * w.blast : 0);
       // hit rolls
       const hitF = x => x === 1 ? 'F' : x >= cH ? 'C' : x + hm >= bs ? 'S' : 'F';
       let hd = [];

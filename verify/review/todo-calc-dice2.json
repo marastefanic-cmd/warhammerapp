@@ -30,9 +30,15 @@
   "change": "calc2-test: every value the A/D wheels make (9 dice × +0…+10, and 1-40 flat: 139) parses back to itself and, as A and as D, gives the exact mean; 5D3, D6-1, D3+12 parse to themselves and give their mean as D (240 checks). render.js calc-dice: 2D6 then +3 tapped: mhS and the engine's input 2D6+3, the label 2D6+3, the answer calc2.js's; — then 12: flat 12; ArrowUp: 13; 5D3 and D6-1 over a reload: unchanged, shown on the wheels, the line under the weapon; D3+7: on the wheels, no line. calc-wheel turns the A number wheel (A:n). calc-first-screen unchanged and passing."
  },
  {
-  "next": "a note for the owner (not changed)",
-  "kind": "decision",
-  "where": "calc2.js build() (aD: diceDist(aD, 0))",
-  "judgement": "calc2.js lets a random A roll be 0 (D6-1 rolled 1), while D is never less than 1. GW 02.02.01 says “A cannot be less than 1” after modifiers. No GW datasheet has a minus A, so the wheels cannot make one; only a kept value could. Left as it was."
+  "next": "a fix to check (review result-calc-dice2 at 635c286: the A floor)",
+  "kind": "change",
+  "where": "calc2.js build() (diceDist(aD, 1)); verify/calc2-test.js 1c and the dice simulation",
+  "change": "GW 02.02.01 (core-rules.txt:308): “A cannot be less than 1.” Each model's A roll is now at least 1, as D is: D6-1 gives 1, 1, 2, 3, 4, 5 attacks (mean 16/6). The dice simulation of calc2-test does the same. New exact cases: A D6-1 mean 16/6; A D3-1 (1, 1, 2), one model, torrent, S8 v T4 (5/6), no save, W1: none destroyed 13/108, one 70/108, two 25/108; three models A D3-1: 4 attacks. 245 checks."
+ },
+ {
+  "next": "a fix to check (review result-calc-dice2 at 635c286: the dice and number wheels raced)",
+  "kind": "change",
+  "where": "app.html whSet (part 'd' marks the number wheel _stale when its list changes; part 'n' refuses a row from a list that is no longer the dice's), whSync (a _stale wheel is drawn again even while it turns), mhPairNums; the .mh-odd line's words; verify/render.js calc-dice",
+  "change": "Turning the dice from — to D6 while the number wheel was still turning on the flat list could take that list's 12 as D6+12, said as a value “kept as it is”. Now, when the dice change the number list, the number wheel beside it is drawn again with the new list at once, even while it turns (a turning wheel is otherwise kept); and a number wheel whose list is not the one for the dice set gives no value (it is drawn again). So a value made on the wheels is always one of their values. The line under the weapon now reads “A 5D3 and D D6-1: from an earlier screen, not on the wheels’ list; shown as they are until a wheel changes them.” and appears only for such values (and what a wheel turned from them still keeps, e.g. 5D3+2). render.js: the number wheel kept turning on 12 of the flat list (a scroll every 15 ms) while the dice wheel stops on D6, then stopped on 12: A is D6 (a value of the wheels), no line, the label and the wheels agree. The same sequence on 748e646's app.html gives D6+12 and the old line (checked with a probe), so the check catches the race."
  }
 ]
